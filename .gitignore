@@ -23,3 +23,19 @@ frontend/playwright-report/
 /fresh_sim/.pdf_runtime/
 /fresh_sim/artifacts/runs/
 /fresh_sim/research/*.zip
+
+# Repository scope: current simulator and its authorized references only.
+/*
+!/.gitignore
+!/AGENTS.md
+!/FRESH_SIM_HANDOFF.md
+!/fresh_sim/
+!/검증용 논문과 데이터/
+!/로직참고용/
+!/우선순위정리.md
+!/시뮬레이션_MCP_Agent_작업계획.md
+!/바라는 그래프.png
+!/바라는 그래프2.png
+!/바라는 그래프3.png
+!/스크린샷 2026-11-03 231626.png
+!/KakaoTalk_20261103_143838388.png

@@ -1,6 +1,0 @@
-{
-  "extends": "./tsconfig.app.json",
-  "compilerOptions": { "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.device.tsbuildinfo" },
-  "include": [],
-  "files": ["src/main.tsx", "src/device.worker.ts"]
-}

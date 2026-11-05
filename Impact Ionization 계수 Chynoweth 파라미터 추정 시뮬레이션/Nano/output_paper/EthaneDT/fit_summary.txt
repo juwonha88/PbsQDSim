@@ -1,9 +1,0 @@
-Chynoweth fit parameters
-=======================
-A_alpha = 1000000.0
-B_alpha = 10000000.0
-A_beta  = 100000.0
-B_beta  = 10000000.0
-mode    = forward
-residual = 3.9495125025512277
-success  = True
