@@ -1,0 +1,180 @@
+{
+  "evaluated_utc": "2026-11-03T06:15:11.510Z",
+  "status": "literal_published_equations_do_not_reproduce_published_values",
+  "arithmetic_status": "mismatch_without_fitting_or_parameter_changes",
+  "source_ambiguities": [
+    {
+      "id": "fig3e_series_labels",
+      "detail": "Main Fig3e red Simulation approximately 125.7/372.5/39.7 and black Experiment approximately 102.9/275.6/69.8 appear opposite the XLSX Simulation/Experiment headers. Original XLSX headers and values are preserved; current_published_sim/current_experiment refer to XLSX labels only."
+    },
+    {
+      "id": "fig3d_M_values",
+      "detail": "Main Fig3d blue M markers are approximately 1/2/3, whereas Table3 and XLSX Fig3d give 1.364/2.366/3.629. No series is silently corrected."
+    },
+    {
+      "id": "pbar_units",
+      "detail": "XLSX Fig3d header says percent; Supplementary Table3 and main figure show unitless labels. Both interpretations are evaluated."
+    },
+    {
+      "id": "dimensionful_exponents",
+      "detail": "The M formula omits explicit energy and voltage normalization scales. The printed localization expression has a distance factor while Table3 labels the coefficient 1/nm."
+    }
+  ],
+  "visual_audit": {
+    "method": "PyMuPDF rendered pages and manual image inspection",
+    "pages": "Supplement PDF31–36 and main PDF5 plus high-resolution Fig3cde clip",
+    "formula_and_table_transcription": "confirmed"
+  },
+  "formula_M": "[ai exp(-Eth)] * VBR / [1-(1/VBR)^m]",
+  "formula_current": "j0 ae [M exp(-an d) pbar]^n",
+  "energy_convention": "Eth numerical value in eV, as printed in Table 3. The paper does not provide an explicit energy scale in exp(-Eth).",
+  "source": {
+    "supplement": "avalanch effect, pbs qd, nature elec (2).pdf",
+    "equation_pdf_pages": [
+      33,
+      34,
+      35
+    ],
+    "parameter_pdf_pages": [
+      35,
+      36
+    ],
+    "workbook": "41565_2024_1831_MOESM4_ESM (1).xlsx",
+    "workbook_sha256": "aeea73c376a252237409681a8f3ad332477b4f7135d7b7f94338b4cfe5d5be62"
+  },
+  "interpretation": "No hidden scaling or corrective fit. pbar is evaluated both as a fraction and as the percent indicated in the Fig3d source-data header. Neither interpretation resolves the discrepancy.",
+  "rows": [
+    {
+      "ligand": "EthaneDT",
+      "row": 5,
+      "d_nm": 3.86,
+      "n": 152,
+      "vbr_V": 12.7,
+      "threshold_eV": 0.437,
+      "localization_per_nm": 0.25,
+      "pbar_table": 0.792,
+      "ai": 0.13,
+      "exponent": 3.7,
+      "ae": 0.5,
+      "j0_mA_cm2": 1,
+      "M_from_formula": 1.066586719806489,
+      "M_published": 1.364,
+      "M_relative_error": -0.21804492682808738,
+      "current_published_sim": 102.9,
+      "current_experiment": 125.68963,
+      "table_pbar_as_fraction_tabulated_M": {
+        "pbar_fraction": 0.792,
+        "P": 0.30173869419355515,
+        "step_factor": 0.4115715788800092,
+        "log10_current": -58.90533271092,
+        "current_mA_cm2": 1.2435615602058974e-59,
+        "underflow": false
+      },
+      "table_pbar_as_fraction_formula_M": {
+        "pbar_fraction": 0.792,
+        "P": 0.30173869419355515,
+        "step_factor": 0.3218304840785972,
+        "log10_current": -75.14169886624796,
+        "current_mA_cm2": 7.216076584658703e-76,
+        "underflow": false
+      },
+      "figure_pbar_percent_tabulated_M": {
+        "pbar_fraction": 0.00792,
+        "P": 0.003017386941935551,
+        "step_factor": 0.004115715788800092,
+        "log10_current": -362.90533271092,
+        "current_mA_cm2": null,
+        "underflow": true
+      },
+      "required_step_for_published_current": 1.0356667544155336
+    },
+    {
+      "ligand": "PropaneDT",
+      "row": 6,
+      "d_nm": 4.06,
+      "n": 144,
+      "vbr_V": 21.3,
+      "threshold_eV": 0.224,
+      "localization_per_nm": 0.18,
+      "pbar_table": 0.452,
+      "ai": 0.13,
+      "exponent": 3.7,
+      "ae": 0.5,
+      "j0_mA_cm2": 1,
+      "M_from_formula": 2.2133305250038218,
+      "M_published": 2.366,
+      "M_relative_error": -0.06452640532382854,
+      "current_published_sim": 275.6,
+      "current_experiment": 372.53719,
+      "table_pbar_as_fraction_tabulated_M": {
+        "pbar_fraction": 0.452,
+        "P": 0.2176486749146874,
+        "step_factor": 0.5149567648481505,
+        "log10_current": -41.80603944277476,
+        "current_mA_cm2": 1.5630056834789525e-42,
+        "underflow": false
+      },
+      "table_pbar_as_fraction_formula_M": {
+        "pbar_fraction": 0.452,
+        "P": 0.2176486749146874,
+        "step_factor": 0.48172845591531116,
+        "log10_current": -45.97749864570033,
+        "current_mA_cm2": 1.0531769713413763e-46,
+        "underflow": false
+      },
+      "figure_pbar_percent_tabulated_M": {
+        "pbar_fraction": 0.00452,
+        "P": 0.002176486749146874,
+        "step_factor": 0.005149567648481504,
+        "log10_current": -329.80603944277476,
+        "current_mA_cm2": null,
+        "underflow": true
+      },
+      "required_step_for_published_current": 1.044808914691984
+    },
+    {
+      "ligand": "PentaneDT",
+      "row": 7,
+      "d_nm": 4.3,
+      "n": 136,
+      "vbr_V": 25.2,
+      "threshold_eV": 0.189,
+      "localization_per_nm": 0.17,
+      "pbar_table": 0.285,
+      "ai": 0.13,
+      "exponent": 3.7,
+      "ae": 0.5,
+      "j0_mA_cm2": 1,
+      "M_from_formula": 2.711846300407662,
+      "M_published": 3.629,
+      "M_relative_error": -0.2527290437013883,
+      "current_published_sim": 69.8,
+      "current_experiment": 39.66766,
+      "table_pbar_as_fraction_tabulated_M": {
+        "pbar_fraction": 0.285,
+        "P": 0.1372067867626781,
+        "step_factor": 0.49792342916175886,
+        "log10_current": -41.4869215721246,
+        "current_mA_cm2": 3.258955481410129e-42,
+        "underflow": false
+      },
+      "table_pbar_as_fraction_formula_M": {
+        "pbar_fraction": 0.285,
+        "P": 0.1372067867626781,
+        "step_factor": 0.3720837170731916,
+        "log10_current": -58.69389954523957,
+        "current_mA_cm2": 2.0234871685340314e-59,
+        "underflow": false
+      },
+      "figure_pbar_percent_tabulated_M": {
+        "pbar_fraction": 0.0028499999999999997,
+        "P": 0.001372067867626781,
+        "step_factor": 0.0049792342916175885,
+        "log10_current": -313.4869215721246,
+        "current_mA_cm2": 3.2589554816e-314,
+        "underflow": false
+      },
+      "required_step_for_published_current": 1.0369819961029987
+    }
+  ]
+}

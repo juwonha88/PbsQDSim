@@ -1,0 +1,25 @@
+Figure S4.1 (a) Photo spectrum of QW05; (b) Photo spectrum of QW20; (c) Photo spectrum 
+of QW54; (d) Photo spectrum of QW63 at different biases. 
+Fig S4.2 shows the absorption coefficient of MQWs for QW05, QW20, QW40, QW54, QW63 
+when they are fully depleted. [Why -2, -3, -5 V? Just say when they are fully depleted?]
+Figure S4.2 Absorption of MQWs 
+5.
+Multiplication characteristics
+The pure electron (𝑀𝑒) and mixed electron and hole (𝑀𝑚𝑖𝑥) carrier multiplication for QW05, 
+QW20, QW54 and QW63 are shown in Fig.S5.1, Fig. S5.2, Fig. S5.3 and Fig. S5.4 
+Energy (eV)
+1.0
+1.1
+1.2
+1.3
+1.4
+Absorption coefficient (cm-1)
+101
+102
+103
+104
+QW05
+QW20
+QW40
+QW54
+QW63

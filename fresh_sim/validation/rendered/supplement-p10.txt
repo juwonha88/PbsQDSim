@@ -1,0 +1,10 @@
+             Hole mobility [m2/Vs]                        0.008                 10
+   Electron impact ionization coefficient [α, cm-1]           6.23×106              1.25×106
+     Hole impact ionization coefficient [β, cm-1]             2.71×105               3.2×103
+*Default values from Atlas were used for parameters that were unspecified.
+
+
+
+
+
+                                             9

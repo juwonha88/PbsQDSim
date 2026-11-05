@@ -1,0 +1,171 @@
+β, we ideally need to have these multiplication characteristics
+initiated by electrons and holes on the same device. Using 450
+nm illumination, where the light is strongly absorbed in the
+600 nm thick p+ Al0.3Ga0.7As layer,23 gave us pure electron-
+initiated multiplication (Me). Obtaining hole-initiated multi-
+plication (Mh) requires the complicated removal of the
+substrate, so we instead chose to use “mixed” carrier-initiated
+multiplication (Mmix) where both electrons and holes are
+created within the MQW region using longer-wavelength light.
+In this situation, the absorption profile of light in the MQW
+region needs to be known accurately. Photocurrent measure-
+ments as a function of wavelength were obtained in these
+samples, and these were converted into quantum efficiency
+using a calibrated InGaAs photodiode. The derived absorption
+coefficients are shown in Figure 3a for the QW40 and QW54
+samples, together with their electroluminescence (EL) spectra.
+The wavelength of light used must be sufficiently short that the
+increasing electric field in the MQW region does not affect the
+absorption properties due to the Franz−Keldysh24 or
+quantum-confined Stark effect25 but also be long enough not
+to be affected by absorption in the GaAs barriers. Figure 3b
+shows the bias dependence of the photo spectrum for QW40
+and 980 nm, which was chosen as the optimum wavelength to
+obtain Mmix in these samples. Bias-dependent photocurrent
+spectra for the other samples are shown in the Supporting
+Information.
+The Me and Mmix measurements undertaken on a 200 μm
+diameter device of QW40 are shown in Figure 4a on a linear
+scale, and in Figure 4b plotted as log(M −1) to accentuate the
+low field multiplication values. Similar measurements on the
+other samples are shown in the Supporting Information.
+Similar measurements were undertaken on the other
+samples, and Figure 5a,b shows how Me and Mmix vary with
+increasing number of wells (N) as a function of the reverse
+electric field. The data plotted as log(Me −1) shows that the
+measurable onset of the ionization process (defined here as
+when Me = 1.01) occurs at a threshold electric field of around
+204 kV/cm and is almost independent of the number of QWs.
+The threshold electric field necessary for Mmix to occur,
+however, varies from 209 kV/cm for QW05 and increases to
+217 kV/cm for QW63.
+The impact ionization coefficients were determined from
+these multiplication measurements using a “local” model that
+assumes carrier ionization at a given position within a device is
+a function solely of the electric field at that point (following the
+Chynoweth expression26), with no consideration of any “dead
+space”27 or history dependence of carrier energy.28 This dead
+space was found to reduce the multiplication only when the
+avalanching width was ≤0.1 μm29 and so can be ignored in
+these structures.
+For the p-i-n devices in this study, the carriers are generated
+by photon absorption (Ga) with an exponential decay profile
+dependent on the absorption coefficient (γλ),30
+G x
+( )
+e
+x
+a
+(3)
+For pure electron multiplication, all photogenerated carriers
+are generated prior to entering the multiplication region. In
+mixed multiplication, carriers are also photogenerated in the
+multiplier region. The observed, average multiplication is then
+dependent on the carrier generation function, G(x), as
+=
+M
+M x G x
+x
+G x
+x
+( ) ( )d
+( )d
+w
+0
+(4)
+=
+Ä
+Ç
+ÅÅÅÅÅÅ
+É
+Ö
+ÑÑÑÑÑÑ
+M x
+x
+x
+x
+(
+)
+exp
+(
+)d
+1
+exp
+(
+)d
+d
+x
+w
+w
+x
+0
+0
+0
+0
+(5)
+where M(x0) is the multiplication due to the injection of an
+electron−hole pair at position x0, between the high field region
+0 to w. In the case of p-i-n or n-i-p structures where a constant
+electric field can be assumed to exist between 0 and w, and
+only pure electrons or holes initiate the multiplication, this can
+be simplified to
+=
+{
+[
+]
+}
+M
+w
+1
+1
+exp (
+)
+1
+e
+(6)
+=
+{
+[
+]
+}
+M
+w
+1
+1
+exp (
+)
+1
+h
+(7)
+The α and β can be expressed as:26
+= A e
+B
+E
+n
+(
+/ )C
+n
+n
+(8)
+= A e
+B
+E
+p
+(
+/ )C
+p
+p
+(9)
+The six coefficients, An, Bn, Cn, Ap, Bp, and Cp, are empirical
+coefficients that are determined from the best fit to the Me and
+Mmix multiplication data. An absorption coefficient of 8000
+cm−1 at 980 nm was assumed in this analysis. These are shown
+Figure 5. (a) Me −1 (dots) versus electric field of MQWs with RPL fitting (solid lines). (b) Mmix −1 (980 nm) (dots) versus electric field of
+MQWs with RPL fitting (solid lines).
+ACS Photonics
+pubs.acs.org/journal/apchd5
+Article
+https://doi.org/10.1021/acsphotonics.4c01343
+ACS Photonics 2024, 11, 4846−4853
+4849
+Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026

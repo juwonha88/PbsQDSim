@@ -1,0 +1,44 @@
+{
+  "H": {
+    "basis": "DZVP-MOLOPT-SR-GTH-q1",
+    "potential": "GTH-PBE-q1",
+    "valence": 1,
+    "basis_functions": 5
+  },
+  "C": {
+    "basis": "DZVP-MOLOPT-SR-GTH-q4",
+    "potential": "GTH-PBE-q4",
+    "valence": 4,
+    "basis_functions": 13
+  },
+  "N": {
+    "basis": "DZVP-MOLOPT-SR-GTH-q5",
+    "potential": "GTH-PBE-q5",
+    "valence": 5,
+    "basis_functions": 13
+  },
+  "O": {
+    "basis": "DZVP-MOLOPT-SR-GTH-q6",
+    "potential": "GTH-PBE-q6",
+    "valence": 6,
+    "basis_functions": 13
+  },
+  "F": {
+    "basis": "DZVP-MOLOPT-SR-GTH-q7",
+    "potential": "GTH-PBE-q7",
+    "valence": 7,
+    "basis_functions": 13
+  },
+  "S": {
+    "basis": "DZVP-MOLOPT-SR-GTH-q6",
+    "potential": "GTH-PBE-q6",
+    "valence": 6,
+    "basis_functions": 13
+  },
+  "Pb": {
+    "basis": "DZVP-MOLOPT-SR-GTH-q4",
+    "potential": "GTH-PBE-q4",
+    "valence": 4,
+    "basis_functions": 13
+  }
+}

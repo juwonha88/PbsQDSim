@@ -1,0 +1,56 @@
+  Supplementary Note 1 | Design of numerical model in CQD-based IRPD
+
+
+   Two-dimensional models of CQD-based IRPDs were established using the Atlas simulation
+
+software (Silvaco Inc.), where both carrier continuity equations and Poisson’s equation are
+
+numerically solved at each mesh point distributed throughout the semiconducting device. In these
+
+simulations, the basic drift-diffusion model based on Fermi-Dirac statistics along with a modified
+
+geminate Onsager recombination model were employed for accurately calculating charge generation-
+
+recombination dynamics within the CQD layer. The Poole-Frenkel mobility model was implemented
+
+to account for electron hopping dependent on applied electric fields. This approach effectively
+
+calculates carrier dynamics and energy band distribution across the CQD-based photodetector. A non-
+
+local model was employed to capture the spatial variations inherent in charge generation-
+
+recombination mechanisms. Band-to-band and trap-assisted tunneling were accounted for in our
+
+CQD-based IRPD. To model the phenomenon of impact ionization, especially at high electric fields,
+
+we utilized Selberherr’s impact ionization model to calculate carrier multiplication in amorphous
+
+materials2.
+
+
+  The simulation grid featured fine meshes with a spacing of 0.5 nm to ensure computational
+
+accuracy. We also added a finer grid of 0.36 nm to capture the sharp tunneling characteristics at
+
+CQD/ZnO interfaces (580 nm ~ 590 nm). Material parameters of CQDs including electron affinity,
+
+bandgap, absorption properties, and impact ionization coefficients were directly extracted from
+
+experimental results (Supplementary Fig. 5 and 6). For more specific information on the material
+
+parameters, we referred to previous literature and the Atlas user manual (Supplementary Table 1)3-7.
+
+
+
+
+
+Supplementary Table 1. Material parameters* used for the Atlas simulation of CQD-based IRPD.
+
+                                    CQD            ZnO
+
+               Bandgap [eV]                             1.29                   3.37
+               Electron affinity [eV]                          4.16                  4
+            Electron mobility [m2/Vs]                       0.04                 60
+
+
+                                             8

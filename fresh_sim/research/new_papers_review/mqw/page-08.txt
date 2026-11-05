@@ -1,0 +1,112 @@
+(7) Lee, S.; Jin, X.; Jung, H.; Lewis, H.; Liu, Y.; Guo, B.; Kodati, S.
+H.; Schwartz, M.; Grein, C.; Ronningen, T.; et al. High Gain, Low
+Noise, Room Temperature 1550 nm GaAsSb/AlGaAsSb Avalanche
+Photodiodes. Optica 2023, 10, 147−154.
+(8) Capasso, F.; Tsang, W. T.; Williams, G. F. Staircase solid-state
+photomultipliers and avalanche photodiodes with enhanced ionization
+rates ratio. IEEE Trans. Electron Devices 1983, 30 (4), 381−390.
+(9) Ren, M.; Maddox, S.; Chen, Y. J.; Woodson, M.; Campbell, J. C.;
+Bank, S. AlInAsSb/GaSb staircase avalanche photodiode. Appl. Phys.
+Lett. 2016, 108 (8), No. 081101.
+(10) Ma, Y. J.; Zhang, Y. G.; Gu, Y.; Chen, X. Y.; Wang, P.; Juang, B.
+C.; Farrell, A.; Liang, B.; Huffaker, D. L.; Shi, Y.; Ji, W.; Du, B.; Xi, S.;
+Tang, H.; Fang, J. Enhanced carrier multiplication in InAs quantum
+dots for bulk avalanche photodetector applications. Adv. Opt. Mater.
+2017, 5 (9), No. 1601023.
+(11) Farrell, A. C.; Senanayake, P.; Hung, C. H.; El-Howayek, G.;
+Rajagopal, A.; Currie, M.; Hayat, M. M.; Huffaker, D. L. Plasmonic
+field confinement for separate absorption-multiplication in InGaAs
+nanopillar avalanche photodiodes. Sci. Rep. 2015, 5 (1), No. 17580.
+(12) Liu, Y.; Yi, X.; Bailey, N. J.; Zhou, Z.; Rockett, T. B. O.; Lim, L.
+W.; Tan, C. H.; Richards, R. D.; David, J. P. R. Valence band
+engineering of GaAsBi for low noise avalanche photodiodes. Nat.
+Commun. 2021, 12 (1), No. 4784, DOI: 10.1038/s41467-021-24966-
+0.
+(13) Usman, M.; Broderick, C. A.; Lindsay, A.; O’Reilly, E. P. Tight-
+binding analysis of the electronic structure of dilute bismide alloys of
+GaP and GaAs. Phys. Rev. B 2011, 84 (24), No. 245202,
+DOI: 10.1103/PhysRevB.84.245202.
+(14) Oğuzman, İ. H.; Wang, Y.; Kolník, J.; Brennan, K. F.
+Theoretical study of hole initiated impact ionization in bulk silicon
+and GaAs using a wave-vector-dependent numerical transition rate
+formulation within an ensemble Monte Carlo calculation. J. Appl.
+Phys. 1995, 77 (1), 225−232.
+(15) Matthews, J. W.; Blakeslee, A. E. Defects in epitaxial
+multilayers: III. Preparation of almost perfect multilayers. J. Cryst.
+Growth 1976, 32 (2), 265−273.
+(16) France, R.; Jiang, C. S.; Ptak, A. J. In situ strain relaxation
+comparison between GaAsBi and GaInAs grown by molecular-beam
+epitaxy. Appl. Phys. Lett. 2011, 98 (10), No. 101908.
+(17) Richards, R. D.; Mellor, A.; Harun, F.; Cheong, J. S.; Hylton, N.
+P.; Wilson, T.; Thomas, T.; Roberts, J. S.; Ekins-Daukes, N. J.; David,
+J. P. R. Photovoltaic characterisation of GaAsBi/GaAs multiple
+quantum well devices. Sol. Energy Mater. Sol. Cells 2017, 172, 238−
+243.
+(18) Alberi, K.; Dubon, O. D.; Walukiewicz, W.; Yu, K. M.; Bertulis,
+K.; Krotkus, A. Valence band anticrossing in GaBixAs1−x. Appl. Phys.
+Lett. 2007, 91 (5), No. 045203.
+(19) Richards, R. D.; Bastiman, F.; Walker, D.; Beanland, R.; David,
+J. P. R. Growth and Structural Characterization of GaAsBi/GaAs
+Multiple Quantum Wells. Semicond. Sci. Technol. 2015, 30 (9),
+No. 094013.
+(20) Fan, D.; Grant, P. C.; Yu, S.-Q.; Dorogan, V. G.; Hu, X.; Zeng,
+Z.; Li, C.; Hawkridge, M. E.; Benamara, M.; Mazur, Y. I.; et al. MBE
+grown GaAsBi/GaAs double quantum well separate confinement
+heterostructures. J. Vac. Sci. Technol., B: Nanotechnol. Microelectron.:
+Mater., Process., Meas., Phenom. 2013, 31 (3), No. 03C105.
+(21) Ptak, A. J.; France, R.; Beaton, D. A.; Alberi, K.; Simon, J.;
+Mascarenhas, A.; Jiang, C. S. Kinetically limited growth of GaAsBi by
+molecular-beam epitaxy. J. Cryst. Growth 2012, 338 (1), 107−110.
+(22) Richards, R. D.; Bastiman, F.; Roberts, J. S.; Beanland, R.;
+Walker, D.; David, J. P. R. MBE grown GaAsBi/GaAs multiple
+quantum well structures: Structural and optical characterization. J.
+Cryst. Growth 2015, 425, 237−240.
+(23) Monemar, B.; Shih, K. K.; Pettit, G. D. Some Optical Properties
+of the AlxGa1−xAs Alloys System. J. Appl. Phys. 1976, 47 (6), 2604−
+2613.
+(24) Stillman, G. E.; Wolfe, C. M.; Bozler, C. O.; Rossi, J. A.
+Electroabsorption in GaAs and its application to waveguide detectors
+and modulators. Appl. Phys. Lett. 1976, 28 (9), 544−546.
+(25) Miller, D. A. B.; Chemla, D. S.; Damen, T. C.; Gossard, A. C.;
+Wiegmann, W.; Wood, T. H.; Burrus, C. A. Band-Edge Electro-
+absorption in Quantum Well Structures: The Quantum-Confined
+Stark Effect. Phys. Rev. Lett. 1984, 53 (22), No. 2173.
+(26) Chynoweth, A. G. Ionization Rates for Electrons and Holes in
+Silicon. Phys. Rev. 1958, 109 (5), No. 1537.
+(27) Hayat, M. M.; Saleh, B. A.; Teich, M. C. Effect of Dead Space
+on Gain and Noise of Double-Carrier-Multiplication Avalanche
+Photodiodes. IEEE Trans. Electron Devices 1992, 39 (3), 546−552.
+(28) McIntyre, R. J. A new look at impact ionization-PART I: A
+theory of gain, noise, breakdown probability, and frequency response.
+IEEE Trans. Electron Devices 1999, 46 (8), 1623−1631.
+(29) Plimmer, S. A.; David, J.; Herbert, D.; et al. Investigation of
+impact ionization in thin GaAs diodes. IEEE Trans. Electron Devices
+1996, 43 (7), 1066−1072.
+(30) Stillman, G. E.; Wolfe, C. M. Avalanche Photodiodes. In
+Semiconductors and Semimetals; Academic press, 1977; Vol. 12, pp
+291−393.
+(31) Lau, K. S.; Tan, C. H.; Ng, B. K.; Li, K. F.; Tozer, R. C.; David,
+J. P. R.; Rees, G. J. Excess noise measurement in avalanche
+photodiodes using a transimpedance amplifier front-end. Meas. Sci.
+Technol. 2006, 17 (7), 1941−1946.
+(32) Li, K. F.; Ong, D. S.; David, J. P. R.; Rees, G. J.; Tozer, R. C.;
+Robson, P. N.; Grey, R. Avalanche multiplication noise characteristics
+in thin GaAs p+-i-n+ diodes. IEEE Trans. Electron Devices 1998, 45
+(10), 2102−2107.
+(33) Ong, D. S.; Li, K. F.; Rees, G. J.; David, J. P. R.; Robson, P. N.
+A simple model to determine multiplication and noise in avalanche
+photodiodes. J. Appl. Phys. 1998, 83 (6), 3426−3428.
+(34) Czajkowski, I. K.; Allam, J.; Adams, A. R. Role of satellite
+valleys in ionisation rate enhancement in multiple quantum well
+avalanche photodiodes. Electron. Lett. 1990, 26 (16), 1311−1313.
+(35) Richards, R. D.; Bastiman, F.; Hunter, C. J.; Mendes, D. F.;
+Mohmad, A. R.; Roberts, J. S.; David, J. P. R. Molecular beam epitaxy
+growth of GaAsBi using As2 and As4. J. Cryst. Growth 2014, 390,
+120−124.
+ACS Photonics
+pubs.acs.org/journal/apchd5
+Article
+https://doi.org/10.1021/acsphotonics.4c01343
+ACS Photonics 2024, 11, 4846−4853
+4853
+Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026

@@ -1,0 +1,114 @@
+for the different structures in Table 2 and are valid for an
+electric field range of ∼200 to 400 kV/cm.
+Figure 6a,b shows these ionization coefficients for these
+MQW GaAsBi devices over a wide electric field range. The
+effect of the increasing N (effectively an increasing MQWBi%)
+is seen more clearly in Figure 6c, where the β/α ratio (k) is
+plotted as a function of the electric field. Compared with GaAs,
+a significant decrease in k is observed (especially at lower
+electric fields) as N increases. The accuracy of these ionization
+coefficients is demonstrated by the random path length (RPL)
+simulated Me and Mmix values for the structures, replicating the
+measured data almost exactly over 2 orders of magnitude as
+shown by the lines in Figures 4 and 5. Details of this RPL
+model are given in the Methods section. While the α value
+only decreases by about 16% between QW05 and QW63, the β
+value decreases by over 2 orders of magnitude at lower electric
+fields. Such highly dissimilar changes in ionization coefficients
+with increasing N appear to be uniquely related to the presence
+of GaAsBi.
+In order to confirm the decrease seen in k with an increasing
+number of QWs, we undertook excess noise measurements as a
+function of multiplication on QW40. According to eq 1, this
+layer should have lower excess noise than a GaAs p-i-n
+structure. Measurements were undertaken using the excess
+noise setup of Lau et al.31 detailed in the Methods section with
+455 and 780 nm wavelength illumination, which would
+correspond to Me and Mmix, respectively. The results obtained
+are listed in Figure 7. For comparison, a GaAs p-i-n sample
+with an equivalent 620 nm avalanche width would have an
+excess noise F vs M characteristic that follows an equivalent k
+of ∼0.532 as shown. The Fe measured with 455 nm on QW40
+however is significantly lower, corresponding to a k ∼0.2.
+Using 780 nm illumination gives rise to Mmix and therefore a
+higher Fmix and correspondingly larger k as expected. Figure 7
+also shows the excess noise for a 450 nm thick bulk GaAsBi
+2.3% p-i-n and 400 nm thick bulk GaAsBi 4.0% p-i-n.12
+Modeling the excess noise in structures with avalanching width
+<1 μm requires the ionization probability density function
+(PDF) to be taken into consideration32 as the McIntyre eq 1 is
+not capable of dealing with the “dead space” of the ionizing
+carriers. We have done this using a random path length model
+as described in the Methods section with the ionization
+coefficients for GaAs29 and GaAsBi from Table 2. The electron
+and hole threshold energies (Ethe and Ethh, respectively) used
+were Ethe = 2.3 eV and Ethh = 2.1 eV for GaAs and Ethe = 2.5 eV
+and Ethh = 3 eV for the QW40 to get the good agreement
+shown by the black lines in Figure 7. While these values for
+GaAs are broadly in keeping with previously published data,33
+Table 2. Details of MQW Impact Ionization Coefficients
+layer
+A (105 cm−1)
+B (105 V cm−1)
+C
+QW05
+α
+2.10
+5.80
+1.86
+β
+2.00
+6.45
+1.9
+QW20
+α
+2.05
+5.81
+1.86
+β
+1.70
+6.15
+2.06
+QW40
+α
+2.25
+6.05
+1.81
+β
+1.78
+6.40
+2.06
+QW54
+α
+2.20
+6.07
+1.81
+β
+2.15
+6.90
+2.04
+QW63
+α
+2.00
+6.00
+1.83
+β
+2.10
+7.00
+2.1
+Figure 6. (a) α vs Inverse electric field at a range of MQWs (solid lines) and bulk GaAsBi samples,12 (b) β of GaAsBi vs inverse electric field for a
+range of MQWs and bulk GaAsBi samples,12 and (c) β/α ratio of MQW samples and GaAs.
+Figure 7. Fe results of QW40 (red, green, and blue circles) compared
+to that of a similar thickness GaAs bulk sample from Li et al.32 (cyan
+star). Fmix of QW40 (purple circle), Fe of bulk 450 nm GaAsBi 2.3%
+sample (gray triangle), and bulk 400 nm GaAsBi 4.0% bulk sample
+(black triangle) from Liu et al.12 are also shown. The higher and lower
+black lines are RPL simulations for the bulk GaAs and QW40,
+respectively, with model details as described in the text.
+ACS Photonics
+pubs.acs.org/journal/apchd5
+Article
+https://doi.org/10.1021/acsphotonics.4c01343
+ACS Photonics 2024, 11, 4846−4853
+4850
+Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026

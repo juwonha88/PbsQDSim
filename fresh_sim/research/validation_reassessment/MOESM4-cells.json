@@ -1,0 +1,148 @@
+{
+  "Fig.3.c": [
+    {
+      "cell": "A4",
+      "value": "Fig.3c"
+    },
+    {
+      "cell": "B4",
+      "value": "Dot-to-dot distance [nm]"
+    },
+    {
+      "cell": "C4",
+      "value": "Eth [meV]"
+    },
+    {
+      "cell": "B5",
+      "value": 3.86
+    },
+    {
+      "cell": "C5",
+      "value": 437
+    },
+    {
+      "cell": "B6",
+      "value": 4.06
+    },
+    {
+      "cell": "C6",
+      "value": 224
+    },
+    {
+      "cell": "B7",
+      "value": 4.3
+    },
+    {
+      "cell": "C7",
+      "value": 189
+    }
+  ],
+  "Fig.3d": [
+    {
+      "cell": "A4",
+      "value": "Fig.3d"
+    },
+    {
+      "cell": "B4",
+      "value": "Dot-to-dot distance [nm]"
+    },
+    {
+      "cell": "C4",
+      "value": "Multiplication factor"
+    },
+    {
+      "cell": "D4",
+      "value": "Effective hopping probability [%]"
+    },
+    {
+      "cell": "B5",
+      "value": 3.86
+    },
+    {
+      "cell": "C5",
+      "value": 1.364
+    },
+    {
+      "cell": "D5",
+      "value": 0.792
+    },
+    {
+      "cell": "B6",
+      "value": 4.06
+    },
+    {
+      "cell": "C6",
+      "value": 2.366
+    },
+    {
+      "cell": "D6",
+      "value": 0.452
+    },
+    {
+      "cell": "B7",
+      "value": 4.3
+    },
+    {
+      "cell": "C7",
+      "value": 3.629
+    },
+    {
+      "cell": "D7",
+      "value": 0.285
+    }
+  ],
+  "Fig.3e": [
+    {
+      "cell": "A4",
+      "value": "Fig.3e"
+    },
+    {
+      "cell": "B4",
+      "value": "Dot-to-dot distance [nm]"
+    },
+    {
+      "cell": "C4",
+      "value": "Simulation"
+    },
+    {
+      "cell": "D4",
+      "value": "Experiment"
+    },
+    {
+      "cell": "B5",
+      "value": 3.86
+    },
+    {
+      "cell": "C5",
+      "value": 102.9
+    },
+    {
+      "cell": "D5",
+      "value": 125.68963
+    },
+    {
+      "cell": "B6",
+      "value": 4.06
+    },
+    {
+      "cell": "C6",
+      "value": 275.6
+    },
+    {
+      "cell": "D6",
+      "value": 372.53719
+    },
+    {
+      "cell": "B7",
+      "value": 4.3
+    },
+    {
+      "cell": "C7",
+      "value": 69.8
+    },
+    {
+      "cell": "D7",
+      "value": 39.66766
+    }
+  ]
+}

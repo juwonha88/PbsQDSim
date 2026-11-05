@@ -1,0 +1,18 @@
+Supporting Information
+Engineering of impact ionization characteristics in 
+GaAs/GaAsBi multiple quantum well avalanche photodiodes
+Xiaofeng Tao1, Xiao Jin1, *, Shiyuan Gao1, Xin Yi1, 2, Yuchen Liu1, Thomas B. O. Rockett1, Nicholas. J. 
+Bailey1, Faezah Harun1, Nada A. Adham1, Chee H. Tan1, Robert D. Richards1, and John P R David1, *
+1Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield, S1 3JD, United Kingdom
+2School of Engineering & Physical Sciences, Heriot-Watt’s University, Edinburgh, EH14 4AS, United Kingdom
+*Corresponding authors xjin4@outlook.com & j.p.david@sheffield.ac.uk
+1.
+TEM
+TEM shows that QW20 below (Fig, S1a) has no defects or dislocations. When the barrier 
+width decreases to 6 nm and the number of periods increases to 54 (Fig. S1b), dislocations 
+start at the interface between the MQW and the cladding layers.
+Figure S1.1 (a) TEM of QW20; (b) TEM of QW54
+2.
+PL and XRD: MQW vs Bulk comparison
+The PL and XRD of QW40 and QW63 are compared to those of 400 nm and 800 nm bulk 4 % 
+GaAsBi p-i-n diodes.

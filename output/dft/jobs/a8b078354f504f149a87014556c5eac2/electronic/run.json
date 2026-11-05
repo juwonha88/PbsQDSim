@@ -1,0 +1,9 @@
+{
+  "status": "cancelled",
+  "started_unix": 1793633683.9235725,
+  "threads": 2,
+  "input_sha256": "e80738ffeacebc9726e60aca4771e0bf5f44fd8902602094139a73a43f004fcd",
+  "engine_sha256": "744f54c5294a014fcd7cdaab5b56082d7177781c8e3a370e31b94b95b82479b3",
+  "engine": "C:\\Users\\juwon\\Desktop\\dft\\tools\\dft\\cp2k-2025.2.x64\\bin\\cp2k.ssmp.exe",
+  "elapsed_seconds": 2.6566126346588135
+}

@@ -1,0 +1,57 @@
+2632                                                               IEEE TRANSACTIONS ON ELECTRON DEVICES, VOL. 57, NO. 10, OCTOBER 2010
+
+
+
+                      TABLE  I                                              TABLE  II
+       COMPARISON OF THE SATELLITE VALLEY SEPARATION            STRUCTURES OF THE DIODES CHARACTERIZED AS DETERMINED BY
+               ENERGIES IN SELECTED MATERIALS                  SIMS AND C–V MEASUREMENTS (BRACKETED VALUES IN ITALICS)
+
+
+
+
+
+rate at which holes heat up. Hence, it can be hypothesized that
+electron ionization will occur more readily than hole ioniza-
+                                                                                                   II. DEVICE GROWTH AND FABRICATIONtion in InAs and Hg0.7Cd0.3Te, particularly under low electric
+ﬁelds. Table I shows the published X and L valley separation     Homojunction InAs p-i-n and n-i-p diodes were grown by
+energies for a number of materials with respect to their Γ valley   molecular beam epitaxy on InAs substrates. The growth condi-
+minimum. The full band diagrams are given in [10] for InAs,   tions given in [17] were developed through trial growths, with
+GaAs, and InP and in [12] for Hg0.7Cd0.3Te.                     the primary aim being to reduce the defect density and reverse
+  In InAs at 77 K, the spin-orbit split-off energy is approxi-   leakage current. Minimizing the unintentional background dop-
+mately equal to the bandgap energy. This has led to an oppos-   ing concentration in the intrinsic layer was also a growth target,
+ing hypothesis of preferential hole impact ionization, through   so that the diodes could become fully depleted at low reverse
+so-called resonant impact ionization, initiated by holes with   biases, and the electric ﬁeld proﬁle could be approximated to
+near-zero momentum. This was the explanation offered by   that of an ideal p-i-n type diode. All p-i-n diodes included
+Mikhailova et al. [13] for their reported ﬁnding that β was   an AlAs0.16Sb0.84 minority electron diffusion blocking layer
+much greater than α in InAs. However, using a Monte Carlo   under the p-type InAs contact layer [17]. Circular mesa diodes
+model, Brennan and Mansour [14] were unable to replicate the   of 25, 50, 100, and 200-μm radii were then fabricated by wet
+α published by Mikhailova et al., instead reporting it to be much   etching.
+higher and exhibiting notably weaker electric ﬁeld dependence.    The grown doping concentrations and layer thickness, as
+The α modeled by Brennan and Mansour was broadly sup-  shown in Table II, were primarily conﬁrmed by secondary ion
+ported by Marshall et al. [6] who found experimentally that  mass spectroscopy (SIMS). Capacitance–voltage (C–V ) mea-
+α was much greater than β in InAs at room temperature. It   surements at 77 K were also used to conﬁrm the approximate
+is noted, however, that the conditions to support resonant hole   intrinsic width and the background doping concentration. C–V
+ionization do not exist in InAs at room temperature. Other   measurements at room temperature were found to be inaccurate
+reports of avalanche multiplication dominated by resonant hole  due to the relatively high reverse leakage current present. The
+impact ionization have been made following investigations of   unintentional background doping by Be and Si was found to be
+AlxGa1−xSb, where x ∼0.05, although not all measurements   approximately 1 × 1015 atoms/cm3 or less, which enabled even
+have identiﬁed the same ionization coefﬁcient ratio, and some   the thickest intrinsic layers to become fully depleted by 2-V
+inconsistency remains [15].                                      reverse bias. From forward-biased current–voltage measure-
+  In this paper, the initial material characterization reported in   ments, all diodes were found to have ideality factors between
+[6] and [7] is extended with a systematic study of avalanche   1.05 and 1.4, while diodes with radii of 100-μm or greater
+multiplication in a range of InAs p-i-n and n-i-p diodes.  had series resistances less than 20 Ω. Bulk-dominated leakage
+Through the characterization of diodes with intrinsic widths   current was achieved in the best diodes.
+between 0.8 and 3.5-μm and the use of different primary
+photogenerated carrier injection proﬁles, some of the key char-
+                                                                                                                    III. RESULTS
+acteristics of InAs e-APDs are derived for the ﬁrst time. Fur-
+thermore, the ﬁrst room temperature local ionization coefﬁcient     Phase-sensitive detection was used for  all photomultipli-
+for electrons in InAs is calculated and used to model avalanche   cation measurements to differentiate accurately between the
+gain. Although this paper  is primarily concerned with the   photocurrent and the leakage current. All measurements were
+exploitation of impact ionization in InAs e-APDs, an accurate   performed at 293 ± 1 K. The primary photocurrent generation
+ionization coefﬁcient for InAs is also beneﬁcial to those devel-  and other considerations were as described in [6], such that
+oping transistors that use InAs, in which impact ionization has   the multiplication initiated by pure electron injection (Me)
+a deleterious effect [16]. In such cases, an ionization coefﬁcient  was measured on p-i-n diodes, and approximately, the multi-
+could be used to set an upper limit on the acceptable electric   plication due to pure hole injection (Mh) was measured on
+ﬁeld in order to avoid impact ionization.                           n-i-p diodes, as shown in Figs. 1 and 2, respectively. The
+        Authorized licensed use limited to: POSTECH Library. Downloaded on November 03,2026 at 05:13:04 UTC from IEEE Xplore. Restrictions apply.

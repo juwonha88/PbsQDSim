@@ -1,0 +1,586 @@
+{
+  "source": "로직참고용/Theory of high field carrier transport and impact ionization in wurtzite GaN. Part II- Application to avalanche photodetectors.pdf",
+  "sourceSha256": "df3fe71f4db8ad6cf3859497bcef03ca4ba95aa284997174f62eb9247b93b27d",
+  "scope": "Printed Table II + Eqs.(3),(4),(1) versus Fig.6 dashed hard-threshold curve. The full-band solid curve is a different model and is not claimed reproduced.",
+  "physicalInputs": {
+    "fieldV_m": 400000000,
+    "thresholdEv": 3.5,
+    "enabledSI": {
+      "electron": {
+        "A": 61380000,
+        "Ecrit": 665600000,
+        "exponent": 1.562
+      },
+      "hole": {
+        "A": 418100000,
+        "Ecrit": 1181000000,
+        "exponent": 1.244
+      }
+    },
+    "pathObservationWindowM": 4e-7
+  },
+  "numericalSettings": {
+    "points": 2001,
+    "probeDistanceM": 1e-7,
+    "fixedComparisonDistancesUm": [
+      0.0125,
+      0.015,
+      0.0175,
+      0.025,
+      0.03,
+      0.05,
+      0.075,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.39
+    ]
+  },
+  "input": {
+    "model": "path",
+    "rateElectron": 6697527.573519899,
+    "rateHole": 8940079.280717585,
+    "deadElectron": 8.75e-9,
+    "deadHole": 8.75e-9,
+    "pathMax": 4e-7,
+    "probeDistance": 1e-7,
+    "points": 2001
+  },
+  "criterion": {
+    "type": "source_visual_stroke_band",
+    "formula": "abs(model-reference) <= (halfStroke+axisYresidual)/Yscale + abs(modelSlope)*(halfStroke+axisXresidual)/Xscale + halfReferenceIntersectionRange",
+    "halfStrokePt": 0.875,
+    "chosenBeforeQuantitativeComparison": true,
+    "note": "Graphical comparison band, not experimental uncertainty, not a statistical confidence interval. Tables are not adjusted to fit the curve."
+  },
+  "summary": {
+    "electron": {
+      "sourcePeak": {
+        "xUm": -0.020830261190215343,
+        "densityPerUm": 7.412407456190108
+      },
+      "printedTablePeakPerUm": 6.697527573519898,
+      "printedEquationDeadSpaceUm": 0.00875,
+      "points": 14,
+      "withinStroke": 5,
+      "rmsePerUm": 3.0228369301917883,
+      "tailMeanAbsoluteRelativeDifference": 0.08300017680360275,
+      "tailMaxAbsoluteRelativeDifference": 0.15984159480823848,
+      "status": "does_not_reproduce_source_dashed_curve"
+    },
+    "hole": {
+      "sourcePeak": {
+        "xUm": 0.02094093373247823,
+        "densityPerUm": 9.860178809606673
+      },
+      "printedTablePeakPerUm": 8.940079280717585,
+      "printedEquationDeadSpaceUm": 0.00875,
+      "points": 14,
+      "withinStroke": 5,
+      "rmsePerUm": 3.987144771932695,
+      "tailMeanAbsoluteRelativeDifference": 0.09513992103788703,
+      "tailMaxAbsoluteRelativeDifference": 0.17713478831017904,
+      "status": "does_not_reproduce_source_dashed_curve"
+    }
+  },
+  "comparisons": [
+    {
+      "carrier": "electron",
+      "distanceUm": 0.0125,
+      "signedXUm": -0.0125,
+      "sourceHardThresholdPerUm": 0,
+      "modelTableEquationPerUm": 6.531409115266327,
+      "absoluteDifference": 6.531409115266327,
+      "relativeDifference": null,
+      "visualTolerancePerUm": 0.21559201627525235,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0,
+        0
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.015,
+      "signedXUm": -0.015,
+      "sourceHardThresholdPerUm": 0,
+      "modelTableEquationPerUm": 6.422958853140782,
+      "absoluteDifference": 6.422958853140782,
+      "relativeDifference": null,
+      "visualTolerancePerUm": 0.2130784706602976,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0,
+        0
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.0175,
+      "signedXUm": -0.0175,
+      "sourceHardThresholdPerUm": 0,
+      "modelTableEquationPerUm": 6.316309344749621,
+      "absoluteDifference": 6.316309344749621,
+      "relativeDifference": null,
+      "visualTolerancePerUm": 0.21060666101318615,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0,
+        0
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.025,
+      "signedXUm": -0.025,
+      "sourceHardThresholdPerUm": 7.162433996576208,
+      "modelTableEquationPerUm": 6.0068688114199915,
+      "absoluteDifference": 1.1555651851562168,
+      "relativeDifference": -0.1613369401670718,
+      "visualTolerancePerUm": 0.2034347752067732,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        7.162433996576208,
+        7.162433996576208
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.03,
+      "signedXUm": -0.03,
+      "sourceHardThresholdPerUm": 6.914224461761142,
+      "modelTableEquationPerUm": 5.809043796931107,
+      "absoluteDifference": 1.1051806648300353,
+      "relativeDifference": -0.15984159480823848,
+      "visualTolerancePerUm": 0.1988497959918656,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        6.914224461761142,
+        6.914224461761142
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.05,
+      "signedXUm": -0.05,
+      "sourceHardThresholdPerUm": 5.991284793142797,
+      "modelTableEquationPerUm": 5.080783220689509,
+      "absoluteDifference": 0.9105015724532883,
+      "relativeDifference": -0.15197100519998388,
+      "visualTolerancePerUm": 0.18197094164813474,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        5.991284793142797,
+        5.991284793142797
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.075,
+      "signedXUm": -0.075,
+      "sourceHardThresholdPerUm": 4.958966340770871,
+      "modelTableEquationPerUm": 4.297473267031061,
+      "absoluteDifference": 0.6614930737398099,
+      "relativeDifference": -0.13339333810379944,
+      "visualTolerancePerUm": 0.16381621098561788,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        4.958966340770871,
+        4.958966340770871
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.1,
+      "signedXUm": -0.1,
+      "sourceHardThresholdPerUm": 4.10878682503689,
+      "modelTableEquationPerUm": 3.6349270729838996,
+      "absoluteDifference": 0.47385975205299014,
+      "relativeDifference": -0.1153283857817899,
+      "visualTolerancePerUm": 0.148460415175513,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        4.10878682503689,
+        4.10878682503689
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.15,
+      "signedXUm": -0.15,
+      "sourceHardThresholdPerUm": 2.834901226487677,
+      "modelTableEquationPerUm": 2.6005232366749578,
+      "absoluteDifference": 0.23437798981271918,
+      "relativeDifference": -0.08267589276932362,
+      "visualTolerancePerUm": 0.12448609574199349,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        2.834901226487677,
+        2.834901226487677
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.2,
+      "signedXUm": -0.2,
+      "sourceHardThresholdPerUm": 1.9620641675089292,
+      "modelTableEquationPerUm": 1.8604832968312905,
+      "absoluteDifference": 0.10158087067763866,
+      "relativeDifference": -0.051772450850375344,
+      "visualTolerancePerUm": 0.10733423175173298,
+      "withinSourceStrokeTolerance": true,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        1.9620641675089292,
+        1.9620641675089292
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.25,
+      "signedXUm": -0.25,
+      "sourceHardThresholdPerUm": 1.3670612628204875,
+      "modelTableEquationPerUm": 1.331039095891329,
+      "absoluteDifference": 0.036022166929158494,
+      "relativeDifference": -0.026350075090883957,
+      "visualTolerancePerUm": 0.09506333333661132,
+      "withinSourceStrokeTolerance": true,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        1.3670612628204875,
+        1.3670612628204875
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.3,
+      "signedXUm": -0.3,
+      "sourceHardThresholdPerUm": 0.9464160845323729,
+      "modelTableEquationPerUm": 0.9522606721644012,
+      "absoluteDifference": 0.005844587632028331,
+      "relativeDifference": 0.006175494824685022,
+      "visualTolerancePerUm": 0.08628440715111119,
+      "withinSourceStrokeTolerance": true,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0.9464160845323729,
+        0.9464160845323729
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.35,
+      "signedXUm": -0.35,
+      "sourceHardThresholdPerUm": 0.6638213177268576,
+      "modelTableEquationPerUm": 0.6812725415430112,
+      "absoluteDifference": 0.017451223816153605,
+      "relativeDifference": 0.026289037953635373,
+      "visualTolerancePerUm": 0.08000373051577322,
+      "withinSourceStrokeTolerance": true,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0.6638213177268576,
+        0.6638213177268576
+      ]
+    },
+    {
+      "carrier": "electron",
+      "distanceUm": 0.39,
+      "signedXUm": -0.39,
+      "sourceHardThresholdPerUm": 0.48425946044338986,
+      "modelTableEquationPerUm": 0.5211622069390452,
+      "absoluteDifference": 0.03690274649565539,
+      "relativeDifference": 0.07620449265331253,
+      "visualTolerancePerUm": 0.07629286231162946,
+      "withinSourceStrokeTolerance": true,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0.48425946044338986,
+        0.48425946044338986
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.0125,
+      "signedXUm": 0.0125,
+      "sourceHardThresholdPerUm": 0,
+      "modelTableEquationPerUm": 8.64532886894846,
+      "absoluteDifference": 8.64532886894846,
+      "relativeDifference": null,
+      "visualTolerancePerUm": 0.33167742750501233,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0,
+        0
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.015,
+      "signedXUm": 0.015,
+      "sourceHardThresholdPerUm": 0,
+      "modelTableEquationPerUm": 8.45424736416089,
+      "absoluteDifference": 8.45424736416089,
+      "relativeDifference": null,
+      "visualTolerancePerUm": 0.32576587327951045,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0,
+        0
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.0175,
+      "signedXUm": 0.0175,
+      "sourceHardThresholdPerUm": 0,
+      "modelTableEquationPerUm": 8.267389196857104,
+      "absoluteDifference": 8.267389196857104,
+      "relativeDifference": null,
+      "visualTolerancePerUm": 0.3199849778981272,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0,
+        0
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.025,
+      "signedXUm": 0.025,
+      "sourceHardThresholdPerUm": 9.436023376555774,
+      "modelTableEquationPerUm": 7.731231535980167,
+      "absoluteDifference": 1.7047918405756066,
+      "relativeDifference": -0.18066846303192072,
+      "visualTolerancePerUm": 0.3033976839618779,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        9.436023376555774,
+        9.436023376555774
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.03,
+      "signedXUm": 0.03,
+      "sourceHardThresholdPerUm": 8.984767478460453,
+      "modelTableEquationPerUm": 7.39325259314718,
+      "absoluteDifference": 1.5915148853132735,
+      "relativeDifference": -0.17713478831017904,
+      "visualTolerancePerUm": 0.29294151317833605,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        8.984767478460453,
+        8.984767478460453
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.05,
+      "signedXUm": 0.05,
+      "sourceHardThresholdPerUm": 7.4174723969697975,
+      "modelTableEquationPerUm": 6.182768737429029,
+      "absoluteDifference": 1.2347036595407683,
+      "relativeDifference": -0.16645881419729613,
+      "visualTolerancePerUm": 0.2554923578551783,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        7.4174723969697975,
+        7.4174723969697975
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.075,
+      "signedXUm": 0.075,
+      "sourceHardThresholdPerUm": 5.767386328522344,
+      "modelTableEquationPerUm": 4.944442432312096,
+      "absoluteDifference": 0.8229438962102478,
+      "relativeDifference": -0.14268922685834598,
+      "visualTolerancePerUm": 0.2171818311001038,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        5.767386328522344,
+        5.767386328522344
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.1,
+      "signedXUm": 0.1,
+      "sourceHardThresholdPerUm": 4.504692956216916,
+      "modelTableEquationPerUm": 3.954136407924958,
+      "absoluteDifference": 0.5505565482919579,
+      "relativeDifference": -0.12221844055589541,
+      "visualTolerancePerUm": 0.18654439306279066,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        4.504692956216916,
+        4.504692956216916
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.15,
+      "signedXUm": 0.15,
+      "sourceHardThresholdPerUm": 2.742502854204016,
+      "modelTableEquationPerUm": 2.528833827768116,
+      "absoluteDifference": 0.21366902643590002,
+      "relativeDifference": -0.07791022937619342,
+      "visualTolerancePerUm": 0.14244931698668378,
+      "withinSourceStrokeTolerance": false,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        2.742502854204016,
+        2.742502854204016
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.2,
+      "signedXUm": 0.2,
+      "sourceHardThresholdPerUm": 1.685304419736383,
+      "modelTableEquationPerUm": 1.617293858564756,
+      "absoluteDifference": 0.06801056117162685,
+      "relativeDifference": -0.04035506011564672,
+      "visualTolerancePerUm": 0.1142486914858086,
+      "withinSourceStrokeTolerance": true,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        1.685304419736383,
+        1.685304419736383
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.25,
+      "signedXUm": 0.25,
+      "sourceHardThresholdPerUm": 1.0225979501758846,
+      "modelTableEquationPerUm": 1.034326335020508,
+      "absoluteDifference": 0.011728384844623463,
+      "relativeDifference": 0.011469204336470855,
+      "visualTolerancePerUm": 0.09621322473056389,
+      "withinSourceStrokeTolerance": true,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        1.0225979501758846,
+        1.0225979501758846
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.3,
+      "signedXUm": 0.3,
+      "sourceHardThresholdPerUm": 0.6351236287257204,
+      "modelTableEquationPerUm": 0.6614944845374987,
+      "absoluteDifference": 0.026370855811778338,
+      "relativeDifference": 0.04152082306351517,
+      "visualTolerancePerUm": 0.08467879755732821,
+      "withinSourceStrokeTolerance": true,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0.6351236287257204,
+        0.6351236287257204
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.35,
+      "signedXUm": 0.35,
+      "sourceHardThresholdPerUm": 0.3915345848339355,
+      "modelTableEquationPerUm": 0.42305309094238164,
+      "absoluteDifference": 0.03151850610844614,
+      "relativeDifference": 0.08049992856139215,
+      "visualTolerancePerUm": 0.07730205416497944,
+      "withinSourceStrokeTolerance": true,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0.3915345848339355,
+        0.3915345848339355
+      ]
+    },
+    {
+      "carrier": "hole",
+      "distanceUm": 0.39,
+      "signedXUm": 0.39,
+      "sourceHardThresholdPerUm": 0.27114914479541674,
+      "modelTableEquationPerUm": 0.2958624086000834,
+      "absoluteDifference": 0.024713263804666652,
+      "relativeDifference": 0.09114269500393564,
+      "visualTolerancePerUm": 0.07336711228517283,
+      "withinSourceStrokeTolerance": true,
+      "vectorIntersections": 1,
+      "sourceYRange": [
+        0.27114914479541674,
+        0.27114914479541674
+      ]
+    }
+  ],
+  "modelProbe": {
+    "meanElectron": 1.5805882911982519e-7,
+    "meanHole": 1.2060583131872784e-7,
+    "inverseMeanElectron": 6326758.242919128,
+    "inverseMeanHole": 8291473.049568198,
+    "pdfElectron": 3634927.0729838996,
+    "pdfHole": 3954136.407924958,
+    "cdfElectron": 0.45727329479682055,
+    "cdfHole": 0.5577067849439055
+  },
+  "fullBandComparisonStatus": "not_same_model_no_pass_claim",
+  "gainNoise": {
+    "gainFig7": "executed_conditionally_on_original_Fig1_Ref5_field_profiles_at_80_88_96V",
+    "gainCases": [
+      {
+        "reverseBiasV": 80,
+        "status": "converged",
+        "modelGain": 1.7257107177861644,
+        "sourceGain": 1.7229392639548755,
+        "relativeDifference": 0.001608561537408626,
+        "sourceLog10StrokeTolerance": 0.014868785689441576,
+        "withinOutputStrokeTolerance": true,
+        "verdict": "within_source_output_stroke"
+      },
+      {
+        "reverseBiasV": 88,
+        "status": "converged",
+        "modelGain": 2.8640169642003626,
+        "sourceGain": 2.8164134175166167,
+        "relativeDifference": 0.016902187153234216,
+        "sourceLog10StrokeTolerance": 0.019867987922100573,
+        "withinOutputStrokeTolerance": true,
+        "verdict": "within_source_output_stroke"
+      },
+      {
+        "reverseBiasV": 96,
+        "status": "converged",
+        "modelGain": 18.13065490660879,
+        "sourceGain": 15.937243514221697,
+        "relativeDifference": 0.13762802773451943,
+        "sourceLog10StrokeTolerance": 0.14897773924079413,
+        "withinOutputStrokeTolerance": true,
+        "verdict": "within_source_output_stroke"
+      }
+    ],
+    "noise": "No F(M) output figure in Part II; Section IV is conclusions. No noise result or velocity was synthesized."
+  }
+}

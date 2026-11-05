@@ -1,0 +1,52 @@
+Research Article
+Vol. 31, No. 20 / 25 Sep 2023 / Optics Express 33142
+Where M is the device multiplication factor and k =β/α, with β and α denoting the impact
+ionization coefficients for holes and electrons respectively. The value of F limits the maximum
+multiplication achievable while maintaining a large signal to noise ratio (SNR), necessitating the
+use of avalanche materials with a small k. A small k reduces the effects of carrier feedback in
+impact ionization. This results in lower noise and improved bandwidth [5]. Since the α and β in
+most semiconductors tend to become similar as the electric field increases, low noise APDs have
+tended to have thick avalanching regions to allow operation at lower electric fields.
+While silicon has excellent excess noise properties due to its small k, it is not able to detect
+photons beyond 1000 nm [6] and attempts to integrate it with a Ge absorber result in high dark
+currents and a poor quantum efficiency [7–9]. APDs capable of operating at telecommunications
+wavelengths of 1550 nm have therefore relied on a narrow band gap InGaAs absorber and a
+wider band gap multiplication layer, all grown lattice-matched on an InP substrate. These
+are incorporated into a separate absorption, charge and multiplication (SACM) heterojunction
+configuration with a low electric field in the absorber to reduce the tunnelling current and a high
+electric field in the multiplication region to provide the gain. The InP or InAlAs commonly
+used as the multiplication region in these structures however has excess noise that is fairly high
+[10,11] due to the similar values of α and β. Low noise APDs capable of operating at 1550 nm
+have been demonstrated by the use of narrow band gap materials such as HgCdTe [12–14] and
+InAs [15], but these tend to require cooling to reduce the dark currents. AlxIn1−xAsSb grown
+lattice-matched to GaSb has demonstrated excellent APD performance at room temperature
+with absorption that extends beyond 1500 nm [16–18], but requires more complicated growth
+techniques and is not compatible with a conventional InP based photonics platform. In the last few
+years, AlxGa1−xAsySb1−y has established itself as a significantly better low noise multiplication
+material than InP and InAlAs as it can also be grown lattice-matched to InP and combined with
+an InGaAs [19,20] or GaAsSb [21–23] absorption layer.
+Research into the ionization properties of AlxGa1−xAsySb1−y has so far has been limited
+to high-Al alloys with x of 1.0 - 0.85. Initial work by Yi et al. on AlAsSb showed that β
+was much lower than α [24], corresponding to extremely low excess noise equivalent to a k
+value of 0.005 in a 1550 nm p-i-n structure [25]. However, the high Al content of these alloys
+resulted in high surface leakage dark current and poor device reliability due to surface oxidation.
+Al0.85Ga0.15As0.56Sb0.44 does not oxidize as readily, and Lee et al. showed that nominally
+1000 nm avalanching region p-i-n structures grown as a digital alloy (DA) and random alloy (RA)
+showed low excess noise behavior with k = 0.01 [26] and k = 0.02 [27] respectively. Even thinner
+600 nm avalanching region Al0.85Ga0.15As0.5 6Sb0.44 p-i-n diodes have shown relatively low noise
+in this alloy system [28,29]. Extraction of the ionization coefficients in this material over a wide
+electric field range [30] showed that the α remained the same as that of AlAsSb at low electric
+field but that β had increased slightly. There are a number of reasons why an even lower Al
+composition alloy multiplication region may be better. The grading scheme from the InGaAs or
+GaAsSb absorber to the Al0.85Ga0.15As0.56Sb0.44 multiplication region can be complicated due
+to the large conduction band discontinuity, so using AlxGa1−xAsySb1−y with lower Al content as
+the multiplication region would be beneficial. Further decreasing Al content may also mitigate
+the effects of oxidation and high surface leakage currents and reduce the operating voltage of
+the APD. This study investigates the impact ionization characteristics of complementary p-i-n
+and n-i-p structures of Al0.75Ga0.25As0.56Sb0.44 (hereafter Al0.75Ga0.25AsSb). Multiplication
+has been measured under pure electron (Me) and pure hole (Mh) injection conditions for the
+p-i-n and n-i-p structures respectively. Impact ionization coefficients are determined from the
+multiplication measurements using a ‘local’ model [31], where the carrier ionization probability
+for a given position within a device is assumed to be only a function of the electric field at that
+point, and no allowance is made for any ‘dead-space’ or history dependence of the carrier energy
+[32]. The dark currents and excess noise characteristics are reported for this alloy composition

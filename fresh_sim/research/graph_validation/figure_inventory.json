@@ -1,0 +1,2379 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-03",
+  "scope": "Independent source-figure / current implementation correspondence audit. No physics module edits and no fitting or numerical curve reproduction was performed.",
+  "sourceRestriction": "Only the five 로직참고용 PDFs plus newly authored fresh_sim sources/contracts.",
+  "papers": [
+    {
+      "id": "gaas",
+      "file": "로직참고용/Full band Monte Carlo modeling of impact ionization,.pdf",
+      "sha256": "6a5803bf011bc34f9ff9b62fc367d716e1b2fa252c8590d4a2063ae7dbac9ba8",
+      "pageCount": 8,
+      "figureCount": 11,
+      "figures": [
+        "gaas_fig01",
+        "gaas_fig02",
+        "gaas_fig03",
+        "gaas_fig04",
+        "gaas_fig05",
+        "gaas_fig06",
+        "gaas_fig07",
+        "gaas_fig08",
+        "gaas_fig09",
+        "gaas_fig10",
+        "gaas_fig11"
+      ]
+    },
+    {
+      "id": "inas",
+      "file": "로직참고용/Impact_Ionization_in_InAs_Electron_Avalanche_Photodiodes.pdf",
+      "sha256": "3779d55afc26a5c9c11d73eda7e52288ce61ec51fc88c7b77b4d01fa9ac55aae",
+      "pageCount": 8,
+      "figureCount": 10,
+      "figures": [
+        "inas_fig01",
+        "inas_fig02",
+        "inas_fig03",
+        "inas_fig04",
+        "inas_fig05",
+        "inas_fig06",
+        "inas_fig07",
+        "inas_fig08",
+        "inas_fig09",
+        "inas_fig10"
+      ]
+    },
+    {
+      "id": "review",
+      "file": "로직참고용/Nonlocal impact ionization and avalanche multiplication.pdf",
+      "sha256": "4c3cc884ba1b5ab71e6d7cc1479f22249cf1b6d97d086af2c314d7cbf4e91ef3",
+      "pageCount": 18,
+      "figureCount": 13,
+      "figures": [
+        "review_fig01",
+        "review_fig02",
+        "review_fig03",
+        "review_fig04",
+        "review_fig05",
+        "review_fig06",
+        "review_fig07",
+        "review_fig08",
+        "review_fig09",
+        "review_fig10",
+        "review_fig11",
+        "review_fig12",
+        "review_fig13"
+      ]
+    },
+    {
+      "id": "ganI",
+      "file": "로직참고용/Theory of high field carrier transport and impact ionization in wurtzite GaN. Part I- A full band Monte Carlo model.pdf",
+      "sha256": "4fcb9cb28d261c392913e42cc9fa6de1543c4fa2aed1e9366ec7276f736e2e67",
+      "pageCount": 13,
+      "figureCount": 14,
+      "figures": [
+        "ganI_fig01",
+        "ganI_fig02",
+        "ganI_fig03",
+        "ganI_fig04",
+        "ganI_fig05",
+        "ganI_fig06",
+        "ganI_fig07",
+        "ganI_fig08",
+        "ganI_fig09",
+        "ganI_fig10",
+        "ganI_fig11",
+        "ganI_fig12",
+        "ganI_fig13",
+        "ganI_fig14"
+      ]
+    },
+    {
+      "id": "ganII",
+      "file": "로직참고용/Theory of high field carrier transport and impact ionization in wurtzite GaN. Part II- Application to avalanche photodetectors.pdf",
+      "sha256": "df3fe71f4db8ad6cf3859497bcef03ca4ba95aa284997174f62eb9247b93b27d",
+      "pageCount": 10,
+      "figureCount": 7,
+      "figures": [
+        "ganII_fig01",
+        "ganII_fig02",
+        "ganII_fig03",
+        "ganII_fig04",
+        "ganII_fig05",
+        "ganII_fig06",
+        "ganII_fig07"
+      ]
+    }
+  ],
+  "summary": {
+    "papers": 5,
+    "figures": 55,
+    "visuallyReviewedFigurePages": 34,
+    "statusCounts": {
+      "approximation_only": 19,
+      "not_implemented": 7,
+      "insufficient_inputs": 15,
+      "not_numeric_target": 1,
+      "excluded_by_user": 12,
+      "reproducible_component": 1
+    }
+  },
+  "statusMeaning": {
+    "reproducible_component": "Published equation/table component can be evaluated with current functions. Not a statement that full numerical graph validation passed.",
+    "approximation_only": "Same or related graph observable exists only under a reduced/different model, or only a subset of the complete figure is reproducible.",
+    "not_implemented": "A required source mechanism or exact observable/output is absent.",
+    "insufficient_inputs": "Current function may compute the observable, but complete same-source physical conditions are not established.",
+    "excluded_by_user": "Explicitly excluded GaN full-band/phonon/direction microscopics or Fig14 quantum yield; inventoried for completeness.",
+    "not_numeric_target": "Schematic/instrumentation rather than a numerical simulation curve."
+  },
+  "figures": [
+    {
+      "id": "gaas_fig01",
+      "paperId": "gaas",
+      "figure": 1,
+      "pdfPage": 3,
+      "printedPage": "7886",
+      "title": "전자·정공 평균 drift velocity 대 전계",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "energy",
+        "conditions"
+      ],
+      "outputs": [
+        "energy.electron/hole.driftVelocity; sweep(field)"
+      ],
+      "requiredInputs": [
+        "GaAs full-band states or validated effective masses/rate tables",
+        "phonon and impurity scattering versus energy",
+        "bulk steady-state boundary/initial conditions"
+      ],
+      "reason": "일반 parabolic energy MC의 유한 소자 drift 및 supplied μ(E) 표는 가능하지만 원문의 full-band steady-state 속도·측정 비교는 별도다.",
+      "sourceConditions": {
+        "material": "GaAs",
+        "axes": "E [10^6 V/m], velocity [10^5 m/s], log axes"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/gaas-p03.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "gaas_fig02",
+      "paperId": "gaas",
+      "figure": 2,
+      "pdfPage": 4,
+      "printedPage": "7887",
+      "title": "전자 에너지별 II·phonon scattering rate와 Keldysh 비교",
+      "status": "not_implemented",
+      "assessment": "미구현",
+      "modules": [
+        "energy"
+      ],
+      "outputs": [
+        "energy rate table input/exposure only; no band-resolved rate generator"
+      ],
+      "requiredInputs": [
+        "TableII band-specific Pj,threshold,gamma",
+        "band occupancy/DOS integration",
+        "complete phonon scattering model",
+        "previous Keldysh model parameters"
+      ],
+      "reason": "νII(ε)[s^-1]는 α(E)[m^-1]가 아니다. TableII의 band별 power-law와 full-band 통합 phonon rate를 현재 core가 유도하지 않는다.",
+      "sourceConditions": {
+        "energyRangeEv": [
+          0,
+          5
+        ],
+        "rateAxis_s_inverse": [
+          100000000,
+          1000000000000000
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/gaas-p04.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "gaas_fig03",
+      "paperId": "gaas",
+      "figure": 3,
+      "pdfPage": 4,
+      "printedPage": "7887",
+      "title": "역전계에 따른 bulk α·β와 실험",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "coefficients",
+        "energy"
+      ],
+      "outputs": [
+        "coefficients curves; energy first-path means are conditional"
+      ],
+      "requiredInputs": [
+        "GaAs full-band bulk collision statistics or published complete bulk fits",
+        "measurement point data and definitions"
+      ],
+      "reason": "일반 계수함수 평가는 있으나 이 논문의 full-band bulk reciprocal-path 계수를 자동 생성하는 구현과 완전한 원 계수식은 없다.",
+      "sourceConditions": {
+        "axes": "inverse E [10^-6 cm/V], coefficient [cm^-1]"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/gaas-p04.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "gaas_fig04",
+      "paperId": "gaas",
+      "figure": 4,
+      "pdfPage": 4,
+      "printedPage": "7887",
+      "title": "0.1 μm PIN 소자의 전기장 profile",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "device",
+        "dd"
+      ],
+      "outputs": [
+        "device.profile.field; dd field/potential"
+      ],
+      "requiredInputs": [
+        "GaAs dielectric constant",
+        "full cladding geometry and ionized-charge/depletion boundaries",
+        "source-matched boundary potentials"
+      ],
+      "reason": "고정 전하 Poisson으로 같은 종류의 장은 계산할 수 있지만 source-matched ε·전체 charged geometry가 확정되지 않았다. W만 넣은 V/W로 대체하지 않는다.",
+      "sourceConditions": {
+        "intrinsicWidth_m": 1e-7,
+        "claddingDoping_m3": 1e+24,
+        "reverseBias_V": 6.8,
+        "builtInVoltage_V": 1.2
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/gaas-p04.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "gaas_fig05",
+      "paperId": "gaas",
+      "figure": 5,
+      "pdfPage": 5,
+      "printedPage": "7888",
+      "title": "전자·정공 주입 M 대 바이어스, W=0.1/0.2 μm",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "nonlocal",
+        "device",
+        "coupled",
+        "energy"
+      ],
+      "outputs": [
+        "nonlocal.probe.M; RPL statistics.M; sweep bias"
+      ],
+      "requiredInputs": [
+        "source-matched fields for each bias/width",
+        "GaAs collision law and injected/daughter energies",
+        "cladding/depletion and measurement curves"
+      ],
+      "reason": "hard-reset recurrence/RPL 또는 유효 MC로 근사 곡선은 가능하나 full-band 및 초기/자손 에너지와 실제 field가 다르다.",
+      "sourceConditions": {
+        "widths_m": [
+          1e-7,
+          2e-7
+        ],
+        "temperature_K": 300
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/gaas-p05.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "gaas_fig06",
+      "paperId": "gaas",
+      "figure": 6,
+      "pdfPage": 5,
+      "printedPage": "7888",
+      "title": "전자 주입 F 대 평균 M",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "nonlocal",
+        "path",
+        "local"
+      ],
+      "outputs": [
+        "mc.statistics.M/F; gainDistribution; sweep"
+      ],
+      "requiredInputs": [
+        "source GaAs field/path law versus bias",
+        "same widths and injection/daughter distributions",
+        "experimental samples"
+      ],
+      "reason": "F의 모멘트 정의와 RPL은 구현됐지만 원 full-band noise 곡선을 동일하게 만드는 물성·경로 조건은 확보되지 않았다.",
+      "sourceConditions": {
+        "injection": "electron",
+        "widths_m": [
+          1e-7,
+          2e-7
+        ],
+        "temperature_K": 300
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/gaas-p05.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "gaas_fig07",
+      "paperId": "gaas",
+      "figure": 7,
+      "pdfPage": 5,
+      "printedPage": "7888",
+      "title": "정공 주입 F 대 평균 M",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "nonlocal",
+        "path",
+        "local"
+      ],
+      "outputs": [
+        "mc.statistics.M/F; gainDistribution; sweep"
+      ],
+      "requiredInputs": [
+        "source GaAs field/path law versus bias",
+        "same widths and injection/daughter distributions",
+        "experimental samples"
+      ],
+      "reason": "F의 모멘트 정의와 RPL은 구현됐지만 원 full-band noise 곡선을 동일하게 만드는 물성·경로 조건은 확보되지 않았다.",
+      "sourceConditions": {
+        "injection": "hole",
+        "widths_m": [
+          1e-7,
+          2e-7
+        ],
+        "temperature_K": 300
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/gaas-p05.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "gaas_fig08",
+      "paperId": "gaas",
+      "figure": 8,
+      "pdfPage": 6,
+      "printedPage": "7889",
+      "title": "전자·정공 first-ionization path PDF",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "path",
+        "nonlocal",
+        "energy"
+      ],
+      "outputs": [
+        "path/path.electron/hole.samples; energy firstIonization.path summary only"
+      ],
+      "requiredInputs": [
+        "GaAs soft-threshold full-band PDF or complete calibrated scattering data",
+        "bulk first-collision sampling ensemble"
+      ],
+      "reason": "shifted exponential PDF는 있으나 원문은 soft onset과 finite rate의 full-band PDF다. energy MC는 현재 path 평균만 내며 원래 PDF와 같은 관측량을 직접 반환하지 않는다.",
+      "sourceConditions": {
+        "fields_V_m": [
+          60000000,
+          90000000
+        ],
+        "temperature_K": 300,
+        "electronMeanPath_m": [
+          1.309e-7,
+          6.95e-8
+        ],
+        "holeMeanPath_m": [
+          1.657e-7,
+          7.93e-8
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/gaas-p06.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "gaas_fig09",
+      "paperId": "gaas",
+      "figure": 9,
+      "pdfPage": 6,
+      "printedPage": "7889",
+      "title": "평균 impact-ionization energy 대 전계",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "energy"
+      ],
+      "outputs": [
+        "electron/hole.firstIonization.energyEv.mean; sweep(field)"
+      ],
+      "requiredInputs": [
+        "GaAs band-resolved rates/DOS or validated effective table",
+        "same cold-reset collision ensemble",
+        "unbounded/bulk sampling conditions"
+      ],
+      "reason": "현재 first-II 에너지 평균은 계산하지만 유효 포물선·유한 소자 조건이다. full-band collision-weighted source 평균의 독립 재현이 아니다.",
+      "sourceConditions": {
+        "fieldRange_V_m": [
+          33500000,
+          100000000
+        ],
+        "observable": "energy at II event, not ordinary carrier occupancy energy"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/gaas-p06.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "gaas_fig10",
+      "paperId": "gaas",
+      "figure": 10,
+      "pdfPage": 6,
+      "printedPage": "7889",
+      "title": "전자·정공 II-event energy PDF",
+      "status": "not_implemented",
+      "assessment": "미구현",
+      "modules": [
+        "energy"
+      ],
+      "outputs": [
+        "firstIonization.energyEv mean/SEM only; no event-energy histogram"
+      ],
+      "requiredInputs": [
+        "event-energy histogram output",
+        "GaAs source rates and full-band states",
+        "first-event ensemble/censor accounting"
+      ],
+      "reason": "energy.histogram은 체류시간 가중 occupancy P(ε)이고 II-event PDF가 아니다. 평균만으로 Fig10의 PDF를 만들 수 없다.",
+      "sourceConditions": {
+        "fields_V_m": [
+          60000000,
+          90000000
+        ],
+        "meanEventEnergyEv": {
+          "electron": [
+            4.089,
+            4.24
+          ],
+          "hole": [
+            3.809,
+            4.067
+          ]
+        }
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/gaas-p06.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "gaas_fig11",
+      "paperId": "gaas",
+      "figure": 11,
+      "pdfPage": 7,
+      "printedPage": "7890",
+      "title": "primary와 secondary 전자의 경로 PDF 차이",
+      "status": "not_implemented",
+      "assessment": "미구현",
+      "modules": [
+        "energy",
+        "nonlocal"
+      ],
+      "outputs": [
+        "no separated primary/secondary first-path histograms"
+      ],
+      "requiredInputs": [
+        "separate descendant first-path sampling",
+        "post-II excess-energy distribution and band/DOS state selection",
+        "GaAs scattering model"
+      ],
+      "reason": "nonlocal는 equal cold reset이므로 두 PDF가 원리상 같아진다. energy cascade는 excess/3 근사를 쓰지만 현재 primary first-II summary만 내고 secondary PDF를 반환하지 않는다.",
+      "sourceConditions": {
+        "fields_V_m": [
+          60000000,
+          90000000
+        ],
+        "observable": "primary/secondary path distributions, not a single d or mean"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/gaas-p07.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "inas_fig01",
+      "paperId": "inas",
+      "figure": 1,
+      "pdfPage": 3,
+      "printedPage": "2633",
+      "title": "P1/P2/P3 전자 Me 대 reverse voltage",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "local",
+        "nonlocal",
+        "dd"
+      ],
+      "outputs": [
+        "local.voltage Me; nonlocal.probe.M; sweep"
+      ],
+      "requiredInputs": [
+        "SIMS/depletion-derived W(V) for each diode",
+        "actual internal field and built-in voltage",
+        "source injection purity/geometry"
+      ],
+      "reason": "Eq2의 α는 공개되어 있으나 실제 W(V),field mapping을 nominal width나 임의 상수로 대신하면 측정 Me(V) 재현이 아니다.",
+      "sourceConditions": {
+        "material": "InAs",
+        "temperatureApprox_K": 295,
+        "observable": "Me versus voltage"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/inas-p03.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "inas_fig02",
+      "paperId": "inas",
+      "figure": 2,
+      "pdfPage": 3,
+      "printedPage": "2633",
+      "title": "N1/N2/N3의 근사 Mh 및 mixed-primary M",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "nonlocal",
+        "optics",
+        "dd"
+      ],
+      "outputs": [
+        "pair/G(x) and pure boundary injection results"
+      ],
+      "requiredInputs": [
+        "actual mixed carrier-generation/extraction fractions",
+        "n-i-p optical absorption across three regions",
+        "device field/depletion profiles"
+      ],
+      "reason": "근사 Mh에 injection contamination이 있다고 원문이 명시한다. 순수 정공 이득과 mixed M을 같은 곡선으로 바꾸지 않는다.",
+      "sourceConditions": {
+        "mixedExcitationWavelength_m": 0.00000339,
+        "reportedDiodeRadius_m": 0.0002
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/inas-p03.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "inas_fig03",
+      "paperId": "inas",
+      "figure": 3,
+      "pdfPage": 3,
+      "printedPage": "2633",
+      "title": "P3/P2 전자 excess noise F(M), 면적별 측정",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "local",
+        "nonlocal"
+      ],
+      "outputs": [
+        "local Fe/Fh; mc.statistics.F"
+      ],
+      "requiredInputs": [
+        "InAs nonlocal path/dead-space law",
+        "radius-dependent injection contamination",
+        "measurement noise normalization"
+      ],
+      "reason": "local reference k=0/1 곡선은 식으로 평가 가능하지만 실제 F<2의 measured curves와 면적 의존성을 local formula만으로 재현하지 못한다.",
+      "sourceConditions": {
+        "radii_m": [
+          0.000025,
+          0.00005,
+          0.0001
+        ],
+        "reference_k": [
+          0,
+          1
+        ]
+      },
+      "components": [
+        {
+          "name": "McIntyre reference lines",
+          "status": "reproducible_component",
+          "inputs": [
+            "M grid",
+            "k=0 and 1"
+          ],
+          "scope": "dimensionless analytic reference only"
+        }
+      ],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/inas-p03.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "inas_fig04",
+      "paperId": "inas",
+      "figure": 4,
+      "pdfPage": 3,
+      "printedPage": "2633",
+      "title": "정공 우세·mixed injection F(M)",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "local",
+        "nonlocal"
+      ],
+      "outputs": [
+        "F moments and local reference identities"
+      ],
+      "requiredInputs": [
+        "true electron/hole/pair mixture with spatial generation",
+        "N2/N3 field/dead-space parameters",
+        "radius/source measurement contamination"
+      ],
+      "reason": "원문의 mixed/impure injection을 pure-hole local k 값 하나로 바꾸는 것은 허용되지 않는다.",
+      "sourceConditions": {
+        "radii_m": [
+          0.000025,
+          0.00005
+        ],
+        "reference_k": [
+          0,
+          0.3,
+          1,
+          2,
+          10,
+          30,
+          120
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/inas-p03.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "inas_fig05",
+      "paperId": "inas",
+      "figure": 5,
+      "pdfPage": 4,
+      "printedPage": "2634",
+      "title": "P3 Me/Mh/Mmixed 및 이전 모델 비교",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "local",
+        "nonlocal",
+        "energy"
+      ],
+      "outputs": [
+        "generic Me/Mh/G(x) calculations"
+      ],
+      "requiredInputs": [
+        "each cited model coefficient set and extrapolation rule",
+        "P3 field/W(V)",
+        "uniform mixed-generation profile and exact previous MC model"
+      ],
+      "reason": "서로 다른 문헌·외삽·주입 조건의 비교 그림이며 새 InAs Eq2 하나로 전체 line family를 재현할 수 없다.",
+      "sourceConditions": {
+        "previousMixedModelWidth_m": 0.000004,
+        "axis": "multiplication factor minus 1 versus reverse voltage"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/inas-p04.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "inas_fig06",
+      "paperId": "inas",
+      "figure": 6,
+      "pdfPage": 4,
+      "printedPage": "2634",
+      "title": "InAs·HgCdTe·InAlAs multiplication 비교",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "local",
+        "nonlocal"
+      ],
+      "outputs": [
+        "generic M curves only"
+      ],
+      "requiredInputs": [
+        "material-specific α/β,path,field/depletion and optical conditions for all materials"
+      ],
+      "reason": "다른 재료의 비교이며 cutoff wavelength만으로 그 재료의 avalanche 법칙을 채울 수 없다.",
+      "sourceConditions": {
+        "HgCdTeCutoffWavelengths_m": [
+          0.0000042,
+          0.0000022
+        ],
+        "axis": "M−1 versus voltage"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/inas-p04.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "inas_fig07",
+      "paperId": "inas",
+      "figure": 7,
+      "pdfPage": 5,
+      "printedPage": "2635",
+      "title": "저잡음 측정·고정 αd 이론·local reference F(M)",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "local",
+        "nonlocal",
+        "path"
+      ],
+      "outputs": [
+        "F versus mean M from multiple runs"
+      ],
+      "requiredInputs": [
+        "proper bulk/enabled αd conversion",
+        "InAs/HgCdTe/InAlAs source path definitions",
+        "source source-specific injection purity"
+      ],
+      "reason": "고정 αd 이론과 local reference는 이론 component이나 source β=0와 αd를 enabled coefficient에 그대로 혼합하면 안 된다. 실제 material curves는 입력 부족.",
+      "sourceConditions": {
+        "fixedAlphaDeadProducts": [
+          0.1,
+          0.5
+        ],
+        "reference_k": [
+          0,
+          0.1,
+          0.2,
+          1
+        ]
+      },
+      "components": [
+        {
+          "name": "fixed αd hard-threshold family",
+          "status": "approximation_only",
+          "scope": "source dimensionless model, not an independently measured InAs threshold"
+        }
+      ],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/inas-p05.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "inas_fig08",
+      "paperId": "inas",
+      "figure": 8,
+      "pdfPage": 6,
+      "printedPage": "2636",
+      "title": "F의 peak/fall 및 αd 대 M, material/model 비교",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "nonlocal",
+        "path",
+        "local"
+      ],
+      "outputs": [
+        "mc.statistics.M/F; uniform bulk/enabled conversion"
+      ],
+      "requiredInputs": [
+        "GaAs nonlocal α and threshold from cited model",
+        "source e-APD injection/field mapping",
+        "complete HgCdTe reference data"
+      ],
+      "reason": "RPL의 같은 종류 경향은 가능하지만 caption의 arbitrary k=0 GaAs case를 InAs 실제 물성이나 β-independent source 재현으로 바꿀 수 없다.",
+      "sourceConditions": {
+        "reference_k": 0,
+        "axis": "F and αd versus M"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/inas-p06.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "inas_fig09",
+      "paperId": "inas",
+      "figure": 9,
+      "pdfPage": 6,
+      "printedPage": "2636",
+      "title": "InAs Eq2 α와 타 재료/이전 모델 계수 비교",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "coefficients"
+      ],
+      "outputs": [
+        "coefficients.rows electron α; inverse-field rendering"
+      ],
+      "requiredInputs": [
+        "other papers complete α/β curves and source measured samples"
+      ],
+      "reason": "이 논문의 parameterized α line만 Eq2로 완전 평가 가능하다. 타 재료 선/기존 model points까지 재현했다는 뜻은 아니다.",
+      "sourceConditions": {
+        "electron_A_per_m": 4620000,
+        "Ecrit_V_m": 13900000,
+        "exponent": 0.378,
+        "validFieldRange_V_m": [
+          600000,
+          5000000
+        ]
+      },
+      "components": [
+        {
+          "name": "published InAs α Eq2",
+          "status": "reproducible_component",
+          "scope": "coefficient fit evaluation; explicit β=0 approximation, no guessed hole exponent"
+        }
+      ],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/inas-p06.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "inas_fig10",
+      "paperId": "inas",
+      "figure": 10,
+      "pdfPage": 7,
+      "printedPage": "2637",
+      "title": "P1/P2/P3 measured/modelled Me−1 대 전계",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "local",
+        "coefficients"
+      ],
+      "outputs": [
+        "Me=exp[α(E)W(E)] at β=0"
+      ],
+      "requiredInputs": [
+        "depletion W(E) for P1/P2/P3 from SIMS/CV",
+        "precise field conversion and source observations"
+      ],
+      "reason": "x축은 전압이 아니라 electric field다. Eq2 계수식이 있어도 W(E)를 nominal constant로 대체하면 source model과 다르다.",
+      "sourceConditions": {
+        "axisX": "Electric field [10^4 V/cm]",
+        "axisY": "M−1",
+        "coefficientValidFieldRange_V_m": [
+          600000,
+          5000000
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/inas-p07.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig01",
+      "paperId": "review",
+      "figure": 1,
+      "pdfPage": 4,
+      "printedPage": "3",
+      "title": "Al0.6Ga0.4As 폭별 effective α 대 역전계",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "inverse",
+        "nonlocal",
+        "coefficients"
+      ],
+      "outputs": [
+        "inverse rows and hard-threshold width effects"
+      ],
+      "requiredInputs": [
+        "paired Me/Mh source data",
+        "enabled α/β and dead space versus field",
+        "actual fields/widths and envelope law"
+      ],
+      "reason": "bulk/enabled/측정에서 역산한 effective α의 정의가 다르다. 관측 α만을 모든 폭의 local coefficient로 동일시하지 않는다.",
+      "sourceConditions": {
+        "widths_m": [
+          2.7e-8,
+          4.66e-8,
+          8.9e-8,
+          5.12e-7,
+          8e-7
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p04.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig02",
+      "paperId": "review",
+      "figure": 2,
+      "pdfPage": 5,
+      "printedPage": "4",
+      "title": "GaAs first-ionization path PDF, 600/900 kV/cm",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "path",
+        "nonlocal",
+        "energy"
+      ],
+      "outputs": [
+        "hard-threshold path samples; energy first-path summary"
+      ],
+      "requiredInputs": [
+        "source soft first-path PDF or complete full-band scattering ensemble"
+      ],
+      "reason": "GaAs Fig8과 같은 데이터를 재수록한 그림이다. hard step/exponential onset은 source의 soft peak 전체를 재현하지 못한다.",
+      "sourceConditions": {
+        "fields_V_m": [
+          60000000,
+          90000000
+        ],
+        "electronMeanPath_m": [
+          1.309e-7,
+          6.95e-8
+        ],
+        "holeMeanPath_m": [
+          1.657e-7,
+          7.93e-8
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p05.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig03",
+      "paperId": "review",
+      "figure": 3,
+      "pdfPage": 6,
+      "printedPage": "5",
+      "title": "GaAs PIN gain distribution P(M)",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "nonlocal",
+        "path"
+      ],
+      "outputs": [
+        "mc.gainDistribution (nonlocal); scalar moments in path"
+      ],
+      "requiredInputs": [
+        "GaAs source field/path laws, injection and daughter-energy rules",
+        "same mean gain ≈5 without fitting solely to mean"
+      ],
+      "reason": "분포를 반환하는 RPL은 있지만 width와 mean gain만으로 전체 P(M)를 결정할 수 없다. 이 그림은 실제 500 nm 출처이나 다른 GaN/PbS 예제 폭의 근거가 아니다.",
+      "sourceConditions": {
+        "material": "GaAs",
+        "width_m": 5e-7,
+        "meanGainApprox": 5
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p06.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig04",
+      "paperId": "review",
+      "figure": 4,
+      "pdfPage": 7,
+      "printedPage": "6",
+      "title": "phase-sensitive avalanche gain/noise 측정 회로",
+      "status": "not_numeric_target",
+      "assessment": "수치 재현 대상 아님",
+      "modules": [
+        "circuit"
+      ],
+      "outputs": [
+        "generic external series-R/shunt-C only"
+      ],
+      "requiredInputs": [
+        "TIA,filters,amplifier,attenuator,lock-in,square-law detector transfer/noise data"
+      ],
+      "reason": "측정 블록도다. 현재 R/C readout이 이 phase-sensitive instrumentation을 그대로 모사하는 것은 아니다.",
+      "sourceConditions": {
+        "kind": "instrumentation diagram, no numeric curve"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p07.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig05",
+      "paperId": "review",
+      "figure": 5,
+      "pdfPage": 8,
+      "printedPage": "7",
+      "title": "GaAs pin/nip F(M), local reference k-family",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "local",
+        "nonlocal"
+      ],
+      "outputs": [
+        "local Fe/Fh; RPL moments"
+      ],
+      "requiredInputs": [
+        "GaAs measured points/path/field for each width"
+      ],
+      "reason": "dimensionless McIntyre reference lines는 Eq13으로 재현 가능하나 폭별 measured nonlocal noise는 다른 조건이다.",
+      "sourceConditions": {
+        "electronWidthsRange_m": [
+          4.9e-8,
+          0.00000113
+        ],
+        "holeWidthsRange_m": [
+          5e-8,
+          3.6e-7
+        ],
+        "reference_k": {
+          "min": 0,
+          "max": 1,
+          "step": 0.1
+        }
+      },
+      "components": [
+        {
+          "name": "Eq13 reference family",
+          "status": "reproducible_component",
+          "required": [
+            "M grid",
+            "fixed k 0..1 step0.1"
+          ],
+          "scope": "analytic family only, not measured GaAs curves"
+        }
+      ],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p08.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig06",
+      "paperId": "review",
+      "figure": 6,
+      "pdfPage": 8,
+      "printedPage": "7",
+      "title": "Si pure/mixed injection F(M), local/nonlocal 비교",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "local",
+        "nonlocal"
+      ],
+      "outputs": [
+        "boundary and G(x) injection M/F"
+      ],
+      "requiredInputs": [
+        "Si enabled coefficients/dead spaces",
+        "actual mixed injection profile",
+        "field/bias for each width"
+      ],
+      "reason": "임의 G 또는 pure-electron만으로 mixed-primary source curve를 대체하지 않는다. source-specific closure inputs가 부족하다.",
+      "sourceConditions": {
+        "widths_m": [
+          1e-7,
+          1.5e-7,
+          2.9e-7
+        ],
+        "reference_k": [
+          0,
+          0.2,
+          0.4,
+          0.5,
+          0.7
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p08.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig07",
+      "paperId": "review",
+      "figure": 7,
+      "pdfPage": 9,
+      "printedPage": "8",
+      "title": "Al0.8Ga0.2As 폭별 pure-electron F(M)",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "nonlocal"
+      ],
+      "outputs": [
+        "statistics.M/F; sweeps"
+      ],
+      "requiredInputs": [
+        "source material α/β/dead-space versus field",
+        "field for each width",
+        "pure injection and observation data"
+      ],
+      "reason": "폭 축소에 따른 잡음 경향 기능은 있으나 width 범위만으로 source material prediction이 생기지 않는다.",
+      "sourceConditions": {
+        "widthRange_m": [
+          2e-8,
+          0.000001024
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p09.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig08",
+      "paperId": "review",
+      "figure": 8,
+      "pdfPage": 10,
+      "printedPage": "9",
+      "title": "4H-SiC의 230/365 nm 주입에 따른 F(M)",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "nonlocal",
+        "local",
+        "optics"
+      ],
+      "outputs": [
+        "G(x), boundary injection M/F; analytic references"
+      ],
+      "requiredInputs": [
+        "SiC absorption/collection and impure injection fractions",
+        "nonlocal coefficient/dead-space field laws"
+      ],
+      "reason": "k_eff는 측정에 맞춘 local equivalent이며 실제 β/α라고 자동 입력하면 안 된다.",
+      "sourceConditions": {
+        "widths_m": [
+          1.05e-7,
+          2.85e-7
+        ],
+        "excitationWavelengths_m": [
+          2.3e-7,
+          3.65e-7
+        ],
+        "effective_k_values": [
+          0.8,
+          0.1,
+          2.7
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p10.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig09",
+      "paperId": "review",
+      "figure": 9,
+      "pdfPage": 10,
+      "printedPage": "9",
+      "title": "first path PDF: MC·lucky drift·Fokker–Planck 비교",
+      "status": "not_implemented",
+      "assessment": "미구현",
+      "modules": [
+        "energy",
+        "path"
+      ],
+      "outputs": [
+        "only hard-threshold path or effective MC summaries"
+      ],
+      "requiredInputs": [
+        "lucky-drift solver",
+        "augmented Fokker–Planck solver",
+        "complete simple-material rates and threshold",
+        "first-path histogram"
+      ],
+      "reason": "세 방법 비교 중 lucky-drift와 Fokker–Planck는 없다. 단일 exponential PDF나 finite occupancy histogram은 이 비교를 대체하지 않는다.",
+      "sourceConditions": {
+        "field_V_m": 50000000,
+        "observable": "first-event spatial PDF, including lucky-drift delta spike"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p10.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig10",
+      "paperId": "review",
+      "figure": 10,
+      "pdfPage": 12,
+      "printedPage": "11",
+      "title": "Fokker–Planck의 joint first-event h(x,t)",
+      "status": "not_implemented",
+      "assessment": "미구현",
+      "modules": [
+        "energy",
+        "nonlocal"
+      ],
+      "outputs": [
+        "no joint first-II x,time histogram or FP equation"
+      ],
+      "requiredInputs": [
+        "Fokker–Planck PDE and coefficients",
+        "joint first-event density output",
+        "source velocity/diffusion correlation"
+      ],
+      "reason": "평균 II generation GII(x,t)나 I(t)는 first-event joint PDF가 아니다. 현재 출력만으로 3D ridge를 구성할 수 없다.",
+      "sourceConditions": {
+        "field_V_m": 50000000
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p12.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig11",
+      "paperId": "review",
+      "figure": 11,
+      "pdfPage": 13,
+      "printedPage": "12",
+      "title": "simple-MC first-event h(ζ,τ) contour",
+      "status": "not_implemented",
+      "assessment": "미구현",
+      "modules": [
+        "energy",
+        "nonlocal"
+      ],
+      "outputs": [
+        "firstIonization time/path mean only; no joint histogram"
+      ],
+      "requiredInputs": [
+        "joint event sample storage/histogram",
+        "same GaAs simple-MC rates/mass/phonon/threshold",
+        "source initial ensemble"
+      ],
+      "reason": "유효 energy MC는 underlying trajectories를 계산하지만 joint first-event 출력이 없다. v(x) prescribed RPL은 history-conditioned velocity enhancement를 자동 재현하지 않는다.",
+      "sourceConditions": {
+        "material": "GaAs",
+        "field_V_m": 49600000
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p13.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig12",
+      "paperId": "review",
+      "figure": 12,
+      "pdfPage": 13,
+      "printedPage": "12",
+      "title": "diffusion별 scaled current impulse와 constant-speed 근사",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "nonlocal",
+        "dd",
+        "transient",
+        "circuit"
+      ],
+      "outputs": [
+        "mc.impulse; transient terminal current"
+      ],
+      "requiredInputs": [
+        "source h(x,t) or space-time correlation model",
+        "drift speed v and diffusion D closure",
+        "source field/path/material and current scaling"
+      ],
+      "reason": "constant-speed/Ramo impulse 및 DD diffusion 시간응답은 가능하지만 source FP/joint-event dispersion family와 같은 모델은 아니다. 독립 D를 μE/Einstein과 무근거로 섞지 않는다.",
+      "sourceConditions": {
+        "widths_m": [
+          0.000001,
+          2e-7
+        ],
+        "fields_V_m": [
+          30700000,
+          49600000
+        ],
+        "diffusion_m2_s": [
+          0.00001,
+          0.00002,
+          0.0001,
+          0.0002
+        ],
+        "axes": "t v / w versus i(t) w / v"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p13.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "review_fig13",
+      "paperId": "review",
+      "figure": 13,
+      "pdfPage": 14,
+      "printedPage": "13",
+      "title": "Al0.6Ga0.4As M−1(V)의 온도 의존",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "conditions",
+        "energy",
+        "local",
+        "nonlocal"
+      ],
+      "outputs": [
+        "supplied T-dependent tables/rates; sweep"
+      ],
+      "requiredInputs": [
+        "material-specific α/β/dead-space or scattering versus T",
+        "actual fields and widths",
+        "measured temperature values for each curve"
+      ],
+      "reason": "조건별 표와 Bose factor만으로 실제 재료의 온도 법칙이 자동 생성되지 않는다. 원문 온도 범위만 넣어 curve family를 예측할 수 없다.",
+      "sourceConditions": {
+        "temperatureRange_K": [
+          13,
+          450
+        ],
+        "widths_m": [
+          4.6e-8,
+          8.9e-8,
+          8.5e-7
+        ],
+        "axisY": "M−1, logarithmic"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/review-p14.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig01",
+      "paperId": "ganI",
+      "figure": 1,
+      "pdfPage": 3,
+      "printedPage": "063718-2",
+      "title": "wurtzite GaN electronic band structure",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [],
+      "outputs": [],
+      "requiredInputs": [
+        "NL-EPM Hamiltonian/form factors and full k-space eigenproblem"
+      ],
+      "reason": "GaN full-band·포논·결정 방향별 세부 계산은 사용자 제외 범위다. generic parabolic/rate-table 또는 prescribed velocity는 원 full-band predictor가 아니다.",
+      "sourceConditions": {
+        "axes": "k symmetry path versus band energy[eV]"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p03.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig02",
+      "paperId": "ganI",
+      "figure": 2,
+      "pdfPage": 4,
+      "printedPage": "063718-3",
+      "title": "wurtzite GaN phonon dispersion",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [],
+      "outputs": [],
+      "requiredInputs": [
+        "DFPT dynamical matrices/phonon eigenvectors and dispersion"
+      ],
+      "reason": "GaN full-band·포논·결정 방향별 세부 계산은 사용자 제외 범위다. generic parabolic/rate-table 또는 prescribed velocity는 원 full-band predictor가 아니다.",
+      "sourceConditions": {
+        "axes": "k symmetry path versus phonon energy[eV]"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p04.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig03",
+      "paperId": "ganI",
+      "figure": 3,
+      "pdfPage": 4,
+      "printedPage": "063718-3",
+      "title": "intervalley deformation potential 대 angle",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [],
+      "outputs": [],
+      "requiredInputs": [
+        "band wavefunctions, phonon displacements, anisotropic DP matrix elements"
+      ],
+      "reason": "GaN full-band·포논·결정 방향별 세부 계산은 사용자 제외 범위다. generic parabolic/rate-table 또는 prescribed velocity는 원 full-band predictor가 아니다.",
+      "sourceConditions": {
+        "axes": "theta[rad] versus deformation potential[10^8 eV/cm]"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p04.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig04",
+      "paperId": "ganI",
+      "figure": 4,
+      "pdfPage": 5,
+      "printedPage": "063718-4",
+      "title": "electron phonon DP/LO-POP rate 대 에너지",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [
+        "energy"
+      ],
+      "outputs": [
+        "supplied effective rate table only"
+      ],
+      "requiredInputs": [
+        "full-band DP/POP matrix integration",
+        "same GaN phonon/DOS/wavefunction data"
+      ],
+      "reason": "GaN full-band·포논·결정 방향별 세부 계산은 사용자 제외 범위다. generic parabolic/rate-table 또는 prescribed velocity는 원 full-band predictor가 아니다.",
+      "sourceConditions": {
+        "energyRangeEv": [
+          0,
+          14
+        ],
+        "rateUnit": "s^-1"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p05.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig05",
+      "paperId": "ganI",
+      "figure": 5,
+      "pdfPage": 5,
+      "printedPage": "063718-4",
+      "title": "hole phonon DP/LO-POP rate 대 에너지",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [
+        "energy"
+      ],
+      "outputs": [
+        "supplied effective rate table only"
+      ],
+      "requiredInputs": [
+        "full-band DP/POP matrix integration",
+        "same GaN phonon/DOS/wavefunction data"
+      ],
+      "reason": "GaN full-band·포논·결정 방향별 세부 계산은 사용자 제외 범위다. generic parabolic/rate-table 또는 prescribed velocity는 원 full-band predictor가 아니다.",
+      "sourceConditions": {
+        "energyRangeEv": [
+          0,
+          8
+        ],
+        "rateUnit": "s^-1"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p05.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig06",
+      "paperId": "ganI",
+      "figure": 6,
+      "pdfPage": 7,
+      "printedPage": "063718-6",
+      "title": "k·conduction-band별 전자 impact-ionization rate",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [
+        "energy"
+      ],
+      "outputs": [
+        "effective νII table input only; no band/k resolved scatter"
+      ],
+      "requiredInputs": [
+        "eight conduction bands/wavefunctions",
+        "screened Coulomb matrix elements and energy/momentum conserving integration"
+      ],
+      "reason": "GaN full-band·포논·결정 방향별 세부 계산은 사용자 제외 범위다. generic parabolic/rate-table 또는 prescribed velocity는 원 full-band predictor가 아니다. 사용자가 보여준 rate screenshot의 전자 panel에 해당한다. α(E) 계수로 바꾸어 답하지 않는다.",
+      "sourceConditions": {
+        "temperature_K": 300,
+        "energyRangeEv": [
+          4,
+          14
+        ],
+        "axes": "energy[eV] versus νII[s^-1]"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p07.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig07",
+      "paperId": "ganI",
+      "figure": 7,
+      "pdfPage": 7,
+      "printedPage": "063718-6",
+      "title": "k·valence-band별 정공 impact-ionization rate",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [
+        "energy"
+      ],
+      "outputs": [
+        "effective νII table input only"
+      ],
+      "requiredInputs": [
+        "six valence bands and full II matrix integration"
+      ],
+      "reason": "GaN full-band·포논·결정 방향별 세부 계산은 사용자 제외 범위다. generic parabolic/rate-table 또는 prescribed velocity는 원 full-band predictor가 아니다. rate screenshot의 정공 panel은 Fig6이 아니라 Fig7이다.",
+      "sourceConditions": {
+        "temperature_K": 300,
+        "energyRangeEv": [
+          3,
+          8
+        ],
+        "axes": "energy[eV] versus νII[s^-1]"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p07.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig08",
+      "paperId": "ganI",
+      "figure": 8,
+      "pdfPage": 8,
+      "printedPage": "063718-7",
+      "title": "valence bands와 interband tunnelling probability amplitude",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [],
+      "outputs": [],
+      "requiredInputs": [
+        "Krieger–Iafrate multiband quantum evolution",
+        "wavefunction coupling along k trajectory"
+      ],
+      "reason": "GaN full-band·포논·결정 방향별 세부 계산은 사용자 제외 범위다. generic parabolic/rate-table 또는 prescribed velocity는 원 full-band predictor가 아니다. scalar contact image-force 또는 DD drift와는 다른 band-to-band dynamics다.",
+      "sourceConditions": {
+        "field_V_m": 400000000,
+        "panels": [
+          "six valence band energies versus kz",
+          "six |Cn|² versus kz"
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p08.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig09",
+      "paperId": "ganI",
+      "figure": 9,
+      "pdfPage": 9,
+      "printedPage": "063718-8",
+      "title": "Γ–M/Γ–A 전자·정공 drift velocity 대 전계",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [
+        "energy",
+        "conditions",
+        "nonlocal"
+      ],
+      "outputs": [
+        "effective MC drift or supplied μ(E)/v(x) only"
+      ],
+      "requiredInputs": [
+        "anisotropic full-band transport",
+        "impurity/phonon/II/interband scattering",
+        "actual directional source rates"
+      ],
+      "reason": "GaN full-band·포논·결정 방향별 세부 계산은 사용자 제외 범위다. generic parabolic/rate-table 또는 prescribed velocity는 원 full-band predictor가 아니다. 처방된 μ(E)로 선을 그리는 것과 full-band v(E) 예측을 구분한다.",
+      "sourceConditions": {
+        "temperature_K": 300,
+        "ionizedImpurityDensity_m3": 1e+23,
+        "fieldAxisRange_V_m": [
+          0,
+          80000000
+        ],
+        "velocityAxisScale_m_s": 100000
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p09.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig10",
+      "paperId": "ganI",
+      "figure": 10,
+      "pdfPage": 9,
+      "printedPage": "063718-8",
+      "title": "전자 v(E) 측정과 dislocation-scattering 계산 비교",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [
+        "conditions",
+        "energy"
+      ],
+      "outputs": [
+        "user tabulated drift closure, not a calculated dislocation model"
+      ],
+      "requiredInputs": [
+        "GaN direction-specific full-band rates",
+        "dislocation scattering with measured defect density",
+        "measurement datasets"
+      ],
+      "reason": "GaN full-band·포논·결정 방향별 세부 계산은 사용자 제외 범위다. generic parabolic/rate-table 또는 prescribed velocity는 원 full-band predictor가 아니다. low-field velocity screenshot에 해당하며 source defect scattering law를 μ=상수로 대체하지 않는다.",
+      "sourceConditions": {
+        "temperature_K": 300,
+        "fieldAxisRange_V_m": [
+          0,
+          50000000
+        ],
+        "dislocationArealDensity_m2": 20000000000000,
+        "sourceDensity_cm_inverse2": 2000000000
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p09.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig11",
+      "paperId": "ganI",
+      "figure": 11,
+      "pdfPage": 10,
+      "printedPage": "063718-9",
+      "title": "Γ–A bulk α·β의 BTBT 포함/미포함 비교",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "coefficients"
+      ],
+      "outputs": [
+        "Eq13 Γ–A fit evaluation with BTBT provenance"
+      ],
+      "requiredInputs": [
+        "without-tunnelling source curves or full-band model",
+        "raw fitted-vs-FBMC target arrays for numerical comparison"
+      ],
+      "reason": "TableII는 BTBT 포함 fit를 평가할 수 있게 하지만 미포함 두 curve의 별도 완전 파라미터와 actual tunnelling solver는 없다. 전체 네 curve 비교가 완료된 것은 아니다.",
+      "sourceConditions": {
+        "temperature_K": 300,
+        "inverseFieldAxis": {
+          "min": 2.5,
+          "max": 5.5,
+          "scale": 1e-7,
+          "unit": "cm/V"
+        }
+      },
+      "components": [
+        {
+          "name": "BTBT-provenance Γ–A fit lines",
+          "status": "reproducible_component",
+          "source": "Eq13/TableII",
+          "scope": "equation evaluation only; no BTBT physics recomputation"
+        }
+      ],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p10.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig12",
+      "paperId": "ganI",
+      "figure": 12,
+      "pdfPage": 10,
+      "printedPage": "063718-9",
+      "title": "Γ–A·Γ–M bulk α·β 네 fitting law",
+      "status": "reproducible_component",
+      "assessment": "재현가능(명시한 식/곡선 부분만)",
+      "modules": [
+        "coefficients"
+      ],
+      "outputs": [
+        "runCoefficients for Γ–A and Γ–M; same physical domain"
+      ],
+      "requiredInputs": [
+        "no missing parameters for Eq13/TableII fit evaluation",
+        "source FBMC curve samples still needed for fit-vs-graph error evaluation"
+      ],
+      "reason": "4개 published fit law는 carrier/direction별 A,Ecrit,m으로 평가 가능하다. 이는 제외된 full-band/방향별 microscopics의 재계산이나 측정 검증이 아니다.",
+      "sourceConditions": {
+        "temperature_K": 300,
+        "inverseFieldAxis": {
+          "min": 2.5,
+          "max": 5.5,
+          "scale": 1e-7,
+          "unit": "cm/V"
+        },
+        "fieldRange_V_m": [
+          181818181.8181818,
+          400000000
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p10.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig13",
+      "paperId": "ganI",
+      "figure": 13,
+      "pdfPage": 11,
+      "printedPage": "063718-10",
+      "title": "BTBT 유무별 hole energy distribution",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [
+        "energy"
+      ],
+      "outputs": [
+        "finite-device time-weighted energy occupancy only"
+      ],
+      "requiredInputs": [
+        "GaN DOS times nonequilibrium distribution",
+        "multiband tunnelling",
+        "bulk steady-state ensemble"
+      ],
+      "reason": "GaN full-band·포논·결정 방향별 세부 계산은 사용자 제외 범위다. generic parabolic/rate-table 또는 prescribed velocity는 원 full-band predictor가 아니다. 현재 occupancy는 DOS×f의 AU bulk distribution과 다르며 with/without BTBT 비교가 아니다.",
+      "sourceConditions": {
+        "field_V_m": 400000000,
+        "direction": "Gamma-A",
+        "axisY": "carrier distribution [AU], logarithmic"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p11.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganI_fig14",
+      "paperId": "ganI",
+      "figure": 14,
+      "pdfPage": 11,
+      "printedPage": "063718-10",
+      "title": "고에너지 주입 quantum yield",
+      "status": "excluded_by_user",
+      "assessment": "사용자 제외",
+      "modules": [],
+      "outputs": [],
+      "requiredInputs": [
+        "full energy-relaxation/cascade conditional quantum-yield definition"
+      ],
+      "reason": "사용자가 마지막 두 우선순위에서 Fig14 quantum yield를 명시적으로 제외했다. energy cascade pair count를 이 yield로 재명명하지 않는다.",
+      "sourceConditions": {
+        "axes": "initial energy[eV] versus ionization quantum yield"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganI-p11.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganII_fig01",
+      "paperId": "ganII",
+      "figure": 1,
+      "pdfPage": 3,
+      "printedPage": "063719-2",
+      "title": "APD E(x,V)와 위치별 k-space distribution",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "device",
+        "dd",
+        "coupled"
+      ],
+      "outputs": [
+        "field/potential profiles only; no k-space cloud"
+      ],
+      "requiredInputs": [
+        "Poisson–Fermi and partial dopant-ionization parameters",
+        "full device fields for each bias",
+        "full-band k-space ensemble"
+      ],
+      "reason": "전계 panel은 supplied charge/closure로 근사 가능하나 partial dopant Fermi 통계와 k-space cloud가 없다. 후자는 사용자 full-band 제외 범위다.",
+      "sourceConditions": {
+        "biases_V": [
+          80,
+          88,
+          96
+        ],
+        "axis": "x[um], field[kV/cm], momentum-space insets"
+      },
+      "components": [
+        {
+          "name": "momentum-space insets",
+          "status": "excluded_by_user"
+        }
+      ],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganII-p03.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganII_fig02",
+      "paperId": "ganII",
+      "figure": 2,
+      "pdfPage": 4,
+      "printedPage": "063719-3",
+      "title": "gain Monte Carlo running convergence 대 시행 수",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "nonlocal",
+        "path",
+        "analysis"
+      ],
+      "outputs": [
+        "RPL mean/SEM at explicit trial counts; no original FBMC running trace"
+      ],
+      "requiredInputs": [
+        "source field/geometry and microscopic model",
+        "same bias conditions and primary injection",
+        "running-prefix statistic or repeated-count evaluation"
+      ],
+      "reason": "RPL 시행 수 sweep은 가능하지만 source의 FBMC gain samples와 같지 않다. 동일 mean만 맞춰 convergence trace가 검증됐다고 하지 않는다.",
+      "sourceConditions": {
+        "trialAxisMax": 7000
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganII-p04.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganII_fig03",
+      "paperId": "ganII",
+      "figure": 3,
+      "pdfPage": 5,
+      "printedPage": "063719-4",
+      "title": "여러 실제 GaN APD의 measured Me/Mh(V)",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "local",
+        "nonlocal",
+        "dd"
+      ],
+      "outputs": [
+        "generic Me/Mh sweeps"
+      ],
+      "requiredInputs": [
+        "each real device full ionized doping/field and source injection",
+        "measured data arrays",
+        "definition of breakdown for each dataset"
+      ],
+      "reason": "experimental compilation이다. TableI의 nominal width 하나만으로 각 source device를 재현할 수 없다.",
+      "sourceConditions": {
+        "nominalWidths_m": [
+          1e-7,
+          2.5e-7,
+          3e-7,
+          2e-7,
+          1.5e-7,
+          2.6e-7
+        ],
+        "axisVoltageRange_V": [
+          0,
+          120
+        ]
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganII-p05.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganII_fig04",
+      "paperId": "ganII",
+      "figure": 4,
+      "pdfPage": 5,
+      "printedPage": "063719-4",
+      "title": "measured gain와 full-band model 비교",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "dd",
+        "coupled",
+        "nonlocal"
+      ],
+      "outputs": [
+        "conditional reduced-device/recurrence gain only"
+      ],
+      "requiredInputs": [
+        "complete same-device Poisson–Fermi fields",
+        "partial ionization/SIMS data",
+        "injection energy partition, band model and experimental data"
+      ],
+      "reason": "현재 DD는 비축퇴 single-band이고 recurrence는 hard-reset law다. 이 결과를 source FBMC 계산으로 부를 수 없다.",
+      "sourceConditions": {
+        "figurePanels": "four sources overlaid, not four independent analytic parameter sets"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganII-p05.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganII_fig05",
+      "paperId": "ganII",
+      "figure": 5,
+      "pdfPage": 6,
+      "printedPage": "063719-5",
+      "title": "reverse bias의 ionized dopant concentration profile",
+      "status": "not_implemented",
+      "assessment": "미구현",
+      "modules": [
+        "dd",
+        "device"
+      ],
+      "outputs": [
+        "fixed ionized-charge input; mobile/trap charge output only"
+      ],
+      "requiredInputs": [
+        "dopant energy/degeneracy and Fermi occupation solver",
+        "source DOS,bands,SIMS background and contact electrostatics"
+      ],
+      "reason": "표준 SRH trap occupation은 acceptor/donor의 Fermi incomplete ionization과 동일하지 않다. fixed dopant array를 출력하는 것은 이 source 계산의 재현이 아니다.",
+      "sourceConditions": {
+        "device": "Verghese source structure",
+        "axes": "x[um], ionized ND/NA and |ND+−NA−|[cm^-3]"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganII-p06.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganII_fig06",
+      "paperId": "ganII",
+      "figure": 6,
+      "pdfPage": 8,
+      "printedPage": "063719-7",
+      "title": "signed electron/hole path: FBMC와 hard-threshold 비교",
+      "status": "approximation_only",
+      "assessment": "근사만",
+      "modules": [
+        "path",
+        "nonlocal",
+        "coefficients"
+      ],
+      "outputs": [
+        "published enabled law→λ,d→path PDF; signed display transform required"
+      ],
+      "requiredInputs": [
+        "no missing parameters for dashed hard-threshold component",
+        "full-band soft PDF for solid curve"
+      ],
+      "reason": "4MV/cm hard-threshold dashed curves는 TableII와 Eq1/3/4로 재현 가능하다. solid FBMC의 softened onset은 같은 모델이 아니며 window±0.4μm를 device width로 바꾸지 않는다.",
+      "sourceConditions": {
+        "field_V_m": 400000000,
+        "pairPosition_m": 0,
+        "thresholds_eV": {
+          "electron": 3.5,
+          "hole": 3.5
+        },
+        "plotWindow_m": [
+          -4e-7,
+          4e-7
+        ]
+      },
+      "components": [
+        {
+          "name": "hard-threshold dashed curves",
+          "status": "reproducible_component",
+          "parameters": {
+            "electron": {
+              "A_per_m": 61380000,
+              "Ecrit_V_m": 665600000,
+              "exponent": 1.562
+            },
+            "hole": {
+              "A_per_m": 418100000,
+              "Ecrit_V_m": 1181000000,
+              "exponent": 1.244
+            }
+          },
+          "coordinateNote": "paper left/right signed branches; use source display mapping, not a change in drift convention"
+        },
+        {
+          "name": "solid FBMC curves",
+          "status": "excluded_by_user",
+          "reason": "full-band microscopic computation is outside selected scope"
+        }
+      ],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganII-p08.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    },
+    {
+      "id": "ganII_fig07",
+      "paperId": "ganII",
+      "figure": 7,
+      "pdfPage": 9,
+      "printedPage": "063719-8",
+      "title": "원 구조의 FBMC·recurrence Me(V) 일치",
+      "status": "insufficient_inputs",
+      "assessment": "입력부족",
+      "modules": [
+        "nonlocal",
+        "coupled"
+      ],
+      "outputs": [
+        "deterministic recurrence and RPL pure electron gain"
+      ],
+      "requiredInputs": [
+        "source Poisson–Fermi E(x,V) for Ref5/6 devices",
+        "effective multiplication widths and partial ionization",
+        "source initial carrier energy/injection"
+      ],
+      "reason": "recurrence 방법과 TableII enabled law는 구현돼 있으나 완전한 field/input sets가 없다. 0.1/0.3μm와 uniform4MV/cm를 임의 결합해 Fig7이라고 하면 안 된다.",
+      "sourceConditions": {
+        "biasRange_V": [
+          20,
+          100
+        ],
+        "observable": "Me versus applied voltage for two different source structures"
+      },
+      "components": [],
+      "visualReview": {
+        "status": "reviewed",
+        "image": "rendered/ganII-p09.png"
+      },
+      "validation": {
+        "status": "not_numerically_evaluated_in_this_inventory",
+        "note": "This inventory is a source/implementation correspondence audit, not an assertion that a curve has passed reproduction."
+      }
+    }
+  ],
+  "coverageAudit": {
+    "method": "Full PDF page text scan, unique Figure numbers checked, all 34 figure-containing original rendered pages visually opened.",
+    "uniqueFigureNumbers": {
+      "gaas": 11,
+      "inas": 10,
+      "review": 13,
+      "ganI": 14,
+      "ganII": 7
+    },
+    "duplicateCaptionDetection": "InAs body reference Fig7 was a false duplicate; it is not counted as another figure.",
+    "reviewFigure14": "No Figure14: review ends at Figure13; later pages discuss above breakdown/references and equation14 is not a figure.",
+    "renderManifest": "source_render_manifest.json",
+    "unreadFigurePages": []
+  },
+  "crossCuttingGaps": [
+    "νII(energy) [s^-1] is not α(field) [m^-1]. A coefficient law is not a microscopic scattering-rate generator.",
+    "Finite-device time-weighted energy occupancy is not an ionization-event energy PDF or bulk DOS×f distribution.",
+    "I(t) or GII(x,t) is not the joint first-event h(x,t). Current core lacks the required joint histogram/FP solver.",
+    "Nonlocal equal-cold-reset paths do not distinguish primary and energetic secondary PDFs.",
+    "Poisson/SG/SRH extension does not implement incomplete dopant Fermi ionization or original full-band quantum physics.",
+    "A nominal layer width, path plot window, and effective multiplication width are different quantities.",
+    "Measured mixed-primary gain/noise requires actual injection/absorption/collection fractions.",
+    "Source curve display/digitization, supplied rate interpolation, law evaluation and independent physical prediction must remain separate."
+  ],
+  "correctionsToEarlierAssumptions": [
+    "A source W=500nm does exist: review Fig3, GaAs P(M), <M>~5. It does not justify a GaN/PbS default500nm or supply complete RPL material conditions.",
+    "InAs Figure10 x-axis is electric field, not bias voltage.",
+    "The requested GaN band-resolved electron/hole rates are PartI Figs6/7, and requested directional velocities are Figs9/10. These remain outside the user-selected full-band scope."
+  ],
+  "physicsModulesModified": false,
+  "zipModified": false
+}

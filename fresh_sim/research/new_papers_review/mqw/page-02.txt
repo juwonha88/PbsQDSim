@@ -1,0 +1,123 @@
+we have shown that the addition of the large Group V atom,
+bismuth (Bi), to GaAs had a significant effect on reducing the
+hole ionization coefficients while leaving the electron
+ionization coefficients almost unaffected.12 This was attributed
+to the effect of the band anticrossing interaction of the large Bi
+atom on the GaAs valence band increasing the spin−orbit
+splitting energy (Δso).13 Hole ionization in GaAs relies on
+holes from the heavy and light hole bands scattering into the
+split-off band from where they can easily gain sufficient energy
+to impact ionize.14 Any increase in Δso reduces the population
+of holes in the split-off band and consequently reduces β.
+There are a couple of problems with growing thick layers of
+GaAsBi. One problem with adding Bi to GaAs is that the
+compressive strain also increases such that the critical layer
+thickness15 can be exceeded leading to the formation of misfit
+dislocations and higher dark currents. Relaxed GaAsBi shows
+improved surface roughness compared with relaxed InGaAs;16
+however, relaxation still negatively affects the performance of
+GaAsBi devices.17 Finding alternative ways to incorporate Bi
+into structures is therefore important if we are to use this idea
+to reduce k by reducing β.
+In this work, we demonstrate that thick, bulk GaAsBi
+structures are not necessary to reduce β and even introducing
+thin layers of GaAsBi as quantum wells (QWs) in a GaAs
+matrix can help improve the performance of avalanching
+structures. A systematic study of the avalanche multiplication
+of a series of GaAsBi/GaAs MQW structures grown in a p-i-n
+configuration is undertaken for the first time and their
+ionization behaviors are investigated from photomultiplication
+measurements.
+In this paper, we decreased the β/α ratio in GaAs by
+suppressing its hole impact ionization through a modification
+of the valence band structure. Bismuth (Bi) is one of the
+largest atoms that can be incorporated into GaAs. The strong
+difference in electronegativity between it and the arsenic (As)
+atoms it replaces causes Bi to act as an isovalent impurity in
+GaAs, strongly perturbing the valence band structure. This
+leads to not only a significant narrowing of the bandgap via a
+band anticrossing interaction18 but more importantly for our
+interests, an increase in the valence band spin−orbit splitting
+energy.
+■EXPERIMENTAL RESULTS
+A series of GaAsBi/GaAs multiple quantum well (MQW) p-i-n
+structures were grown on GaAs substrates with the layer
+structure shown in Figure 1a. The growth was paused at each
+well-barrier interface in an attempt to prevent the accumu-
+lation of excess bismuth on the growing surface before growing
+the GaAs barrier.19 The use of a multilayer QW structure may
+allow a bismuth surfactant-like layer to be present on the
+surface to improve the material quality,20 while preventing the
+deleterious accumulation of excess Bi on the surface that can
+cause roughness.21 The nominal GaAsBi QW thickness (Lw)
+and Bi % (4.4%) were determined from high-resolution X-ray
+ω−2θ measurements (XRD), transmission electron micros-
+copy (TEM), and photoluminescence (PL) measurements as 5
+nm and 4.4% Bi, respectively.17 The 5 nm QW thickness and
+4.4% Bi were chosen to avoid exceeding the Matthews and
+Blakeslee critical layer thickness15 while still incorporating an
+appreciable amount of Bi into the structures. Details of the
+numbers of MQW periods, which vary from 5 to 63 with
+corresponding barrier widths (LB), are shown in Table 1.17,22
+For the purposes of this study, the QWs in each MQW are
+assumed to be identical. The calculation of the average Bi%
+content in the i-region (MQWBi%) is shown below:
+=
+×
+×
+N
+w
+MQW
+4.4
+5 nm/
+Bi%
+(2)
+where N is the number of QW’s and w is the total width of the
+i-region. On the top and bottom of the MQW region are 600
+nm of p+ Al0.3Ga0.7As and 200 nm of n+ Al0.3Ga0.7As,
+respectively. These ensure that long-wavelength light illumi-
+nation is absorbed only in the MQW region. A thin 10 nm p+
+GaAs contacting layer was grown to top the structure. As
+Figure 1. (a) Schematic cross section of the MQW p-i-n device structures used in this investigation. (b) Dark-field (002) TEM image of QW40.
+Table 1. Details of the MQW Structures Investigated
+layer
+number of
+periods, N
+Barrier thickness
+(nm), LB
+i-region
+thickness
+(nm), w
+⟨MQWBi%⟩
+QW05
+5
+101
+630
+0.15%
+QW20
+20
+24
+605
+0.70%
+QW40
+40
+10
+605
+1.43%
+QW54
+54
+6
+620
+2.15%
+QW63
+63
+4
+582
+2.38%
+ACS Photonics
+pubs.acs.org/journal/apchd5
+Article
+https://doi.org/10.1021/acsphotonics.4c01343
+ACS Photonics 2024, 11, 4846−4853
+4847
+Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026

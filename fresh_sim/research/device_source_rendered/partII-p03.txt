@@ -1,0 +1,63 @@
+063719-2    Moresco, Bertazzi, and Bellotti                                                                         J. Appl. Phys. 106, 063719 2009
+
+
+vice structures fabricated independently by three research
+groups. We found that our approach can predict the device
+performance with a maximum error on the voltage for a
+given gain within the 5% range. This outcome is particularly
+signiﬁcant because no adjustable parameters have been em-
+ployed in our FBMC model, and all the relevant information
+has been computed form ﬁrst principles. While most of the
+fabricated device structures rely on electrons as primary mul-
+tiplication carriers, one of these reports4 seems to indicate
+that higher gains can be obtained when holes are injected
+rather than electrons.19 The outcome of our numerical simu-
+lations indicates that for similar device structures, holes have
+a marginally higher multiplication gain for devices grown
+along the  0001  crystallographic plane. Second, based on
+our FBMC simulations, we propose an analytical model that
+can be used to obtain a ﬁrst-order estimate of the APD per-
+formance without  resorting  to a  full ﬂedge microscopic
+model. In this work we focus our analysis on carrier multi-
+plication gain and breakdown voltage properties of GaN
+APDs, postponing to a future report the detailed analysis of
+the multiplication noise.
+   The manuscript is structured as follows: At the begin-
+ning of Sec. II we will provide a brief review of the main
+features of the FBMC model developed in Part I.18 Section
+II A will describe the approach used to simulate the GaN
+APD structures. Section II B will provide a detailed compari-     FIG. 1.  Color online  Electric ﬁeld proﬁle for three representative applied
+                                                                               voltages in a typical reversed-biased APD structure. The electron distribu-            03
+son between  the  calculated and measured  multiplication                                                                                     tion in the momentum space calculated with the FBMC model is shown at
+gains and breakdown voltages for a set of selected APD de-      different positions in the device. The particle color goes from green corre-vices. Section III will present the analytical model. Speciﬁ-     sponding to the lower energy range to red for higher energies.                                                                                                         November
+cally, Sec. III A will introduce the concept of activated ion-                                                                                                                                                                                                        2026
+ization coefﬁcients, and Sec. III B will present the recurrent    mined by Fermi golden rule directly from the EPM elec-
+equation formalism following the approach described in Ref.     tronic  structure.  Polar-optical, impurity, and piezoelectric                                                  05:28:16
+20. Finally, conclusions are presented in Sec. IV.                scattering have also been included in the FBMC model.
+                                                                Crystal anisotropy is accounted for by using in the FBMC
+II. FULL BAND MONTE CARLO MODELING OF GAN-                                                        code  the  k-dependent  scattering  rates  rather  than  their
+BASED APDS                                                           energy-dependent approximation. The k-dependent scattering
+    In this section, we employ the FBMC model presented in     rates have been computed in 3402 wave vectors of the irre-
+Part I Ref. 18  to simulate the performance of realistic GaN    ducible wedge.
+APD structures. Due to the high electric ﬁelds up to about 4
+MV/cm  and the high carrier energies involved, a suitable
+                                                        A. APD simulation model
+description  of  the  carrier  transport  in  this  regime  is
+necessary.21,22 Bulk wurtzite MC-based techniques have been       Although our FBMC model can treat full two- and three-
+extensively employed in the past to study the electron and    dimensional structures, a one-dimensional representation of
+hole transport dynamics in GaN.23–28 Since the energy of the    the device  is sufﬁcient to study the behavior of center-
+carriers involved in our simulations is typically comparable    breakdown GaN APDs reported in literature,2–6 thus reduc-
+or even larger than the band-gap energy, a complete descrip-    ing the computational time, while retaining the device phys-
+tion of the band structure is necessary. The GaN band struc-     ics. The multiplication gain is computed by injecting one
+ture employed in our model has been computed by means of     carrier species at a time with a suitable energy and spatial
+the nonlocal empirical pseudopotential method NL-EPM .29    proﬁle determined by the laser probe wavelength and the
+Eight conduction bands and six valence bands have been    material absorption coefﬁcient. We assume that the photoge-
+included in our calculations. The phonon dispersion relation,    nerated carrier distribution does not contribute to the calcu-
+which is of primary importance to study the carrier-phonon     lation of the electric ﬁeld low photocurrent limit , thus ne-
+interaction, has been  obtained  using  the  linear-response    glecting  screening  effects  and  the  dependence  of  the
+method  within  density-functional  perturbation  theory.30,31    avalanche gain on the incident light intensity. The electric
+The carrier-phonon scattering rates were calculated by Fermi    ﬁeld proﬁle for a given applied voltage is computed with a
+golden rule accounting for the electronic band structure and    conventional Poisson–Fermi code at the beginning of the
+the phonon dispersion within the rigid pseudoion formalism,    simulation. The electric ﬁeld proﬁles obtained in different
+thus avoiding the use of empirical deformation potential co-    reverse bias conditions for a typical GaN APD  Ref. 5  are
+efﬁcients. The impact ionization scattering rate was deter-     plotted in Fig. 1. The simulation begins with the injection of

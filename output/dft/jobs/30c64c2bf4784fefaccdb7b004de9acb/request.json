@@ -1,0 +1,82 @@
+{
+  "name": "Water UI validation; NOT PbS",
+  "config": {
+    "xyz": "structure.xyz",
+    "run_type": "ENERGY",
+    "charge": 0,
+    "multiplicity": 1,
+    "cutoff_ry": 150,
+    "rel_cutoff_ry": 30,
+    "eps_scf": 1e-05,
+    "max_scf": 100,
+    "vacuum_angstrom": 5,
+    "nlumo": 2,
+    "kinds": {
+      "O": {
+        "basis": "DZVP-MOLOPT-SR-GTH-q6",
+        "potential": "GTH-PBE-q6"
+      },
+      "H": {
+        "basis": "DZVP-MOLOPT-SR-GTH-q1",
+        "potential": "GTH-PBE-q1"
+      }
+    },
+    "geo_opt": {
+      "optimizer": "LBFGS",
+      "max_iter": 100,
+      "max_force": 0.00045,
+      "rms_force": 0.0003,
+      "max_dr": 0.003,
+      "rms_dr": 0.0015,
+      "fixed_atoms_1based": []
+    },
+    "ldos_groups": [
+      {
+        "label": "ligand_or_imported",
+        "atoms": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "model_description": "Whole QD candidate; no size reduction",
+    "oxidation_description": "none; water engine verification only",
+    "ligand_description": "none; water engine verification only",
+    "geometry_status": "unrelaxed_candidate"
+  },
+  "manifest": {
+    "schema": "qd-geometry-v1",
+    "status": "unrelaxed_candidate_not_DFT_result",
+    "coordinate_unit": "angstrom",
+    "source": "imported",
+    "core_options": null,
+    "atom_groups": [
+      {
+        "group": "imported"
+      },
+      {
+        "group": "imported"
+      },
+      {
+        "group": "imported"
+      }
+    ],
+    "defaults_status": "literature_lattice_and_geometric_preview_choices_not_sample_measurements",
+    "counts": {
+      "O": 1,
+      "H": 2
+    },
+    "extent_nm": [
+      0.1516,
+      0,
+      0.0504
+    ],
+    "operations": [],
+    "charge": null,
+    "multiplicity": null,
+    "oxidation_species_confirmed": false,
+    "ligand_bonding_confirmed": false,
+    "notes": "XYZ contains coordinates only. Candidate O atoms do not specify oxide phase, charge or chemical bonds. Ligand coordinates and protonation are preserved, not inferred. Full QD is retained."
+  }
+}

@@ -1,0 +1,78 @@
+MARSHALL et al.: IMPACT IONIZATION IN InAs ELECTRON AVALANCHE PHOTODIODES                                                          2637
+
+
+                                                           with thick depletion regions. A unique dependence of Me on
+                                                                depletion width and bias voltage in InAs e-APDs has also
+                                                        been identiﬁed. Now, since these scientiﬁcally and practically
+                                                                     interesting characteristics have been demonstrated in a simple
+                                                           III–V binary alloy, there is a potential for further widespread
+                                                             study or exploitation. InAs e-APDs are likely to be of interest
+                                                                    in infrared focal plane array imaging applications, where their
+                                                      low operating voltage is advantageous. They may also ﬁnd
+                                                                 application in optical communications, aided by an absence of
+                                                           a gain bandwidth product, or single-photon detection.
+
+
+                                                                 REFERENCES
+
+                                                                                      [1]  J. P. R. David and C. H. Tan, “Material considerations for avalanche
+                                                                                  photodiodes,” IEEE J. Sel. Topics Quantum Electron., vol. 14, no. 4,
+Fig. 10.  Comparison between the multiplication measured on P1 (◦), P2 (□),         pp. 998–1009, Jul. 2008.
+and P3 (△) diodes and that modeled (lines) using the new α and β = 0.           [2] R. J. McIntyre, “Multiplication noise in uniform avalanche diodes,” IEEE
+                                                                                    Trans. Electron Devices, vol. ED-13, no. 1, pp. 164–168, Jan. 1966.
+                                                                                      [3] R. B. Emmons, “Avalanche-photodiode frequency response,” J. Appl.
+The new α has been parameterized, for electric ﬁelds between         Phys., vol. 38, no. 9, pp. 3705–3714, Aug. 1967.
+6 and 50 kV/cm, as                                                             [4]  J. C. Campbell, “Recent advances in avalanche photodiodes,” IEEE J. Sel.
+                                                                                  Topics Quantum Electron., vol. 10, no. 4, pp. 777–787, Jul. 2004.
+                                               0.378                         [5]  J. Beck, C. Wan, M. Kinch,  J. Robinson,  P. Mitra, R. Scritchﬁeld,                           1.39 × 105
+  α = 4.62 × 104 exp −                  cm−1.    (2)          F. Ma, and J. Campbell, “The HgCdTe electron avalanche photodiode,”
+                                        |ξ|                                                  J. Electron. Mater., vol. 35, no. 6, pp. 1166–1173, 2006.
+                                                                                      [6] A. R. J. Marshall, C. H. Tan, M. J. Steer, and J. P. R. David, “Electron
+                                                                           dominated impact ionization and avalanche gain in InAs photodiodes,”
+  The capability of the new ionization coefﬁcient to model         Appl. Phys. Lett., vol. 93, no. 11, p. 111 107, Sep. 2008.
+avalanche multiplication in InAs APDs is conﬁrmed by the     [7] A. R. J. Marshall, C. H. Tan, M. J. Steer, and J. P. R. David, “Extremely
+comparison shown in Fig. 10. The new coefﬁcient proves to be       low excess noise in InAs electron avalanche photodiodes,” IEEE Photon.
+                                                                                    Technol. Lett., vol. 21, no. 13, pp. 866–868, Jul. 2009.
+both self-consistent and capable of modeling the multiplication     [8]  J. Bude and K. Hess, “Thresholds of impact ionization in semiconduc-
+measured in P1 and P2 diodes. The ﬁt to the results for P1          tors,” J. Appl. Phys., vol. 72, no. 8, pp. 3554–3561, Oct. 1992.
+diodes is not as good as the ﬁt to the results for P2 diodes;     [9]  I. Vurgaftman, J. R. Meyer, and L. R. Ram-Mohan, “Band parameters for
+                                                                               III–V compound semiconductors and their alloys,” J. Appl. Phys., vol. 89,
+however, this is thought to be a result of the ideal p-i-n structure         no. 11, pp. 5815–5875, Jun. 2001.
+approximation used being less valid for P1 diodes.                   [10]  J. R. Chelikowsky and M. L. Cohen, “Nonlocal pseudopotential calcu-
+  As a result of α being much greater at low electric ﬁelds in          lations for the electronic structure of eleven diamond zinc-blende semi-
+                                                                                   conductors,” Phys. Rev. B, Condens. Matter, vol. 14, no. 2, pp. 556–582,
+InAs than in wider bandgap III–V materials, all InAs APDs          Jul. 1976.
+realized to date operate in the electric ﬁeld range for which    [11] Y. Marfaing, “Optoelectronics with II–VI and IV–VI compounds,” Mater.
+impact ionization is essentially nonexistent in wider bandgap          Sci. Eng. B, vol. 9, no. 1–3, pp. 169–177, Jul. 1991.
+                                                                               [12] R. D. Graft, “Localized orbital description of the electronic structure of
+materials. Hence, it is concluded that the relatively enhanced                                                                 Hg(1−x)CdxTe pseudobinary alloys,” J. Vac. Sci. Technol., vol. 21, no. 1,
+magnitude of α is responsible for the desirable k ∼0 char-         pp. 146–148, May 1982.
+acteristic in these InAs APDs, rather than an atypically low    [13] M.  P. Mikhailova, M. M. Smirnova, and S. V. Slobodchikov, “Car-
+                                                                                                     rier multiplication in InAs and InGaAs p-n junctions and their ioniza-
+magnitude of β. If measurements were possible at sufﬁciently                                                                                          tion coefﬁcients,” Sov. Phys. Semicond., vol. 10, no. 5, pp. 509–513,
+higher electric ﬁelds, it is considered probable that β would      May 1976.
+be broadly similar to that measured in other materials such as    [14] K. F. Brennan and N. S. Mansour, “Monte Carlo calculation of electron
+                                                                              impact ionization in bulk InAs and HgCdTe,” J. Appl. Phys., vol. 69,
+In0.53Ga0.47As. However, this is expected to prove impossible         no. 11, pp. 7844–7847, Jun. 1991.
+in practice due to the onset of tunneling.                               [15] H. Luquet, M. Perotin, L. Gouskov, C. Linares, H. Archidi, M. Lahbabi,
+                                                              M. Karim, and B. Mbow, “Ionization coefﬁcients in Ga0.96Al0.04Sb,” J.
+                                                                                  Appl. Phys., vol. 68, no. 8, pp. 3861–3864, Oct. 1990.
+                     V. CONCLUSION                               [16] B. Brar and H. Kroemer, “Inﬂuence of impact ionization on the drain
+                                                                             conductance in InAs-AlSb quantum well heterostructure ﬁeld-effect tran-
+  The results of an extensive study into the characteristics of          sistors,” IEEE Electron Device  Lett., vol. 16, no. 12, pp. 548–550,
+                                                                            Dec. 1995.
+InAs APDs have been presented. It has been shown that α is    [17] A.  R.  J.  Marshall,  C. H.  Tan,  J.  P.  R.  David,  J.  S. Ng, and
+signiﬁcant, while β ∼0 in the electric ﬁeld range exercised,      M. Hopkinson, “Fabrication of InAs photodiodes with reduced surface
+leading to e-APD-type characteristics. An electron ionization        leakage current,” in Proc. SPIE Opt. Mater. Defence Syst. Technol., 2007,
+                                                                                             vol. 6740, p. 674 00H.
+coefﬁcient has been calculated and veriﬁed. This coefﬁcient    [18] K. S. Lau, C. H. Tan, B. K. Ng, K. F. Li, R. C. Tozer, J. P. R. David, and
+will be of use to those designing InAs-based APDs and tran-        G. J. Rees, “Excess noise measurement in avalanche photodiodes using a
+sistors. The multiplication and excess noise characteristics of        transimpedance ampliﬁer front-end,” Meas. Sci. Technol., vol. 17, no. 7,
+                                                                                    pp. 1941–1946, Jun. 2006.
+InAs APDs and e-APDs in general have been considered.    [19] S.  Derelle,  S.  Bernhardt,  R.  Haidar,   J.  Deschamps,   J.  Primot,
+It has been shown that not only does impact ionization of           J. Rothman, S. Rommeluere, and N. Guerineau, “Experimental perfor-
+electrons occurs within the Γ valley but, aided by the low       mances and Monte Carlo modelling of LWIR HgCdTe avalanche photo-
+                                                                                     diodes,” in Proc. SPIE Opt. Sens., May 2009, vol. 7356, p. 735 627.
+scattering rates, it also does so from very low electric ﬁelds.    [20] M. Kinch, “A theoretical model for the HgCdTe electron avalanche pho-
+Furthermore, nonlocal effects can be signiﬁcant even in diodes         todiode,” J. Electron. Mater., vol. 37, no. 9, pp. 1453–1459, Apr. 2008.
+          Authorized licensed use limited to: POSTECH Library. Downloaded on November 03,2026 at 05:13:04 UTC from IEEE Xplore. Restrictions apply.

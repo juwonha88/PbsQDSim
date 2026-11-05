@@ -1,0 +1,58 @@
+Research Article
+Vol. 31, No. 20 / 25 Sep 2023 / Optics Express 33147
+and a Hamamatsu silicon device [6]. The excess noise shown in this work is ∼10 times lower
+than a commercially available InGaAs/InP SACM-APD [39] at M = 30 and is ∼32% lower than
+that reported in the Al0.85Ga0.15As0.56Sb0.44 device [22]. It is even lower than the excess noise
+reported for good low noise commercial silicon APDs operating at ∼420 nm for M < 90 whilst
+having a much lower operating voltage. Combined with an InGaAs or GaAsSb absorber, the
+Al0.75Ga0.25AsSb should not only give the lowest excess noise reported SWIR SACM-APD at
+room temperature to date, but it can potentially work as a better low noise APD in the visible-NIR
+with a reach through design than most commercial silicon APDs.
+4.
+Discussion
+The exact mechanism responsible for the reduction in F relative to Al0.85Ga0.15As0.56Sb0.44 is as
+yet unclear. It may be due to the thicker avalanching region (1500 nm) and hence lower electric
+fields in the Al0.75Ga0.25AsSb devices measured in this work, but it may be also related to the
+shape of the ionization probability density function (PDF) in this alloy. Recently, Lewis et al.
+[29] showed that Al0.85Ga0.15As0.56Sb0.44 gives rise to lower excess noise than predicted by the
+α/β ratio alone due to the non-exponential Weibull-Fréchet ionization PDF. A more ‘peaked’
+ionization PDF may also exist in Al0.75Ga0.25As0.56Sb0.44 which may explain this even lower
+excess noise. Excess noise measurements with pure hole injection in N1 gives an extremely
+high F of 90 at M = 4 (Fh Fig. 4(b)), with an equivalent effective keff of 50. Neither a ‘local’
+model [31] or an RPL model incorporating a ‘hard’ dead-space can simulate the excess noise
+behavior in the Al0.75Ga0.25AsSb alloy for P1 or N1 as shown in Fig. 4. A local model for Fe
+(black line in Fig. 4(a)) significantly overestimates the noise and even a hard threshold energy
+of Eth = 3.6 eV (red line) does not fit the experimental results. A local model for Fh (effectively
+the noise due to the α/β ratio) predicts a much lower excess noise in N1 as shown by the green
+line in Fig. 4(b) and including any dead-space effects will only reduce this excess noise further,
+making the difference with experiments even larger. Ongoing work on the extraction of the
+Weibull-Fréchet ionization PDF in this alloy is made more complicated by the presence of the
+background doping and non-constant electric field. Impressively, this material shows comparable
+excess noise (F ≤1.3 up to M = 20) at room temperature to that observed in HgCdTe [12] at
+T = 90 K. This suggests that Al0.75Ga0.25AsSb may be used to produce ultra-low noise devices
+with performance which has not been previously achieved without cooling.
+Funding. Engineering and Physical Sciences Research Council (Quantum Hub Partnership Project 2786615, Stu-
+dentship EP/R513313/1).
+Acknowledgement. D.L.H. acknowledges financial support provided by the Sêr Cymru National Research Network
+in Advanced Engineering and Materials. S.Y.X. acknowledges financial support from the European Regional Development
+Fund through the Welsh Government.
+X.J. and H.I.J.L. contributed equally to data acquisition and data analysis. S.Y.X. and B.L.L designed the structure and
+performed material growth and preliminary characterization. S.Y.X. and X.J. are responsible for the device fabrication.
+X.Y., Q.Y.T., D.H.F. and C.H.T. supported the results analysis. J.R.P.D. supervised the project. X.J, H.I.J.L. and J.P.R.D.
+wrote the manuscript. All authors reviewed and approved the manuscript.
+Disclosures. The authors declare no conflict of interest.
+Data availability. Data underlying the results presented in this paper are available from Baolai Liang (bliang@cnsi.ucla.edu)
+and John David (j.p.david@sheffield.ac.uk) upon reasonable request.
+References
+1.
+U. N. Singh, T. F. Refaat, S. Ismail, K. J. Davis, S. R. Kawa, R. T. Menzies, and M. Petros, “Feasibility study of a
+space-based high pulse energy 2 µm CO2 IPDA lidar,” Appl. Opt. 56(23), 6531–6547 (2017).
+2.
+Paul F. McManamon, LiDAR Technologies and Systems (SPIE, 2019).
+3.
+S. M. Sze, Physics of Semiconductor Devices. (Wiley-Blackwell, 2006).
+4.
+R. J. McIntyre, “Multiplication noise in uniform avalanche diodes,” IEEE Trans. Electron Devices ED-13(1), 164–168
+(1966).
+5.
+R. B. Emmons, “Avalanche-Photodiode Frequency Response,” J. Appl. Phys. 38(9), 3705–3714 (1967).

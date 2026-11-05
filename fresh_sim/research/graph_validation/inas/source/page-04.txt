@@ -1,0 +1,54 @@
+2634                                                               IEEE TRANSACTIONS ON ELECTRON DEVICES, VOL. 57, NO. 10, OCTOBER 2010
+
+
+
+
+
+Fig. 5.  Photomultiplication characteristics measured and modeled for the P3    Fig. 6.  Comparison between the Me measured in this paper on P3 diodes
+diode structure, including the Me measured in this paper (•), the Me modeled   (•) and multiplication characteristics measured on other materials, including
+with the α from Brennan and Mansour [14] setting β = 0 (crossed line), and   HgCdTe, with cutoff wavelengths of 4.2-μm (solid back line) and 2.2-μm
+both the Me (dot-dashed line) and Mh (dashed line, dotted only where β is   (dashed black line) [5] and InAlAs (dot-dashed line) [22].
+extrapolated) using α (extrapolated) and β from Mikhailova et al. [13]. Also
+shown is the Mmixed modeled by Satyanadh et al. [21] for a p-i-n diode with
+a 4-μm-wide intrinsic width (solid black line).                        The avalanche multiplication resulting from the impact ion-
+                                                                    ization of only one carrier type, as in an e-APD,  is char-
+are also expected in HgCdTe e-APDs [19], [20], although these   acteristically different from that resulting when both carrier
+differ slightly from the trend identiﬁed here for InAs e-APDs.    types undergo impact ionization. Fig. 6 compares the multi-
+  Arguably, the work most comparable to this new experimen-   plication measured on a P3 InAs diode with that measured
+tal investigation is that of Satyanadh et al. [21], who modeled  on InAlAs [22] and HgCdTe APDs [5]. The InAlAs APD’s
+avalanche multiplication in InAs at room temperature using a   multiplication characteristic is typical of APDs, where both
+Monte Carlo model. Unfortunately, drawing comparisons with   carrier types undergo impact ionization; gain is negligible at
+their results is difﬁcult for two reasons. First, they selected  low bias voltages before rising rapidly to a sharp breakdown.
+a primary carrier injection proﬁle that cannot be replicated   Although this multiplication characteristic would shift along
+on practical devices, injecting electron-hole pairs uniformly   the voltage scale where the depletion width changes, its charac-
+across the intrinsic region of p-i-n diodes. Second, they make    teristic shape would remain. In contrast, when only one carrier
+no mention of whether they ﬁnd α > β or β > α, nor can   type undergoes impact ionization, the absence of a feedback
+this be inferred due to the uniform mixed primary carrier  mechanism leads to an exponentially rising gain without an
+injection. Their modeled avalanche multiplication for a p-i-n   avalanche breakdown. The multiplication characteristics from
+diode with a 4-μm intrinsic region is shown in Fig. 5. The  InAs and HgCdTe diodes match this e-APD model, rising
+logarithm of multiplication minus one scale is chosen to show   linearly on the logarithmic scale, after an initial turn-on. It is
+the low gain characteristics clearly. From the linear rise on   interesting to consider the bias dependence of the multiplication
+this scale, it can, at least, be concluded that the multiplication   characteristics shown in Fig. 6, in relation to the concomitant
+modeled was dominated by impact ionization of just one carrier   requirements for the APD’s biasing circuit. Typically, APDs
+type, as discussed in more detail later. The magnitude of the   need to be accurately and stably biased to maintain the desired
+multiplication is similar to the Me measured on the comparable   operational gain. However, the absence of feedback impact ion-
+P3 diodes, although the primary photocurrent differs. Given that   ization in e-APDs makes their gain less sensitive to ﬂuctuations
+impact ionization of only one carrier type appears to have dom-   in bias voltage, which could provide a system-level advantage.
+inated in the model, the multiplication expected for injection    From Fig. 6, it is evident that avalanche multiplication in
+of only the most readily impact ionizing carrier type would  InAs APDs  starts  at a very low voltage. Indeed, electron
+be approaching double that reported. Despite this difference in   avalanche multiplication in InAs p-i-n diodes was found to
+the magnitude of the multiplication, the overall agreement with   turn on by 0.4–0.5 V in all cases. For this to be possible,
+the new measured characteristics is good, particularly consid-   the impact ionization threshold energy must be low. C–V
+ering that the model was established without ﬁtting to experi-   measurements indicate that the built-in potential in these diodes
+mental data.                                                                 is in the order of 0.05 V, resulting in a maximum energy gain
+   If the ionization coefﬁcients given by Mikhailova et  al.   for electrons injected from the p-type cladding of ∼0.50 eV,
+[13] are used to model Me and Mh for an ideal p-i-n diode   under an external bias of 0.45 V and assuming a ballistic
+approximation of P3, they do not match the measured Me. The   transport model. However, the electron ionization threshold
+most signiﬁcant discrepancy is that the modeled Me and Mh,   energy must be ≥0.36 eV, the bandgap energy. Hence, even
+shown in Fig. 5, break down at ∼8 V, while stable linear mode   ballistic electrons can only gain a maximum of 0.14 eV more
+gain is measured in P3 diodes to double this voltage. The reason   than the minimum ionization threshold energy while traveling
+for this fundamental contradiction is unclear. In contrast, if the  up to 2-μm. For a signiﬁcant fraction of the electrons transiting
+α modeled by Brennan et al. [14] is parameterized and used   the depletion region to lose less than 0.14 eV and, hence,
+to model Me for P3 diodes, taking β to be zero, the result has   for impact ionization to be possible with an applied bias of
+more in common with the measured Me.                            just 0.45 V, energy loss through scattering must be very low.
+        Authorized licensed use limited to: POSTECH Library. Downloaded on November 03,2026 at 05:13:04 UTC from IEEE Xplore. Restrictions apply.

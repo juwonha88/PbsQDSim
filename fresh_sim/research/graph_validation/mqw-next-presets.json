@@ -1,0 +1,313 @@
+[
+  {
+    "id": "mqw_fig6c",
+    "title": "GaAs/GaAsBi · Fig.6(c) · MQW k(E)",
+    "available": true,
+    "sourceImage": "new-papers/mqw_ratio-source.png",
+    "note": "Table 2의 다섯 MQW 시료 k=β/α. 원문 27개 지점과 영상 판독 범위 내 일치. 외부 GaAs 비교선과 M=2/10 표식은 제외. 계수 유효 범위 200–400 kV/cm.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "coefficients",
+      "quantity": "ratio",
+      "fieldMin": 20000000,
+      "fieldMax": 40000000,
+      "fieldScale": 0.00001,
+      "points": 401,
+      "branches": [
+        {
+          "name": "QW05 alpha",
+          "parameters": {
+            "A": 21000000,
+            "Ecrit": 58000000,
+            "exponent": 1.86
+          }
+        },
+        {
+          "name": "QW05 beta",
+          "parameters": {
+            "A": 20000000,
+            "Ecrit": 64500000,
+            "exponent": 1.9
+          }
+        },
+        {
+          "name": "QW20 alpha",
+          "parameters": {
+            "A": 20500000,
+            "Ecrit": 58100000,
+            "exponent": 1.86
+          }
+        },
+        {
+          "name": "QW20 beta",
+          "parameters": {
+            "A": 17000000,
+            "Ecrit": 61500000,
+            "exponent": 2.06
+          }
+        },
+        {
+          "name": "QW40 alpha",
+          "parameters": {
+            "A": 22500000,
+            "Ecrit": 60500000,
+            "exponent": 1.81
+          }
+        },
+        {
+          "name": "QW40 beta",
+          "parameters": {
+            "A": 17800000,
+            "Ecrit": 64000000,
+            "exponent": 2.06
+          }
+        },
+        {
+          "name": "QW54 alpha",
+          "parameters": {
+            "A": 22000000,
+            "Ecrit": 60700000,
+            "exponent": 1.81
+          }
+        },
+        {
+          "name": "QW54 beta",
+          "parameters": {
+            "A": 21500000,
+            "Ecrit": 69000000,
+            "exponent": 2.04
+          }
+        },
+        {
+          "name": "QW63 alpha",
+          "parameters": {
+            "A": 20000000,
+            "Ecrit": 60000000,
+            "exponent": 1.83
+          }
+        },
+        {
+          "name": "QW63 beta",
+          "parameters": {
+            "A": 21000000,
+            "Ecrit": 70000000,
+            "exponent": 2.1
+          }
+        }
+      ],
+      "plot": {
+        "title": "MQW Fig.6(c): beta/alpha",
+        "xLabel": "Electric field [kV/cm]",
+        "yLabel": "k = beta/alpha",
+        "xMin": 200,
+        "xMax": 400,
+        "yMin": 0.001,
+        "yMax": 1,
+        "logY": true,
+        "legendRight": true
+      }
+    }
+  },
+  {
+    "id": "mqw_fig5_electron",
+    "title": "GaAs/GaAsBi · Fig.5(a) · Me−1(E)",
+    "available": true,
+    "sourceImage": "new-papers/mqw_gain-field-source.png",
+    "note": "원문 Eqs.3–7 균일장·국소 모델. Table 1 폭, Table 2 계수 유지. 전자 경계 주입. 원문 측정 표식과 영상 오차 범위에서 비교했으며 검은 RPL 선 자체의 정확한 동등성은 미확인. 발산 이후는 빈 구간.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "uniform_gain",
+      "injection": "electron",
+      "subtractOne": true,
+      "fieldMin": 20000000,
+      "fieldMax": 40000000,
+      "fieldScale": 0.00001,
+      "points": 401,
+      "branches": [
+        {
+          "name": "QW05",
+          "widthM": 6.3e-7,
+          "electron": {
+            "A": 21000000,
+            "Ecrit": 58000000,
+            "exponent": 1.86
+          },
+          "hole": {
+            "A": 20000000,
+            "Ecrit": 64500000,
+            "exponent": 1.9
+          }
+        },
+        {
+          "name": "QW20",
+          "widthM": 6.05e-7,
+          "electron": {
+            "A": 20500000,
+            "Ecrit": 58100000,
+            "exponent": 1.86
+          },
+          "hole": {
+            "A": 17000000,
+            "Ecrit": 61500000,
+            "exponent": 2.06
+          }
+        },
+        {
+          "name": "QW40",
+          "widthM": 6.05e-7,
+          "electron": {
+            "A": 22500000,
+            "Ecrit": 60500000,
+            "exponent": 1.81
+          },
+          "hole": {
+            "A": 17800000,
+            "Ecrit": 64000000,
+            "exponent": 2.06
+          }
+        },
+        {
+          "name": "QW54",
+          "widthM": 6.2e-7,
+          "electron": {
+            "A": 22000000,
+            "Ecrit": 60700000,
+            "exponent": 1.81
+          },
+          "hole": {
+            "A": 21500000,
+            "Ecrit": 69000000,
+            "exponent": 2.04
+          }
+        },
+        {
+          "name": "QW63",
+          "widthM": 5.82e-7,
+          "electron": {
+            "A": 20000000,
+            "Ecrit": 60000000,
+            "exponent": 1.83
+          },
+          "hole": {
+            "A": 21000000,
+            "Ecrit": 70000000,
+            "exponent": 2.1
+          }
+        }
+      ],
+      "plot": {
+        "title": "MQW Fig.5(a): uniform local model",
+        "xLabel": "Electric field [kV/cm]",
+        "yLabel": "Me - 1",
+        "xMin": 200,
+        "xMax": 400,
+        "yMin": 0.01,
+        "yMax": 100,
+        "logY": true,
+        "legendRight": true
+      }
+    }
+  },
+  {
+    "id": "mqw_fig5_mixed",
+    "title": "GaAs/GaAsBi · Fig.5(b) · Mmix−1(E), 980nm",
+    "available": true,
+    "sourceImage": "new-papers/mqw_gain-field-source.png",
+    "note": "원문 Eqs.3–7 균일장·국소 모델. Table 1 폭, Table 2 계수 유지. 980nm γ=8000 cm⁻¹, electron_side에서 지수 생성 분포. 원문 측정 표식과 영상 오차 범위에서 비교했으며 검은 RPL 선 자체의 정확한 동등성은 미확인. 발산 이후는 빈 구간.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "uniform_gain",
+      "injection": "mixed",
+      "subtractOne": true,
+      "absorption": 800000,
+      "illumination": "electron_side",
+      "fieldMin": 20000000,
+      "fieldMax": 40000000,
+      "fieldScale": 0.00001,
+      "points": 401,
+      "branches": [
+        {
+          "name": "QW05",
+          "widthM": 6.3e-7,
+          "electron": {
+            "A": 21000000,
+            "Ecrit": 58000000,
+            "exponent": 1.86
+          },
+          "hole": {
+            "A": 20000000,
+            "Ecrit": 64500000,
+            "exponent": 1.9
+          }
+        },
+        {
+          "name": "QW20",
+          "widthM": 6.05e-7,
+          "electron": {
+            "A": 20500000,
+            "Ecrit": 58100000,
+            "exponent": 1.86
+          },
+          "hole": {
+            "A": 17000000,
+            "Ecrit": 61500000,
+            "exponent": 2.06
+          }
+        },
+        {
+          "name": "QW40",
+          "widthM": 6.05e-7,
+          "electron": {
+            "A": 22500000,
+            "Ecrit": 60500000,
+            "exponent": 1.81
+          },
+          "hole": {
+            "A": 17800000,
+            "Ecrit": 64000000,
+            "exponent": 2.06
+          }
+        },
+        {
+          "name": "QW54",
+          "widthM": 6.2e-7,
+          "electron": {
+            "A": 22000000,
+            "Ecrit": 60700000,
+            "exponent": 1.81
+          },
+          "hole": {
+            "A": 21500000,
+            "Ecrit": 69000000,
+            "exponent": 2.04
+          }
+        },
+        {
+          "name": "QW63",
+          "widthM": 5.82e-7,
+          "electron": {
+            "A": 20000000,
+            "Ecrit": 60000000,
+            "exponent": 1.83
+          },
+          "hole": {
+            "A": 21000000,
+            "Ecrit": 70000000,
+            "exponent": 2.1
+          }
+        }
+      ],
+      "plot": {
+        "title": "MQW Fig.5(b): uniform local model",
+        "xLabel": "Electric field [kV/cm]",
+        "yLabel": "Mmix - 1",
+        "xMin": 200,
+        "xMax": 400,
+        "yMin": 0.01,
+        "yMax": 100,
+        "logY": true,
+        "legendRight": true
+      }
+    }
+  }
+]

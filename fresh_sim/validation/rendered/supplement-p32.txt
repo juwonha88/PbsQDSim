@@ -1,0 +1,59 @@
+CQD diameter from the dDtoD of CQD treated with each thiol ligand (Figure 2c). All potential barriers
+
+were determined by subtracting the vacuum energy level from the Fermi level, as calculated from the
+
+DFT simulations (Supplementary Fig. 12 and 13). The simulation grid featured fine meshes with a
+
+spacing of 0.05 nm to ensure computational accuracy. The envelope function approximation is
+
+employed to solve the single-particle Schrödinger equation with BenDaniel-Duke boundary
+
+
+                                                                            2
+conditions35. The hopping probability or transmission probability, (𝑝(𝐸) =  | 𝜑   ), which is a                                                                                𝜑𝑖𝑛|
+
+probability function describing how a charge with a certain energy transmits through the CQD layer,
+
+is computed using a multi-potential well model using COMSOL Multiphysics. The parameters for
+
+𝑝(𝐸), namely the length and height of the barrier, are derived from experimental dot-to-dot distance
+
+and work functions obtained via DFT calculations, respectively.
+
+
+  To capture the phenomenon of avalanche breakdown, wherein the electron energy is sufficiently
+
+elevated to facilitate transport across CQDs, electron energies are assigned exceed the work function,
+
+between 2.5 to 7.0 eV, with uniform probability distribution. The effective hopping probability for
+
+                                          1     𝐸𝑢𝑏
+each ligand is then approximated as  𝑝̅ = 𝐸𝑢𝑏−𝐸𝑙𝑏∫𝐸𝑙𝑏 𝑝(𝐸)𝑑𝐸 and summarized in Supplementary
+
+Table 3. This effective hopping probability indicates the average probability of an electron, with a
+
+given kinetic energy, hopping toward adjacent CQDs.
+
+
+    It is worth noting that CQD solids with shorter thiol ligands facilitate electron hopping with lower
+
+energy. This suggests that CQD solids with shorter dDtoD enable more electrons to hop to adjacent
+
+CQDs. Therefore, EthaneDT-treated CQDs with shortest dDtoD have the highest effective hopping
+
+probability, leading to faster response time and higher carrier mobility compared to other thiol-treated
+
+CQDs (Figure 3d and Figure 4b).
+
+
+
+
+Supplementary Note 6 | Numerical model for current density in CQDs
+
+
+The measured current densities for CQD-based IRPDs are determined by two principal factors: the
+
+quantity of multiplied electrons from the impact ionization and the number of electrons that are
+
+
+                                            31

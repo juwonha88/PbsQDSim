@@ -1,0 +1,84 @@
+{
+  "source": "\ub85c\uc9c1\ucc38\uace0\uc6a9\\Theory of high field carrier transport and impact ionization in wurtzite GaN. Part II- Application to avalanche photodetectors.pdf",
+  "sha256": "df3fe71f4db8ad6cf3859497bcef03ca4ba95aa284997174f62eb9247b93b27d",
+  "pdfPages": 10,
+  "renders": [
+    {
+      "pdfPage": 3,
+      "file": "original_page_03.png",
+      "scale": 2,
+      "sizePoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "file": "original_page_04.png",
+      "scale": 2,
+      "sizePoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "file": "original_page_05.png",
+      "scale": 2,
+      "sizePoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "file": "original_page_06.png",
+      "scale": 2,
+      "sizePoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "file": "original_page_07.png",
+      "scale": 2,
+      "sizePoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "file": "original_page_08.png",
+      "scale": 2,
+      "sizePoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "file": "original_page_09.png",
+      "scale": 2,
+      "sizePoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    }
+  ]
+}

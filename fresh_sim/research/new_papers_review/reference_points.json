@@ -1,0 +1,2052 @@
+{
+  "method": "Independent source raster foreground runs. Fixed sample coordinates; original printed axes. No simulation/formula imported.",
+  "uncertainty": "measured half-stroke + 2 pixels axis calibration + 1 pixel center; coefficient source rounding is reported separately, not fitted",
+  "cases": [
+    {
+      "id": "QW05_electron",
+      "paper": "mqw",
+      "figure": "6a",
+      "sample": "QW05",
+      "carrier": "electron",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 228,
+          "yPixel": 143.0,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 23263.050671536286,
+          "allRuns": [
+            [
+              143
+            ]
+          ]
+        },
+        {
+          "xPixel": 371,
+          "yPixel": 226.0,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 4731.512589614803,
+          "allRuns": [
+            [
+              226
+            ]
+          ]
+        },
+        {
+          "xPixel": 435,
+          "yPixel": 270.0,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 2033.917501372293,
+          "allRuns": [
+            [
+              270
+            ]
+          ]
+        },
+        {
+          "xPixel": 498,
+          "yPixel": 316.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 833.361309023956,
+          "allRuns": [
+            [
+              316,
+              317
+            ]
+          ]
+        },
+        {
+          "xPixel": 554,
+          "yPixel": 361.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 4.698744769874477,
+          "fieldV_m": 21282279.608192343,
+          "referenceCm": 351.4255501080684,
+          "allRuns": [
+            [
+              361,
+              362
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QW05_hole",
+      "paper": "mqw",
+      "figure": "6b",
+      "sample": "QW05",
+      "carrier": "hole",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 914,
+          "yPixel": 177.0,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 12115.276586285876,
+          "allRuns": [
+            [
+              175,
+              176,
+              177,
+              178,
+              179
+            ]
+          ]
+        },
+        {
+          "xPixel": 993,
+          "yPixel": 232.0,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 4216.965034285822,
+          "allRuns": [
+            [
+              230,
+              231,
+              232,
+              233,
+              234
+            ],
+            [
+              370
+            ],
+            [
+              395,
+              396,
+              397,
+              398,
+              399,
+              400,
+              401
+            ],
+            [
+              433,
+              434,
+              435,
+              436,
+              437,
+              438,
+              439
+            ],
+            [
+              475,
+              476,
+              477,
+              478,
+              479,
+              480
+            ],
+            [
+              504,
+              505
+            ],
+            [
+              521,
+              522
+            ]
+          ]
+        },
+        {
+          "xPixel": 1057,
+          "yPixel": 283.0,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 1584.893192461114,
+          "allRuns": [
+            [
+              281,
+              282,
+              283,
+              284,
+              285
+            ]
+          ]
+        },
+        {
+          "xPixel": 1121,
+          "yPixel": 339.5,
+          "pixelHalfWidth": 3.0,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 536.002316539179,
+          "allRuns": [
+            [
+              337,
+              338,
+              339,
+              340,
+              341,
+              342
+            ]
+          ]
+        },
+        {
+          "xPixel": 1184,
+          "yPixel": 400.5,
+          "pixelHalfWidth": 3.0,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 166.27744146486336,
+          "allRuns": [
+            [
+              398,
+              399,
+              400,
+              401,
+              402,
+              403
+            ]
+          ]
+        },
+        {
+          "xPixel": 1240,
+          "yPixel": 459.5,
+          "pixelHalfWidth": 3.0,
+          "inverseField": 4.698744769874477,
+          "fieldV_m": 21282279.608192343,
+          "referenceCm": 53.6002316539179,
+          "allRuns": [
+            [
+              457,
+              458,
+              459,
+              460,
+              461,
+              462
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QW20_electron",
+      "paper": "mqw",
+      "figure": "6a",
+      "sample": "QW20",
+      "carrier": "electron",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 307,
+          "yPixel": 189.0,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 9623.506263980888,
+          "allRuns": [
+            [
+              189
+            ]
+          ]
+        },
+        {
+          "xPixel": 371,
+          "yPixel": 229.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 4424.185553847914,
+          "allRuns": [
+            [
+              229,
+              230
+            ]
+          ]
+        },
+        {
+          "xPixel": 435,
+          "yPixel": 273.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 1901.8079856831396,
+          "allRuns": [
+            [
+              273,
+              274
+            ]
+          ]
+        },
+        {
+          "xPixel": 498,
+          "yPixel": 320.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 771.7915155850127,
+          "allRuns": [
+            [
+              320,
+              321
+            ]
+          ]
+        },
+        {
+          "xPixel": 554,
+          "yPixel": 365.0,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 4.698744769874477,
+          "fieldV_m": 21282279.608192343,
+          "referenceCm": 328.59932476006543,
+          "allRuns": [
+            [
+              365
+            ],
+            [
+              371,
+              372,
+              373,
+              374,
+              375,
+              376,
+              377,
+              378,
+              379
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QW20_hole",
+      "paper": "mqw",
+      "figure": "6b",
+      "sample": "QW20",
+      "carrier": "hole",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 914,
+          "yPixel": 183.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 10797.751623277094,
+          "allRuns": [
+            [
+              182,
+              183,
+              184
+            ]
+          ]
+        },
+        {
+          "xPixel": 993,
+          "yPixel": 243.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 3381.945982787926,
+          "allRuns": [
+            [
+              242,
+              243,
+              244,
+              245
+            ]
+          ]
+        },
+        {
+          "xPixel": 1057,
+          "yPixel": 300.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 1132.8350213326084,
+          "allRuns": [
+            [
+              299,
+              300,
+              301,
+              302
+            ]
+          ]
+        },
+        {
+          "xPixel": 1121,
+          "yPixel": 364.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 331.7671127842858,
+          "allRuns": [
+            [
+              363,
+              364,
+              365,
+              366
+            ]
+          ]
+        },
+        {
+          "xPixel": 1184,
+          "yPixel": 434.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 86.59643233600653,
+          "allRuns": [
+            [
+              433,
+              434,
+              435,
+              436
+            ]
+          ]
+        },
+        {
+          "xPixel": 1240,
+          "yPixel": 503.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 4.698744769874477,
+          "fieldV_m": 21282279.608192343,
+          "referenceCm": 23.040929760558445,
+          "allRuns": [
+            [
+              502,
+              503,
+              504,
+              505
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QW40_electron",
+      "paper": "mqw",
+      "figure": "6a",
+      "sample": "QW40",
+      "carrier": "electron",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 228,
+          "yPixel": 147.0,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 21544.346900318822,
+          "allRuns": [
+            [
+              147
+            ]
+          ]
+        },
+        {
+          "xPixel": 307,
+          "yPixel": 191.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 9172.759353897794,
+          "allRuns": [
+            [
+              191,
+              192
+            ]
+          ]
+        },
+        {
+          "xPixel": 371,
+          "yPixel": 231.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 4257.617739046916,
+          "allRuns": [
+            [
+              231,
+              232
+            ]
+          ]
+        },
+        {
+          "xPixel": 435,
+          "yPixel": 276.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 1795.4225134915903,
+          "allRuns": [
+            [
+              276,
+              277
+            ]
+          ]
+        },
+        {
+          "xPixel": 498,
+          "yPixel": 323.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 728.6181745132274,
+          "allRuns": [
+            [
+              323,
+              324
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QW40_hole",
+      "paper": "mqw",
+      "figure": "6b",
+      "sample": "QW40",
+      "carrier": "hole",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 914,
+          "yPixel": 193.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 8912.509381337459,
+          "allRuns": [
+            [
+              192,
+              193,
+              194
+            ]
+          ]
+        },
+        {
+          "xPixel": 993,
+          "yPixel": 258.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 2536.101708767827,
+          "allRuns": [
+            [
+              257,
+              258,
+              259,
+              260
+            ]
+          ]
+        },
+        {
+          "xPixel": 1057,
+          "yPixel": 320.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 771.7915155850127,
+          "allRuns": [
+            [
+              319,
+              320,
+              321,
+              322
+            ]
+          ]
+        },
+        {
+          "xPixel": 1121,
+          "yPixel": 390.0,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 203.39175013722908,
+          "allRuns": [
+            [
+              388,
+              389,
+              390,
+              391,
+              392
+            ]
+          ]
+        },
+        {
+          "xPixel": 1184,
+          "yPixel": 466.0,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 47.315125896148025,
+          "allRuns": [
+            [
+              464,
+              465,
+              466,
+              467,
+              468
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QW54_electron",
+      "paper": "mqw",
+      "figure": "6a",
+      "sample": "QW54",
+      "carrier": "electron",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 228,
+          "yPixel": 149.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 20535.25026457146,
+          "allRuns": [
+            [
+              149,
+              150
+            ]
+          ]
+        },
+        {
+          "xPixel": 307,
+          "yPixel": 194.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 8743.124580220732,
+          "allRuns": [
+            [
+              193,
+              194,
+              195
+            ]
+          ]
+        },
+        {
+          "xPixel": 371,
+          "yPixel": 235.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 3981.0717055349733,
+          "allRuns": [
+            [
+              234,
+              235,
+              236
+            ]
+          ]
+        },
+        {
+          "xPixel": 435,
+          "yPixel": 279.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 1711.328304161781,
+          "allRuns": [
+            [
+              278,
+              279,
+              280
+            ]
+          ]
+        },
+        {
+          "xPixel": 498,
+          "yPixel": 327.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 681.2920690579615,
+          "allRuns": [
+            [
+              326,
+              327,
+              328
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QW54_hole",
+      "paper": "mqw",
+      "figure": "6b",
+      "sample": "QW54",
+      "carrier": "hole",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 914,
+          "yPixel": 207.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 6812.920690579608,
+          "allRuns": [
+            [
+              206,
+              207,
+              208
+            ]
+          ]
+        },
+        {
+          "xPixel": 993,
+          "yPixel": 282.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 1615.598098439873,
+          "allRuns": [
+            [
+              281,
+              282,
+              283
+            ]
+          ]
+        },
+        {
+          "xPixel": 1057,
+          "yPixel": 352.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 417.6700490817186,
+          "allRuns": [
+            [
+              351,
+              352,
+              353,
+              354
+            ]
+          ]
+        },
+        {
+          "xPixel": 1121,
+          "yPixel": 431.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 91.72759353897794,
+          "allRuns": [
+            [
+              430,
+              431,
+              432,
+              433
+            ]
+          ]
+        },
+        {
+          "xPixel": 1184,
+          "yPixel": 517.0,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 17.78279410038923,
+          "allRuns": [
+            [
+              515,
+              516,
+              517,
+              518,
+              519
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QW63_electron",
+      "paper": "mqw",
+      "figure": "6a",
+      "sample": "QW63",
+      "carrier": "electron",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 228,
+          "yPixel": 153.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 19201.41938638801,
+          "allRuns": [
+            [
+              152,
+              153,
+              154
+            ]
+          ]
+        },
+        {
+          "xPixel": 307,
+          "yPixel": 198.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 8097.171416105618,
+          "allRuns": [
+            [
+              197,
+              198,
+              199
+            ]
+          ]
+        },
+        {
+          "xPixel": 371,
+          "yPixel": 238.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 3758.374042884443,
+          "allRuns": [
+            [
+              237,
+              238,
+              239
+            ]
+          ]
+        },
+        {
+          "xPixel": 435,
+          "yPixel": 283.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 1584.893192461114,
+          "allRuns": [
+            [
+              282,
+              283,
+              284
+            ]
+          ]
+        },
+        {
+          "xPixel": 498,
+          "yPixel": 331.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 630.957344480193,
+          "allRuns": [
+            [
+              330,
+              331,
+              332
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "QW63_hole",
+      "paper": "mqw",
+      "figure": "6b",
+      "sample": "QW63",
+      "carrier": "hole",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 914,
+          "yPixel": 220.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 5258.1543853429275,
+          "allRuns": [
+            [
+              219,
+              220,
+              221,
+              222
+            ]
+          ]
+        },
+        {
+          "xPixel": 993,
+          "yPixel": 303.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 1069.465222926645,
+          "allRuns": [
+            [
+              302,
+              303,
+              304,
+              305
+            ]
+          ]
+        },
+        {
+          "xPixel": 1057,
+          "yPixel": 381.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 239.42344015295828,
+          "allRuns": [
+            [
+              380,
+              381,
+              382,
+              383
+            ]
+          ]
+        },
+        {
+          "xPixel": 1121,
+          "yPixel": 471.0,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 42.986623470822764,
+          "allRuns": [
+            [
+              469,
+              470,
+              471,
+              472,
+              473
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Al075_electron",
+      "paper": "low_noise",
+      "figure": "3a",
+      "carrier": "electron",
+      "axisHeight": 477,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 141,
+          "yPixel": 57.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 1.6515151515151516,
+          "fieldV_m": 60550458.715596326,
+          "referenceCm": 50874.35917339736,
+          "allRuns": [
+            [
+              56,
+              57,
+              58
+            ]
+          ]
+        },
+        {
+          "xPixel": 166,
+          "yPixel": 77.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 1.797202797202797,
+          "fieldV_m": 55642023.34630351,
+          "referenceCm": 34576.74181682502,
+          "allRuns": [
+            [
+              76,
+              77,
+              78
+            ],
+            [
+              218,
+              219
+            ]
+          ]
+        },
+        {
+          "xPixel": 192,
+          "yPixel": 98.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 1.9487179487179487,
+          "fieldV_m": 51315789.473684214,
+          "referenceCm": 23050.663889281026,
+          "allRuns": [
+            [
+              97,
+              98,
+              99
+            ],
+            [
+              252,
+              253
+            ]
+          ]
+        },
+        {
+          "xPixel": 235,
+          "yPixel": 132.0,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 2.199300699300699,
+          "fieldV_m": 45468998.410174884,
+          "referenceCm": 11955.510746673739,
+          "allRuns": [
+            [
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            [
+              307,
+              308,
+              309
+            ]
+          ]
+        },
+        {
+          "xPixel": 287,
+          "yPixel": 174.5,
+          "pixelHalfWidth": 2.0,
+          "inverseField": 2.5023310023310024,
+          "fieldV_m": 39962738.705170006,
+          "referenceCm": 5262.280624108283,
+          "allRuns": [
+            [
+              173,
+              174,
+              175,
+              176
+            ],
+            [
+              378,
+              379,
+              380
+            ]
+          ]
+        },
+        {
+          "xPixel": 338,
+          "yPixel": 218.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.7995337995337994,
+          "fieldV_m": 35720233.13905079,
+          "referenceCm": 2271.9257296734636,
+          "allRuns": [
+            [
+              217,
+              218,
+              219
+            ]
+          ]
+        },
+        {
+          "xPixel": 407,
+          "yPixel": 280.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.201631701631702,
+          "fieldV_m": 31234073.534765195,
+          "referenceCm": 686.2430947254305,
+          "allRuns": [
+            [
+              279,
+              280,
+              281
+            ]
+          ]
+        },
+        {
+          "xPixel": 475,
+          "yPixel": 345.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.597902097902098,
+          "fieldV_m": 27793974.732750244,
+          "referenceCm": 195.61610722294117,
+          "allRuns": [
+            [
+              344,
+              345,
+              346
+            ]
+          ]
+        },
+        {
+          "xPixel": 527,
+          "yPixel": 397.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.900932400932401,
+          "fieldV_m": 25634896.922617268,
+          "referenceCm": 71.67140397149748,
+          "allRuns": [
+            [
+              396,
+              397,
+              398
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Al075_hole",
+      "paper": "low_noise",
+      "figure": "3a",
+      "carrier": "hole",
+      "axisHeight": 477,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 140,
+          "yPixel": 185.0,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 1.6456876456876457,
+          "fieldV_m": 60764872.521246456,
+          "referenceCm": 4296.5877879159125,
+          "allRuns": [
+            [
+              55,
+              56,
+              57,
+              58
+            ],
+            [
+              185
+            ]
+          ]
+        },
+        {
+          "xPixel": 166,
+          "yPixel": 218.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 1.797202797202797,
+          "fieldV_m": 55642023.34630351,
+          "referenceCm": 2250.097089301335,
+          "allRuns": [
+            [
+              76,
+              77,
+              78
+            ],
+            [
+              218,
+              219
+            ]
+          ]
+        },
+        {
+          "xPixel": 192,
+          "yPixel": 252.5,
+          "pixelHalfWidth": 1.0,
+          "inverseField": 1.9487179487179487,
+          "fieldV_m": 51315789.473684214,
+          "referenceCm": 1167.0405703460406,
+          "allRuns": [
+            [
+              97,
+              98,
+              99
+            ],
+            [
+              252,
+              253
+            ]
+          ]
+        },
+        {
+          "xPixel": 235,
+          "yPixel": 308.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.199300699300699,
+          "fieldV_m": 45468998.410174884,
+          "referenceCm": 399.6475444165611,
+          "allRuns": [
+            [
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            [
+              307,
+              308,
+              309
+            ]
+          ]
+        },
+        {
+          "xPixel": 287,
+          "yPixel": 379.0,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.5023310023310024,
+          "fieldV_m": 39962738.705170006,
+          "referenceCm": 101.45870346120005,
+          "allRuns": [
+            [
+              173,
+              174,
+              175,
+              176
+            ],
+            [
+              378,
+              379,
+              380
+            ]
+          ]
+        },
+        {
+          "xPixel": 336,
+          "yPixel": 448.0,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 2.787878787878788,
+          "fieldV_m": 35869565.217391305,
+          "referenceCm": 26.77151545420944,
+          "allRuns": [
+            [
+              215,
+              216,
+              217,
+              218
+            ],
+            [
+              448
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "high_fig2e_k0",
+      "paper": "high_gain",
+      "figure": "2e",
+      "k": 0,
+      "axisHeight": 409,
+      "ySpan": 7,
+      "points": [
+        {
+          "M": 34.02906976744186,
+          "reference": 1.9926650366748166,
+          "xPixel": 1541,
+          "yPixel": 906.0,
+          "pixelHalfWidth": 1.5,
+          "allRuns": [
+            [
+              905,
+              906,
+              907
+            ],
+            [
+              886,
+              887,
+              888
+            ],
+            [
+              867,
+              868,
+              869,
+              870
+            ],
+            [
+              848,
+              849,
+              850,
+              851
+            ],
+            [
+              829,
+              830,
+              831,
+              832,
+              833
+            ],
+            [
+              811,
+              812,
+              813,
+              814,
+              815
+            ],
+            [
+              792,
+              793,
+              794,
+              795,
+              796
+            ]
+          ]
+        },
+        {
+          "M": 35.99418604651163,
+          "reference": 1.966992665036675,
+          "xPixel": 1567,
+          "yPixel": 907.5,
+          "pixelHalfWidth": 4.0,
+          "allRuns": [
+            [
+              904,
+              905,
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            [
+              885,
+              886,
+              887
+            ],
+            [
+              865,
+              866,
+              867
+            ],
+            [
+              845,
+              846,
+              847,
+              848
+            ],
+            [
+              825,
+              826,
+              827,
+              828
+            ],
+            [
+              805,
+              806,
+              807,
+              808,
+              809
+            ]
+          ]
+        },
+        {
+          "M": 38.03488372093023,
+          "reference": 1.8557457212713935,
+          "xPixel": 1594,
+          "yPixel": 914.0,
+          "pixelHalfWidth": 1.5,
+          "allRuns": [
+            [
+              913,
+              915
+            ],
+            [
+              900,
+              901,
+              903,
+              905,
+              906,
+              907
+            ],
+            [
+              883,
+              884,
+              885,
+              886
+            ],
+            [
+              862,
+              863,
+              864,
+              865
+            ],
+            [
+              841,
+              842,
+              843,
+              844
+            ],
+            [
+              820,
+              821,
+              822,
+              823,
+              824
+            ],
+            [
+              799,
+              800,
+              801,
+              802,
+              803
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "high_fig2e_k0.01",
+      "paper": "high_gain",
+      "figure": "2e",
+      "k": 0.01,
+      "axisHeight": 409,
+      "ySpan": 7,
+      "points": [
+        {
+          "M": 34.02906976744186,
+          "reference": 2.3178484107579465,
+          "xPixel": 1541,
+          "yPixel": 887.0,
+          "pixelHalfWidth": 1.5,
+          "allRuns": [
+            [
+              905,
+              906,
+              907
+            ],
+            [
+              886,
+              887,
+              888
+            ],
+            [
+              867,
+              868,
+              869,
+              870
+            ],
+            [
+              848,
+              849,
+              850,
+              851
+            ],
+            [
+              829,
+              830,
+              831,
+              832,
+              833
+            ],
+            [
+              811,
+              812,
+              813,
+              814,
+              815
+            ],
+            [
+              792,
+              793,
+              794,
+              795,
+              796
+            ]
+          ]
+        },
+        {
+          "M": 35.99418604651163,
+          "reference": 2.334963325183374,
+          "xPixel": 1567,
+          "yPixel": 886.0,
+          "pixelHalfWidth": 1.5,
+          "allRuns": [
+            [
+              904,
+              905,
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            [
+              885,
+              886,
+              887
+            ],
+            [
+              865,
+              866,
+              867
+            ],
+            [
+              845,
+              846,
+              847,
+              848
+            ],
+            [
+              825,
+              826,
+              827,
+              828
+            ],
+            [
+              805,
+              806,
+              807,
+              808,
+              809
+            ]
+          ]
+        },
+        {
+          "M": 38.03488372093023,
+          "reference": 2.0354523227383865,
+          "xPixel": 1594,
+          "yPixel": 903.5,
+          "pixelHalfWidth": 4.0,
+          "allRuns": [
+            [
+              913,
+              915
+            ],
+            [
+              900,
+              901,
+              903,
+              905,
+              906,
+              907
+            ],
+            [
+              883,
+              884,
+              885,
+              886
+            ],
+            [
+              862,
+              863,
+              864,
+              865
+            ],
+            [
+              841,
+              842,
+              843,
+              844
+            ],
+            [
+              820,
+              821,
+              822,
+              823,
+              824
+            ],
+            [
+              799,
+              800,
+              801,
+              802,
+              803
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "high_fig2e_k0.02",
+      "paper": "high_gain",
+      "figure": "2e",
+      "k": 0.02,
+      "axisHeight": 409,
+      "ySpan": 7,
+      "points": [
+        {
+          "M": 34.02906976744186,
+          "reference": 2.6344743276283618,
+          "xPixel": 1541,
+          "yPixel": 868.5,
+          "pixelHalfWidth": 2.0,
+          "allRuns": [
+            [
+              905,
+              906,
+              907
+            ],
+            [
+              886,
+              887,
+              888
+            ],
+            [
+              867,
+              868,
+              869,
+              870
+            ],
+            [
+              848,
+              849,
+              850,
+              851
+            ],
+            [
+              829,
+              830,
+              831,
+              832,
+              833
+            ],
+            [
+              811,
+              812,
+              813,
+              814,
+              815
+            ],
+            [
+              792,
+              793,
+              794,
+              795,
+              796
+            ]
+          ]
+        },
+        {
+          "M": 35.99418604651163,
+          "reference": 2.6772616136919316,
+          "xPixel": 1567,
+          "yPixel": 866.0,
+          "pixelHalfWidth": 1.5,
+          "allRuns": [
+            [
+              904,
+              905,
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            [
+              885,
+              886,
+              887
+            ],
+            [
+              865,
+              866,
+              867
+            ],
+            [
+              845,
+              846,
+              847,
+              848
+            ],
+            [
+              825,
+              826,
+              827,
+              828
+            ],
+            [
+              805,
+              806,
+              807,
+              808,
+              809
+            ]
+          ]
+        },
+        {
+          "M": 38.03488372093023,
+          "reference": 2.360635696821516,
+          "xPixel": 1594,
+          "yPixel": 884.5,
+          "pixelHalfWidth": 2.0,
+          "allRuns": [
+            [
+              913,
+              915
+            ],
+            [
+              900,
+              901,
+              903,
+              905,
+              906,
+              907
+            ],
+            [
+              883,
+              884,
+              885,
+              886
+            ],
+            [
+              862,
+              863,
+              864,
+              865
+            ],
+            [
+              841,
+              842,
+              843,
+              844
+            ],
+            [
+              820,
+              821,
+              822,
+              823,
+              824
+            ],
+            [
+              799,
+              800,
+              801,
+              802,
+              803
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "high_fig2e_k0.03",
+      "paper": "high_gain",
+      "figure": "2e",
+      "k": 0.03,
+      "axisHeight": 409,
+      "ySpan": 7,
+      "points": [
+        {
+          "M": 34.02906976744186,
+          "reference": 2.9596577017114916,
+          "xPixel": 1541,
+          "yPixel": 849.5,
+          "pixelHalfWidth": 2.0,
+          "allRuns": [
+            [
+              905,
+              906,
+              907
+            ],
+            [
+              886,
+              887,
+              888
+            ],
+            [
+              867,
+              868,
+              869,
+              870
+            ],
+            [
+              848,
+              849,
+              850,
+              851
+            ],
+            [
+              829,
+              830,
+              831,
+              832,
+              833
+            ],
+            [
+              811,
+              812,
+              813,
+              814,
+              815
+            ],
+            [
+              792,
+              793,
+              794,
+              795,
+              796
+            ]
+          ]
+        },
+        {
+          "M": 35.99418604651163,
+          "reference": 3.011002444987775,
+          "xPixel": 1567,
+          "yPixel": 846.5,
+          "pixelHalfWidth": 2.0,
+          "allRuns": [
+            [
+              904,
+              905,
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            [
+              885,
+              886,
+              887
+            ],
+            [
+              865,
+              866,
+              867
+            ],
+            [
+              845,
+              846,
+              847,
+              848
+            ],
+            [
+              825,
+              826,
+              827,
+              828
+            ],
+            [
+              805,
+              806,
+              807,
+              808,
+              809
+            ]
+          ]
+        },
+        {
+          "M": 38.03488372093023,
+          "reference": 2.7200488997555015,
+          "xPixel": 1594,
+          "yPixel": 863.5,
+          "pixelHalfWidth": 2.0,
+          "allRuns": [
+            [
+              913,
+              915
+            ],
+            [
+              900,
+              901,
+              903,
+              905,
+              906,
+              907
+            ],
+            [
+              883,
+              884,
+              885,
+              886
+            ],
+            [
+              862,
+              863,
+              864,
+              865
+            ],
+            [
+              841,
+              842,
+              843,
+              844
+            ],
+            [
+              820,
+              821,
+              822,
+              823,
+              824
+            ],
+            [
+              799,
+              800,
+              801,
+              802,
+              803
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "high_fig2e_k0.04",
+      "paper": "high_gain",
+      "figure": "2e",
+      "k": 0.04,
+      "axisHeight": 409,
+      "ySpan": 7,
+      "points": [
+        {
+          "M": 34.02906976744186,
+          "reference": 3.276283618581907,
+          "xPixel": 1541,
+          "yPixel": 831.0,
+          "pixelHalfWidth": 2.5,
+          "allRuns": [
+            [
+              905,
+              906,
+              907
+            ],
+            [
+              886,
+              887,
+              888
+            ],
+            [
+              867,
+              868,
+              869,
+              870
+            ],
+            [
+              848,
+              849,
+              850,
+              851
+            ],
+            [
+              829,
+              830,
+              831,
+              832,
+              833
+            ],
+            [
+              811,
+              812,
+              813,
+              814,
+              815
+            ],
+            [
+              792,
+              793,
+              794,
+              795,
+              796
+            ]
+          ]
+        },
+        {
+          "M": 35.99418604651163,
+          "reference": 3.3533007334963325,
+          "xPixel": 1567,
+          "yPixel": 826.5,
+          "pixelHalfWidth": 2.0,
+          "allRuns": [
+            [
+              904,
+              905,
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            [
+              885,
+              886,
+              887
+            ],
+            [
+              865,
+              866,
+              867
+            ],
+            [
+              845,
+              846,
+              847,
+              848
+            ],
+            [
+              825,
+              826,
+              827,
+              828
+            ],
+            [
+              805,
+              806,
+              807,
+              808,
+              809
+            ]
+          ]
+        },
+        {
+          "M": 38.03488372093023,
+          "reference": 3.0794621026894866,
+          "xPixel": 1594,
+          "yPixel": 842.5,
+          "pixelHalfWidth": 2.0,
+          "allRuns": [
+            [
+              913,
+              915
+            ],
+            [
+              900,
+              901,
+              903,
+              905,
+              906,
+              907
+            ],
+            [
+              883,
+              884,
+              885,
+              886
+            ],
+            [
+              862,
+              863,
+              864,
+              865
+            ],
+            [
+              841,
+              842,
+              843,
+              844
+            ],
+            [
+              820,
+              821,
+              822,
+              823,
+              824
+            ],
+            [
+              799,
+              800,
+              801,
+              802,
+              803
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

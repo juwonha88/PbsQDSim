@@ -1,0 +1,24 @@
+Research Article
+Vol. 31, No. 20 / 25 Sep 2023 / Optics Express 33143
+for the first time. This work provides important information on the AlxGa1−xAsySb1−y alloy
+system, which will inform the design of high-performance SWIR APDs. While APDs require
+information about the ionization behaviour at high multiplication values, other devices such
+as high frequency double heterojunction bipolar transistors (DHBTs) on InP are also likely to
+benefit from an accurate understanding of this behaviour at low electric fields [33].
+2.
+Wafer details
+The Al0.75Ga0.25AsSb homojunction p-i-n and n-i-p structures (P1 and N1 respectively) are
+shown schematically in Fig. 1(a) with p+ and n+ cladding layer dopings of ∼2×1018cm−1 and
+thicknesses of 300 nm. The unintentionally doped intrinsic regions were nominally 1500 nm thick.
+Growth was undertaken at a temperature of 500°C on epi-ready n−InP (001) (p-i-n structure)
+and p−InP (001) (n-i-p structure) substrates, in a Veeco GEN930 MBE reactor where both As2
+and Sb2 fluxes are supplied using valved cracker cells. The Al0.75Ga0.25AsSb was grown as a
+short period superlattice (∼1.3 nm period) with rapidly alternating layers of AlGaAs (0.17 nm)
+and AlGaSb (1.13 nm) in order to meet the conditions of lattice-matching. Further details of
+this digital growth technique can be found in Yi et al. [24]. The wafers also had highly doped
+20 nm top and 400 nm bottom InGaAs contact layers. Mesa diodes of 90, 140, 240, and 440 µm
+Fig. 1. a) A schematic diagram of P1 and N1. b) Forward and reverse bias dark current
+data for P1 and N1 for 240 µm diameter devices. c) Capacitance-voltage data for 240
+µm diameter devices.
+d) Photocurrent spectra for P1 and N1 compared to those for
+Al0.85Ga0.15As0.56Sb0.44 and AlAsSb.

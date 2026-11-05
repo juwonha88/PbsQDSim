@@ -1,0 +1,73 @@
+Research Article
+Vol. 10, No. 2 / February 2023 / Optica
+148
+Fig. 1.
+(a) Heterostructure schematic of the GaAsSb/AlGaAsSb SACM APD grown by solid source molecular beam epitaxy. (b) Microscope image of the
+fabricated devices. Numbers indicate the diameters of the devices in µm. (c) Modeled electric ﬁeld proﬁle of the structure showing the GaAsSb in the low
+ﬁeld region below the tunneling threshold and the AlGaAsSb multiplier in the high ﬁeld region to obtain large avalanche gain. (d) Band proﬁle for the device
+at zero bias, punch-through (42 V), and near breakdown voltage (67 V). The graphic shows how the photogenerated carriers travel from the absorber to the
+multiplier depending on the applied bias voltages. The blue and red circles indicate electrons and holes, respectively.
+substrates using solid source molecular beam epitaxy (MBE). More
+details of the material growtharegiveninSection5.
+2. TESTING OF ABSORBER AND MULTIPLIER FOR
+GaAsSb/AlGaAsSb SACM APDS
+A. High Performance GaAs0.5Sb0.5 Absorber
+One of the novelties of this SACM structure is the use of a GaAsSb
+absorber as opposed to the conventionally used InGaAs. There
+have been relatively few reports on the use of GaAsSb, lattice-
+matched to InP, for detector applications [8–10]. For our structure,
+there were two beneﬁts of using GaAsSb over InGaAs. The ﬁrst is
+that the conduction and valence bands in AlxGa1−xAsSb can be
+made to change continuously from the GaAsSb absorber to the
+AlGaAsSb multiplier without any large bandgap discontinuity.
+This makes it easier to extract the carriers by minimizing trapping
+and improving the speed of the devices. The second beneﬁt is that
+it is easier to grade from GaAsSb to AlGaAsSb while maintaining
+lattice-matched growth, as it is mainly the group III composi-
+tions that need to change. By contrast, InGaAs has a type II band
+alignment, resulting in a larger conduction band offset (∼1 eV)
+between the last layer of grading (In0.52Al0.48As) and the AlGaAsSb
+multiplier [11,12]. Therefore, no comparably simple and efﬁcient
+grading is possible withanInGaAsabsorber.
+To examine the performance of the GaAsSb absorber, we grew
+two p+−i−n+ structures (PIN1 and PIN2). PIN1 and PIN2
+were designed with two different unintentionally doped (UID)
+layer thicknesses, 1000 and 1800 nm, for measuring the back-
+ground doping concentration and external quantum efﬁciency
+(QE). The details of the structures can be found in Supplement
+1. Capacitance–voltage (CV) measurements were performed on
+PIN1 and PIN2 as shown in Fig. 2(a). From this, the background
+doping concentrations in the UID layers of PIN1 and PIN2 were
+found to be as low as 1 × 1015 cm−3. Figure 2(b) shows the spectra
+of the measured QE for PIN1 and PIN2. The QEs of PIN1 and
+PIN2 were 45% and 52.5%, respectively, at 1550 nm without
+anti-reﬂection (AR) coating, and the 50% cut-off wavelength was
+1675 nm. The absorption coefﬁcient of GaAsSb determined from
+the measured QE spectra is shown in Fig. 2(c). The absorption
+spectra of PIN1 and PIN2 are very similar, indicating the high
+reproducibility of the growth. The absorption coefﬁcients, while
+broadly similar to those previously reported [7], are slightly higher
+in the range from 1400 to 1700 nm and are comparable to those of
+InGaAs [13]. In the SACM APD, the next most important design
+parameter for the GaAsSb absorber is its tunneling threshold ﬁeld.
+We assume the same tunneling threshold ﬁeld (∼200 kV/cm)
+as for an InGaAs absorber in designing our SACM APD because
+of their similar bandgaps and electron-effective masses [14,15]
+[Fig.1(c)].
+B. Extremely Low Excess Noise Al0.85Ga0.15As0.56Sb0.44
+Multiplier
+The heart of an APD is the multiplier region. The gain and excess
+noise of three p+−i−n+ AlGaAsSb multipliers with varying UID
+layer thicknesses, 390 (PIN3), 590 (PIN4), and 1020 nm (PIN5),
+were investigated to support the SACM APD design. This study
+of the effects of thickness on avalanche characteristics enabled us
+to select the best thickness for the multiplier in an SACM APD,
+maximizing M and minimizing the excess noise factor (F ). Details
+of the growth and characterization of these structures are given in
+Supplement 1. All measurements on M and F in this paper were
+taken using pure electron-initiated multiplication, which was
+achieved by using short-wavelength light to ensure that > 99% of
+incident photons were absorbed in the p-type cladding regions.
+Figure 2(d) shows log(M −1) as a function of reverse bias for
+PIN3, PIN4, and PIN5. The black dashed lines indicate the
+theoretical gain curves when k = 0 (only electron ionization).

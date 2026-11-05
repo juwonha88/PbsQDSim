@@ -1,0 +1,54 @@
+                    𝑎𝑛= ∑𝜌𝑛𝑜𝑟𝑚(𝑖, 𝑗, 𝑘)2 ∙𝑑𝑖,𝑗,𝑘
+                                                           𝑖,𝑗,𝑘
+
+where  𝑑𝑖,𝑗,𝑘  is the distance from COM to grid point(𝑖, 𝑗, 𝑘), √(𝑥𝑖−𝑥0)2 + (𝑦𝑖−𝑦0)2 + (𝑧𝑖−𝑧0)2
+
+The localization coefficient value provides a measure of localization, with higher localization
+
+corresponding to higher 𝑎𝑛, as it implies that the distribution is concentrated in fewer spatial regions.
+
+W is the work function of each thiol-treated CQD, calculated from the data presented in
+
+Supplementary Fig. 13. According to Mott’s theorem, the first term (exp(−𝑎𝑛𝑑𝐷𝑡𝑜𝐷)) represents the
+
+coupling effects between CQDs, which is a function of distance (dDtoD). The second term (exp (− 𝑊                                                                                      𝑘𝑇))
+
+represents the probability of overcoming the potential barrier and moving towards neighboring CQDs.
+
+Each potential barrier at CQD/ligand interfaces is considered by constructing a multi-potential well
+
+model in our COMSOL simulations. This enables a more realistic representation of carrier dynamics
+
+at CQD/ligand interfaces.
+
+
+  One can imagine the initial impact ionization occurs at the outermost QD (n = 1), which receives
+
+energy from an external source. Under a bias voltage condition, the electron hops to an adjacent QD
+
+(n = 2) with a probability of P. We utilized the travel-in-straight-line model to construct our CQD
+
+devices because, at a high reverse bias region (> 20 V), drift transport dominantly contributes to
+
+electron movement compared to diffusion transport. Therefore, the electron density in the (n+1)th
+
+QD, 𝜎𝑛+1 can be calculated by the electron density that has hopped from the nth QD, 𝜎𝑛 and the
+
+electron density that has been multiplied in the (n+1)th QD, and can be expressed by the following
+
+equation:
+
+
+                                   𝜎𝑛+1 = 𝜎𝑛∙𝑃∙𝑀
+
+   Similarly, the transmitted electron flux jf through the CQD layer, which is proportional to the
+
+probability of an electron being transported from the 1st QD to the nth QD, where the n is the number
+
+of QDs in the out-of-plane direction of the CQD layer, is computed as:
+
+
+
+
+
+                                            33

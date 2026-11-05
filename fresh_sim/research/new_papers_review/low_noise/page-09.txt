@@ -1,0 +1,23 @@
+Research Article
+Vol. 31, No. 20 / 25 Sep 2023 / Optics Express 33149
+of Digital Alloy and Random Alloy Al0.85Ga0.15As0.56Sb0.44 in a Wide Electric Field Range,” J. Lightwave
+Technol. 40(14), 4758–4764 (2022).
+31. D. S. Ong, K. F. Li, G. J. Rees, J. P. R. David, and P. N. Robson, “A simple model to determine multiplication and
+noise in avalanche photodiodes,” J. Appl. Phys. 83(6), 3426–3428 (1998).
+32. M. M. Hayat, W. L. Sargeant, and B. E. A. Saleh, “Effect of Dead Space on Gain and Noise in Si and GaAs Avalanche
+Photodiodes,” IEEE J. Quantum Electron. 28(5), 1360–1365 (1992).
+33. H. Xu, E. W. Iverson, C.-C. Liao, K. Y. Cheng, and M. Feng, “Composition-Graded AlInP/AlGaAsSb/InP Type-II
+DHBTs With fT/fMAX = 450/510 GHz,” IEEE Electron Device Lett. 34(1), 33–35 (2013).
+34. H. Jung, S. Lee, Y. Liu, X. Jin, J. P. R. David, and S. Krishna, “High electric field characteristics of GaAsSb
+photodiodes on InP substrates,” Appl. Phys. Lett. 122(22), 221102 (2023).
+35. X. Zhou, S. Zhang, J. P. R. David, J. S. Ng, and C. H. Tan, “Avalanche Breakdown Characteristics of
+Al1–xGaxAs0.56Sb0.44 Quaternary Alloys,” IEEE Photonics Technol. Lett. 28(22), 2495–2498 (2016).
+36. M. H. Woods, W. C. Johnson, and M. A. Lampert, “Use of a Schottky barrier to measure impact ionization coefficients
+in semiconductors,” Solid-State Electron. 16(3), 381–394 (1973).
+37. A. G. Chynoweth, “Ionization Rates for Electrons and Holes in Silicon,” Phys. Rev. 109(5), 1537–1540 (1958).
+38. H. I. J. Lewis, L. Qiao, J. S. Cheong, A. N. A. P. Baharuddin, A. B. Krysa, B. K. Ng, J. E. Green, and J. P. R. David,
+“Impact Ionization Coefficients in (AlxGa1-x)0.52In0.48P and AlxGa1-xAs Lattice-Matched to GaAs,” IEEE Trans.
+Electron Devices 68(8), 4045–4050 (2021).
+39. Hamamatsu, Hamamatsu Product Datasheet: InGaAs APD (G14858-0020AA) (2010).
+40. K. S. Lau, C. H. Tan, B. K. Ng, K. F. Li, R. C. Tozer, J. P. R. David, and G. J. Rees, “Excess noise measurement in
+avalanche photodiodes using a transimpedance amplifier front-end,” Meas. Sci. Technol. 17(7), 1941–1946 (2006).

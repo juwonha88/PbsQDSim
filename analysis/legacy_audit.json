@@ -1,0 +1,30 @@
+{
+  "source": "Impact Ionization 계수 Chynoweth 파라미터 추정 시뮬레이션\\Nano\\src\\forward_model.py",
+  "policy": "Original code and historical output retained. Presentation uses frontend/src/lib/physics.ts; independent reference: analysis/avalanche.py.",
+  "cases": [
+    {
+      "case": "no_ionization",
+      "legacy_Me": 1.0,
+      "corrected_Me": 1.0,
+      "legacy_matches": true
+    },
+    {
+      "case": "electron_only",
+      "legacy_Me": 1.0,
+      "corrected_Me": 4.953032424395113,
+      "legacy_matches": false
+    },
+    {
+      "case": "equal_coefficients",
+      "legacy_Me": 1.0,
+      "corrected_Me": 4.999999999999998,
+      "legacy_matches": false
+    }
+  ],
+  "old_k_0_3": "not adopted; needs verified pure-injection measurements and corrected inversion",
+  "SI_units": {
+    "length": "m",
+    "field": "V/m",
+    "ionization": "1/m"
+  }
+}

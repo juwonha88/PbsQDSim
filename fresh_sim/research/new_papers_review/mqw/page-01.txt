@@ -1,0 +1,103 @@
+Engineering of Impact Ionization Characteristics in GaAs/GaAsBi
+Multiple Quantum Well Avalanche Photodiodes
+Xiaofeng Tao, Xiao Jin,* Shiyuan Gao, Xin Yi, Yuchen Liu, Thomas B. O. Rockett, Nicholas. J. Bailey,
+Faezah Harun, Nada A. Adham, Chee H Tan, Robert D. Richards, and John P. R. David*
+Cite This: ACS Photonics 2024, 11, 4846−4853
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+*
+sı
+Supporting Information
+ABSTRACT: The presence of large bismuth (Bi) atoms has been shown to increase the spin−
+orbit splitting energy in bulk GaAsBi, reducing the hole ionization coefficient (β) and thereby
+reducing the excess noise seen in avalanche photodiodes. In this study, we show that even very
+thin layers of GaAsBi introduced as quantum wells (QWs) in a GaAs matrix exhibit a significant
+reduction of β while leaving the electron ionization coefficient, α, largely unchanged. The optical
+and avalanche multiplication properties of a series of GaAsBi/GaAs multiple quantum well
+(MQW) p-i-n structures with nominally 5 nm thick, 4.4% Bi GaAsBi QWs, varying from 5 to 63
+periods and corresponding barrier widths of 101 to 4 nm were investigated. From
+photoluminescence, ω-2θ X-ray diffraction, and cross section transmission electron microscopy
+measurements, the material was found to be of high quality despite the strain introduced by the Bi
+in all except the samples with 54 and 63 QW periods. Photomultiplication measurements
+undertaken with different wavelengths showed that α in these MQW structures did not change
+appreciably with the number of QWs; however, β decreased significantly, especially at lower
+values, the noise factor, F, is reduced by 58% to 3.5 at a multiplication of 10, compared to a similar thickness bulk GaAs structure
+without any Bi. This result suggests that Bi-containing QWs could be introduced into the avalanching regions of APDs as a way of
+reducing their excess noise.
+KEYWORDS: impact ionization, avalanche multiplication, avalanche photodiodes, multiple quantum wells, GaAsBi
+■INTRODUCTION
+Semiconductor-based avalanche photodiodes (APDs) are often
+employed instead of normal photodiodes when there is a
+limited photon availability, as a means of enhancing the
+sensitivity of an optical system.1 APDs boost the signal-to-
+noise ratio (SNR) through a process of internal multiplication
+(M) arising from the impact ionization of optically generated
+carriers when the semiconductor material is subject to a high
+electric field. The multiplication (or gain) of the signal,
+however, is usually accompanied by some extra “excess” noise
+that arises due to the stochastic nature of the impact ionization
+process in semiconductors. In 1966, McIntyre defined this
+excess noise factor (F) as a function of the multiplication (M)
+as2
+=
++
+i
+k
+jjj
+y
+{
+zzz
+F M
+kM
+k
+M
+(
+)
+(1
+) 2
+1
+(1)
+Here, “k” represents the ratio of the impact ionization
+coefficients for holes (β) and electrons (α), denoted as k =
+β/α for the case when electrons initiate the avalanche
+multiplication process. This excess noise sets a limit on the
+maximum useful multiplication for a given device before the
+SNR degrades. High-sensitivity APDs require a substantial
+SNR, necessitating the use of avalanche materials with a very
+low “k” value for electron-initiated multiplication. Semi-
+conductor materials like HgCdTe3 and InAs4 have effectively
+no hole ionization and therefore provide near-ideal multi-
+plication with little or no excess noise; however, their narrow
+bandgaps mean that the devices have to be operated at
+cryogenic temperatures to reduce their thermally generated
+dark currents. The best example of a wider-bandgap semi-
+conductor capable of low dark currents at room temperature
+and possessing a small k is silicon5 and AlGaAsSb.6,7 In an
+attempt to overcome the limitations of materials that have
+broadly similar α and β, considerable effort has gone into
+modifying material properties for example by using multiple
+quantum wells (MQWs)8 or “staircase” structures where band
+discontinuities are used to give carriers extra energy,9 the use
+of quantum dot avalanching regions,10 or by using nano-
+structuring to make one carrier type ionize more readily.11
+These have only demonstrated limited success to date and
+require careful design of the material combination and/or
+complicated growth and fabrication for this to work. Recently,
+Received:
+July 23, 2024
+Revised:
+October 27, 2024
+Accepted:
+October 28, 2024
+Published: November 8, 2024
+Article
+pubs.acs.org/journal/apchd5
+© 2024 The Authors. Published by
+American Chemical Society
+4846
+https://doi.org/10.1021/acsphotonics.4c01343
+ACS Photonics 2024, 11, 4846−4853
+This article is licensed under CC-BY 4.0
+Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026

@@ -1,0 +1,1403 @@
+=== PAGE 1 ===
+Nature Nanotechnology | Volume 20 | February 2025 | 237–245
+237
+nature nanotechnology
+https://doi.org/10.1038/s41565-024-01831-x
+Article
+Ultrahigh-gain colloidal quantum dot 
+infrared avalanche photodetectors
+ 
+Byeongsu Kim 
+  1,2, Sang Yeon Lee 
+  2,3, Hyunseok Ko 
+  4, Jihyung Lee1, 
+Hyejeong Song 
+  4,5, Sungjun Cho1, Yun Hoo Kim1, Min-Ho Lee 
+  1 & 
+Jung-Yong Lee 
+  1 
+Colloidal quantum dots (CQDs) are promising for infrared photodetectors 
+with high detectivity and low-cost production. Although CQDs enable 
+photoinduced charge multiplication, thermal noise in low-bandgap 
+materials limits their performance in IR detectors. Here we present a 
+pioneering architecture of a CQD-based infrared photodetector that uses 
+kinetically pumped avalanche multiplication. By applying a strong electric 
+field to a thick CQD layer (>540 nm), electrons acquire kinetic energy 
+beyond the bandgap of the CQD material, initiating kinetically pumped 
+charge multiplication. Optimizing the dot-to-dot distance to approximately 
+4.1 nm improves performance by balancing impact ionization and electron 
+hopping. Our optimized CQD-based infrared photodetector achieved a 
+maximum multiplication gain of 85 and a peak detectivity of 1.4 × 1014 Jones 
+at 940 nm. This architecture offers potential for single-photon detection 
+and ultrahigh detectivity applications.
+With the advent of the Fourth Industrial Revolution, seamless intercon-
+nection and communication between humans and machines have been 
+emphasized. In this regard, highly sensitive infrared (IR) detectors 
+have become essential for bridging human–machine interfaces1–3. 
+Conventional IR photodetectors (IRPDs) containing silicon4, germa-
+nium5 and III–V compound materials6 require precise composition 
+engineering for high performance. Therefore, they inevitably require a 
+high-temperature epitaxy process, which increases the manufacturing 
+complexity and cost7.
+Colloidal quantum dots (CQDs) have emerged as practical candi-
+dates for IRPDs owing to their solution processability and facile bandgap 
+tunability8,9. However, typical CQD-based IRPDs have 104–106-fold lower 
+carrier mobilities than crystalline semiconductors because of the inco-
+herent hopping of electrons10. Moreover, the dangling bonds on a CQD 
+surface cause charge recombination and hinder efficient charge extrac-
+tion11. Consequently, thinner CQD films tend to improve the electrical 
+properties of CQD-based IRPDs, despite the reduced IR absorption.
+Various strategies, including the preparation of highly monodis-
+persed CQDs12, proposals for a stable CQD ink formulation process13 
+and applications of new ligands, have been put forward to reduce the 
+noise current in CQD-based IRPDs14. Recently, halide- and thiol-based 
+ligands have dramatically improved the carrier mobility by reducing 
+the dot-to-dot distance (dDtoD), thereby increasing the hopping prob-
+ability in CQD devices15,16. However, the Coulombic force intensifies 
+the CQD interactions as dDtoD decreases, leading to their aggregation 
+and, consequently, the device degradation.
+Alternatively, charge multiplication techniques have been pro-
+posed for conventional CQDs. For instance, when photons impart 
+energy to electrons exceeding the bandgap of the material, secondary 
+electrons are formed by interacting with the excess potential energy 
+and are subsequently transferred to adjacent CQDs17. However, these 
+phenomena may be inappropriate for IRPDs because low-bandgap 
+CQDs are susceptible to thermal noise, which can compromise the 
+detectivity in CQD-based IRPDs.
+Received: 19 February 2024
+Accepted: 30 October 2024
+Published online: 18 December 2024
+ Check for updates
+1School of Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, Republic of Korea. 2Information and Electronics 
+Research Institute, Korea Advanced Institute of Science and Technology (KAIST), Daejeon, Republic of Korea. 3Sensors and Actuators Team (SAT), 
+Interuniversity Microelectronics (IMEC), Leuven, Belgium. 4Carbon Neutrality and Materials Digitalization Division, Korea Institute of Ceramic Engineering 
+and Technology (KICET), Jinju, Republic of Korea. 5Department of Materials Science and Engineering, Korea University, Seoul, Republic of Korea. 
+ e-mail: jungyong.lee@kaist.ac.kr
+
+
+=== PAGE 2 ===
+Nature Nanotechnology | Volume 20 | February 2025 | 237–245
+238
+Article
+https://doi.org/10.1038/s41565-024-01831-x
+the kinetic energy required to derive the impact ionization18,19. The 
+overall structure of our CQD-based IRPD, as revealed by cross-sectional 
+transmission electron microscopy (TEM), was indium tin oxide (ITO) 
+(75 nm)/zinc oxide (ZnO) (30 nm)/CQD (585 nm)/gold (Au) (50 nm) 
+(Fig. 1a). Scanning TEM energy-dispersive spectroscopy revealed dis-
+tinct interfaces in CQD-based devices without chemical degradation 
+(Supplementary Fig. 1).
+The activation energy for the CQD-based IRPDs was determined 
+from the Arrhenius plot (Supplementary Fig. 2). Our CQD-based device 
+exhibited an intrinsic potential barrier of approximately 0.38 eV under 
+the thermal equilibrium condition (0 V), which hinders the charge 
+transfer20,21 (Fig. 1b). The potential barrier height decreased with the 
+increase in the reverse bias in CQD-based IRPDs. On reaching a reverse 
+bias of 10 V, the activation energy transitioned from positive to nega-
+tive, indicating that the internal potential assisted the electron trans-
+fer in the CQD-based IRPDs22. When the reverse bias exceeded 14 V, a 
+noticeable increase in the current was observed, despite the saturation 
+of the activation energy. This suggests that in the high-reverse-bias 
+regions (V > 14 V), a notable amount of current is generated from charge 
+multiplication rather than merely by efficient charge transfer.
+We examined how the breakdown voltage varied with the 
+device temperature to identify the origin of charge multiplication in 
+CQD-based IRPDs with varying CQD thicknesses (Supplementary Figs. 3 
+and 4 and Fig. 1c)23. The CQD-based IRPDs with CQD thicknesses of 
+360 nm and 495 nm have a negative correlation between the breakdown 
+Here we propose a new strategy that uses kinetic energy to facilitate 
+charge multiplication in high-detectivity CQD-based IRPDs. Accelerated 
+by strong electric fields within the CQD layer, electrons gain kinetic 
+energy and subsequently transfer this excess energy to neighbouring 
+valence electrons through electron–electron collisions, thereby gener-
+ating multiple electrons. In CQD-based IRPDs with a 585-nm-thick CQD 
+layer, a positive-temperature-dependent breakdown voltage behaviour 
+suggests the occurrence of kinetically pumped charge multiplication. 
+Our multiphysics models support the hypothesis that the primary mech-
+anism of current generation shifts from electron tunnelling to impact 
+ionization in CQD-based IRPDs when the CQD layer thickness exceeds 
+540 nm. Further evidence from density functional theory (DFT) calcula-
+tions and operando photoluminescence (PL) measurements revealed 
+that an increase in dDtoD lowers the threshold energy required for charge 
+multiplication and simultaneously impeding electron hopping in 
+CQD-based IRPDs. Consequently, we engineered a charge-multipliable 
+CQD-based IRPD that exhibits a maximum gain of 85, a specific detectiv-
+ity of 1.4 × 1014 Jones and a bandwidth of 1.1 × 106 Hz, outperforming the 
+emerging solution-processable IRPDs.
+Effect of CQD layer thickness on charge 
+multiplication
+To investigate the prerequisites for initiating charge multiplication via 
+electrokinetic pumping, we studied the effect of the CQD layer thick-
+ness. Typically, a sufficiently thick CQD layer is crucial for attaining 
+a
+d
+c
+f
+Amplification
+contribution (%)
+e
+200 nm
+Glass
+ITO
+ZnO
+PbS
+Au
+0
+2
+4
+6
+8
+10
+12
+14
+16
+18
+20
+–0.2
+0
+0.2
+0.4
+0
+2
+4
+Impact
+ionization
+Tunnelling
+0.8
+0.9
+1.0
+1.2
+VB/VB  at 303 K
+1.1
+300
+310
+320
+330
+Temperature (K)
+585 nm
+495 nm
+360 nm
+Voltage (V)
+20
+23
+26
+30
+28
+17
+10
+30
+50
+70
+90
+200
+300
+400
+500
+600
+700
+VBR,T
+VBR,A
+CQD thickness (nm)
+Impractical
+region
+ETL
+Impact
+ionization
+hv
+Thick CQD (>540 nm)
+Thin CQD (<540 nm)
+Electron 
+tunnelling
+ETL
+ECB
+EVB
+Electron
+Hole
+Electron
+Hole
+b
+Voltage (V)
+Activation energy (eV)
+Dark current (mA)
+Activation energy (eV)
+Dark current (mA)
+Low
+-multiplication region
+Natural region
+Fig. 1 | Assessment of multiplication mechanism in CQD-based IRPDs.  
+a, Illustration (left) and TEM cross-sectional image (right) of the CQD-based IRPD 
+architecture. The device architecture included ZnO as the electron-transporting 
+layer, with ITO and Au serving as the cathode and anode, respectively.  
+b, Activation energy (grey) and dark current (blue) of CQD-based IRPDs  
+(CQD, 585 nm) as a function of the applied voltage. c, Change in the temperature-
+dependent breakdown voltage in CQD-based IRPDs with CQD thicknesses of 
+360 nm (blue), 495 nm (red) and 585 nm (black). d, Contribution of kinetically 
+pumped avalanche multiplication to the current in CQD-based IRPDs as a function 
+of the CQD thickness and applied voltage. PropaneDT is selected as the ligand, 
+as it shows optimal dDtoD values (Fig. 3 shows more details). VBR,T (black square) 
+and VBR,A (green sphere) are indicated. A grey zone is depicted to represent the 
+neutral region, in which neither electron tunnelling nor charge multiplication 
+significantly contributes to the current generation. A red-hatched area 
+represents the impractical region, where an excessively high current increases 
+the temperature, causing degradation and potential loss of functionality in the 
+CQD-based IRPDs. The low-multiplication region, in which charge multiplication 
+contributes negligible current generation at voltages even below VBR,A, is also 
+depicted as the light-grey area. e,f, Schematic of the carrier dynamics under high-
+reverse-bias conditions in CQD-based IRPDs with thin (<540 nm) (e) and thick 
+(>540 nm) (f) CQD layers. ETL, electron transport layer; hv, photon energy;  
+ECB, conduction band minima; EVB, valence band maxima.
+
+
+=== PAGE 3 ===
+Nature Nanotechnology | Volume 20 | February 2025 | 237–245
+239
+Article
+https://doi.org/10.1038/s41565-024-01831-x
+voltage and temperature, suggesting that increased thermal energy 
+facilitates the tunnelling of valence electrons, leading to an increased 
+current24. By contrast, the 585-nm-thick CQD-based IRPD exhibited a 
+positive correlation. This implies that increased thermal energy con-
+tributes to the vibrational excitation of valence electrons within the 
+CQD layer, which, in turn, hinders electron acceleration by inducing 
+collisions with the conduction electrons25. As a result, a higher reverse 
+bias is necessary to induce charge multiplication when the tempera-
+ture rises because electrons must gain kinetic energy exceeding the 
+bandgap before colliding with the adjacent valence electrons within 
+the CQD layer6,26. This positive correlation confirms that the increase 
+in current (observed in Fig. 1b) originates from kinetically pumped 
+avalanche multiplication rather than electron tunnelling.
+To gain a deeper understanding of the charge multiplication 
+behaviour in CQD-based IRPDs, we established a two-dimensional 
+numerical model using Silvaco Atlas (Fig. 1d, Supplementary Figs. 5–7, 
+Supplementary Table 1 and Supplementary Notes 1 and 2)27,28. Impact 
+ionization rates and electron tunnelling rates at various positions 
+within our CQD device (~585 nm) were elucidated in Supplementary 
+Fig. 7. The breakdown voltages for both impact ionization (VBR,A) and 
+tunnelling (VBR,T) in the CQD-based IRPD with varying CQD thicknesses 
+were extracted from Supplementary Fig. 8. In CQD-based IRPDs with 
+a CQD thickness of 200 nm, electron tunnelling initiated a voltage of 
+5.7 V before the onset of impact ionization at the CQD–ZnO interfaces. 
+This led to a dominant current contribution (≥97%) from electron 
+tunnelling, whereas a limited amplification contribution (≤5%) was 
+observed even when the reverse bias increased beyond VBR,A (23.2 V) in 
+the CQD-based IRPDs. We also observed a transition in the dominant 
+mechanism of current generation in the thicker CQD layers. On reach-
+ing a CQD thickness of 540 nm in the CQD-based IRPDs, kinetically 
+pumped avalanche multiplication became the primary contributor 
+before the onset of electron tunnelling (that is, VBR,A < VBR,T). As the CQD 
+thickness was further increased beyond 585 nm in CQD-based IRPDs, 
+an amplification contribution of approximately 75% was observed at 
+VBR,A. When the applied reverse bias exceeded VBR,A by 1.2 V (that is, 
+30 V), the amplification contribution accounted for more than 90%.
+In the low-reverse-bias regions below VBR, the current in the 
+CQD-based IRPDs was generated solely through photon absorption. 
+When VBR was exceeded, a narrow energy band at the CQD–ZnO inter-
+face prompted the tunnelling of the valence electrons within the CQD 
+layer, leading to a substantial current increase in the IRPDs with a CQD 
+layer thinner than 540 nm (Fig. 1e). However, this tunnelling current 
+served as noise current because it was generated independently of 
+photon absorption. By contrast, for the IRPDs with a thick CQD layer 
+exceeding 540 nm, the photogenerated electrons were kinetically 
+accelerated as they traversed the CQD layer under a reverse bias above 
+VBR (Fig. 1f). When these electrons gain kinetic energy, they collide with 
+other valence electrons within the CQD layer, inducing a transition 
+from the valence to conduction bands and, as a result, a substantial 
+increase in the current.
+Characterization of distances between CQD 
+nanoparticles
+We examined CQD solids treated with four thiol ligands with different 
+carbon chain lengths to demonstrate the relationship between dDtoD 
+and carrier dynamics: 1,2-ethanedithiol (EthaneDT), 1,3-propanedithiol 
+(PropaneDT), 1,5-pentanedithiol (PentaneDT) and 1,8-octanedithiol 
+(OctaneDT). High-resolution TEM images elucidated that all the CQD 
+films were successfully exchanged from native to thiol ligands without 
+undesirable CQD fusion by observing consistent 3.0 Å lattice parameter 
+at the (200) plane of the CQD structure (Fig. 2a)29.
+The nanocrystalline superlattice (SL) structure was characterized 
+using grazed-incidence small-angle X-ray scattering (GISAXS) (Fig. 2b). 
+A broad scattering spectrum indicated amorphous characteristics 
+in the OctaneDT-treated CQD film. In the thiol-treated CQD solids, a 
+reduction in the ligand lengths led to a more pronounced (200)SL peak 
+relative to the (111)SL peak. This suggests that more compact structures 
+were formed with the transformation from a body-centred-cubic struc-
+ture to a face-centred-cubic structure30,31.
+The average dDtoD values of all the thiol-treated CQD films were 
+extracted from the azimuthal integration of the diffraction pattern 
+(Fig. 2c)32. The CQD solids treated with EthaneDT exhibited the most 
+compact arrangement, with a dDtoD value of 3.86 nm. A small increase 
+(approximately 0.2 nm) in dDtoD was observed in the CQD solids treated 
+with PropaneDT. When the carbon chain length of the thiol ligands 
+was extended to 8 in the case of the OctaneDT-treated CQD solids, 
+dDtoD increased significantly to 5.48 nm.
+X-ray photoelectron spectroscopy (XPS) measurements revealed 
+the elemental composition of the thiol-treated CQD films (Fig. 2d and 
+Supplementary Fig. 9). These XPS peaks can be attributed to the oxida-
+tion of dangling bonds on the CQD surface33, suggesting an increase in 
+the number of dangling bonds in the CQD solids treated with longer 
+thiol ligands (Supplementary Note 3). Supplementary Table 2 shows 
+that longer thiol ligands tend to have poor coverage on the CQD sur-
+faces, possibly because of the increased steric hindrance during surface 
+treatment34,35.
+The ultraviolet photoelectron spectra reveal that the elongation of 
+the dDtoD values led to a shift in the EF position towards the conduction 
+band, influenced by the reduced coverage at CQD surfaces (Supple-
+mentary Fig. 5c and Fig. 2e)36. Moreover, it has been previously reported 
+that the enhanced dipole moment at the CQD–ligand interfaces37,38 
+potentially facilitated electron creation, thereby inducing an EF shift 
+towards the conduction band39. The CQDs with elongated dDtoD achieve 
+strong molecular dipoles due to the increased charge defects, includ-
+ing the positively charged sulfur atom and the negatively charged tail 
+end of the ligand40.
+The PL intensity exhibits the rates of radiative recombination 
+from unextracted electrons in the CQD layer with varying dDtoD val-
+ues (Fig. 2f). A longer dDtoD value leads to an increase in the PL spec-
+tra of the CQD-based IRPD. When dDtoD values reached 5.48 nm (that 
+is, OctaneDT), a more than 225-fold increase in the PL intensity was 
+observed compared with the EthaneDT-treated device. The observed 
+PL quenching in CQD solids with shorter dDtoD values suggests superior 
+charge transport capabilities.
+The normalized operando PL intensity (Inorm) was determined by 
+dividing the peak PL intensity at each reverse bias by the correspond-
+ing value at 0 V (Fig. 2g and Supplementary Fig. 10). Variations in the 
+PL peak of thiol-treated CQD devices suggest that a shorter dDtoD value 
+intensifies the electrostatic force between neighbouring CQDs, facili-
+tating the CQD fusion40. Inorm exhibited an initial decline with increasing 
+Fig. 2 | Characterization of CQD solids with thiol-based ligands. a, TEM 
+(left) and high-resolution TEM (right) images of thiol-treated CQD solids. 
+The annotated yellow text in the high-resolution TEM images indicates the 
+lattice parameters. b,c, Two-dimensional GISAXS patterns (b) and azimuthally 
+integrated GISAXS intensities (c) for EthaneDT-, PropaneDT-, PentaneDT- and 
+OctaneDT-treated CQD films. d, XPS spectra of thiol-treated CQD solids: C1s  
+and Pb4 f in CQD solids passivated by EthaneDT, PropaneDT, PentaneDT  
+and OctaneDT. The molecular structures of each dithiol ligand (HS–R–SH) are 
+depicted in the inset. e, Schematic of the energy band structures for CQD films 
+treated with various thiol ligands. EC, the conduction band; EV, the valence band; 
+EF, the Fermi level. f,g, Static PL including an inset, which exhibit normalized 
+PL spectra of bare CQD (violet) (f) and normalized operando PL spectra (g) for 
+CQD-based IRPDs treated with EthaneDT (green), PropaneDT (blue), PentaneDT 
+(red) and OctaneDT (black) under varying reverse biases with a 785 nm pump 
+wavelength before the irreversible breakdown of the devices. The coloured 
+dashed lines indicate the breakdown voltage for CQD-based IRPDs treated with 
+respective thiol-based ligands.
+
+
+=== PAGE 4 ===
+Nature Nanotechnology | Volume 20 | February 2025 | 237–245
+240
+Article
+https://doi.org/10.1038/s41565-024-01831-x
+a
+PropaneDT
+PentaneDT
+EthaneDT
+OctaneDT
+50 nm
+5 nm
+d = 3.0 Å
+[200]
+d = 3.0 Å
+[200]
+d = 3.0 Å
+[200]
+d = 3.0 Å
+[200]
+c
+e
+f
+d
+g
+b
+PropaneDT
+PentaneDT
+OctaneDT
+EthaneDT
+Qz (Å–1)
+Qxy (Å–1)
+0.15 0.20
+0
+0.05 0.10
+0
+0.05 0.10
+0.15 0.20
+Qxy (Å–1)
+0.15 0.20
+0
+0.05 0.10
+0
+0.05 0.10
+0.15 0.20
+Qz (Å–1)
+(200)SL
+(111)SL
+Azimuthally integrated intensity (a.u.)
+dDtoD (nm)
+OctaneDT
+PentaneDT
+PropaneDT
+EthaneDT
+3.86 nm
+4.06 nm
+4.30 nm
+5.48 nm
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+5.5
+6.0
+6.5
+–4.11 eV
+–5.40 eV
+–4.16 eV
+–5.45 eV
+–4.12 eV
+–5.41 eV
+–4.18 eV
+–5.47 eV
+–4.87 eV
+–4.80 eV
+–4.70 eV
+–4.60 eV
+Ethane
+DT
+Propane
+DT
+Pentane
+DT
+Octane
+DT
+EC
+EF
+EV
+Wavelength (nm)
+800
+850
+900
+950
+1,000
+1,050
+1,100
+PL intensity (a.u.)
+5,000
+10,000
+15,000
+20,000
+0
+Bare
+800
+900
+1,000
+0
+0.5
+1.0
+0
+10
+20
+30
+40
+50
+Voltage (V)
+Inorm (%)
+0
+20
+40
+60
+80
+100
+120
+140
+160
+180
+0
+0.05
+0.10
+0.15
+0.20
+0.25
+0.30
+0.05
+0.10
+0.15
+0.20
+0.25
+0.30
+0
+Binding energy (eV)
+136
+138
+140
+142
+144
+146
+Intensity (a.u.)
+Pb4f
+EthaneDT
+PropaneDT
+PentaneDT
+OctaneDT
+290
+282
+284
+286
+288
+C1s
+SH
+HS
+SH
+HS
+SH
+HS
+SH
+HS
+292
+Binding energy (eV)
+Intensity
+Pb–S
+Pb–O
+Pb–SO4
+EthaneDT
+PropaneDT
+PentaneDT
+OctaneDT
+EthaneDT
+PropaneDT
+PentaneDT
+OctaneDT
+
+
+=== PAGE 5 ===
+Nature Nanotechnology | Volume 20 | February 2025 | 237–245
+241
+Article
+https://doi.org/10.1038/s41565-024-01831-x
+reverse bias in all the CQD devices, indicating that the applied electric 
+field facilitates charge extraction in the CQD layer. In thermal equi-
+librium, the elongated dDtoD value tends to increase the PL intensity, 
+which originates from the quenching of unextracted electrons in our 
+thiol-treated CQD devices41,42. With increasing reverse bias, electrons 
+acquire a drift velocity, which facilitates their extraction through each 
+electrode, leading to a decrease in the PL intensity43,44. However, a 
+marked increase in Inorm was observed when the reverse bias exceeded 
+specific critical thresholds: 13 V for EthaneDT, 21 V for PropaneDT, 
+24.5 V for PentaneDT and 38.5 V for OctaneDT. We hypothesized that 
+the increase in Inorm is attributable to the initiation of charge multiplica-
+tion coupled with inferior charge transport properties, culminating in 
+elevated rates of radiative recombination under these conditions45. 
+The time-resolved PL spectra elucidate that the elongated dDtoD value 
+leads to the suppression of Auger recombination in thiol-treated CQD 
+devices (Supplementary Fig. 11).
+Theory for CQD nanoparticles based on  
+dDtoD values
+We developed DFT models to understand the charge transport and mul-
+tiplication dynamics among CQDs with different dDtoD values (Fig. 3a and 
+Supplementary Note 4). All the thiol-treated CQDs exhibited the density 
+of states characteristics of semiconductors devoid of midgap states 
+(Supplementary Fig. 12). The threshold energy (Eth) was calculated 
+to elucidate the impact ionization process, which creates the charge 
+defects, including the vacancy ([VPb]+1) and interstitial ([IPb]−1) in each 
+thiol-treated CQD (Fig. 3b and Supplementary Note 5)46. A reduction in 
+Eth was observed with increasing dDtoD values: 437, 224 and 189 meV for 
+EthaneDT (3.86 nm), PropaneDT (4.06 nm) and PentaneDT (4.30 nm), 
+respectively (Fig. 3c). This suggests that lower work functions, indica-
+tive of strong dipole moments in CQD solids with elongated dDtoD values, 
+facilitate electron migration at the CQD–ligand interfaces (Supple-
+mentary Fig. 13 and Fig. 2e). This led to elevated solid-state reactions 
+a
+b
+c
+d
+e
+f
+2.1 nm
+PropaneDT
+Pb
+S
+C
+H
+Reaction energy (eV)
+Reaction coordinates
+Stage l
+Stage ll
+Stage lll
+[IPb]
+–1
+[IPb–VPb ]
+0
+[IPb–VPb–IPb]
+–1
+[VPb]
++1
+2[IPb]
+–1
+Eth
+4.30
+3.86
+Eth (meV)
+dDtoD (nm)
+4.06
+437
+224
+189
+3.86
+dDtoD (nm)
+4.06
+4.30
+1
+2
+3
+0.2
+0.4
+0.6
+0.8
+Multiplication factor
+Multiplication factor
+Eﬀective hopping probability
+Eﬀective hopping
+probability
+3.86
+dDtoD (nm)
+4.06
+4.30
+Simulation
+Experiment
+0
+50
+100
+150
+200
+250
+300
+350
+Current density (mA cm–2)
+ECB
+EVB
+EF
+ECB
+EVB
+EF
+ECB
+EVB
+EF
+ECB
+EVB
+EF
+Auger 
+recombination
+Wide accumulate zone
+CQD
+CQD
+EthaneDT
+CQD
+OctaneDT
+Radiative
+recombination
+Narrow accumulate zone
+CQD
+Short dDtoD between CQDs 
+Long dDtoD between CQDs 
+Fig. 3 | DFT calculations for thiol-treated CQDs. a, Optimized atomic structures 
+of PropaneDT-capped CQD. The CQDs with a diameter of 2.1 nm were utilized, 
+as confirmed through TEM and ultraviolet–visible measurements (Fig. 2a,e). 
+b, Schematic and energy landscape depicting electron generation through 
+impact ionization in thiol-treated CQDs. Frenkel pairs ([IPb − VPb]0) and mobile 
+charged defects including [VPb]+1 or [IPb]−1 are depicted. c, Threshold energies 
+for CQDs passivated with various thiol ligands: EthaneDT (green), PropaneDT 
+(blue) and PentaneDT (red). d, Multiplication factor (blue) and effective hopping 
+probability (green) of CQDs as a function of dDtoD e, Comparison between the 
+experimental (black squares) and calculated (red triangles) current densities 
+at the maximum operating voltage as a function of dDtoD. The current density 
+is calculated using COMSOL Multiphysics version 6.0. A light source with a 
+wavelength of 940 nm and power of 24 µW is utilized. f, Schematic of the carrier 
+dynamics balancing kinetically pumped avalanche multiplication and electron 
+hopping with a variation in dDtoD values in thiol-treated CQDs.
+
+
+=== PAGE 6 ===
+Nature Nanotechnology | Volume 20 | February 2025 | 237–245
+242
+Article
+https://doi.org/10.1038/s41565-024-01831-x
+in regions adjacent to the charged defects, thereby triggering impact 
+ionization at lower threshold energies.
+A charge density analysis revealed a significant charge accumula-
+tion at the CQD–ligand interfaces in all thiol-treated CQDs (Supplemen-
+tary Fig. 14). Since charge densities are determined from the square 
+of the absolute value of its wavefunction, extended wavefunctions in 
+CQDs with longer dDtoD would cause the expansion of the initiation spots 
+for charge multiplication, reducing Eth (ref. 47). Moreover, a shorter 
+dDtoD value tended to increase the charge densities within the CQDs 
+owing to the reduced electrokinetic energy required for electrons to 
+migrate towards adjacent CQDs (Supplementary Figs. 15 and 16)48. 
+This suggests that regions with an elevated carrier concentration 
+are spatially expanded on the CQD surfaces with shorter dDtoD values. 
+These regions could serve as Auger recombination spots, in which the 
+accelerated electrons consume energy and create phonons, thereby 
+increasing Eth and reducing the charge multiplication factor in CQDs 
+with shorter dDtoD values (Fig. 3d and Supplementary Note 6)49.
+However, an increase in dDtoD values presents a challenge for the 
+efficient charge transfer between neighbouring CQDs. With increasing 
+dDtoD values, the calculated hopping probability of the CQDs decreased, 
+resulting in inefficient charge transfer, subsequently triggering radia-
+tive recombination (Supplementary Fig. 16, Supplementary Note 6 and 
+Supplementary Table 3).
+We theoretically evaluated the current densities of the CQD-based 
+IRPDs depending on dDtoD values to analyse the effects of electron 
+hopping and charge multiplication within CQDs (Fig. 3e and Supple-
+mentary Note 6). EthaneDT-treated devices, with the shortest dDtoD 
+values of approximately 3.86 nm, exhibited a current density exceed-
+ing 100 mA cm–2. When dDtoD values were increased to 4.06 nm (as 
+in the PropaneDT-treated devices), the current density increased to 
+300 mA cm–2. However, as the distance extended to 4.30 nm (as that 
+in the PentaneDT-treated devices), we noted a significant reduction in 
+the current density (<100 mA cm–2). The experimental results further 
+validated the observed correlation between dDtoD values and current 
+density (Supplementary Fig. 17). The data suggest an optimal range 
+of dDtoD values that maximizes the current density and balances the 
+competing effects of charge multiplication, electron hopping and 
+recombination mechanisms.
+Figure 3f schematically illustrates the effect of dDtoD values on the 
+dynamics of charge transport and multiplication among the CQDs. 
+A shorter dDtoD value facilitated the rapid migration of the photogen-
+erated electrons towards the neighbouring CQDs (Fig. 3f, left). These 
+high rates of electron hopping increased the carrier densities and 
+expanded the accumulated regions at the CQD–ligand interfaces due to 
+the insulating properties of carbon chains in thiol ligands (Supplemen-
+tary Fig. 14 and Supplementary Fig. 16)50,51. This electron accumulation 
+promotes Auger recombination and the detachment of thiol ligands, 
+leading to device degradation at high-reverse-bias conditions (Sup-
+plementary Fig. 11 and Supplementary Fig. 20)52. Because accelerated 
+electrons dissipated their energy via phonon generation (that is, Auger 
+recombination) during the migration between adjacent CQDs, further 
+acceleration was required to gain sufficient electrokinetic energy, 
+thereby requiring higher Eth. Moreover, as the neighbouring CQDs 
+moved further apart, the reduced rates of electron hopping suppressed 
+the formation of Auger recombination spots, leading to a reduction 
+in the thermalization loss in the CQDs (Fig. 3f, right). The extended 
+wavefunctions, which enlarge the multiplication spot and reduce Eth, 
+also facilitate the charge multiplication of localized electrons, thereby 
+suppressing Auger recombination in thiol-treated CQDs with longer 
+dDtoD (Supplementary Fig. 14).
+Performance characterization of CQD-based 
+IRPDs
+Transient photocurrent (TPC) measurements revealed the beneficial 
+impact of shorter dDtoD values on charge transport within the CQD-based 
+IRPD (Fig. 4a). The EthaneDT-treated device achieved a rising time 
+(τr) of 0.85 µs, highlighting their enhanced charge extraction kinet-
+ics. Conversely, an increase in dDtoD values was observed to adversely 
+increase τr, thereby undermining the charge transport capabilities of 
+CQD-based IRPDs. Devices treated with PropaneDT, characterized 
+by a mere 0.2 nm increase in dDtoD relative to the EthaneDT-treated 
+devices, exhibited a marginal increase in τr to 1 µs. More interestingly, 
+OctaneDT-treated devices with extended dDtoD values of 5.48 nm 
+exhibited a significant increase in τr exceeding 70-fold compared with 
+the EthaneDT-treated devices. The highest carrier mobility of 
+3.33 × 10−2 cm2 V–1 s–1 was achieved when dDtoD was minimized (that is, 
+EthaneDT) in CQD-based IRPDs among thiol-treated CQD devices. 
+These findings underscore the intricate interdependency between dDtoD 
+transitions and the diverse parameters that influence charge transport 
+and recombination processes in these optoelectronic devices.
+Before charge multiplication, the optimization of the charge trans-
+port property can help significantly reduce the noise current and 
+improve the detectivity of CQD-based IRPDs (Fig. 4b). We observed 
+that frequency-dependent flicker (1/f) noise predominantly contrib-
+uted to the generation of noise current (Supplementary Fig. 18). As 
+a result, EthaneDT-treated devices achieved a low noise current of 
+3 nA and a detectivity of 1.1 × 1013 Jones at 2 V. Conversely, longer dDtoD 
+caused a degradation in these key performance metrics. Specifically, 
+OctaneDT-treated devices demonstrated a drastic reduction in the 
+carrier mobility (1.01 × 10−5 cm2 V–1 s–1), leading to a lower operation 
+speed and a reduced bandwidth of 20 kHz, which, in turn, increased the 
+noise current to 2.06 μA (ref. 53). This interplay resulted in a substan-
+tially compromised detectivity of 7.51 × 106 Jones, which represents a 
+six-order-of-magnitude decline relative to the EthaneDT-treated coun-
+terparts. These findings suggest that electron hopping characteristics 
+predominate as the main factor influencing the detectivity. Therefore, 
+it is deduced that shorter dDtoD values are advantageous for realizing 
+superior detectivity in CQD-based IRPDs without charge multiplication.
+Next, on applying a reverse bias exceeding the VBR, charge multipli-
+cation emerged as another prominent determinant of the detectivity 
+across various CQD-based devices (Fig. 4c). The electric fields calcu-
+lated for our thiol-treated CQD devices provide sufficient energy to 
+trigger charge multiplication in all the CQD devices (Supplementary 
+Fig. 17 and Supplementary Table 4). Although short dDtoD values facili-
+tate charge transport, an over-reduction in these short dDtoD values can 
+bring additional challenges. Specifically, the increased Auger recombi-
+nation causes a reduction in the current density in the high-reverse-bias 
+region (>15 V), consequently leading to a low multiplication gain (gain, 
+~14) and detectivity (5.6 × 1013 Jones) in the EthaneDT-treated devices 
+(Supplementary Fig. 17).
+With the increase in dDtoD values, the observed reduction in the 
+photocurrent is mitigated, thereby allowing for an enhanced multi-
+plication gain in CQD-based devices under a reverse bias exceeding 
+24 V. This facilitated the acquisition of greater kinetic energy by the 
+photoelectrons, thereby achieving a high multiplication gain of 85 in 
+the PropaneDT-treated devices. However, when dDtoD values exceeded 
+4.06 nm, the inferior electron hopping characteristics led to the 
+quenching of accelerated electrons via radiative recombination before 
+electron collision. The inferior electron hopping characteristics also 
+restricted the extraction of electrons created by charge multiplication, 
+thereby reducing the photocurrent density (Jph) value and increasing 
+the PL intensity at high reverse bias exceeding VBR. This limitation 
+implies that only a limited number of accelerated electrons contribute 
+to the charge multiplication process and extract to the electrode, lead-
+ing to a lower multiplication gain and detectivity in the PentaneDT- and 
+OctaneDT-treated devices than in the PropaneDT-treated devices. 
+Consequently, a representative detectivity of 1.4 × 1014 Jones was 
+achieved in the PropaneDT-treated devices, setting a new benchmark 
+in previous CQD photodetector fields with this record-high detectiv-
+ity (Fig. 4d and Supplementary Table 5). This CQD device exhibited an 
+
+
+=== PAGE 7 ===
+Nature Nanotechnology | Volume 20 | February 2025 | 237–245
+243
+Article
+https://doi.org/10.1038/s41565-024-01831-x
+external quantum efficiency of approximately 239% at a reverse bias 
+of 20 V, where charge multiplication was initiated (Supplementary 
+Fig. 19). Furthermore, our CQD-based devices exhibited a substantial 
+linear dynamic range of 124 dB and operating frequency exceeding 
+200 kHz (Fig. 4e,f). The PropaneDT-treated devices operate effectively 
+at a reverse bias of VBR (21 V), whereas an excessive carrier generation 
+increases the device temperature, causing the detachment of Pro-
+paneDT ligands and CQD fusion at a high reverse bias exceeding 30 V 
+(Supplementary Fig. 20).
+Conclusions
+In this study, we devised an innovative architecture that promotes 
+electrokinetically pumped charge multiplication within the CQD layer, 
+thereby enabling exceptional levels of detectivity in CQD-based IRPDs. 
+Our findings revealed that maintaining a CQD layer thickness in excess 
+of 540 nm is crucial for maximizing charge multiplication and suppress-
+ing noise currents due to electron tunnelling. Although the elongation 
+of distances between adjacent CQDs enhances charge multiplication, 
+it adversely affects the probability of electron hopping in thiol-treated 
+CQD devices. Consequently, we achieved a notable detectivity of 
+1.4 × 1014 Jones in CQD-based IRPDs incorporated with PropaneDT 
+ligands, corresponding to a dDtoD value of 4.06 nm. Furthermore, our 
+CQD-based devices exhibited a wide linear dynamic range of 124 dB 
+and a rapid response time up to an operating frequency of 200 kHz. 
+This economical and charge-multiplication-capable CQD-based IRPD 
+architecture has significant potential for a range of applications, par-
+ticularly in emerging sensors that require high-performance IRPDs.
+Online content
+Any methods, additional references, Nature Portfolio reporting sum-
+maries, source data, extended data, supplementary information, 
+acknowledgements, peer review information; details of author con-
+tributions and competing interests; and statements of data and code 
+availability are available at https://doi.org/10.1038/s41565-024-01831-x.
+References
+1.	
+Kim, J. et al. A skin-like two-dimensionally pixelized full-color 
+quantum dot photodetector. Sci. Adv. 5, eaax8801 (2019).
+2.	
+Horiuchi, N. Infrared applications. Nat. Photon. 13, 376–377  
+(2019).
+3.	
+Zhang, T. et al. Six-arm stellat dendritic-PbS flexible infrared 
+photodetector for intelligent healthcare monitoring. Adv. Mater. 
+Technol. 7, 2200250 (2022).
+4.	
+Wang, M. et al. Silicon-based intermediate-band infrared 
+photodetector realized by Te hyperdoping. Adv. Opt. Mater. 9, 
+2001546 (2021).
+5.	
+Lischke, S. et al. Ultra-fast germanium photodiode  
+with 3-dB bandwidth of 265 GHz. Nat. Photon. 15, 925–931  
+(2021).
+6.	
+Jones, A. H., March, S. D., Bank, S. R. & Campbell, J. C. Low-noise 
+high-temperature AlInAsSb/GaSb avalanche photodiodes for 
+2-μm applications. Nat. Photon. 14, 559–563 (2020).
+7.	
+Li, N. et al. Solution-processable infrared photodetectors: 
+materials, device physics, and applications. Mater. Sci. Eng. R Rep. 
+146, 100643 (2021).
+a
+b
+c
+f
+e
+d
+100
+80
+60
+40
+20
+0
+Time (µs)
+EthaneDT (0.85 µs)
+PropaneDT (1.00 µs)
+PentaneDT (1.85 µs)
+OctaneDT (63 µs)
+1.0
+2.0
+3.0
+4.0
+5.0
+0
+OctaneDT
+dDtoD (nm)
+10
+7
+10
+9
+10
+11
+10
+13
+10
+–2
+10
+–3
+10
+–4
+10
+–5
+Noise current (nA)
+Detectivity at 2 V (Jones)
+Carrier mobility (cm
+2 V
+–1 s
+–1)
+3.8
+4.2
+4.6
+5.0
+5.4
+10
+3
+10
+2
+10
+1
+10
+0
+EthaneDT PropaneDT PentaneDT
+3.8
+4.2
+4.6
+5.0
+5.4
+dDtoD (nm)
+10
+14
+10
+12
+10
+10
+10
+8
+10
+6
+10
+4
+10
+0
+10
+1
+10
+2
+10
+3
+10
+4
+10
+5
+10
+6
+0.1
+1
+10
+100
+EthaneDT
+(20 V)
+PropaneDT
+(24.5 V)
+PentaneDT
+(30 V)
+OctaneDT
+(50 V)
+Gain
+Detectivity (Jones)
+Bandwidth (Hz)
+Voltage (V)
+0
+5
+10
+15
+20
+2.0
+4.0
+6.0
+8.0
+12.0
+Detectivity (×1013 Jones)
+0
+10.0
+14.0
+Representative performance
+(at 940 nm, 24 µW infrared source)
+Current density (mA cm–2)
+1,000
+100
+10
+1
+0.1
+0.01
+Light intensity (W)
+10
+–7
+10
+–6
+10
+–5
+10
+–4
+10
+–3
+10
+–2
+10
+–1
+LDR = 124 dB
+Normalized current (a.u.)
+0
+Time (µs)
+0
+100
+150
+200
+50
+0.5
+0
+0.5
+0
+0.5
+10 kHz
+50 kHz
+200 kHz
+Normalized current (%)
+Fig. 4 | Device performance of CQD-based IRPDs under a 940 nm IR source.  
+a, TPC responses of thiol-treated CQD-based IRPDs: EthaneDT (green), 
+PropaneDT (blue), PentaneDT (red) and OctaneDT (black). b, Low-bias metrics: 
+noise current (black), detectivity (blue) and carrier mobility (red) of a CQD-based 
+IRPD at a reverse bias of 2 V before kinetically pumped impact ionization (light 
+source intensity, 24 μW). c, Metrics after charge multiplication: gain (black), 
+bandwidth (green) and detectivity at each maximum operating voltage condition 
+(blue) in a CQD-based IRPD (light source intensity, 24 μW). d,e, Representative 
+detectivity (d) and current density versus light intensity (e) of a CQD-based 
+IRPD. The light intensities range from 10 µW to 300 mW. The linear dynamic 
+range (LDR) was evaluated within this light intensity region. f, Reproducible 
+ON/OFF switching current responses of a CQD-based IRPD at various operating 
+frequencies: 10 kHz (black), 50 kHz (red) and 200 kHz (blue). All the responses 
+of a CQD-based IRPD at VBR conditions exhibited approximately 0.5 mA of 
+photocurrents, which closely aligns with the LDR results (light intensity, 
+24 µW cm−2).
+
+
+=== PAGE 8 ===
+Nature Nanotechnology | Volume 20 | February 2025 | 237–245
+244
+Article
+https://doi.org/10.1038/s41565-024-01831-x
+8.	
+García de Arquer, F. P. et al. Semiconductor quantum dots: 
+technological progress and future challenges. Science 373, 
+eaaz8541 (2021).
+9.	
+Norris, D. J. Multispectral quantum-dot photodetectors. Nat. 
+Photon. 13, 230–232 (2019).
+10.	 Ackerman, M. M. Bringing colloidal quantum dots to detector 
+technologies. Inf. Disp. 36, 19–23 (2020).
+11.	
+Hartley, C. L. & Dempsey, J. L. Revealing the molecular identity 
+of defect sites on PbS quantum dot surfaces with redox-active 
+chemical probes. Chem. Mat. 33, 2655–2665 (2021).
+12.	 Beygi, H., Sajjadi, S. A., Babakhani, A., Young, J. F. & van Veggel, F. 
+C. J. M. Surface chemistry of as-synthesized and air-oxidized PbS 
+quantum dots. Appl. Surf. Sci. 457, 1–10 (2018).
+13.	 Vafaie, M. et al. Colloidal quantum dot photodetectors with 10-ns 
+response time and 80% quantum efficiency at 1,550 nm. Matter 4, 
+1042–1053 (2021).
+14.	 Seo, H. et al. Cationic molecular metal chalcogenide 
+ligand-passivated colloidal quantum dots and their application 
+to suppressed dark-current near-infrared photodetectors. Adv. 
+Mater. Technol. 8, 2201864 (2023).
+15.	 Bederak, D. et al. Comparing halide ligands in PbS colloidal 
+quantum dots for field-effect transistors and solar cells. ACS Appl. 
+Nano Mater. 1, 6882–6889 (2018).
+16.	 Nakazawa, N. et al. The interparticle distance limit for multiple 
+exciton dissociation in PbS quantum dot solid films. Nanoscale 
+Horiz. 4, 445–451 (2019).
+17.	 Sukhovatkin, V., Hinds, S., Brzozowski, L. & Sargent, E. H. Colloidal 
+quantum-dot photodetectors exploiting multiexciton generation. 
+Science 324, 1542–1544 (2009).
+18.	 Wang, S. et al. Analysis of breakdown probabilities in avalanche 
+photodiodes using a history-dependent analytical model. Appl. 
+Phys. Lett. 82, 1971–1973 (2003).
+19.	 Chen, J. et al. High-performance HgCdTe avalanche 
+photodetector enabled with suppression of band-to-band 
+tunneling effect in mid-wavelength infrared. npj Quantum Mater. 
+6, 103 (2021).
+20.	 Bai, P. et al. Broadband and photovoltaic THz/IR response  
+in the GaAs-based ratchet photodetector. Sci. Adv. 8, eabn2031 
+(2022).
+21.	 Lu, Z. et al. Geiger-mode operation of Ge-on-Si avalanche 
+photodiodes. IEEE J. Quantum Electron. 47, 731–735 (2011).
+22.	 Kim, H., Choi, S. & Choi, B. J. Influence of AlN and GaN pulse 
+ratios in thermal atomic layer deposited AlGaN on the electrical 
+properties of AlGaN/GaN Schottky diodes. Coatings 10, 489 
+(2020).
+23.	 Chen, B. et al. Low dark current high gain InAs quantum dot 
+avalanche photodiodes monolithically grown on Si. ACS 
+Photonics 7, 528–533 (2020).
+24.	 Zhang, B. Y., Yang, C., Liu, W. F. & Liu, A. M. Origin of breakdown 
+mechanism in multicrystalline silicon solar cells. Appl. Phys. Lett. 
+101, 093903 (2012).
+25.	 Aftab, S. et al. Switching photodiodes based on (2D/3D) PdSe2/
+Si heterojunctions with a broadband spectral response. J. Mater. 
+Chem. C 9, 3998–4007 (2021).
+26.	 Guo, B. et al. Temperature dependence of avalanche breakdown 
+of AlGaAsSb and AlInAsSb avalanche photodiodes. J. Lightwave 
+Technol. 40, 5934–5942 (2022).
+27.	 Mukherjee, A. et al. Vertical architecture solution-processed 
+quantum dot photodetectors with amorphous selenium hole 
+transport layer. ACS Photonics 10, 134–146 (2023).
+28.	 Reddy, P. et al. Study on avalanche breakdown and Poole–Frenkel 
+emission in Al-rich AlGaN grown on single crystal AlN. Appl. Phys. 
+Lett. 119, 182104 (2021).
+29.	 Liu, M. et al. Lattice anchoring stabilizes solution-processed 
+semiconductors. Nature 570, 96–101 (2019).
+30.	 Weidman, M. C., Smilgies, D.-M. & Tisdale, W. A. Kinetics  
+of the self-assembly of nanocrystal superlattices measured  
+by real-time in situ X-ray scattering. Nat. Mater. 15, 775–781  
+(2016).
+31.	 Pinna, J. et al. Approaching bulk mobility in PbSe colloidal 
+quantum dots 3D superlattices. Adv. Mater. 35, 2207364  
+(2023).
+32.	 Ip, A. H. et al. Hybrid passivated colloidal quantum dot solids. Nat. 
+Nanotechnol. 7, 577–582 (2012).
+33.	 Hwang, G. W. et al. Identifying and eliminating emissive 
+sub-bandgap states in thin films of PbS nanocrystals. Adv. Mater. 
+27, 4481–4486 (2015).
+34.	 Liu, M. et al. Controlled steric hindrance enables efficient ligand 
+exchange for stable, infrared-bandgap quantum dot inks. ACS 
+Energy Lett. 4, 1225–1230 (2019).
+35.	 Morris, T. & Zubkov, T. Steric effects of carboxylic capping ligands 
+on the growth of the CdSe quantum dots. Colloids Surf. A 443, 
+439–449 (2014).
+36.	 Choi, M. et al. Tailored band edge positions by fractional ligand 
+replacement of nonconductive colloidal quantum dot films. J. 
+Phys. Chem. C 127, 4825–4832 (2023).
+37.	 Kroupa, D. M. et al. Tuning colloidal quantum dot band edge 
+positions through solution-phase surface chemistry modification. 
+Nat. Commun. 8, 15257 (2017).
+38.	 Chen, J., Chang, B., Oyola-Reynoso, S., Wang, Z. & Thuo, 
+M. Quantifying gauche defects and phase evolution in 
+self-assembled monolayers through sessile drops. ACS Omega 2, 
+2072–2084 (2017).
+39.	 Yang, S., Prendergast, D. & Neaton, J. B. Tuning semiconductor 
+band edge energies for solar photocatalysis via surface ligand 
+passivation. Nano Lett. 12, 383–388 (2012).
+40.	 Hafiz, S. B. et al. Ligand engineering of mid-infrared Ag2Se 
+colloidal quantum dots. Phys. E 124, 114223 (2020).
+41.	 Shi, G. et al. The effect of water on colloidal quantum dot solar 
+cells. Nat. Commun. 12, 4381 (2021).
+42.	 Tai, K., Lü, W., Umezu, I. & Sugimura, A. Inter-dot distance 
+dependence of photoluminescence properties in CdSe quantum 
+dot systems. Appl. Phys. Express 3, 035202 (2010).
+43.	 Song, J.-H. et al. Role of photovoltaic effects on characterizing 
+emission properties of InGaN/GaN light emitting diodes. Appl. 
+Phys. Lett. 95, 263503 (2009).
+44.	 Yu, J. et al. Electrically control amplified spontaneous  
+emission in colloidal quantum dots. Sci. Adv. 5, eaav3140  
+(2019).
+45.	 Bruhn, B., Limpens, R., Chung, N. X., Schall, P. & Gregorkiewicz, T. 
+Spectroscopy of carrier multiplication in nanocrystals. Sci. Rep. 6, 
+20538 (2016).
+46.	 Xu, Z. et al. Discovery of ionic impact ionization (I3) in perovskites 
+triggered by a single photon. Preprint at https://arxiv.org/abs/ 
+1906.02475 (2019).
+47.	 Harshman, N. L. Introduction to quantum mechanics (3rd ed.). 
+Am. J. Phys. 87, 237–239 (2019).
+48.	 LaRue, J. et al. Vibrationally promoted electron emission at a 
+metal surface: electron kinetic energy distributions. Phys. Chem. 
+Chem. Phys. 13, 97–99 (2011).
+49.	 Gao, Y., Sandeep, C. S. S., Schins, J. M., Houtepen, A. J. 
+& Siebbeles, L. D. A. Disorder strongly enhances Auger 
+recombination in conductive quantum-dot solids. Nat. Commun. 
+4, 2329 (2013).
+50.	 Asaduzzaman, A., Runge, K., Deymier, P. & Muralidharan, K. Effect 
+of ligand adsorption on the electronic properties of the PbS(100) 
+surface. Langmuir 36, 13312–13319 (2020).
+51.	 Zhang, Y. et al. Electron-transport layers employing strongly 
+bound ligands enhance stability in colloidal quantum dot infrared 
+photodetectors. Adv. Mater. 34, 2206884 (2022).
+
+
+=== PAGE 9 ===
+Nature Nanotechnology | Volume 20 | February 2025 | 237–245
+245
+Article
+https://doi.org/10.1038/s41565-024-01831-x
+52.	 Grega, M. N., Gan, J., Noman, M. & Asbury, J. B. Reversible ligand 
+detachment from CdSe quantum dots following photoexcitation. 
+J. Phys. Chem. Lett. 15, 3987–3995 (2024).
+53.	 Chow, P. C. Y. & Someya, T. Organic photodetectors for 
+next-generation wearable electronics. Adv. Mater. 32, 1902045 
+(2020).
+Publisher’s note Springer Nature remains neutral with regard to 
+jurisdictional claims in published maps and institutional affiliations.
+Springer Nature or its licensor (e.g. a society or other partner)  
+holds exclusive rights to this article under a publishing agreement 
+with the author(s) or other rightsholder(s); author self-archiving  
+of the accepted manuscript version of this article is solely  
+governed by the terms of such publishing agreement and  
+applicable law.
+© The Author(s), under exclusive licence to Springer Nature Limited 
+2024
+
+
+=== PAGE 10 ===
+Nature Nanotechnology
+Article
+https://doi.org/10.1038/s41565-024-01831-x
+Methods
+Materials
+All the devices were deposited on prepatterned ITO substrates 
+(purchased from JM International) with a sheet resistance of 22 Ω sq–1. 
+Organic solvents, such as octane, acetonitrile and methanol, were 
+purchased from Sigma-Aldrich. All the thiol-based ligands, including 
+EthaneDT, PropaneDT, PentaneDT and OctaneDT, were purchased 
+from Sigma-Aldrich. PbS CQD capped with oleic acid and sol–gel ZnO 
+solutions were synthesized as previously described54.
+Device fabrication
+Prepatterned ITO-coated glass substrates were cleaned with deter-
+gents, acetone and 2-propanol, followed by a 10 min O2 plasma treat-
+ment before film deposition. The sol–gel ZnO layer was deposited 
+by spin coating at 2,000 r.p.m. for 30 s. A 30-nm-thick ZnO layer 
+was formed after thermal annealing at 200 °C for 30 min. To fab-
+ricate the CQD solids with various thiol ligands, we synthesized 
+oleic-acid-capped CQD and characterized it as shown in Supplemen-
+tary Fig. 5. Utilizing a layer-by-layer deposition technique, 13 layers 
+of thiol-passivated PbS CQD layers were sequentially coated onto the 
+ZnO layer via exchange processes: for each layer, approximately 25 μl 
+of a PbS CQD solution (50 mg ml−1 in octane) was spin coated on the 
+ZnO layer at 2,500 r.p.m. for 15 s. Ligand exchange was executed using 
+thiol-based ligands, including EthaneDT, PropaneDT, PentaneDT and 
+OctaneDT solution (0.02% w/v in acetonitrile). This ligand solution 
+was applied to the CQDs film for 30 s, followed by rinsing thrice with 
+acetonitrile. The coated CQD films were air-dried overnight. Finally, 
+Au (50 nm) was deposited onto the active film via thermal evaporation 
+using a shadow mask.
+Design for constructing two-dimensional numerical model
+Our thiol-treated CQD devices can be fully depleted on charge multi-
+plication, as described in Supplementary Note 2. The Poole–Frenkel 
+mobility model and Selberherr’s impact ionization model were utilized 
+to elucidate the charge multiplication within the CQD layer27,28. The 
+material parameters were derived from experimental measurements 
+and previous literature (Supplementary Figs. 5 and 6 and Supplemen-
+tary Table 1).
+XPS peak analysis
+XPS measurements were conducted to analyse the elemental compo-
+sition of the CQD films depending on the thiol ligands. The presence 
+of a thiol peak (163.70 eV) could be observed in the spectra of all the 
+CQD films, confirming the successful replacement with thiol ligands 
+(Supplementary Fig. 9a). Single carbon bonding at 284.5 eV also 
+became more pronounced in the CQD films with the increase in the 
+carbon chain length of the thiol ligands (Fig. 2d, left). Moreover, surface 
+treatments with longer thiol ligands increased the Pb–O peaks (143.2 eV 
+and 138.5 eV) (Fig. 2d (right) and Supplementary Fig. 9b).
+Impact ionization process from DFT calculations
+On photon absorption in CQD particles, Frenkel pairs ([IPb − VPb]0) 
+are created in CQDs, and some of these Frenkel pairs can dissoci-
+ate into mobile charged defects, including the vacancy ([VPb]+1) or 
+interstitial ([IPb]−1). When a strong electric field was applied across 
+the CQD particles, the charged defects gained an electrokinetic 
+energy by traversing the CQD particles. The mobile [IPb]−1 can collide 
+with [IPb − VPb]0, representing the first stage (stage I). If these charged 
+defects gain energy above Eth and collide with the neighbouring CQD 
+particles, intermediate states ([IPb − VPb − IPb]−1) are formed (stage II). 
+These intermediate states then dissociate into one [VPb]+1 and two 
+[IPb]−1 (stage III) in pursuit of lower-energy states, which are energeti-
+cally more stable. The multiplication of these [IPb]−1 defects resulted 
+in the creation of additional electron–hole pairs through integration 
+with [IPb − VPb]0 (stage I).
+Characterization
+The absorption spectra of the CQD films subjected to various thiol 
+treatments were measured using an ultraviolet–visible–near-infrared 
+spectrophotometer (Shimadzu, UV3600Plus). The current density– 
+voltage characteristics were measured from 1 to −50 V using a 
+photovoltaic simulator (K201 LAB55, McScience) at an irradiance 
+of 24 µW cm−2 from a 940 nm laser diode. The light intensity was 
+calibrated using an optical power meter (SANWA, laser power 
+meter LP10). The illumination area of each device was 0.15 cm2. 
+High-resolution TEM and scanning TEM energy-dispersive spec-
+troscopy were used for the morphological analysis of the samples. 
+Cross-sectional images of the overall devices were captured using a 
+focused ion beam (Helios 450 F1) and field-emission TEM device oper-
+ating at 300 keV. TPC measurements of the devices were performed 
+using a parameter analyser (McScience, T4000) in conjunction with a 
+940 nm laser diode module having a rising time of less than 1 ns, under 
+an irradiance of 24 µW cm−2. During the TPC measurements, a light 
+pulse of 15 µs duration was applied under ambient conditions (298 K, 
+30% humidity). The data presented are the averages of 16 independ-
+ent measurements. Reproducible ON/OFF switching current meas-
+urements were performed using a probe station (M5VC, MSTECH, 
+Keithley 4200-SCS) under a reverse bias of 25 V and a light source 
+of a 940 nm laser diode (24 µW cm−2) was independently irradiated 
+with a waveform generator (Keysight 33522B). The chemical binding 
+states and valence band edge states of the CQDs were analysed using 
+XPS (Axis-Supra, Kratos Analytical) with an Al Kα source (1,486.6 eV). 
+Stacking structure analyses were conducted using GISAXS (Nanopics, 
+Rigaku). The operando PL measurements were conducted using 
+Raman/PL spectroscopy (Jobin Yvon, HORIBA) with a 785 nm laser 
+source and a source meter (Keithley 2440). The carrier dynamics were 
+analysed using time-resolved PL measurements with a 532 nm laser 
+(C12132, Hamamatsu Photonics).
+Data availability
+The primary data underpinning the findings of this study are available 
+within the article and its Supplementary Information. Additional data 
+are available from the corresponding author upon request. Source data 
+are provided with this paper.
+References
+54.	 Kim, B., Baek, S.-W., Kim, C., Kim, J. & Lee, J.-Y. Mediating  
+colloidal quantum dot/organic semiconductor interfaces for 
+efficient hybrid solar cells. Adv. Energy Mater. 12, 2102689  
+(2022).
+Acknowledgements
+This study was supported by the National Research Foundation of 
+Korea (NRF) grant funded by the Korean Government (MSIT) (grant 
+numbers NRF-2022M3H4A1A03076626, 2023R1A2C3003245 and 
+RS-2024-00416978).
+Author contributions
+B.K., S.Y.L. and H.K. contributed equally to this study. B.K., S.Y.L., 
+H.K. and J.-Y.L. developed the concept and prepared the paper. 
+B.K. and J.L. characterized the electrical properties of each 
+film. J.L. and S.C optimized the structure of each device. S.Y.L. 
+characterized the chemical properties in each film. H.K. and H.S. 
+developed the DFT calculation. Y.H.K. prepared the sample and 
+measured the time-resolved PL spectroscopy. M.L. constructed 
+the two-dimensional device models. J.-Y.L. supervised the study. 
+All the authors discussed the results and commented on the 
+paper.
+Competing interests
+The authors declare no competing interests.
+
+
+=== PAGE 11 ===
+Nature Nanotechnology
+Article
+https://doi.org/10.1038/s41565-024-01831-x
+Additional information
+Supplementary information The online version contains supplementary 
+material available at https://doi.org/10.1038/s41565-024-01831-x.
+Correspondence and requests for materials should be addressed to 
+Jung-Yong Lee.
+Peer review information Nature Nanotechnology thanks Mingjie Li and 
+the other, anonymous, reviewer(s) for their contribution to the peer 
+review of this work.
+Reprints and permissions information is available at  
+www.nature.com/reprints.

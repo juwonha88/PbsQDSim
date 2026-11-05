@@ -1,0 +1,4683 @@
+[
+  {
+    "file": "C:\\Users\\juwon\\Desktop\\dft\\검증용 논문과 데이터\\41565_2024_1831_MOESM2_ESM (1) (1).xlsx",
+    "sha256": "95cb8a143e6ced84f2d2914dbd16f0de5d5ee95be9a9c0d6fb5dcb3d3acccff9",
+    "sheets": [
+      {
+        "name": "Fig1b",
+        "rows": 14,
+        "columns": 4,
+        "nonempty": 43,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig1b"
+          },
+          {
+            "cell": "B1",
+            "text": "Voltage [V]"
+          },
+          {
+            "cell": "C1",
+            "text": "Activation energy [eV]"
+          },
+          {
+            "cell": "D1",
+            "text": "Dark current [A]"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig1b",
+            "Voltage [V]",
+            "Activation energy [eV]",
+            "Dark current [A]"
+          ],
+          [
+            null,
+            0,
+            0.38,
+            9.35e-11
+          ],
+          [
+            null,
+            -1.1,
+            0.32,
+            8.35001e-09
+          ],
+          [
+            null,
+            -3.2,
+            0.27,
+            8.872e-08
+          ],
+          [
+            null,
+            -4.46,
+            0.22,
+            2.685e-07
+          ],
+          [
+            null,
+            -5.72,
+            0.17,
+            7.17e-07
+          ],
+          [
+            null,
+            -6.98,
+            0.12,
+            1.7655e-06
+          ],
+          [
+            null,
+            -9.08,
+            0.06,
+            8.8155e-06
+          ]
+        ]
+      },
+      {
+        "name": "Fig1c",
+        "rows": 6,
+        "columns": 5,
+        "nonempty": 22,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig1c"
+          },
+          {
+            "cell": "B1",
+            "text": "Temperature [K]"
+          },
+          {
+            "cell": "C1",
+            "text": "VB/VB@300K"
+          },
+          {
+            "cell": "C2",
+            "text": "360 nm"
+          },
+          {
+            "cell": "D2",
+            "text": "495 nm"
+          },
+          {
+            "cell": "E2",
+            "text": "585 nm"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig1c",
+            "Temperature [K]",
+            "VB/VB@300K",
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            "360 nm",
+            "495 nm",
+            "585 nm"
+          ],
+          [
+            null,
+            303,
+            0,
+            0,
+            0
+          ],
+          [
+            null,
+            313,
+            -0.5,
+            -0.3,
+            0.2
+          ],
+          [
+            null,
+            323,
+            -1,
+            -0.8,
+            0.6
+          ],
+          [
+            null,
+            333,
+            -2,
+            -1.5,
+            1.3
+          ]
+        ]
+      },
+      {
+        "name": "Fig1d",
+        "rows": 121,
+        "columns": 8,
+        "nonempty": 397,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig1d"
+          },
+          {
+            "cell": "B1",
+            "text": "Thickness [nm]"
+          },
+          {
+            "cell": "C1",
+            "text": "Voltage [V]"
+          },
+          {
+            "cell": "D1",
+            "text": "Amplification contribution [%]"
+          },
+          {
+            "cell": "F1",
+            "text": "Thickness [nm]"
+          },
+          {
+            "cell": "G1",
+            "text": "VBR, T"
+          },
+          {
+            "cell": "H1",
+            "text": "VBR, A"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig1d",
+            "Thickness [nm]",
+            "Voltage [V]",
+            "Amplification contribution [%]",
+            null,
+            "Thickness [nm]",
+            "VBR, T",
+            "VBR, A"
+          ],
+          [
+            null,
+            200,
+            16.2,
+            10,
+            null,
+            200,
+            17.5,
+            23.2
+          ],
+          [
+            null,
+            200,
+            17.5,
+            10,
+            null,
+            250,
+            19.6,
+            23.7
+          ],
+          [
+            null,
+            200,
+            18.7,
+            4.3311,
+            null,
+            300,
+            21.3,
+            24.3
+          ],
+          [
+            null,
+            200,
+            19.9,
+            3.72781,
+            null,
+            360,
+            22.4,
+            25.1
+          ],
+          [
+            null,
+            200,
+            21.1,
+            1.99802,
+            null,
+            420,
+            23.7,
+            25.7
+          ],
+          [
+            null,
+            200,
+            22.3,
+            0.92568,
+            null,
+            495,
+            24.9,
+            26.4
+          ],
+          [
+            null,
+            200,
+            23.5,
+            1.99802,
+            null,
+            530,
+            26.5,
+            26.9
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "C:\\Users\\juwon\\Desktop\\dft\\검증용 논문과 데이터\\41565_2024_1831_MOESM3_ESM (1).xlsx",
+    "sha256": "7f18cde9099a6110e4e2944d41f66dcdbcec3b553c63422a1a38404a0efb4974",
+    "sheets": [
+      {
+        "name": "Fig2b",
+        "rows": 562,
+        "columns": 28,
+        "nonempty": 13416,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Q conversion formular"
+          },
+          {
+            "cell": "A2",
+            "text": "Fig2. b"
+          },
+          {
+            "cell": "B2",
+            "text": "EthaneDT"
+          },
+          {
+            "cell": "E2",
+            "text": "EthaneDT"
+          },
+          {
+            "cell": "I2",
+            "text": "PropnaeDT"
+          },
+          {
+            "cell": "L2",
+            "text": "PropaneDT"
+          },
+          {
+            "cell": "P2",
+            "text": "PentaneDT"
+          },
+          {
+            "cell": "S2",
+            "text": "PentaneDT"
+          },
+          {
+            "cell": "W2",
+            "text": "OctaneDT"
+          },
+          {
+            "cell": "Z2",
+            "text": "OctaneDT"
+          },
+          {
+            "cell": "B3",
+            "text": "Qz-convert"
+          },
+          {
+            "cell": "E3",
+            "text": "Qy-convert"
+          },
+          {
+            "cell": "I3",
+            "text": "Qz-convert"
+          },
+          {
+            "cell": "L3",
+            "text": "Qy-convert"
+          },
+          {
+            "cell": "P3",
+            "text": "Qz-convert"
+          },
+          {
+            "cell": "S3",
+            "text": "Qy-convert"
+          },
+          {
+            "cell": "W3",
+            "text": "Qz-convert"
+          },
+          {
+            "cell": "Z3",
+            "text": "Qy-convert"
+          },
+          {
+            "cell": "B4",
+            "text": "INT"
+          },
+          {
+            "cell": "C4",
+            "text": "Qz"
+          },
+          {
+            "cell": "D4",
+            "text": "GISAXS"
+          },
+          {
+            "cell": "E4",
+            "text": "INT"
+          },
+          {
+            "cell": "F4",
+            "text": "Qz"
+          },
+          {
+            "cell": "G4",
+            "text": "GISAXS"
+          },
+          {
+            "cell": "I4",
+            "text": "INT"
+          },
+          {
+            "cell": "J4",
+            "text": "Qz"
+          },
+          {
+            "cell": "K4",
+            "text": "GISAXS"
+          },
+          {
+            "cell": "L4",
+            "text": "INT"
+          },
+          {
+            "cell": "M4",
+            "text": "Qz"
+          },
+          {
+            "cell": "N4",
+            "text": "GISAXS"
+          },
+          {
+            "cell": "P4",
+            "text": "INT"
+          },
+          {
+            "cell": "Q4",
+            "text": "Qz"
+          },
+          {
+            "cell": "R4",
+            "text": "GISAXS"
+          },
+          {
+            "cell": "S4",
+            "text": "INT"
+          },
+          {
+            "cell": "T4",
+            "text": "Qz"
+          },
+          {
+            "cell": "U4",
+            "text": "GISAXS"
+          },
+          {
+            "cell": "W4",
+            "text": "INT"
+          },
+          {
+            "cell": "X4",
+            "text": "Qz"
+          },
+          {
+            "cell": "Y4",
+            "text": "GISAXS"
+          },
+          {
+            "cell": "Z4",
+            "text": "INT"
+          },
+          {
+            "cell": "AA4",
+            "text": "Qz"
+          },
+          {
+            "cell": "AB4",
+            "text": "GISAXS"
+          }
+        ],
+        "firstRows": [
+          [
+            "Q conversion formular",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Fig2. b",
+            "EthaneDT",
+            null,
+            null,
+            "EthaneDT",
+            null,
+            null,
+            null,
+            "PropnaeDT",
+            null,
+            null,
+            "PropaneDT",
+            null,
+            null,
+            null,
+            "PentaneDT",
+            null,
+            null,
+            "PentaneDT",
+            null,
+            null,
+            null,
+            "OctaneDT",
+            null,
+            null,
+            "OctaneDT",
+            null,
+            null
+          ],
+          [
+            null,
+            "Qz-convert",
+            null,
+            null,
+            "Qy-convert",
+            null,
+            null,
+            null,
+            "Qz-convert",
+            null,
+            null,
+            "Qy-convert",
+            null,
+            null,
+            null,
+            "Qz-convert",
+            null,
+            null,
+            "Qy-convert",
+            null,
+            null,
+            null,
+            "Qz-convert",
+            null,
+            null,
+            "Qy-convert",
+            null,
+            null
+          ],
+          [
+            null,
+            "INT",
+            "Qz",
+            "GISAXS",
+            "INT",
+            "Qz",
+            "GISAXS",
+            null,
+            "INT",
+            "Qz",
+            "GISAXS",
+            "INT",
+            "Qz",
+            "GISAXS",
+            null,
+            "INT",
+            "Qz",
+            "GISAXS",
+            "INT",
+            "Qz",
+            "GISAXS",
+            null,
+            "INT",
+            "Qz",
+            "GISAXS",
+            "INT",
+            "Qz",
+            "GISAXS"
+          ],
+          [
+            null,
+            16,
+            0,
+            16,
+            37,
+            0,
+            37,
+            null,
+            26,
+            0,
+            26,
+            53,
+            0,
+            53,
+            null,
+            15,
+            0,
+            15,
+            23,
+            0,
+            23,
+            null,
+            9,
+            0,
+            9,
+            15,
+            0,
+            15
+          ],
+          [
+            null,
+            17,
+            0.0066588679180170935,
+            17,
+            46,
+            0.0066588679180170935,
+            46,
+            null,
+            18,
+            0.006604906266588454,
+            18,
+            70,
+            0.006604906266588454,
+            70,
+            null,
+            12,
+            0.006604906266588454,
+            12,
+            30,
+            0.006604906266588454,
+            30,
+            null,
+            32,
+            0.006604906266588454,
+            32,
+            11,
+            0.006604906266588454,
+            11
+          ],
+          [
+            null,
+            19,
+            0.01331773543601572,
+            19,
+            43,
+            0.01331773543601572,
+            43,
+            null,
+            28,
+            0.013209812142804768,
+            28,
+            51,
+            0.013209812142804768,
+            51,
+            null,
+            8,
+            0.013209812142804768,
+            8,
+            24,
+            0.013209812142804768,
+            24,
+            null,
+            24,
+            0.013209812142804768,
+            24,
+            16,
+            0.013209812142804768,
+            16
+          ],
+          [
+            null,
+            23,
+            0.019976602153977552,
+            23,
+            41,
+            0.019976602153977552,
+            41,
+            null,
+            29,
+            0.019814717238276935,
+            29,
+            56,
+            0.019814717238276935,
+            56,
+            null,
+            15,
+            0.019814717238276935,
+            15,
+            23,
+            0.019814717238276935,
+            23,
+            null,
+            21,
+            0.019814717238276935,
+            21,
+            11,
+            0.019814717238276935,
+            11
+          ]
+        ]
+      },
+      {
+        "name": "Fig2c",
+        "rows": 460,
+        "columns": 6,
+        "nonempty": 2289,
+        "text": [
+          {
+            "cell": "A2",
+            "text": "Fig2.c "
+          },
+          {
+            "cell": "B2",
+            "text": "Inter-dot spacing"
+          },
+          {
+            "cell": "C2",
+            "text": "Azimuthally integrated intensity"
+          },
+          {
+            "cell": "B3",
+            "text": "nm"
+          },
+          {
+            "cell": "C3",
+            "text": "Arb. Unit"
+          },
+          {
+            "cell": "C4",
+            "text": "EthaneDT"
+          },
+          {
+            "cell": "D4",
+            "text": "PropaneDT"
+          },
+          {
+            "cell": "E4",
+            "text": "PentaneDT"
+          },
+          {
+            "cell": "F4",
+            "text": "OctaneDT"
+          }
+        ],
+        "firstRows": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Fig2.c ",
+            "Inter-dot spacing",
+            "Azimuthally integrated intensity",
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            "nm",
+            "Arb. Unit",
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            "EthaneDT",
+            "PropaneDT",
+            "PentaneDT",
+            "OctaneDT"
+          ],
+          [
+            null,
+            6.99998,
+            40.0211,
+            56.61109,
+            42.95257,
+            91.51799
+          ],
+          [
+            null,
+            6.89853,
+            39.98223,
+            54.7881,
+            41.3159,
+            91.57931
+          ],
+          [
+            null,
+            6.79998,
+            39.83996,
+            53.07985,
+            39.84685,
+            91.81983
+          ],
+          [
+            null,
+            6.70421,
+            39.59431,
+            51.48632,
+            38.54542,
+            92.23953
+          ]
+        ]
+      },
+      {
+        "name": "Fig2d-1",
+        "rows": 385,
+        "columns": 9,
+        "nonempty": 3070,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig2d."
+          },
+          {
+            "cell": "A2",
+            "text": "C1s"
+          },
+          {
+            "cell": "B2",
+            "text": "Binding energy"
+          },
+          {
+            "cell": "C2",
+            "text": "Intensity"
+          },
+          {
+            "cell": "D2",
+            "text": "Binding energy"
+          },
+          {
+            "cell": "E2",
+            "text": "Intensity"
+          },
+          {
+            "cell": "F2",
+            "text": "Binding energy"
+          },
+          {
+            "cell": "G2",
+            "text": "Intensity"
+          },
+          {
+            "cell": "H2",
+            "text": "Binding energy"
+          },
+          {
+            "cell": "I2",
+            "text": "Intensity"
+          },
+          {
+            "cell": "B3",
+            "text": "eV"
+          },
+          {
+            "cell": "C3",
+            "text": "a. u."
+          },
+          {
+            "cell": "D3",
+            "text": "eV"
+          },
+          {
+            "cell": "E3",
+            "text": "a. u."
+          },
+          {
+            "cell": "F3",
+            "text": "eV"
+          },
+          {
+            "cell": "G3",
+            "text": "a. u."
+          },
+          {
+            "cell": "H3",
+            "text": "eV"
+          },
+          {
+            "cell": "I3",
+            "text": "a. u."
+          },
+          {
+            "cell": "C4",
+            "text": "EthaneDT"
+          },
+          {
+            "cell": "E4",
+            "text": "PropaneDT"
+          },
+          {
+            "cell": "G4",
+            "text": "PentaneDT"
+          },
+          {
+            "cell": "I4",
+            "text": "OctaneDT"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig2d.",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "C1s",
+            "Binding energy",
+            "Intensity",
+            "Binding energy",
+            "Intensity",
+            "Binding energy",
+            "Intensity",
+            "Binding energy",
+            "Intensity"
+          ],
+          [
+            null,
+            "eV",
+            "a. u.",
+            "eV",
+            "a. u.",
+            "eV",
+            "a. u.",
+            "eV",
+            "a. u."
+          ],
+          [
+            null,
+            null,
+            "EthaneDT",
+            null,
+            "PropaneDT",
+            null,
+            "PentaneDT",
+            null,
+            "OctaneDT"
+          ],
+          [
+            null,
+            299.38,
+            44420.4,
+            299.28,
+            54448.9,
+            299.58,
+            60899.4,
+            299.58,
+            61217.5
+          ],
+          [
+            null,
+            299.33,
+            44427.5,
+            299.23,
+            54679.2,
+            299.53,
+            61281.8,
+            299.53,
+            61416.2
+          ],
+          [
+            null,
+            299.28,
+            44598.6,
+            299.18,
+            54968.3,
+            299.48,
+            61198,
+            299.48,
+            60852.5
+          ],
+          [
+            null,
+            299.23,
+            44517.3,
+            299.13,
+            54976,
+            299.43,
+            61244,
+            299.43,
+            60735
+          ]
+        ]
+      },
+      {
+        "name": "Fig2d-2",
+        "rows": 272,
+        "columns": 47,
+        "nonempty": 10813,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig2.d"
+          },
+          {
+            "cell": "B1",
+            "text": "Binding energy"
+          },
+          {
+            "cell": "C1",
+            "text": "Intensity"
+          },
+          {
+            "cell": "N1",
+            "text": "Binding energy"
+          },
+          {
+            "cell": "O1",
+            "text": "Intensity"
+          },
+          {
+            "cell": "Z1",
+            "text": "Binding energy"
+          },
+          {
+            "cell": "AA1",
+            "text": "Intensity"
+          },
+          {
+            "cell": "AL1",
+            "text": "Binding energy"
+          },
+          {
+            "cell": "AM1",
+            "text": "Intensity"
+          },
+          {
+            "cell": "A2",
+            "text": "EthaneDT"
+          },
+          {
+            "cell": "B2",
+            "text": "eV"
+          },
+          {
+            "cell": "C2",
+            "text": "Arb. Unit."
+          },
+          {
+            "cell": "M2",
+            "text": "PropaneDT"
+          },
+          {
+            "cell": "N2",
+            "text": "eV"
+          },
+          {
+            "cell": "O2",
+            "text": "Arb. Unit."
+          },
+          {
+            "cell": "Y2",
+            "text": "PentaneDT"
+          },
+          {
+            "cell": "Z2",
+            "text": "eV"
+          },
+          {
+            "cell": "AA2",
+            "text": "Arb. Unit."
+          },
+          {
+            "cell": "AK2",
+            "text": "OctaneDT"
+          },
+          {
+            "cell": "AL2",
+            "text": "eV"
+          },
+          {
+            "cell": "AM2",
+            "text": "Arb. Unit."
+          },
+          {
+            "cell": "D3",
+            "text": "Peak Sum"
+          },
+          {
+            "cell": "E3",
+            "text": "Back ground"
+          },
+          {
+            "cell": "F3",
+            "text": "Pb-S"
+          },
+          {
+            "cell": "G3",
+            "text": "Pb-S"
+          },
+          {
+            "cell": "H3",
+            "text": "Pb-O"
+          },
+          {
+            "cell": "I3",
+            "text": "Pb-O"
+          },
+          {
+            "cell": "J3",
+            "text": "Pb-SO4"
+          },
+          {
+            "cell": "K3",
+            "text": "Pb-SO4"
+          },
+          {
+            "cell": "P3",
+            "text": "Peak Sum"
+          },
+          {
+            "cell": "Q3",
+            "text": "Back ground"
+          },
+          {
+            "cell": "R3",
+            "text": "Pb-S"
+          },
+          {
+            "cell": "S3",
+            "text": "Pb-S"
+          },
+          {
+            "cell": "T3",
+            "text": "Pb-O"
+          },
+          {
+            "cell": "U3",
+            "text": "Pb-O"
+          },
+          {
+            "cell": "V3",
+            "text": "Pb-SO4"
+          },
+          {
+            "cell": "W3",
+            "text": "Pb-SO4"
+          },
+          {
+            "cell": "AB3",
+            "text": "Peak Sum"
+          },
+          {
+            "cell": "AC3",
+            "text": "Back ground"
+          },
+          {
+            "cell": "AD3",
+            "text": "Pb-S"
+          },
+          {
+            "cell": "AE3",
+            "text": "Pb-S"
+          },
+          {
+            "cell": "AF3",
+            "text": "Pb-O"
+          },
+          {
+            "cell": "AG3",
+            "text": "Pb-O"
+          },
+          {
+            "cell": "AH3",
+            "text": "Pb-SO4"
+          },
+          {
+            "cell": "AI3",
+            "text": "Pb-SO4"
+          },
+          {
+            "cell": "AN3",
+            "text": "Peak Sum"
+          },
+          {
+            "cell": "AO3",
+            "text": "Back ground"
+          },
+          {
+            "cell": "AP3",
+            "text": "Pb-S"
+          },
+          {
+            "cell": "AQ3",
+            "text": "Pb-S"
+          },
+          {
+            "cell": "AR3",
+            "text": "Pb-O"
+          },
+          {
+            "cell": "AS3",
+            "text": "Pb-O"
+          },
+          {
+            "cell": "AT3",
+            "text": "Pb-SO4"
+          },
+          {
+            "cell": "AU3",
+            "text": "Pb-SO4"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig2.d",
+            "Binding energy",
+            "Intensity",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "Binding energy",
+            "Intensity",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "Binding energy",
+            "Intensity",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "Binding energy",
+            "Intensity",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "EthaneDT",
+            "eV",
+            "Arb. Unit.",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "PropaneDT",
+            "eV",
+            "Arb. Unit.",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "PentaneDT",
+            "eV",
+            "Arb. Unit.",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "OctaneDT",
+            "eV",
+            "Arb. Unit.",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            "Peak Sum",
+            "Back ground",
+            "Pb-S",
+            "Pb-S",
+            "Pb-O",
+            "Pb-O",
+            "Pb-SO4",
+            "Pb-SO4",
+            null,
+            null,
+            null,
+            null,
+            "Peak Sum",
+            "Back ground",
+            "Pb-S",
+            "Pb-S",
+            "Pb-O",
+            "Pb-O",
+            "Pb-SO4",
+            "Pb-SO4",
+            null,
+            null,
+            null,
+            null,
+            "Peak Sum",
+            "Back ground",
+            "Pb-S",
+            "Pb-S",
+            "Pb-O",
+            "Pb-O",
+            "Pb-SO4",
+            "Pb-SO4",
+            null,
+            null,
+            null,
+            null,
+            "Peak Sum",
+            "Back ground",
+            "Pb-S",
+            "Pb-S",
+            "Pb-O",
+            "Pb-O",
+            "Pb-SO4",
+            "Pb-SO4"
+          ],
+          [
+            null,
+            148.03,
+            61285.5,
+            62169.86,
+            61285.5,
+            61599.26,
+            61852.01,
+            61285.5,
+            61285.5,
+            61289.59,
+            61285.5,
+            null,
+            null,
+            147.99,
+            68213.2,
+            69261.5,
+            68213.2,
+            68523.77,
+            68685.17,
+            68213.2,
+            68381.48,
+            68264.91,
+            68258.98,
+            null,
+            null,
+            148.03,
+            49787.6,
+            50428.41,
+            49787.6,
+            50014.31,
+            50180.26,
+            49787.6,
+            49787.6,
+            49792.2,
+            49804.45,
+            null,
+            null,
+            148.18,
+            33118.4,
+            33540.71,
+            33118.4,
+            33242.56,
+            33331.56,
+            33118.4,
+            33118.4,
+            33141.57,
+            33180.21
+          ],
+          [
+            null,
+            147.98,
+            61266,
+            62183.27,
+            61285.5,
+            61602.29,
+            61862.34,
+            61285.5,
+            61285.5,
+            61289.64,
+            61285.5,
+            null,
+            null,
+            147.94,
+            68174.1,
+            69278.54,
+            68213.2,
+            68526.8,
+            68693.89,
+            68213.2,
+            68385.05,
+            68265.49,
+            68260.13,
+            null,
+            null,
+            147.98,
+            49971.9,
+            50438.45,
+            49787.6,
+            50016.53,
+            50187.6,
+            49787.6,
+            49787.6,
+            49792.25,
+            49804.88,
+            null,
+            null,
+            148.13,
+            33176.1,
+            33547.61,
+            33118.4,
+            33243.77,
+            33335.48,
+            33118.4,
+            33118.4,
+            33141.83,
+            33181.73
+          ],
+          [
+            null,
+            147.93,
+            61353.5,
+            62197.04,
+            61285.54,
+            61605.41,
+            61872.98,
+            61285.54,
+            61285.54,
+            61289.72,
+            61285.54,
+            null,
+            null,
+            147.89,
+            68357.7,
+            69296.09,
+            68213.28,
+            68529.95,
+            68702.93,
+            68213.28,
+            68388.8,
+            68266.16,
+            68261.38,
+            null,
+            null,
+            147.93,
+            49702.3,
+            50448.42,
+            49787.28,
+            50018.46,
+            50194.82,
+            49787.28,
+            49787.28,
+            49791.98,
+            49804.99,
+            null,
+            null,
+            148.08,
+            33242.9,
+            33554.59,
+            33118.3,
+            33244.89,
+            33339.4,
+            33118.3,
+            33118.3,
+            33141.99,
+            33183.2
+          ],
+          [
+            null,
+            147.88,
+            61466.5,
+            62210.99,
+            61285.41,
+            61608.41,
+            61883.75,
+            61285.41,
+            61285.41,
+            61289.64,
+            61285.41,
+            null,
+            null,
+            147.84,
+            68195.5,
+            69313.77,
+            68213.02,
+            68532.8,
+            68711.88,
+            68213.02,
+            68392.33,
+            68266.5,
+            68262.33,
+            null,
+            null,
+            147.88,
+            49540,
+            50459.14,
+            49787.43,
+            50020.91,
+            50202.73,
+            49787.43,
+            49787.43,
+            49792.18,
+            49805.6,
+            null,
+            null,
+            148.03,
+            33402.2,
+            33561.65,
+            33118.09,
+            33245.93,
+            33343.33,
+            33118.09,
+            33118.09,
+            33142.05,
+            33184.62
+          ],
+          [
+            null,
+            147.83,
+            61558.5,
+            62225.08,
+            61285.07,
+            61611.25,
+            61894.63,
+            61285.07,
+            61285.07,
+            61289.36,
+            61285.07,
+            null,
+            null,
+            147.79,
+            68625,
+            69332.25,
+            68213.05,
+            68535.99,
+            68721.39,
+            68213.05,
+            68396.28,
+            68267.14,
+            68263.63,
+            null,
+            null,
+            147.83,
+            49678.1,
+            50470.41,
+            49787.87,
+            50023.67,
+            50211.16,
+            49787.87,
+            49787.87,
+            49792.68,
+            49806.51,
+            null,
+            null,
+            147.98,
+            33247.7,
+            33568.65,
+            33117.61,
+            33246.71,
+            33347.1,
+            33117.61,
+            33117.61,
+            33141.85,
+            33185.83
+          ]
+        ]
+      },
+      {
+        "name": "Fig2f",
+        "rows": 3325,
+        "columns": 6,
+        "nonempty": 16620,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig2f"
+          },
+          {
+            "cell": "B1",
+            "text": "Wavelength"
+          },
+          {
+            "cell": "C1",
+            "text": "Intensity"
+          },
+          {
+            "cell": "A2",
+            "text": " "
+          },
+          {
+            "cell": "B2",
+            "text": "nm"
+          },
+          {
+            "cell": "C2",
+            "text": "a. u."
+          },
+          {
+            "cell": "C3",
+            "text": "EthaneDT"
+          },
+          {
+            "cell": "D3",
+            "text": "PropaneDT"
+          },
+          {
+            "cell": "E3",
+            "text": "PentaneDT"
+          },
+          {
+            "cell": "F3",
+            "text": "OctaneDT"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig2f",
+            "Wavelength",
+            "Intensity",
+            null,
+            null,
+            null
+          ],
+          [
+            " ",
+            "nm",
+            "a. u.",
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            "EthaneDT",
+            "PropaneDT",
+            "PentaneDT",
+            "OctaneDT"
+          ],
+          [
+            null,
+            750.02,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            null,
+            750.127,
+            8.99978,
+            8.9987,
+            4.9821,
+            10.9899
+          ],
+          [
+            null,
+            750.233,
+            8.99956,
+            2.9974,
+            6.9642,
+            6.97986
+          ],
+          [
+            null,
+            750.339,
+            6.99935,
+            4.9961,
+            10.9463,
+            10.9698
+          ],
+          [
+            null,
+            750.445,
+            12.9991,
+            6.99479,
+            6.92839,
+            10.9597
+          ]
+        ]
+      },
+      {
+        "name": "Fig2f inset",
+        "rows": 3352,
+        "columns": 8,
+        "nonempty": 15329,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig2f inset"
+          },
+          {
+            "cell": "B1",
+            "text": "Wavelength"
+          },
+          {
+            "cell": "C1",
+            "text": "Norm, Intensity"
+          },
+          {
+            "cell": "D1",
+            "text": "Wavelength"
+          },
+          {
+            "cell": "E1",
+            "text": "Norm, Intensity"
+          },
+          {
+            "cell": "B2",
+            "text": "nm"
+          },
+          {
+            "cell": "C2",
+            "text": "a. u."
+          },
+          {
+            "cell": "D2",
+            "text": "nm"
+          },
+          {
+            "cell": "E2",
+            "text": "a. u."
+          },
+          {
+            "cell": "C3",
+            "text": "Oleic acid"
+          },
+          {
+            "cell": "E3",
+            "text": "EthaneDT"
+          },
+          {
+            "cell": "F3",
+            "text": "PropaneDT"
+          },
+          {
+            "cell": "G3",
+            "text": "PentaneDT"
+          },
+          {
+            "cell": "H3",
+            "text": "OctaneDT"
+          },
+          {
+            "cell": "E2854",
+            "text": "--"
+          },
+          {
+            "cell": "E2855",
+            "text": "--"
+          },
+          {
+            "cell": "E2856",
+            "text": "--"
+          },
+          {
+            "cell": "E2857",
+            "text": "--"
+          },
+          {
+            "cell": "E2858",
+            "text": "--"
+          },
+          {
+            "cell": "E2859",
+            "text": "--"
+          },
+          {
+            "cell": "E2860",
+            "text": "--"
+          },
+          {
+            "cell": "E2861",
+            "text": "--"
+          },
+          {
+            "cell": "E2862",
+            "text": "--"
+          },
+          {
+            "cell": "E2863",
+            "text": "--"
+          },
+          {
+            "cell": "E2864",
+            "text": "--"
+          },
+          {
+            "cell": "E2865",
+            "text": "--"
+          },
+          {
+            "cell": "E2866",
+            "text": "--"
+          },
+          {
+            "cell": "E2867",
+            "text": "--"
+          },
+          {
+            "cell": "E2868",
+            "text": "--"
+          },
+          {
+            "cell": "E2869",
+            "text": "--"
+          },
+          {
+            "cell": "E2870",
+            "text": "--"
+          },
+          {
+            "cell": "E2871",
+            "text": "--"
+          },
+          {
+            "cell": "E2872",
+            "text": "--"
+          },
+          {
+            "cell": "E2873",
+            "text": "--"
+          },
+          {
+            "cell": "E2874",
+            "text": "--"
+          },
+          {
+            "cell": "E2875",
+            "text": "--"
+          },
+          {
+            "cell": "E2876",
+            "text": "--"
+          },
+          {
+            "cell": "E2877",
+            "text": "--"
+          },
+          {
+            "cell": "E2878",
+            "text": "--"
+          },
+          {
+            "cell": "E2879",
+            "text": "--"
+          },
+          {
+            "cell": "E2880",
+            "text": "--"
+          },
+          {
+            "cell": "E2881",
+            "text": "--"
+          },
+          {
+            "cell": "E2882",
+            "text": "--"
+          },
+          {
+            "cell": "E2883",
+            "text": "--"
+          },
+          {
+            "cell": "E2884",
+            "text": "--"
+          },
+          {
+            "cell": "E2885",
+            "text": "--"
+          },
+          {
+            "cell": "E2886",
+            "text": "--"
+          },
+          {
+            "cell": "E2887",
+            "text": "--"
+          },
+          {
+            "cell": "E2888",
+            "text": "--"
+          },
+          {
+            "cell": "E2889",
+            "text": "--"
+          },
+          {
+            "cell": "E2890",
+            "text": "--"
+          },
+          {
+            "cell": "E2891",
+            "text": "--"
+          },
+          {
+            "cell": "E2892",
+            "text": "--"
+          },
+          {
+            "cell": "E2893",
+            "text": "--"
+          },
+          {
+            "cell": "E2894",
+            "text": "--"
+          },
+          {
+            "cell": "E2895",
+            "text": "--"
+          },
+          {
+            "cell": "E2896",
+            "text": "--"
+          },
+          {
+            "cell": "E2897",
+            "text": "--"
+          },
+          {
+            "cell": "E2898",
+            "text": "--"
+          },
+          {
+            "cell": "E2899",
+            "text": "--"
+          },
+          {
+            "cell": "E2900",
+            "text": "--"
+          },
+          {
+            "cell": "E2901",
+            "text": "--"
+          },
+          {
+            "cell": "E2902",
+            "text": "--"
+          },
+          {
+            "cell": "E2903",
+            "text": "--"
+          },
+          {
+            "cell": "E2904",
+            "text": "--"
+          },
+          {
+            "cell": "E2905",
+            "text": "--"
+          },
+          {
+            "cell": "E2906",
+            "text": "--"
+          },
+          {
+            "cell": "E2907",
+            "text": "--"
+          },
+          {
+            "cell": "E2908",
+            "text": "--"
+          },
+          {
+            "cell": "E2909",
+            "text": "--"
+          },
+          {
+            "cell": "E2910",
+            "text": "--"
+          },
+          {
+            "cell": "E2911",
+            "text": "--"
+          },
+          {
+            "cell": "E2912",
+            "text": "--"
+          },
+          {
+            "cell": "E2913",
+            "text": "--"
+          },
+          {
+            "cell": "E2914",
+            "text": "--"
+          },
+          {
+            "cell": "E2915",
+            "text": "--"
+          },
+          {
+            "cell": "E2916",
+            "text": "--"
+          },
+          {
+            "cell": "E2917",
+            "text": "--"
+          },
+          {
+            "cell": "E2918",
+            "text": "--"
+          },
+          {
+            "cell": "E2919",
+            "text": "--"
+          },
+          {
+            "cell": "E2920",
+            "text": "--"
+          },
+          {
+            "cell": "E2921",
+            "text": "--"
+          },
+          {
+            "cell": "E2922",
+            "text": "--"
+          },
+          {
+            "cell": "E2923",
+            "text": "--"
+          },
+          {
+            "cell": "E2924",
+            "text": "--"
+          },
+          {
+            "cell": "E2925",
+            "text": "--"
+          },
+          {
+            "cell": "E2926",
+            "text": "--"
+          },
+          {
+            "cell": "E2927",
+            "text": "--"
+          },
+          {
+            "cell": "E2928",
+            "text": "--"
+          },
+          {
+            "cell": "E2929",
+            "text": "--"
+          },
+          {
+            "cell": "E2930",
+            "text": "--"
+          },
+          {
+            "cell": "E2931",
+            "text": "--"
+          },
+          {
+            "cell": "E2932",
+            "text": "--"
+          },
+          {
+            "cell": "E2933",
+            "text": "--"
+          },
+          {
+            "cell": "E2934",
+            "text": "--"
+          },
+          {
+            "cell": "E2935",
+            "text": "--"
+          },
+          {
+            "cell": "E2936",
+            "text": "--"
+          },
+          {
+            "cell": "E2937",
+            "text": "--"
+          },
+          {
+            "cell": "E2938",
+            "text": "--"
+          },
+          {
+            "cell": "E2939",
+            "text": "--"
+          },
+          {
+            "cell": "E2940",
+            "text": "--"
+          },
+          {
+            "cell": "E2941",
+            "text": "--"
+          },
+          {
+            "cell": "E2942",
+            "text": "--"
+          },
+          {
+            "cell": "E2943",
+            "text": "--"
+          },
+          {
+            "cell": "E2944",
+            "text": "--"
+          },
+          {
+            "cell": "E2945",
+            "text": "--"
+          },
+          {
+            "cell": "E2946",
+            "text": "--"
+          },
+          {
+            "cell": "E2947",
+            "text": "--"
+          },
+          {
+            "cell": "E2948",
+            "text": "--"
+          },
+          {
+            "cell": "E2949",
+            "text": "--"
+          },
+          {
+            "cell": "E2950",
+            "text": "--"
+          },
+          {
+            "cell": "E2951",
+            "text": "--"
+          },
+          {
+            "cell": "E2952",
+            "text": "--"
+          },
+          {
+            "cell": "E2953",
+            "text": "--"
+          },
+          {
+            "cell": "E2954",
+            "text": "--"
+          },
+          {
+            "cell": "E2955",
+            "text": "--"
+          },
+          {
+            "cell": "E2956",
+            "text": "--"
+          },
+          {
+            "cell": "E2957",
+            "text": "--"
+          },
+          {
+            "cell": "E2958",
+            "text": "--"
+          },
+          {
+            "cell": "E2959",
+            "text": "--"
+          },
+          {
+            "cell": "E2960",
+            "text": "--"
+          },
+          {
+            "cell": "E2961",
+            "text": "--"
+          },
+          {
+            "cell": "E2962",
+            "text": "--"
+          },
+          {
+            "cell": "E2963",
+            "text": "--"
+          },
+          {
+            "cell": "E2964",
+            "text": "--"
+          },
+          {
+            "cell": "E2965",
+            "text": "--"
+          },
+          {
+            "cell": "E2966",
+            "text": "--"
+          },
+          {
+            "cell": "E2967",
+            "text": "--"
+          },
+          {
+            "cell": "E2968",
+            "text": "--"
+          },
+          {
+            "cell": "E2969",
+            "text": "--"
+          },
+          {
+            "cell": "E2970",
+            "text": "--"
+          },
+          {
+            "cell": "E2971",
+            "text": "--"
+          },
+          {
+            "cell": "E2972",
+            "text": "--"
+          },
+          {
+            "cell": "E2973",
+            "text": "--"
+          },
+          {
+            "cell": "E2974",
+            "text": "--"
+          },
+          {
+            "cell": "E2975",
+            "text": "--"
+          },
+          {
+            "cell": "E2976",
+            "text": "--"
+          },
+          {
+            "cell": "E2977",
+            "text": "--"
+          },
+          {
+            "cell": "E2978",
+            "text": "--"
+          },
+          {
+            "cell": "E2979",
+            "text": "--"
+          },
+          {
+            "cell": "E2980",
+            "text": "--"
+          },
+          {
+            "cell": "E2981",
+            "text": "--"
+          },
+          {
+            "cell": "E2982",
+            "text": "--"
+          },
+          {
+            "cell": "E2983",
+            "text": "--"
+          },
+          {
+            "cell": "E2984",
+            "text": "--"
+          },
+          {
+            "cell": "E2985",
+            "text": "--"
+          },
+          {
+            "cell": "E2986",
+            "text": "--"
+          },
+          {
+            "cell": "E2987",
+            "text": "--"
+          },
+          {
+            "cell": "E2988",
+            "text": "--"
+          },
+          {
+            "cell": "E2989",
+            "text": "--"
+          },
+          {
+            "cell": "E2990",
+            "text": "--"
+          },
+          {
+            "cell": "E2991",
+            "text": "--"
+          },
+          {
+            "cell": "E2992",
+            "text": "--"
+          },
+          {
+            "cell": "E2993",
+            "text": "--"
+          },
+          {
+            "cell": "E2994",
+            "text": "--"
+          },
+          {
+            "cell": "E2995",
+            "text": "--"
+          },
+          {
+            "cell": "E2996",
+            "text": "--"
+          },
+          {
+            "cell": "E2997",
+            "text": "--"
+          },
+          {
+            "cell": "E2998",
+            "text": "--"
+          },
+          {
+            "cell": "E2999",
+            "text": "--"
+          },
+          {
+            "cell": "E3000",
+            "text": "--"
+          },
+          {
+            "cell": "E3001",
+            "text": "--"
+          },
+          {
+            "cell": "E3002",
+            "text": "--"
+          },
+          {
+            "cell": "E3003",
+            "text": "--"
+          },
+          {
+            "cell": "E3004",
+            "text": "--"
+          },
+          {
+            "cell": "E3005",
+            "text": "--"
+          },
+          {
+            "cell": "E3006",
+            "text": "--"
+          },
+          {
+            "cell": "E3007",
+            "text": "--"
+          },
+          {
+            "cell": "E3008",
+            "text": "--"
+          },
+          {
+            "cell": "E3009",
+            "text": "--"
+          },
+          {
+            "cell": "E3010",
+            "text": "--"
+          },
+          {
+            "cell": "E3011",
+            "text": "--"
+          },
+          {
+            "cell": "E3012",
+            "text": "--"
+          },
+          {
+            "cell": "E3013",
+            "text": "--"
+          },
+          {
+            "cell": "E3014",
+            "text": "--"
+          },
+          {
+            "cell": "E3015",
+            "text": "--"
+          },
+          {
+            "cell": "E3016",
+            "text": "--"
+          },
+          {
+            "cell": "E3017",
+            "text": "--"
+          },
+          {
+            "cell": "E3018",
+            "text": "--"
+          },
+          {
+            "cell": "E3019",
+            "text": "--"
+          },
+          {
+            "cell": "E3020",
+            "text": "--"
+          },
+          {
+            "cell": "E3021",
+            "text": "--"
+          },
+          {
+            "cell": "E3022",
+            "text": "--"
+          },
+          {
+            "cell": "E3023",
+            "text": "--"
+          },
+          {
+            "cell": "E3024",
+            "text": "--"
+          },
+          {
+            "cell": "E3025",
+            "text": "--"
+          },
+          {
+            "cell": "E3026",
+            "text": "--"
+          },
+          {
+            "cell": "E3027",
+            "text": "--"
+          },
+          {
+            "cell": "E3028",
+            "text": "--"
+          },
+          {
+            "cell": "E3029",
+            "text": "--"
+          },
+          {
+            "cell": "E3030",
+            "text": "--"
+          },
+          {
+            "cell": "E3031",
+            "text": "--"
+          },
+          {
+            "cell": "E3032",
+            "text": "--"
+          },
+          {
+            "cell": "E3033",
+            "text": "--"
+          },
+          {
+            "cell": "E3034",
+            "text": "--"
+          },
+          {
+            "cell": "E3035",
+            "text": "--"
+          },
+          {
+            "cell": "E3036",
+            "text": "--"
+          },
+          {
+            "cell": "E3037",
+            "text": "--"
+          },
+          {
+            "cell": "E3038",
+            "text": "--"
+          },
+          {
+            "cell": "E3039",
+            "text": "--"
+          },
+          {
+            "cell": "E3040",
+            "text": "--"
+          },
+          {
+            "cell": "E3041",
+            "text": "--"
+          },
+          {
+            "cell": "E3042",
+            "text": "--"
+          },
+          {
+            "cell": "E3043",
+            "text": "--"
+          },
+          {
+            "cell": "E3044",
+            "text": "--"
+          },
+          {
+            "cell": "E3045",
+            "text": "--"
+          },
+          {
+            "cell": "E3046",
+            "text": "--"
+          },
+          {
+            "cell": "E3047",
+            "text": "--"
+          },
+          {
+            "cell": "E3048",
+            "text": "--"
+          },
+          {
+            "cell": "E3049",
+            "text": "--"
+          },
+          {
+            "cell": "E3050",
+            "text": "--"
+          },
+          {
+            "cell": "E3051",
+            "text": "--"
+          },
+          {
+            "cell": "E3052",
+            "text": "--"
+          },
+          {
+            "cell": "E3053",
+            "text": "--"
+          },
+          {
+            "cell": "E3054",
+            "text": "--"
+          },
+          {
+            "cell": "E3055",
+            "text": "--"
+          },
+          {
+            "cell": "E3056",
+            "text": "--"
+          },
+          {
+            "cell": "E3057",
+            "text": "--"
+          },
+          {
+            "cell": "E3058",
+            "text": "--"
+          },
+          {
+            "cell": "E3059",
+            "text": "--"
+          },
+          {
+            "cell": "E3060",
+            "text": "--"
+          },
+          {
+            "cell": "E3061",
+            "text": "--"
+          },
+          {
+            "cell": "E3062",
+            "text": "--"
+          },
+          {
+            "cell": "E3063",
+            "text": "--"
+          },
+          {
+            "cell": "E3064",
+            "text": "--"
+          },
+          {
+            "cell": "E3065",
+            "text": "--"
+          },
+          {
+            "cell": "E3066",
+            "text": "--"
+          },
+          {
+            "cell": "E3067",
+            "text": "--"
+          },
+          {
+            "cell": "E3068",
+            "text": "--"
+          },
+          {
+            "cell": "E3069",
+            "text": "--"
+          },
+          {
+            "cell": "E3070",
+            "text": "--"
+          },
+          {
+            "cell": "E3071",
+            "text": "--"
+          },
+          {
+            "cell": "E3072",
+            "text": "--"
+          },
+          {
+            "cell": "E3073",
+            "text": "--"
+          },
+          {
+            "cell": "E3074",
+            "text": "--"
+          },
+          {
+            "cell": "E3075",
+            "text": "--"
+          },
+          {
+            "cell": "E3076",
+            "text": "--"
+          },
+          {
+            "cell": "E3077",
+            "text": "--"
+          },
+          {
+            "cell": "E3078",
+            "text": "--"
+          },
+          {
+            "cell": "E3079",
+            "text": "--"
+          },
+          {
+            "cell": "E3080",
+            "text": "--"
+          },
+          {
+            "cell": "E3081",
+            "text": "--"
+          },
+          {
+            "cell": "E3082",
+            "text": "--"
+          },
+          {
+            "cell": "E3083",
+            "text": "--"
+          },
+          {
+            "cell": "E3084",
+            "text": "--"
+          },
+          {
+            "cell": "E3085",
+            "text": "--"
+          },
+          {
+            "cell": "E3086",
+            "text": "--"
+          },
+          {
+            "cell": "E3087",
+            "text": "--"
+          },
+          {
+            "cell": "E3088",
+            "text": "--"
+          },
+          {
+            "cell": "E3089",
+            "text": "--"
+          },
+          {
+            "cell": "E3090",
+            "text": "--"
+          },
+          {
+            "cell": "E3091",
+            "text": "--"
+          },
+          {
+            "cell": "E3092",
+            "text": "--"
+          },
+          {
+            "cell": "E3093",
+            "text": "--"
+          },
+          {
+            "cell": "E3094",
+            "text": "--"
+          },
+          {
+            "cell": "E3095",
+            "text": "--"
+          },
+          {
+            "cell": "E3096",
+            "text": "--"
+          },
+          {
+            "cell": "E3097",
+            "text": "--"
+          },
+          {
+            "cell": "E3098",
+            "text": "--"
+          },
+          {
+            "cell": "E3099",
+            "text": "--"
+          },
+          {
+            "cell": "E3100",
+            "text": "--"
+          },
+          {
+            "cell": "E3101",
+            "text": "--"
+          },
+          {
+            "cell": "E3102",
+            "text": "--"
+          },
+          {
+            "cell": "E3103",
+            "text": "--"
+          },
+          {
+            "cell": "E3104",
+            "text": "--"
+          },
+          {
+            "cell": "E3105",
+            "text": "--"
+          },
+          {
+            "cell": "E3106",
+            "text": "--"
+          },
+          {
+            "cell": "E3107",
+            "text": "--"
+          },
+          {
+            "cell": "E3108",
+            "text": "--"
+          },
+          {
+            "cell": "E3109",
+            "text": "--"
+          },
+          {
+            "cell": "E3110",
+            "text": "--"
+          },
+          {
+            "cell": "E3111",
+            "text": "--"
+          },
+          {
+            "cell": "E3112",
+            "text": "--"
+          },
+          {
+            "cell": "E3113",
+            "text": "--"
+          },
+          {
+            "cell": "E3114",
+            "text": "--"
+          },
+          {
+            "cell": "E3115",
+            "text": "--"
+          },
+          {
+            "cell": "E3116",
+            "text": "--"
+          },
+          {
+            "cell": "E3117",
+            "text": "--"
+          },
+          {
+            "cell": "E3118",
+            "text": "--"
+          },
+          {
+            "cell": "E3119",
+            "text": "--"
+          },
+          {
+            "cell": "E3120",
+            "text": "--"
+          },
+          {
+            "cell": "E3121",
+            "text": "--"
+          },
+          {
+            "cell": "E3122",
+            "text": "--"
+          },
+          {
+            "cell": "E3123",
+            "text": "--"
+          },
+          {
+            "cell": "E3124",
+            "text": "--"
+          },
+          {
+            "cell": "E3125",
+            "text": "--"
+          },
+          {
+            "cell": "E3126",
+            "text": "--"
+          },
+          {
+            "cell": "E3127",
+            "text": "--"
+          },
+          {
+            "cell": "E3128",
+            "text": "--"
+          },
+          {
+            "cell": "E3129",
+            "text": "--"
+          },
+          {
+            "cell": "E3130",
+            "text": "--"
+          },
+          {
+            "cell": "E3131",
+            "text": "--"
+          },
+          {
+            "cell": "E3132",
+            "text": "--"
+          },
+          {
+            "cell": "E3133",
+            "text": "--"
+          },
+          {
+            "cell": "E3134",
+            "text": "--"
+          },
+          {
+            "cell": "E3135",
+            "text": "--"
+          },
+          {
+            "cell": "E3136",
+            "text": "--"
+          },
+          {
+            "cell": "E3137",
+            "text": "--"
+          },
+          {
+            "cell": "E3138",
+            "text": "--"
+          },
+          {
+            "cell": "E3139",
+            "text": "--"
+          },
+          {
+            "cell": "E3140",
+            "text": "--"
+          },
+          {
+            "cell": "E3141",
+            "text": "--"
+          },
+          {
+            "cell": "E3142",
+            "text": "--"
+          },
+          {
+            "cell": "E3143",
+            "text": "--"
+          },
+          {
+            "cell": "E3144",
+            "text": "--"
+          },
+          {
+            "cell": "E3145",
+            "text": "--"
+          },
+          {
+            "cell": "E3146",
+            "text": "--"
+          },
+          {
+            "cell": "E3147",
+            "text": "--"
+          },
+          {
+            "cell": "E3148",
+            "text": "--"
+          },
+          {
+            "cell": "E3149",
+            "text": "--"
+          },
+          {
+            "cell": "E3150",
+            "text": "--"
+          },
+          {
+            "cell": "E3151",
+            "text": "--"
+          },
+          {
+            "cell": "E3152",
+            "text": "--"
+          },
+          {
+            "cell": "E3153",
+            "text": "--"
+          },
+          {
+            "cell": "E3154",
+            "text": "--"
+          },
+          {
+            "cell": "E3155",
+            "text": "--"
+          },
+          {
+            "cell": "E3156",
+            "text": "--"
+          },
+          {
+            "cell": "E3157",
+            "text": "--"
+          },
+          {
+            "cell": "E3158",
+            "text": "--"
+          },
+          {
+            "cell": "E3159",
+            "text": "--"
+          },
+          {
+            "cell": "E3160",
+            "text": "--"
+          },
+          {
+            "cell": "E3161",
+            "text": "--"
+          },
+          {
+            "cell": "E3162",
+            "text": "--"
+          },
+          {
+            "cell": "E3163",
+            "text": "--"
+          },
+          {
+            "cell": "E3164",
+            "text": "--"
+          },
+          {
+            "cell": "E3165",
+            "text": "--"
+          },
+          {
+            "cell": "E3166",
+            "text": "--"
+          },
+          {
+            "cell": "E3167",
+            "text": "--"
+          },
+          {
+            "cell": "E3168",
+            "text": "--"
+          },
+          {
+            "cell": "E3169",
+            "text": "--"
+          },
+          {
+            "cell": "E3170",
+            "text": "--"
+          },
+          {
+            "cell": "E3171",
+            "text": "--"
+          },
+          {
+            "cell": "E3172",
+            "text": "--"
+          },
+          {
+            "cell": "E3173",
+            "text": "--"
+          },
+          {
+            "cell": "E3174",
+            "text": "--"
+          },
+          {
+            "cell": "E3175",
+            "text": "--"
+          },
+          {
+            "cell": "E3176",
+            "text": "--"
+          },
+          {
+            "cell": "E3177",
+            "text": "--"
+          },
+          {
+            "cell": "E3178",
+            "text": "--"
+          },
+          {
+            "cell": "E3179",
+            "text": "--"
+          },
+          {
+            "cell": "E3180",
+            "text": "--"
+          },
+          {
+            "cell": "E3181",
+            "text": "--"
+          },
+          {
+            "cell": "E3182",
+            "text": "--"
+          },
+          {
+            "cell": "E3183",
+            "text": "--"
+          },
+          {
+            "cell": "E3184",
+            "text": "--"
+          },
+          {
+            "cell": "E3185",
+            "text": "--"
+          },
+          {
+            "cell": "E3186",
+            "text": "--"
+          },
+          {
+            "cell": "E3187",
+            "text": "--"
+          },
+          {
+            "cell": "E3188",
+            "text": "--"
+          },
+          {
+            "cell": "E3189",
+            "text": "--"
+          },
+          {
+            "cell": "E3190",
+            "text": "--"
+          },
+          {
+            "cell": "E3191",
+            "text": "--"
+          },
+          {
+            "cell": "E3192",
+            "text": "--"
+          },
+          {
+            "cell": "E3193",
+            "text": "--"
+          },
+          {
+            "cell": "E3194",
+            "text": "--"
+          },
+          {
+            "cell": "E3195",
+            "text": "--"
+          },
+          {
+            "cell": "E3196",
+            "text": "--"
+          },
+          {
+            "cell": "E3197",
+            "text": "--"
+          },
+          {
+            "cell": "E3198",
+            "text": "--"
+          },
+          {
+            "cell": "E3199",
+            "text": "--"
+          },
+          {
+            "cell": "E3200",
+            "text": "--"
+          },
+          {
+            "cell": "E3201",
+            "text": "--"
+          },
+          {
+            "cell": "E3202",
+            "text": "--"
+          },
+          {
+            "cell": "E3203",
+            "text": "--"
+          },
+          {
+            "cell": "E3204",
+            "text": "--"
+          },
+          {
+            "cell": "E3205",
+            "text": "--"
+          },
+          {
+            "cell": "E3206",
+            "text": "--"
+          },
+          {
+            "cell": "E3207",
+            "text": "--"
+          },
+          {
+            "cell": "E3208",
+            "text": "--"
+          },
+          {
+            "cell": "E3209",
+            "text": "--"
+          },
+          {
+            "cell": "E3210",
+            "text": "--"
+          },
+          {
+            "cell": "E3211",
+            "text": "--"
+          },
+          {
+            "cell": "E3212",
+            "text": "--"
+          },
+          {
+            "cell": "E3213",
+            "text": "--"
+          },
+          {
+            "cell": "E3214",
+            "text": "--"
+          },
+          {
+            "cell": "E3215",
+            "text": "--"
+          },
+          {
+            "cell": "E3216",
+            "text": "--"
+          },
+          {
+            "cell": "E3217",
+            "text": "--"
+          },
+          {
+            "cell": "E3218",
+            "text": "--"
+          },
+          {
+            "cell": "E3219",
+            "text": "--"
+          },
+          {
+            "cell": "E3220",
+            "text": "--"
+          },
+          {
+            "cell": "E3221",
+            "text": "--"
+          },
+          {
+            "cell": "E3222",
+            "text": "--"
+          },
+          {
+            "cell": "E3223",
+            "text": "--"
+          },
+          {
+            "cell": "E3224",
+            "text": "--"
+          },
+          {
+            "cell": "E3225",
+            "text": "--"
+          },
+          {
+            "cell": "E3226",
+            "text": "--"
+          },
+          {
+            "cell": "E3227",
+            "text": "--"
+          },
+          {
+            "cell": "E3228",
+            "text": "--"
+          },
+          {
+            "cell": "E3229",
+            "text": "--"
+          },
+          {
+            "cell": "E3230",
+            "text": "--"
+          },
+          {
+            "cell": "E3231",
+            "text": "--"
+          },
+          {
+            "cell": "E3232",
+            "text": "--"
+          },
+          {
+            "cell": "E3233",
+            "text": "--"
+          },
+          {
+            "cell": "E3234",
+            "text": "--"
+          },
+          {
+            "cell": "E3235",
+            "text": "--"
+          },
+          {
+            "cell": "E3236",
+            "text": "--"
+          },
+          {
+            "cell": "E3237",
+            "text": "--"
+          },
+          {
+            "cell": "E3238",
+            "text": "--"
+          },
+          {
+            "cell": "E3239",
+            "text": "--"
+          },
+          {
+            "cell": "E3240",
+            "text": "--"
+          },
+          {
+            "cell": "E3241",
+            "text": "--"
+          },
+          {
+            "cell": "E3242",
+            "text": "--"
+          },
+          {
+            "cell": "E3243",
+            "text": "--"
+          },
+          {
+            "cell": "E3244",
+            "text": "--"
+          },
+          {
+            "cell": "E3245",
+            "text": "--"
+          },
+          {
+            "cell": "E3246",
+            "text": "--"
+          },
+          {
+            "cell": "E3247",
+            "text": "--"
+          },
+          {
+            "cell": "E3248",
+            "text": "--"
+          },
+          {
+            "cell": "E3249",
+            "text": "--"
+          },
+          {
+            "cell": "E3250",
+            "text": "--"
+          },
+          {
+            "cell": "E3251",
+            "text": "--"
+          },
+          {
+            "cell": "E3252",
+            "text": "--"
+          },
+          {
+            "cell": "E3253",
+            "text": "--"
+          },
+          {
+            "cell": "E3254",
+            "text": "--"
+          },
+          {
+            "cell": "E3255",
+            "text": "--"
+          },
+          {
+            "cell": "E3256",
+            "text": "--"
+          },
+          {
+            "cell": "E3257",
+            "text": "--"
+          },
+          {
+            "cell": "E3258",
+            "text": "--"
+          },
+          {
+            "cell": "E3259",
+            "text": "--"
+          },
+          {
+            "cell": "E3260",
+            "text": "--"
+          },
+          {
+            "cell": "E3261",
+            "text": "--"
+          },
+          {
+            "cell": "E3262",
+            "text": "--"
+          },
+          {
+            "cell": "E3263",
+            "text": "--"
+          },
+          {
+            "cell": "E3264",
+            "text": "--"
+          },
+          {
+            "cell": "E3265",
+            "text": "--"
+          },
+          {
+            "cell": "E3266",
+            "text": "--"
+          },
+          {
+            "cell": "E3267",
+            "text": "--"
+          },
+          {
+            "cell": "E3268",
+            "text": "--"
+          },
+          {
+            "cell": "E3269",
+            "text": "--"
+          },
+          {
+            "cell": "E3270",
+            "text": "--"
+          },
+          {
+            "cell": "E3271",
+            "text": "--"
+          },
+          {
+            "cell": "E3272",
+            "text": "--"
+          },
+          {
+            "cell": "E3273",
+            "text": "--"
+          },
+          {
+            "cell": "E3274",
+            "text": "--"
+          },
+          {
+            "cell": "E3275",
+            "text": "--"
+          },
+          {
+            "cell": "E3276",
+            "text": "--"
+          },
+          {
+            "cell": "E3277",
+            "text": "--"
+          },
+          {
+            "cell": "E3278",
+            "text": "--"
+          },
+          {
+            "cell": "E3279",
+            "text": "--"
+          },
+          {
+            "cell": "E3280",
+            "text": "--"
+          },
+          {
+            "cell": "E3281",
+            "text": "--"
+          },
+          {
+            "cell": "E3282",
+            "text": "--"
+          },
+          {
+            "cell": "E3283",
+            "text": "--"
+          },
+          {
+            "cell": "E3284",
+            "text": "--"
+          },
+          {
+            "cell": "E3285",
+            "text": "--"
+          },
+          {
+            "cell": "E3286",
+            "text": "--"
+          },
+          {
+            "cell": "E3287",
+            "text": "--"
+          },
+          {
+            "cell": "E3288",
+            "text": "--"
+          },
+          {
+            "cell": "E3289",
+            "text": "--"
+          },
+          {
+            "cell": "E3290",
+            "text": "--"
+          },
+          {
+            "cell": "E3291",
+            "text": "--"
+          },
+          {
+            "cell": "E3292",
+            "text": "--"
+          },
+          {
+            "cell": "E3293",
+            "text": "--"
+          },
+          {
+            "cell": "E3294",
+            "text": "--"
+          },
+          {
+            "cell": "E3295",
+            "text": "--"
+          },
+          {
+            "cell": "E3296",
+            "text": "--"
+          },
+          {
+            "cell": "E3297",
+            "text": "--"
+          },
+          {
+            "cell": "E3298",
+            "text": "--"
+          },
+          {
+            "cell": "E3299",
+            "text": "--"
+          },
+          {
+            "cell": "E3300",
+            "text": "--"
+          },
+          {
+            "cell": "E3301",
+            "text": "--"
+          },
+          {
+            "cell": "E3302",
+            "text": "--"
+          },
+          {
+            "cell": "E3303",
+            "text": "--"
+          },
+          {
+            "cell": "E3304",
+            "text": "--"
+          },
+          {
+            "cell": "E3305",
+            "text": "--"
+          },
+          {
+            "cell": "E3306",
+            "text": "--"
+          },
+          {
+            "cell": "E3307",
+            "text": "--"
+          },
+          {
+            "cell": "E3308",
+            "text": "--"
+          },
+          {
+            "cell": "E3309",
+            "text": "--"
+          },
+          {
+            "cell": "E3310",
+            "text": "--"
+          },
+          {
+            "cell": "E3311",
+            "text": "--"
+          },
+          {
+            "cell": "E3312",
+            "text": "--"
+          },
+          {
+            "cell": "E3313",
+            "text": "--"
+          },
+          {
+            "cell": "E3314",
+            "text": "--"
+          },
+          {
+            "cell": "E3315",
+            "text": "--"
+          },
+          {
+            "cell": "E3316",
+            "text": "--"
+          },
+          {
+            "cell": "E3317",
+            "text": "--"
+          },
+          {
+            "cell": "E3318",
+            "text": "--"
+          },
+          {
+            "cell": "E3319",
+            "text": "--"
+          },
+          {
+            "cell": "E3320",
+            "text": "--"
+          },
+          {
+            "cell": "E3321",
+            "text": "--"
+          },
+          {
+            "cell": "E3322",
+            "text": "--"
+          },
+          {
+            "cell": "E3323",
+            "text": "--"
+          },
+          {
+            "cell": "E3324",
+            "text": "--"
+          },
+          {
+            "cell": "E3325",
+            "text": "--"
+          },
+          {
+            "cell": "E3326",
+            "text": "--"
+          },
+          {
+            "cell": "E3327",
+            "text": "--"
+          },
+          {
+            "cell": "E3328",
+            "text": "--"
+          },
+          {
+            "cell": "E3329",
+            "text": "--"
+          },
+          {
+            "cell": "E3330",
+            "text": "--"
+          },
+          {
+            "cell": "E3331",
+            "text": "--"
+          },
+          {
+            "cell": "E3332",
+            "text": "--"
+          },
+          {
+            "cell": "E3333",
+            "text": "--"
+          },
+          {
+            "cell": "E3334",
+            "text": "--"
+          },
+          {
+            "cell": "E3335",
+            "text": "--"
+          },
+          {
+            "cell": "E3336",
+            "text": "--"
+          },
+          {
+            "cell": "E3337",
+            "text": "--"
+          },
+          {
+            "cell": "E3338",
+            "text": "--"
+          },
+          {
+            "cell": "E3339",
+            "text": "--"
+          },
+          {
+            "cell": "E3340",
+            "text": "--"
+          },
+          {
+            "cell": "E3341",
+            "text": "--"
+          },
+          {
+            "cell": "E3342",
+            "text": "--"
+          },
+          {
+            "cell": "E3343",
+            "text": "--"
+          },
+          {
+            "cell": "E3344",
+            "text": "--"
+          },
+          {
+            "cell": "E3345",
+            "text": "--"
+          },
+          {
+            "cell": "E3346",
+            "text": "--"
+          },
+          {
+            "cell": "E3347",
+            "text": "--"
+          },
+          {
+            "cell": "E3348",
+            "text": "--"
+          },
+          {
+            "cell": "E3349",
+            "text": "--"
+          },
+          {
+            "cell": "E3350",
+            "text": "--"
+          },
+          {
+            "cell": "E3351",
+            "text": "--"
+          },
+          {
+            "cell": "E3352",
+            "text": "--"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig2f inset",
+            "Wavelength",
+            "Norm, Intensity",
+            "Wavelength",
+            "Norm, Intensity",
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            "nm",
+            "a. u.",
+            "nm",
+            "a. u.",
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            "Oleic acid",
+            null,
+            "EthaneDT",
+            "PropaneDT",
+            "PentaneDT",
+            "OctaneDT"
+          ],
+          [
+            null,
+            800,
+            0.000358895,
+            800.091,
+            0.13786,
+            0.04144,
+            0.05287,
+            0.02458
+          ],
+          [
+            null,
+            805,
+            -0.000119632,
+            800.197,
+            0.13937,
+            0.04165,
+            0.05313,
+            0.02475
+          ],
+          [
+            null,
+            810,
+            0.000239263,
+            800.303,
+            0.1408,
+            0.04185,
+            0.05339,
+            0.02493
+          ],
+          [
+            null,
+            815,
+            -0.000957052,
+            800.409,
+            0.14216,
+            0.04205,
+            0.05364,
+            0.02509
+          ],
+          [
+            null,
+            820,
+            0.000119632,
+            800.514,
+            0.14345,
+            0.04224,
+            0.05388,
+            0.02525
+          ]
+        ]
+      },
+      {
+        "name": "Fig2g",
+        "rows": 13,
+        "columns": 6,
+        "nonempty": 47,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig2g"
+          },
+          {
+            "cell": "B1",
+            "text": "Voltage [V]"
+          },
+          {
+            "cell": "C1",
+            "text": "Inorm [%]"
+          },
+          {
+            "cell": "C2",
+            "text": "EthaneDT"
+          },
+          {
+            "cell": "D2",
+            "text": "PropaneDT"
+          },
+          {
+            "cell": "E2",
+            "text": "PentaneDT"
+          },
+          {
+            "cell": "F2",
+            "text": "OctaneDT"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig2g",
+            "Voltage [V]",
+            "Inorm [%]",
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            "EthaneDT",
+            "PropaneDT",
+            "PentaneDT",
+            "OctaneDT"
+          ],
+          [
+            null,
+            0,
+            100,
+            100,
+            100,
+            100
+          ],
+          [
+            null,
+            5,
+            97.4359,
+            93.63636,
+            90,
+            83.78378
+          ],
+          [
+            null,
+            10,
+            94.87179,
+            81.81818,
+            84,
+            80
+          ],
+          [
+            null,
+            15,
+            94.87179,
+            72.72727,
+            74,
+            72.97297
+          ],
+          [
+            null,
+            20,
+            97.4359,
+            63,
+            60,
+            67.56757
+          ],
+          [
+            null,
+            25,
+            null,
+            86.36364,
+            66,
+            54.05405
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "C:\\Users\\juwon\\Desktop\\dft\\검증용 논문과 데이터\\41565_2024_1831_MOESM4_ESM (1).xlsx",
+    "sha256": "aeea73c376a252237409681a8f3ad332477b4f7135d7b7f94338b4cfe5d5be62",
+    "sheets": [
+      {
+        "name": "Fig.3.c",
+        "rows": 7,
+        "columns": 3,
+        "nonempty": 9,
+        "text": [
+          {
+            "cell": "A4",
+            "text": "Fig.3c"
+          },
+          {
+            "cell": "B4",
+            "text": "Dot-to-dot distance [nm]"
+          },
+          {
+            "cell": "C4",
+            "text": "Eth [meV]"
+          }
+        ],
+        "firstRows": [
+          [
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null
+          ],
+          [
+            "Fig.3c",
+            "Dot-to-dot distance [nm]",
+            "Eth [meV]"
+          ],
+          [
+            null,
+            3.86,
+            437
+          ],
+          [
+            null,
+            4.06,
+            224
+          ],
+          [
+            null,
+            4.3,
+            189
+          ]
+        ]
+      },
+      {
+        "name": "Fig.3d",
+        "rows": 7,
+        "columns": 4,
+        "nonempty": 13,
+        "text": [
+          {
+            "cell": "A4",
+            "text": "Fig.3d"
+          },
+          {
+            "cell": "B4",
+            "text": "Dot-to-dot distance [nm]"
+          },
+          {
+            "cell": "C4",
+            "text": "Multiplication factor"
+          },
+          {
+            "cell": "D4",
+            "text": "Effective hopping probability [%]"
+          }
+        ],
+        "firstRows": [
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Fig.3d",
+            "Dot-to-dot distance [nm]",
+            "Multiplication factor",
+            "Effective hopping probability [%]"
+          ],
+          [
+            null,
+            3.86,
+            1.364,
+            0.792
+          ],
+          [
+            null,
+            4.06,
+            2.366,
+            0.452
+          ],
+          [
+            null,
+            4.3,
+            3.629,
+            0.285
+          ]
+        ]
+      },
+      {
+        "name": "Fig.3e",
+        "rows": 7,
+        "columns": 4,
+        "nonempty": 13,
+        "text": [
+          {
+            "cell": "A4",
+            "text": "Fig.3e"
+          },
+          {
+            "cell": "B4",
+            "text": "Dot-to-dot distance [nm]"
+          },
+          {
+            "cell": "C4",
+            "text": "Simulation"
+          },
+          {
+            "cell": "D4",
+            "text": "Experiment"
+          }
+        ],
+        "firstRows": [
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Fig.3e",
+            "Dot-to-dot distance [nm]",
+            "Simulation",
+            "Experiment"
+          ],
+          [
+            null,
+            3.86,
+            102.9,
+            125.68963
+          ],
+          [
+            null,
+            4.06,
+            275.6,
+            372.53719
+          ],
+          [
+            null,
+            4.3,
+            69.8,
+            39.66766
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "C:\\Users\\juwon\\Desktop\\dft\\검증용 논문과 데이터\\41565_2024_1831_MOESM5_ESM (1) (1).xlsx",
+    "sha256": "89f47fae389df84165d90af6c54d3b1defed7c779f2e96fd2cda24dbfb01799e",
+    "sheets": [
+      {
+        "name": "Fig4a",
+        "rows": 3127,
+        "columns": 9,
+        "nonempty": 25013,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig4a"
+          },
+          {
+            "cell": "B1",
+            "text": "Time [s]"
+          },
+          {
+            "cell": "C1",
+            "text": "Normalized Current [%]"
+          },
+          {
+            "cell": "D1",
+            "text": "Time [s]"
+          },
+          {
+            "cell": "E1",
+            "text": "Normalized Current [%]"
+          },
+          {
+            "cell": "F1",
+            "text": "Time [s]"
+          },
+          {
+            "cell": "G1",
+            "text": "Normalized Current [%]"
+          },
+          {
+            "cell": "H1",
+            "text": "Time [s]"
+          },
+          {
+            "cell": "I1",
+            "text": "Normalized Current [%]"
+          },
+          {
+            "cell": "C2",
+            "text": "EthaneDT"
+          },
+          {
+            "cell": "E2",
+            "text": "PropaneDT"
+          },
+          {
+            "cell": "G2",
+            "text": "PentaneDT"
+          },
+          {
+            "cell": "I2",
+            "text": "OctaneDT"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig4a",
+            "Time [s]",
+            "Normalized Current [%]",
+            "Time [s]",
+            "Normalized Current [%]",
+            "Time [s]",
+            "Normalized Current [%]",
+            "Time [s]",
+            "Normalized Current [%]"
+          ],
+          [
+            null,
+            null,
+            "EthaneDT",
+            null,
+            "PropaneDT",
+            null,
+            "PentaneDT",
+            null,
+            "OctaneDT"
+          ],
+          [
+            null,
+            -2e-05,
+            0.6135,
+            -2e-05,
+            0,
+            -2e-05,
+            0,
+            -0.002,
+            0.87719
+          ],
+          [
+            null,
+            -1.9968e-05,
+            0.6135,
+            -1.9968e-05,
+            0.72464,
+            -1.9968e-05,
+            -0.55249,
+            -0.002,
+            -3.50877
+          ],
+          [
+            null,
+            -1.9936e-05,
+            -0.6135,
+            -1.9936e-05,
+            -0.72464,
+            -1.9936e-05,
+            0,
+            -0.00199,
+            3.50877
+          ],
+          [
+            null,
+            -1.9904e-05,
+            0,
+            -1.9904e-05,
+            0,
+            -1.9904e-05,
+            0,
+            -0.00199,
+            -4.38596
+          ],
+          [
+            null,
+            -1.9872e-05,
+            0.6135,
+            -1.9872e-05,
+            0,
+            -1.9872e-05,
+            -0.55249,
+            -0.00199,
+            0
+          ],
+          [
+            null,
+            -1.984e-05,
+            0,
+            -1.984e-05,
+            0.72464,
+            -1.984e-05,
+            0,
+            -0.00198,
+            -1.75439
+          ]
+        ]
+      },
+      {
+        "name": "Fig4b",
+        "rows": 5,
+        "columns": 5,
+        "nonempty": 21,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig4b"
+          },
+          {
+            "cell": "B1",
+            "text": "Dot-to-dot distance [nm]"
+          },
+          {
+            "cell": "C1",
+            "text": "Noise current [nA]"
+          },
+          {
+            "cell": "D1",
+            "text": "Detectivity [Jones]"
+          },
+          {
+            "cell": "E1",
+            "text": "Carrier mobility [cm2/Vs]"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig4b",
+            "Dot-to-dot distance [nm]",
+            "Noise current [nA]",
+            "Detectivity [Jones]",
+            "Carrier mobility [cm2/Vs]"
+          ],
+          [
+            null,
+            3.75,
+            3,
+            11200000000000,
+            0.033
+          ],
+          [
+            null,
+            4.03,
+            4.3,
+            7630000000000,
+            0.0038
+          ],
+          [
+            null,
+            4.18,
+            12,
+            54300000000,
+            0.000165
+          ],
+          [
+            null,
+            5.48,
+            2000,
+            6320000,
+            1.01e-05
+          ]
+        ]
+      },
+      {
+        "name": "Fig4c",
+        "rows": 5,
+        "columns": 5,
+        "nonempty": 21,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig4c"
+          },
+          {
+            "cell": "B1",
+            "text": "Dot-to-dot distance [nm]"
+          },
+          {
+            "cell": "C1",
+            "text": "Gain"
+          },
+          {
+            "cell": "D1",
+            "text": "Detectivity [Jones]"
+          },
+          {
+            "cell": "E1",
+            "text": "Bandwidth [Hz]"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig4c",
+            "Dot-to-dot distance [nm]",
+            "Gain",
+            "Detectivity [Jones]",
+            "Bandwidth [Hz]"
+          ],
+          [
+            null,
+            3.75,
+            14,
+            19700000000000,
+            1290000
+          ],
+          [
+            null,
+            4.03,
+            85,
+            102000000000000,
+            1100000
+          ],
+          [
+            null,
+            4.18,
+            17,
+            1940000000000,
+            595000
+          ],
+          [
+            null,
+            5.48,
+            5,
+            269000000,
+            17500
+          ]
+        ]
+      },
+      {
+        "name": "Fig4d",
+        "rows": 50,
+        "columns": 3,
+        "nonempty": 101,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig4d"
+          },
+          {
+            "cell": "B1",
+            "text": "Voltage [V]"
+          },
+          {
+            "cell": "C1",
+            "text": "Detectivity [1013 Jones]"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig4d",
+            "Voltage [V]",
+            "Detectivity [1013 Jones]"
+          ],
+          [
+            null,
+            1,
+            0.00339
+          ],
+          [
+            null,
+            0.48,
+            0.0012
+          ],
+          [
+            null,
+            -0.04,
+            0.000835223
+          ],
+          [
+            null,
+            -0.56,
+            0.00273
+          ],
+          [
+            null,
+            -1.08,
+            0.00489
+          ],
+          [
+            null,
+            -1.6,
+            0.00734
+          ],
+          [
+            null,
+            -2.12,
+            0.0101
+          ]
+        ]
+      },
+      {
+        "name": "Fig4e",
+        "rows": 18,
+        "columns": 3,
+        "nonempty": 37,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig4e"
+          },
+          {
+            "cell": "B1",
+            "text": "Light intensity [W]"
+          },
+          {
+            "cell": "C1",
+            "text": "Current density [mA/cm2]"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig4e",
+            "Light intensity [W]",
+            "Current density [mA/cm2]"
+          ],
+          [
+            null,
+            2.4e-07,
+            0.00928
+          ],
+          [
+            null,
+            3.9e-05,
+            0.6705
+          ],
+          [
+            null,
+            5.2e-05,
+            0.95414
+          ],
+          [
+            null,
+            0.000115,
+            1.49129
+          ],
+          [
+            null,
+            0.00016,
+            1.74669
+          ],
+          [
+            null,
+            0.000176,
+            2.10492
+          ],
+          [
+            null,
+            0.00028,
+            2.42612
+          ]
+        ]
+      },
+      {
+        "name": "Fig4f",
+        "rows": 401,
+        "columns": 6,
+        "nonempty": 1955,
+        "text": [
+          {
+            "cell": "A1",
+            "text": "Fig4f"
+          },
+          {
+            "cell": "B1",
+            "text": "Time [us]"
+          },
+          {
+            "cell": "C1",
+            "text": "Current [mA]"
+          },
+          {
+            "cell": "E1",
+            "text": "Time [us]"
+          },
+          {
+            "cell": "F1",
+            "text": "Current [mA]"
+          },
+          {
+            "cell": "C2",
+            "text": "10 kHz"
+          },
+          {
+            "cell": "D2",
+            "text": "50 kHz"
+          },
+          {
+            "cell": "F2",
+            "text": "200 kHz"
+          }
+        ],
+        "firstRows": [
+          [
+            "Fig4f",
+            "Time [us]",
+            "Current [mA]",
+            null,
+            "Time [us]",
+            "Current [mA]"
+          ],
+          [
+            null,
+            null,
+            "10 kHz",
+            "50 kHz",
+            null,
+            "200 kHz"
+          ],
+          [
+            null,
+            0,
+            0.038575,
+            0.12466,
+            0,
+            0.17571
+          ],
+          [
+            null,
+            1.31,
+            0.044575,
+            0.056725,
+            0.5249999999999999,
+            0.35928
+          ],
+          [
+            null,
+            2.62,
+            0.03364,
+            0.021135,
+            1.0499999999999998,
+            0.425565
+          ],
+          [
+            null,
+            3.9299999999999997,
+            0.029405,
+            0.0001214715,
+            1.575,
+            0.43674
+          ],
+          [
+            null,
+            5.24,
+            0.04034,
+            0,
+            2.0999999999999996,
+            0.476875
+          ],
+          [
+            null,
+            6.55,
+            0.02283,
+            -0.00153,
+            2.625,
+            0.463865
+          ]
+        ]
+      }
+    ]
+  }
+]

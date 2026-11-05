@@ -1,0 +1,1954 @@
+{
+  "id": "ganII",
+  "source": "Theory of high field carrier transport and impact ionization in wurtzite GaN. Part II- Application to avalanche photodetectors.pdf",
+  "sha256": "df3fe71f4db8ad6cf3859497bcef03ca4ba95aa284997174f62eb9247b93b27d",
+  "page_count": 10,
+  "pages": [
+    {
+      "pdf_page": 1,
+      "captions": [],
+      "text": "\nView\nOnline \nExport\nCitation\nRESEARCH ARTICLE |  SEPTEMBER 25 2009\nTheory of high field carrier transport and impact ionization\nin wurtzite GaN. Part II: Application to avalanche\nphotodetectors\nMichele Moresco; Francesco Bertazzi; Enrico Bellotti\nJ. Appl. Phys. 106, 063719 (2009)\nhttps://doi.org/10.1063/1.3213364\nConnected Content\nA companion article has been published: Theory of high field carrier transport and impact ionization in wurtzite GaN.\nPart I: A full band Monte Carlo model\nArticles You May Be Interested In\nTheory of high field carrier transport and impact ionization in wurtzite GaN. Part I: A full band Monte Carlo\nmodel\nJ. Appl. Phys. (September 2009)\nCurrent impulse response of thin InP p + ‐ i ‐ n + diodes using full band structure Monte Carlo method\nJ. Appl. Phys. (February 2007)\nAvalanche speed in thin avalanche photodiodes\nJ. Appl. Phys. (April 2003)\n 03 November 2026 05:28:16\n",
+      "blocks": [
+        [
+          458.44073486328125,
+          205.02285766601562,
+          488.36505126953125,
+          232.35044860839844,
+          "\n",
+          0,
+          0
+        ],
+        [
+          459.5628967285156,
+          205.02285766601562,
+          530.2591552734375,
+          249.98529052734375,
+          "View\nOnline \n",
+          1,
+          0
+        ],
+        [
+          500.3348083496094,
+          231.47085571289062,
+          532.7967529296875,
+          249.98529052734375,
+          "Export\nCitation\n",
+          2,
+          0
+        ],
+        [
+          123.28823852539062,
+          70.13448333740234,
+          319.6507873535156,
+          78.68289184570312,
+          "RESEARCH ARTICLE |  SEPTEMBER 25 2009\n",
+          3,
+          0
+        ],
+        [
+          124.48521423339844,
+          82.12979888916016,
+          524.3555908203125,
+          129.57733154296875,
+          "Theory of high field carrier transport and impact ionization\nin wurtzite GaN. Part II: Application to avalanche\nphotodetectors\n",
+          4,
+          0
+        ],
+        [
+          124.48521423339844,
+          135.1741485595703,
+          320.0523986816406,
+          143.72256469726562,
+          "Michele Moresco; Francesco Bertazzi; Enrico Bellotti\n",
+          5,
+          0
+        ],
+        [
+          124.48521423339844,
+          168.9568328857422,
+          233.06944274902344,
+          176.28404235839844,
+          "J. Appl. Phys. 106, 063719 (2009)\n",
+          6,
+          0
+        ],
+        [
+          124.48521423339844,
+          179.34132385253906,
+          231.8895721435547,
+          186.6685333251953,
+          "https://doi.org/10.1063/1.3213364\n",
+          7,
+          0
+        ],
+        [
+          133.46250915527344,
+          280.11395263671875,
+          221.77040100097656,
+          289.8835754394531,
+          "Connected Content\n",
+          8,
+          0
+        ],
+        [
+          133.46250915527344,
+          295.361083984375,
+          525.6300659179688,
+          311.92156982421875,
+          "A companion article has been published: Theory of high field carrier transport and impact ionization in wurtzite GaN.\nPart I: A full band Monte Carlo model\n",
+          9,
+          0
+        ],
+        [
+          133.46250915527344,
+          341.43133544921875,
+          303.2848815917969,
+          352.4221496582031,
+          "Articles You May Be Interested In\n",
+          10,
+          0
+        ],
+        [
+          134.65948486328125,
+          364.1794128417969,
+          524.8943481445312,
+          372.72784423828125,
+          "Theory of high field carrier transport and impact ionization in wurtzite GaN. Part I: A full band Monte Carlo\n",
+          11,
+          0
+        ],
+        [
+          134.65948486328125,
+          376.20355224609375,
+          157.47499084472656,
+          384.7519836425781,
+          "model\n",
+          12,
+          0
+        ],
+        [
+          134.65948486328125,
+          391.4034729003906,
+          238.43435668945312,
+          398.7306823730469,
+          "J. Appl. Phys. (September 2009)\n",
+          13,
+          0
+        ],
+        [
+          134.65948486328125,
+          405.7173767089844,
+          510.00030517578125,
+          414.2994079589844,
+          "Current impulse response of thin InP p + ‐ i ‐ n + diodes using full band structure Monte Carlo method\n",
+          14,
+          0
+        ],
+        [
+          134.65948486328125,
+          420.9172668457031,
+          232.0425262451172,
+          428.2444763183594,
+          "J. Appl. Phys. (February 2007)\n",
+          15,
+          0
+        ],
+        [
+          134.65948486328125,
+          435.2311706542969,
+          311.96282958984375,
+          443.77960205078125,
+          "Avalanche speed in thin avalanche photodiodes\n",
+          16,
+          0
+        ],
+        [
+          134.65948486328125,
+          450.43109130859375,
+          217.67166137695312,
+          457.75830078125,
+          "J. Appl. Phys. (April 2003)\n",
+          17,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 03 November 2026 05:28:16\n",
+          18,
+          0
+        ]
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "captions": [],
+      "text": "Theory of high ﬁeld carrier transport and impact ionization in wurtzite GaN.\nPart II: Application to avalanche photodetectors\nMichele Moresco,1 Francesco Bertazzi,1,2 and Enrico Bellotti1,a\u0001\n1Department of ECE, Boston University, 8 Saint Mary’s Street, 02215 Boston,\nMassachusetts 02215-2421, USA\n2Dipartimento di Elettronica, Politecnico di Torino, corso Duca degli Abruzzi 24, I-10129 Torino, Italy\n\u0001Received 29 May 2009; accepted 30 July 2009; published online 25 September 2009\u0002\nThe coming to age of GaN-based ultraviolet avalanche photodiodes \u0001APDs\u0002 has made them\nincreasingly preferred over PIN photodetectors in several areas spanning from communication to\ndefense systems, and from commercial to scientiﬁc applications. In this work, which is the second\narticle of a two-part series, we study the physics and performance of GaN APDs using the full-band\nMonte Carlo \u0001FBMC\u0002 model described in Part I. The proposed FBMC model is based on a realistic\nelectronic structure obtained by pseudopotential calculations and a phonon dispersion relation\ndetermined by ab initio techniques. We determine the key performance ﬁgures such as the carrier\nmultiplication gain and the breakdown voltage for several GaN APD structures that have been\nfabricated by a number of experimental groups. The calculated electron and hole multiplication\ngains as a function of the applied bias, as well as the breakdown voltage, are found to be in good\nagreement with the experimental data available. Based on the FBMC results we also propose an\nefﬁcient recurrence equation model, which provides a ﬁrst-order estimate of the multiplication gain\nwithout resorting to the full ﬂedge microscopic approach. © 2009 American Institute of Physics.\n\u0003doi:10.1063/1.3213364\u0004\nI. INTRODUCTION\nGaN and III-nitrides related research has seen a dramatic\ngrowth over the past ten years, leading to several commercial\ndevices, such as light emitting diodes and lasers. In addition,\nan increasing interest in GaN avalanche photodiodes \u0001APDs\u0002\nhas been recently stimulated by a number of applications\nsuch as three-dimensional imaging, solar astronomy, com-\nbustion process monitoring, and for the potential use in sev-\neral defense systems. The importance of III-nitrides for op-\ntoelectronic devices relies on their capability to generate/\ndetect light at wavelengths down to UV, as a consequence of\nthe large band gap \u0001for GaN EG=3.52 eV\u0002.1 Detecting UV\nradiation has always been a challenge, especially when the\nlight intensity is very low and, to achieve high sensitivity,\nphotomultiplier tubes \u0001PMTs\u0002 have been largely employed.\nFor this kind of applications the use of GaN and its com-\npounds offers the additional advantage of being solar blind,\nfurther enhancing the detection capability. III-nitride com-\npound based APDs are the most promising candidates to re-\nplace PMTs in the UV spectral range, offering compatibility\nwith the modern semiconductor technology and high perfor-\nmances.\nRecently, a number of experimental results about GaN-\nbased APDs have been reported in literature.2–6 The recent\ntrend in APD design has been to grow detector structures\nwith very narrow multiplication regions. This has been made\npossible by modern growth techniques such as metallo or-\nganic chemical vapor deposition \u0001MOCVD\u0002 and molecular\nbeam epitaxy \u0001MBE\u0002.6,7 APDs with short multiplication re-\ngions are desirable since they provide higher gain-bandwidth\nproducts as well as lower noise.8,9 Furthermore, by employ-\ning waveguide APDs, the gain-bandwidth product can be\nmaximized without sacriﬁcing the quantum efﬁciency.9 Mul-\ntiplication factors as high as 5\u0001104 have been demonstrated\nto be achievable by employing suitable techniques.10 Stable\ndevice operation at high gain is also desirable for Geiger\nmode or single photon counting, operation.\nIt is well known that because of nonstationary and high\nenergy transport effects involved in the APD operation,\nMonte Carlo modeling is the most appropriate approach to\nbe used to study the performance of APD structures with\nsubmicron multiplication regions. While there exists a siz-\nable body of experimental work in the area of GaN APDs,2–6\nvery little11,12 theoretical and numerical simulation work has\nbeen performed, in particular, using Monte Carlo transport\nsimulation models. The use of Monte Carlo techniques to\nsimulate APDs including realistic band structures dates back\nto Schichijo and Hess.13 Dunn et al.14 studied the impact\nionization in GaAs detectors using a self-consistent Monte\nCarlo method. Multiplication noise in thin GaAs PIN was\nalso investigated with a full-band Monte Carlo \u0001FBMC\u0002\nmodel by Ong et al.15,16 Monte Carlo simulations of low-\nnoise avalanche AlGaAs/GaAs APDs were presented by Ma\net al.17\nThe goal of Part II of the present work is twofold. First,\nwe intend to show that by using the transport model devel-\noped in Part I,18 we can predict the multiplication gain and\nbreakdown voltage of several GaN-based APD structures. In\norder to assess the accuracy of our FBMC model we have\nperformed a detailed comparison between the calculated\nelectron- and hole-initiated multiplication gains and the ex-\nperimental information obtained from several different de-\na\u0002Electronic mail: bellotti@bu.edu.\nJOURNAL OF APPLIED PHYSICS 106, 063719 \u00012009\u0002\n0021-8979/2009/106\u00026\u0001/063719/9/$25.00\n© 2009 American Institute of Physics\n106, 063719-1\n 03 November 2026 05:28:16\n",
+      "blocks": [
+        [
+          50.06549835205078,
+          49.897743225097656,
+          556.8505859375,
+          79.83211517333984,
+          "Theory of high ﬁeld carrier transport and impact ionization in wurtzite GaN.\nPart II: Application to avalanche photodetectors\n",
+          0,
+          0
+        ],
+        [
+          85.98609924316406,
+          83.17898559570312,
+          367.195556640625,
+          97.89649200439453,
+          "Michele Moresco,1 Francesco Bertazzi,1,2 and Enrico Bellotti1,a\u0001\n",
+          1,
+          0
+        ],
+        [
+          85.98609924316406,
+          96.4516372680664,
+          466.17559814453125,
+          127.6339111328125,
+          "1Department of ECE, Boston University, 8 Saint Mary’s Street, 02215 Boston,\nMassachusetts 02215-2421, USA\n2Dipartimento di Elettronica, Politecnico di Torino, corso Duca degli Abruzzi 24, I-10129 Torino, Italy\n",
+          2,
+          0
+        ],
+        [
+          85.98609924316406,
+          134.5775909423828,
+          441.2108459472656,
+          144.9237823486328,
+          "\u0001Received 29 May 2009; accepted 30 July 2009; published online 25 September 2009\u0002\n",
+          3,
+          0
+        ],
+        [
+          85.986083984375,
+          152.53797912597656,
+          486.15411376953125,
+          318.54071044921875,
+          "The coming to age of GaN-based ultraviolet avalanche photodiodes \u0001APDs\u0002 has made them\nincreasingly preferred over PIN photodetectors in several areas spanning from communication to\ndefense systems, and from commercial to scientiﬁc applications. In this work, which is the second\narticle of a two-part series, we study the physics and performance of GaN APDs using the full-band\nMonte Carlo \u0001FBMC\u0002 model described in Part I. The proposed FBMC model is based on a realistic\nelectronic structure obtained by pseudopotential calculations and a phonon dispersion relation\ndetermined by ab initio techniques. We determine the key performance ﬁgures such as the carrier\nmultiplication gain and the breakdown voltage for several GaN APD structures that have been\nfabricated by a number of experimental groups. The calculated electron and hole multiplication\ngains as a function of the applied bias, as well as the breakdown voltage, are found to be in good\nagreement with the experimental data available. Based on the FBMC results we also propose an\nefﬁcient recurrence equation model, which provides a ﬁrst-order estimate of the multiplication gain\nwithout resorting to the full ﬂedge microscopic approach. © 2009 American Institute of Physics.\n\u0003doi:10.1063/1.3213364\u0004\n",
+          4,
+          0
+        ],
+        [
+          50.06549835205078,
+          341.74578857421875,
+          131.15731811523438,
+          351.2248840332031,
+          "I. INTRODUCTION\n",
+          5,
+          0
+        ],
+        [
+          50.064208984375,
+          362.42608642578125,
+          295.55548095703125,
+          707.6632690429688,
+          "GaN and III-nitrides related research has seen a dramatic\ngrowth over the past ten years, leading to several commercial\ndevices, such as light emitting diodes and lasers. In addition,\nan increasing interest in GaN avalanche photodiodes \u0001APDs\u0002\nhas been recently stimulated by a number of applications\nsuch as three-dimensional imaging, solar astronomy, com-\nbustion process monitoring, and for the potential use in sev-\neral defense systems. The importance of III-nitrides for op-\ntoelectronic devices relies on their capability to generate/\ndetect light at wavelengths down to UV, as a consequence of\nthe large band gap \u0001for GaN EG=3.52 eV\u0002.1 Detecting UV\nradiation has always been a challenge, especially when the\nlight intensity is very low and, to achieve high sensitivity,\nphotomultiplier tubes \u0001PMTs\u0002 have been largely employed.\nFor this kind of applications the use of GaN and its com-\npounds offers the additional advantage of being solar blind,\nfurther enhancing the detection capability. III-nitride com-\npound based APDs are the most promising candidates to re-\nplace PMTs in the UV spectral range, offering compatibility\nwith the modern semiconductor technology and high perfor-\nmances.\nRecently, a number of experimental results about GaN-\nbased APDs have been reported in literature.2–6 The recent\ntrend in APD design has been to grow detector structures\nwith very narrow multiplication regions. This has been made\npossible by modern growth techniques such as metallo or-\nganic chemical vapor deposition \u0001MOCVD\u0002 and molecular\nbeam epitaxy \u0001MBE\u0002.6,7 APDs with short multiplication re-\ngions are desirable since they provide higher gain-bandwidth\n",
+          6,
+          0
+        ],
+        [
+          313.4820556640625,
+          337.7476806640625,
+          558.9801025390625,
+          500.91259765625,
+          "products as well as lower noise.8,9 Furthermore, by employ-\ning waveguide APDs, the gain-bandwidth product can be\nmaximized without sacriﬁcing the quantum efﬁciency.9 Mul-\ntiplication factors as high as 5\u0001104 have been demonstrated\nto be achievable by employing suitable techniques.10 Stable\ndevice operation at high gain is also desirable for Geiger\nmode or single photon counting, operation.\nIt is well known that because of nonstationary and high\nenergy transport effects involved in the APD operation,\nMonte Carlo modeling is the most appropriate approach to\nbe used to study the performance of APD structures with\nsubmicron multiplication regions. While there exists a siz-\nable body of experimental work in the area of GaN APDs,2–6\n",
+          7,
+          0
+        ],
+        [
+          313.48284912109375,
+          498.5627746582031,
+          558.9799194335938,
+          636.2874145507812,
+          "very little11,12 theoretical and numerical simulation work has\nbeen performed, in particular, using Monte Carlo transport\nsimulation models. The use of Monte Carlo techniques to\nsimulate APDs including realistic band structures dates back\nto Schichijo and Hess.13 Dunn et al.14 studied the impact\nionization in GaAs detectors using a self-consistent Monte\nCarlo method. Multiplication noise in thin GaAs PIN was\nalso investigated with a full-band Monte Carlo \u0001FBMC\u0002\nmodel by Ong et al.15,16 Monte Carlo simulations of low-\nnoise avalanche AlGaAs/GaAs APDs were presented by Ma\net al.17\n",
+          8,
+          0
+        ],
+        [
+          50.06549835205078,
+          638.6821899414062,
+          558.972412109375,
+          734.5571899414062,
+          "The goal of Part II of the present work is twofold. First,\nwe intend to show that by using the transport model devel-\noped in Part I,18 we can predict the multiplication gain and\nbreakdown voltage of several GaN-based APD structures. In\norder to assess the accuracy of our FBMC model we have\nperformed a detailed comparison between the calculated\nelectron- and hole-initiated multiplication gains and the ex-\nperimental information obtained from several different de-\na\u0002Electronic mail: bellotti@bu.edu.\n",
+          9,
+          0
+        ],
+        [
+          199.3917999267578,
+          24.620527267456055,
+          409.6344299316406,
+          33.93209457397461,
+          "JOURNAL OF APPLIED PHYSICS 106, 063719 \u00012009\u0002\n",
+          10,
+          0
+        ],
+        [
+          50.06549835205078,
+          749.8181762695312,
+          558.9549560546875,
+          757.9904174804688,
+          "0021-8979/2009/106\u00026\u0001/063719/9/$25.00\n© 2009 American Institute of Physics\n106, 063719-1\n",
+          11,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 03 November 2026 05:28:16\n",
+          12,
+          0
+        ]
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "captions": [
+        {
+          "number": 1,
+          "text_excerpt": "FIG. 1. \u0001Color online\u0002 Electric ﬁeld proﬁle for three representative applied\nvoltages in a typical reversed-biased APD structure. The electron distribu-\ntion in the momentum space calculated with the FBMC model is shown at\ndifferent positions in the device. The particle color goes from green corre-\nsponding to the lower energy range to red for higher energies.\n063719-2\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n"
+        }
+      ],
+      "text": "vice structures fabricated independently by three research\ngroups. We found that our approach can predict the device\nperformance with a maximum error on the voltage for a\ngiven gain within the 5% range. This outcome is particularly\nsigniﬁcant because no adjustable parameters have been em-\nployed in our FBMC model, and all the relevant information\nhas been computed form ﬁrst principles. While most of the\nfabricated device structures rely on electrons as primary mul-\ntiplication carriers, one of these reports4 seems to indicate\nthat higher gains can be obtained when holes are injected\nrather than electrons.19 The outcome of our numerical simu-\nlations indicates that for similar device structures, holes have\na marginally higher multiplication gain for devices grown\nalong the \u00030001\u0004 crystallographic plane. Second, based on\nour FBMC simulations, we propose an analytical model that\ncan be used to obtain a ﬁrst-order estimate of the APD per-\nformance without resorting to a full ﬂedge microscopic\nmodel. In this work we focus our analysis on carrier multi-\nplication gain and breakdown voltage properties of GaN\nAPDs, postponing to a future report the detailed analysis of\nthe multiplication noise.\nThe manuscript is structured as follows: At the begin-\nning of Sec. II we will provide a brief review of the main\nfeatures of the FBMC model developed in Part I.18 Section\nII A will describe the approach used to simulate the GaN\nAPD structures. Section II B will provide a detailed compari-\nson between the calculated and measured multiplication\ngains and breakdown voltages for a set of selected APD de-\nvices. Section III will present the analytical model. Speciﬁ-\ncally, Sec. III A will introduce the concept of activated ion-\nization coefﬁcients, and Sec. III B will present the recurrent\nequation formalism following the approach described in Ref.\n20. Finally, conclusions are presented in Sec. IV.\nII. FULL BAND MONTE CARLO MODELING OF GAN-\nBASED APDS\nIn this section, we employ the FBMC model presented in\nPart I \u0001Ref. 18\u0002 to simulate the performance of realistic GaN\nAPD structures. Due to the high electric ﬁelds \u0001up to about 4\nMV/cm\u0002 and the high carrier energies involved, a suitable\ndescription of the carrier transport in this regime is\nnecessary.21,22 Bulk wurtzite MC-based techniques have been\nextensively employed in the past to study the electron and\nhole transport dynamics in GaN.23–28 Since the energy of the\ncarriers involved in our simulations is typically comparable\nor even larger than the band-gap energy, a complete descrip-\ntion of the band structure is necessary. The GaN band struc-\nture employed in our model has been computed by means of\nthe nonlocal empirical pseudopotential method \u0001NL-EPM\u0002.29\nEight conduction bands and six valence bands have been\nincluded in our calculations. The phonon dispersion relation,\nwhich is of primary importance to study the carrier-phonon\ninteraction, has been obtained using the linear-response\nmethod within density-functional perturbation theory.30,31\nThe carrier-phonon scattering rates were calculated by Fermi\ngolden rule accounting for the electronic band structure and\nthe phonon dispersion within the rigid pseudoion formalism,\nthus avoiding the use of empirical deformation potential co-\nefﬁcients. The impact ionization scattering rate was deter-\nmined by Fermi golden rule directly from the EPM elec-\ntronic structure. Polar-optical, impurity, and piezoelectric\nscattering have also been included in the FBMC model.\nCrystal anisotropy is accounted for by using in the FBMC\ncode the k-dependent scattering rates rather than their\nenergy-dependent approximation. The k-dependent scattering\nrates have been computed in 3402 wave vectors of the irre-\nducible wedge.\nA. APD simulation model\nAlthough our FBMC model can treat full two- and three-\ndimensional structures, a one-dimensional representation of\nthe device is sufﬁcient to study the behavior of center-\nbreakdown GaN APDs reported in literature,2–6 thus reduc-\ning the computational time, while retaining the device phys-\nics. The multiplication gain is computed by injecting one\ncarrier species at a time with a suitable energy and spatial\nproﬁle determined by the laser probe wavelength and the\nmaterial absorption coefﬁcient. We assume that the photoge-\nnerated carrier distribution does not contribute to the calcu-\nlation of the electric ﬁeld \u0001low photocurrent limit\u0002, thus ne-\nglecting screening effects and the dependence of the\navalanche gain on the incident light intensity. The electric\nﬁeld proﬁle for a given applied voltage is computed with a\nconventional Poisson–Fermi code at the beginning of the\nsimulation. The electric ﬁeld proﬁles obtained in different\nreverse bias conditions for a typical GaN APD \u0001Ref. 5\u0002 are\nplotted in Fig. 1. The simulation begins with the injection of\n\u0001 \u0002 \u0001 \u0003\n\u0004\n\u0005\n\u0005 \u0006 \u0007\n\u0005 \u0006 \b \t\n\u0005 \u0006 \n \t\n\u0005\n\u000b \u0005 \u0005\n\u0007 \u0005 \u0005 \u0005\n\u0007 \u000b \u0005 \u0005\n\f \u0005 \u0005 \u0005\n\f \u000b \u0005 \u0005\n\b \u0005 \u0005 \u0005\n\b \u000b \u0005 \u0005\n\n \u0005 \u0005 \u0005\n\r \u000e \u000f \u0010 \u0011 \u0012 \u0013 \u0010 \u0014 \u0013 \u000f \u000e \u0015\n\u0002 \u0016 \u0017\n\u0010 \u0003\n\u0018 \u0007 \u0004\n\u0017\n\u0012 \u0019 \u001a\n\u001b \u0005 \u0017\n\u0017\n\u0012 \u0019 \u001a\n\u001b \u001b \u0017\n\u0017\n\u0012 \u0019 \u001a\n\u001c \t \u0017\nFIG. 1. \u0001Color online\u0002 Electric ﬁeld proﬁle for three representative applied\nvoltages in a typical reversed-biased APD structure. The electron distribu-\ntion in the momentum space calculated with the FBMC model is shown at\ndifferent positions in the device. The particle color goes from green corre-\nsponding to the lower energy range to red for higher energies.\n063719-2\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n",
+      "blocks": [
+        [
+          50.06404113769531,
+          50.13315963745117,
+          295.5602111816406,
+          443.26507568359375,
+          "vice structures fabricated independently by three research\ngroups. We found that our approach can predict the device\nperformance with a maximum error on the voltage for a\ngiven gain within the 5% range. This outcome is particularly\nsigniﬁcant because no adjustable parameters have been em-\nployed in our FBMC model, and all the relevant information\nhas been computed form ﬁrst principles. While most of the\nfabricated device structures rely on electrons as primary mul-\ntiplication carriers, one of these reports4 seems to indicate\nthat higher gains can be obtained when holes are injected\nrather than electrons.19 The outcome of our numerical simu-\nlations indicates that for similar device structures, holes have\na marginally higher multiplication gain for devices grown\nalong the \u00030001\u0004 crystallographic plane. Second, based on\nour FBMC simulations, we propose an analytical model that\ncan be used to obtain a ﬁrst-order estimate of the APD per-\nformance without resorting to a full ﬂedge microscopic\nmodel. In this work we focus our analysis on carrier multi-\nplication gain and breakdown voltage properties of GaN\nAPDs, postponing to a future report the detailed analysis of\nthe multiplication noise.\nThe manuscript is structured as follows: At the begin-\nning of Sec. II we will provide a brief review of the main\nfeatures of the FBMC model developed in Part I.18 Section\nII A will describe the approach used to simulate the GaN\nAPD structures. Section II B will provide a detailed compari-\nson between the calculated and measured multiplication\ngains and breakdown voltages for a set of selected APD de-\nvices. Section III will present the analytical model. Speciﬁ-\ncally, Sec. III A will introduce the concept of activated ion-\nization coefﬁcients, and Sec. III B will present the recurrent\nequation formalism following the approach described in Ref.\n20. Finally, conclusions are presented in Sec. IV.\n",
+          0,
+          0
+        ],
+        [
+          50.06549835205078,
+          456.4921875,
+          287.87908935546875,
+          476.9471435546875,
+          "II. FULL BAND MONTE CARLO MODELING OF GAN-\nBASED APDS\n",
+          1,
+          0
+        ],
+        [
+          50.064422607421875,
+          485.171875,
+          295.5571594238281,
+          638.8327026367188,
+          "In this section, we employ the FBMC model presented in\nPart I \u0001Ref. 18\u0002 to simulate the performance of realistic GaN\nAPD structures. Due to the high electric ﬁelds \u0001up to about 4\nMV/cm\u0002 and the high carrier energies involved, a suitable\ndescription of the carrier transport in this regime is\nnecessary.21,22 Bulk wurtzite MC-based techniques have been\nextensively employed in the past to study the electron and\nhole transport dynamics in GaN.23–28 Since the energy of the\ncarriers involved in our simulations is typically comparable\nor even larger than the band-gap energy, a complete descrip-\ntion of the band structure is necessary. The GaN band struc-\nture employed in our model has been computed by means of\nthe nonlocal empirical pseudopotential method \u0001NL-EPM\u0002.29\n",
+          2,
+          0
+        ],
+        [
+          50.06549835205078,
+          640.8280029296875,
+          295.54925537109375,
+          698.7003784179688,
+          "Eight conduction bands and six valence bands have been\nincluded in our calculations. The phonon dispersion relation,\nwhich is of primary importance to study the carrier-phonon\ninteraction, has been obtained using the linear-response\nmethod within density-functional perturbation theory.30,31\n",
+          3,
+          0
+        ],
+        [
+          50.06549835205078,
+          700.6956787109375,
+          295.5591735839844,
+          758.5680541992188,
+          "The carrier-phonon scattering rates were calculated by Fermi\ngolden rule accounting for the electronic band structure and\nthe phonon dispersion within the rigid pseudoion formalism,\nthus avoiding the use of empirical deformation potential co-\nefﬁcients. The impact ionization scattering rate was deter-\n",
+          4,
+          0
+        ],
+        [
+          313.48468017578125,
+          411.8236083984375,
+          558.9716796875,
+          505.6168212890625,
+          "mined by Fermi golden rule directly from the EPM elec-\ntronic structure. Polar-optical, impurity, and piezoelectric\nscattering have also been included in the FBMC model.\nCrystal anisotropy is accounted for by using in the FBMC\ncode the k-dependent scattering rates rather than their\nenergy-dependent approximation. The k-dependent scattering\nrates have been computed in 3402 wave vectors of the irre-\nducible wedge.\n",
+          5,
+          0
+        ],
+        [
+          313.4833984375,
+          527.2789916992188,
+          427.41168212890625,
+          536.7581176757812,
+          "A. APD simulation model\n",
+          6,
+          0
+        ],
+        [
+          313.4810791015625,
+          544.98291015625,
+          558.977294921875,
+          758.5120239257812,
+          "Although our FBMC model can treat full two- and three-\ndimensional structures, a one-dimensional representation of\nthe device is sufﬁcient to study the behavior of center-\nbreakdown GaN APDs reported in literature,2–6 thus reduc-\ning the computational time, while retaining the device phys-\nics. The multiplication gain is computed by injecting one\ncarrier species at a time with a suitable energy and spatial\nproﬁle determined by the laser probe wavelength and the\nmaterial absorption coefﬁcient. We assume that the photoge-\nnerated carrier distribution does not contribute to the calcu-\nlation of the electric ﬁeld \u0001low photocurrent limit\u0002, thus ne-\nglecting screening effects and the dependence of the\navalanche gain on the incident light intensity. The electric\nﬁeld proﬁle for a given applied voltage is computed with a\nconventional Poisson–Fermi code at the beginning of the\nsimulation. The electric ﬁeld proﬁles obtained in different\nreverse bias conditions for a typical GaN APD \u0001Ref. 5\u0002 are\nplotted in Fig. 1. The simulation begins with the injection of\n",
+          7,
+          0
+        ],
+        [
+          339.6798095703125,
+          252.73704528808594,
+          534.8218383789062,
+          269.81988525390625,
+          "\u0001 \u0002 \u0001 \u0003\n\u0004\u0005\u0005 \u0006 \u0007\n\u0005 \u0006 \b \t\n\u0005 \u0006 \n \t\n\u0005",
+          8,
+          0
+        ],
+        [
+          333.1106872558594,
+          236.9712371826172,
+          339.66363525390625,
+          242.87533569335938,
+          "\u000b \u0005 \u0005\n",
+          9,
+          0
+        ],
+        [
+          329.8179931640625,
+          221.22203063964844,
+          339.6471252441406,
+          227.12612915039062,
+          "\u0007 \u0005 \u0005 \u0005\n",
+          10,
+          0
+        ],
+        [
+          329.8179931640625,
+          205.44004821777344,
+          339.6471252441406,
+          211.34414672851562,
+          "\u0007 \u000b \u0005 \u0005\n",
+          11,
+          0
+        ],
+        [
+          329.8179931640625,
+          189.69004821777344,
+          339.6471252441406,
+          195.59414672851562,
+          "\f \u0005 \u0005 \u0005\n",
+          12,
+          0
+        ],
+        [
+          329.8179931640625,
+          173.9080047607422,
+          339.6471252441406,
+          179.81210327148438,
+          "\f \u000b \u0005 \u0005\n",
+          13,
+          0
+        ],
+        [
+          329.8179931640625,
+          158.1580047607422,
+          339.6471252441406,
+          164.06210327148438,
+          "\b \u0005 \u0005 \u0005\n",
+          14,
+          0
+        ],
+        [
+          329.8179931640625,
+          142.3759002685547,
+          339.6471252441406,
+          148.27999877929688,
+          "\b \u000b \u0005 \u0005\n",
+          15,
+          0
+        ],
+        [
+          329.8179931640625,
+          126.62699890136719,
+          339.6471252441406,
+          132.53109741210938,
+          "\n \u0005 \u0005 \u0005\n",
+          16,
+          0
+        ],
+        [
+          319.437255859375,
+          163.6602783203125,
+          327.904052734375,
+          223.8682861328125,
+          "\r \u000e \u000f \u0010 \u0011 \u0012 \u0013 \u0010 \u0014 \u0013 \u000f \u000e \u0015\n\u0002 \u0016 \u0017\n\u0010 \u0003\n\u0018 \u0007 \u0004\n",
+          17,
+          0
+        ],
+        [
+          429.635498046875,
+          185.7970428466797,
+          449.8943786621094,
+          208.14810180664062,
+          "\u0017\u0012 \u0019 \u001a\n\u001b \u0005 \u0017\n\u0017\u0012 \u0019 \u001a\n\u001b \u001b \u0017\n\u0017\u0012 \u0019 \u001a\n\u001c \t \u0017\n",
+          18,
+          0
+        ],
+        [
+          313.4833984375,
+          347.7066650390625,
+          558.9618530273438,
+          393.8999938964844,
+          "FIG. 1. \u0001Color online\u0002 Electric ﬁeld proﬁle for three representative applied\nvoltages in a typical reversed-biased APD structure. The electron distribu-\ntion in the momentum space calculated with the FBMC model is shown at\ndifferent positions in the device. The particle color goes from green corre-\nsponding to the lower energy range to red for higher energies.\n",
+          19,
+          0
+        ],
+        [
+          50.065032958984375,
+          25.4172420501709,
+          558.9996948242188,
+          33.58949279785156,
+          "063719-2\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n",
+          20,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 03 November 2026 05:28:16\n",
+          21,
+          0
+        ]
+      ],
+      "rendered": "rendered/ganII-p03.png"
+    },
+    {
+      "pdf_page": 4,
+      "captions": [
+        {
+          "number": 2,
+          "text_excerpt": "FIG. 2. \u0001Color online\u0002 Calculated average gain values for different reverse\nbias voltages as a function of the number of realizations \u0001carrier multiplica-\ntion history\u0002 employed in the FBMC run.\nTABLE I. Summary of the experimental data available in literature for some\nAPD devices. The device types are SACM and PIN. The carrier type injec-\ntions are electrons \u0001elec.\u0002 and holes \u0001holes\u0002. \u0002xm is the nominal multiplica-\ntion region thickness.\nSource\nDevice\ntype\nCarrier\ninjected\nGain at\nVbias \u0001V\u0002\n\u0002xm\n\u0001\u0003m\u0002\nCarrano et al. \u0001Ref. 6\u0002\nSACM\nElec.\n28 at 49.5\n0.1\nVerghese et al. \u0001Ref. 3\u0002\nPIN\nElec.\n\u0004 at 101\n0.25\nLimb et al. \u0001Ref. 2\u0002\nPIN\nElec.\n1000 at 86.5\n0.3\nMcClintock et al. \u0001A\u0002 \u0001Ref. 4\u0002\nPIN\nHole\n43 at 108\n0.2\nMcClintock et al. \u0001A\u0002 \u0001Ref. 4\u0002\nPIN\nElec.\n9 at 108\n0.2\nMcClintock et al. \u0001B\u0002 \u0001Ref. 4\u0002\nPIN\nHole\n70 at 81\n0.15\nMcClintock et al. \u0001B\u0002 \u0001Ref. 4\u0002\nPIN\nElec.\n7 at 81\n0.15\nDupuis et al. \u0001Ref. 5\u0002\nPIN\nElec.\n493 at 98.7\n0.26\n063719-3\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n"
+        }
+      ],
+      "text": "an electron-hole pair in the p-side \u0001n-side\u0002 of a front-\nilluminated \u0001back-illuminated\u0002 device. As primary carriers\nmove in the device and impact ionizations occur, secondary\ncarriers are simulated and the number of ionization events\nper carrier is recorded along with the information on the\nparents and related offsprings \u0001see Fig. 1\u0002. If the applied\nvoltage is below the minimum required to have a self-\nsustaining avalanche, the simulation terminates when all par-\nents and generated carriers have left the multiplication re-\ngion. A random variable Z\u0001Y\u0002 is associated with each\nprimary electron \u0001hole\u0002 to represent the random total number\nof generated offsprings including the primary carrier. Each\ncarrier history provides a statically independent realization of\nthe multiplication process.32 The average multiplication gain\nis computed as the ensemble average on all the realizations\nas \u0005G\u0006=1/2\u0005Z+Y\u0006. The procedure is repeated for many tri-\nals, until \u0005G\u0006 has reached convergence. The required number\nof realizations necessary to achieve convergence depends on\nthe magnitude of the average gain. In general for bias con-\nditions for which the average gain is below 10, less than\n4000 realizations are sufﬁcient to reach convergence. If the\naverage gain is above 10, up to 10 000 realizations may be\nnecessary. The maximum practical gain that can be evaluated\nusing this approach is of the order of 100, the main limitation\nonly being the computing time needed. As an example, Fig. 2\npresents the convergence characteristics of the electron mul-\ntiplication gain of the APD structure considered in Fig. 1.\nB. Discussion and comparison with experimental\nresults\nTo date, a number of research groups have fabricated\nand characterized GaN-based APDs.2–6 Most of these de-\nvices have structures2,3,5,6 designed for electron injection,\nand, consequently, only the electron multiplication gain\ncould be measured. McClintock et al.4 fabricated back-\nilluminated APD devices and measured both the electron and\nhole multiplication gains injecting the two carrier species\nseparately. In this section we will employ the FBMC model\ndescribed in Part I \u0001Ref. 18\u0002 to study the GaN APD structures\nreported in literature and to assess the ability of the proposed\nFBMC model to reproduce the experimental multiplication\ngain and breakdown voltage properties. Several issues have\nto be addressed in order to perform a meaningful compari-\nson.\nFirst of all, for the reported experimental data, there is\nno uniform deﬁnition of the breakdown voltage. Although\nthe breakdown voltage can be deﬁned as the asymptotic\nvalue for which the multiplication becomes inﬁnite,33 this is\ndifﬁcult to determine in practice since, as the gain becomes\nlarge, maintaining a stable device operation can be problem-\natic. Alternatively, one can specify the voltage necessary to\nobtain a speciﬁc gain value.\nThe second issue is related to the details of the device\nstructure itself. In fact, even if two structures have a similar\nnominal multiplication region thickness, the rest of the de-\nvice will also concur in establishing the electric ﬁeld region\n\u0001effective multiplication region\u0002 in which carriers undergo\nimpact ionization and the “warm up” regions in which carri-\ners gain energy without impact ionizing. This is particularly\nsigniﬁcant in GaN APDs because of the role of the space-\ndependent partial acceptor ionization in the p-type layer.\nFurthermore, most of the geometrical and doping param-\neters of the device structures described in literature are not\nwell deﬁned. This introduces an additional uncertainty in the\ndetermination of the electric ﬁeld in the device, speciﬁcally\nthe length of the effective multiplication region. Addition-\nally, a given measured value of the multiplication gain for\ndifferent devices is obtained for a range of applied voltages.\nA variation of several volts is typically observed for devices\nwith a breakdown voltage in the range of 100 V.3\nFor each APD structure we will compare the calculated\nand measured multiplication gains; subsequently we will de-\ntermine the device breakdown voltage, deﬁned as the applied\nbias value for which the simulation results in a self-\nsustaining avalanche. For each device structure, the electric\nﬁeld is determined by solving the Poisson–Fermi equation\nincluding partial dopant ionization using, when available,\nmeasured data on doping proﬁles obtained from secondary\nion\nmass\nspectroscopy\n\u0001SIMS\u0002\nand\ndopant\nactivation\nenergies.3,6 Table I summarizes the data reported in literature\n\u0001 \u0002 \u0002 \u0002\n\u0003 \u0002 \u0002 \u0002\n\u0004 \u0002 \u0002 \u0002\n\u0005 \u0002 \u0002 \u0002\n\u0006 \u0002 \u0002 \u0002\n\u0007 \u0002 \u0002 \u0002\n\b \u0002 \u0002 \u0002\n\u0006\n\u0001 \u0002\n\u0001 \u0006\n\u0003 \u0002\n\t \n \u000b\n\f \r \u000e \u000f \u0010 \u0011 \u0012 \u0013 \r \u0014 \u0015 \r \u0016\n\u0017 \u0018 \u000e \u0015 \u0019 \u0014 \u001a \r \u001b\n\u001c \u001d \r \u000e \u0018 \u001e \r\n\u001f\n\n \u001a \u0015 \u0019  \u001a \u0019 \u0014 \u0018 \u0015 \u0019 \u000f \u0012\n! \u0018 \u0019 \u0012\n\" !\n#\r\nFIG. 2. \u0001Color online\u0002 Calculated average gain values for different reverse\nbias voltages as a function of the number of realizations \u0001carrier multiplica-\ntion history\u0002 employed in the FBMC run.\nTABLE I. Summary of the experimental data available in literature for some\nAPD devices. The device types are SACM and PIN. The carrier type injec-\ntions are electrons \u0001elec.\u0002 and holes \u0001holes\u0002. \u0002xm is the nominal multiplica-\ntion region thickness.\nSource\nDevice\ntype\nCarrier\ninjected\nGain at\nVbias \u0001V\u0002\n\u0002xm\n\u0001\u0003m\u0002\nCarrano et al. \u0001Ref. 6\u0002\nSACM\nElec.\n28 at 49.5\n0.1\nVerghese et al. \u0001Ref. 3\u0002\nPIN\nElec.\n\u0004 at 101\n0.25\nLimb et al. \u0001Ref. 2\u0002\nPIN\nElec.\n1000 at 86.5\n0.3\nMcClintock et al. \u0001A\u0002 \u0001Ref. 4\u0002\nPIN\nHole\n43 at 108\n0.2\nMcClintock et al. \u0001A\u0002 \u0001Ref. 4\u0002\nPIN\nElec.\n9 at 108\n0.2\nMcClintock et al. \u0001B\u0002 \u0001Ref. 4\u0002\nPIN\nHole\n70 at 81\n0.15\nMcClintock et al. \u0001B\u0002 \u0001Ref. 4\u0002\nPIN\nElec.\n7 at 81\n0.15\nDupuis et al. \u0001Ref. 5\u0002\nPIN\nElec.\n493 at 98.7\n0.26\n063719-3\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n",
+      "blocks": [
+        [
+          50.063446044921875,
+          305.393310546875,
+          295.5522766113281,
+          628.249267578125,
+          "an electron-hole pair in the p-side \u0001n-side\u0002 of a front-\nilluminated \u0001back-illuminated\u0002 device. As primary carriers\nmove in the device and impact ionizations occur, secondary\ncarriers are simulated and the number of ionization events\nper carrier is recorded along with the information on the\nparents and related offsprings \u0001see Fig. 1\u0002. If the applied\nvoltage is below the minimum required to have a self-\nsustaining avalanche, the simulation terminates when all par-\nents and generated carriers have left the multiplication re-\ngion. A random variable Z\u0001Y\u0002 is associated with each\nprimary electron \u0001hole\u0002 to represent the random total number\nof generated offsprings including the primary carrier. Each\ncarrier history provides a statically independent realization of\nthe multiplication process.32 The average multiplication gain\nis computed as the ensemble average on all the realizations\nas \u0005G\u0006=1/2\u0005Z+Y\u0006. The procedure is repeated for many tri-\nals, until \u0005G\u0006 has reached convergence. The required number\nof realizations necessary to achieve convergence depends on\nthe magnitude of the average gain. In general for bias con-\nditions for which the average gain is below 10, less than\n4000 realizations are sufﬁcient to reach convergence. If the\naverage gain is above 10, up to 10 000 realizations may be\nnecessary. The maximum practical gain that can be evaluated\nusing this approach is of the order of 100, the main limitation\nonly being the computing time needed. As an example, Fig. 2\npresents the convergence characteristics of the electron mul-\ntiplication gain of the APD structure considered in Fig. 1.\n",
+          0,
+          0
+        ],
+        [
+          50.06549835205078,
+          648.0235595703125,
+          270.74853515625,
+          668.478515625,
+          "B. Discussion and comparison with experimental\nresults\n",
+          1,
+          0
+        ],
+        [
+          50.06462097167969,
+          676.7031860351562,
+          295.5476989746094,
+          758.5225830078125,
+          "To date, a number of research groups have fabricated\nand characterized GaN-based APDs.2–6 Most of these de-\nvices have structures2,3,5,6 designed for electron injection,\nand, consequently, only the electron multiplication gain\ncould be measured. McClintock et al.4 fabricated back-\nilluminated APD devices and measured both the electron and\nhole multiplication gains injecting the two carrier species\n",
+          2,
+          0
+        ],
+        [
+          313.4820251464844,
+          244.06590270996094,
+          558.9791870117188,
+          638.7858276367188,
+          "separately. In this section we will employ the FBMC model\ndescribed in Part I \u0001Ref. 18\u0002 to study the GaN APD structures\nreported in literature and to assess the ability of the proposed\nFBMC model to reproduce the experimental multiplication\ngain and breakdown voltage properties. Several issues have\nto be addressed in order to perform a meaningful compari-\nson.\nFirst of all, for the reported experimental data, there is\nno uniform deﬁnition of the breakdown voltage. Although\nthe breakdown voltage can be deﬁned as the asymptotic\nvalue for which the multiplication becomes inﬁnite,33 this is\ndifﬁcult to determine in practice since, as the gain becomes\nlarge, maintaining a stable device operation can be problem-\natic. Alternatively, one can specify the voltage necessary to\nobtain a speciﬁc gain value.\nThe second issue is related to the details of the device\nstructure itself. In fact, even if two structures have a similar\nnominal multiplication region thickness, the rest of the de-\nvice will also concur in establishing the electric ﬁeld region\n\u0001effective multiplication region\u0002 in which carriers undergo\nimpact ionization and the “warm up” regions in which carri-\ners gain energy without impact ionizing. This is particularly\nsigniﬁcant in GaN APDs because of the role of the space-\ndependent partial acceptor ionization in the p-type layer.\nFurthermore, most of the geometrical and doping param-\neters of the device structures described in literature are not\nwell deﬁned. This introduces an additional uncertainty in the\ndetermination of the electric ﬁeld in the device, speciﬁcally\nthe length of the effective multiplication region. Addition-\nally, a given measured value of the multiplication gain for\ndifferent devices is obtained for a range of applied voltages.\nA variation of several volts is typically observed for devices\nwith a breakdown voltage in the range of 100 V.3\n",
+          3,
+          0
+        ],
+        [
+          313.4832763671875,
+          640.7825927734375,
+          558.9783325195312,
+          758.5230102539062,
+          "For each APD structure we will compare the calculated\nand measured multiplication gains; subsequently we will de-\ntermine the device breakdown voltage, deﬁned as the applied\nbias value for which the simulation results in a self-\nsustaining avalanche. For each device structure, the electric\nﬁeld is determined by solving the Poisson–Fermi equation\nincluding partial dopant ionization using, when available,\nmeasured data on doping proﬁles obtained from secondary\nion\nmass\nspectroscopy\n\u0001SIMS\u0002\nand\ndopant\nactivation\nenergies.3,6 Table I summarizes the data reported in literature\n",
+          4,
+          0
+        ],
+        [
+          97.6854019165039,
+          226.58639526367188,
+          287.8099060058594,
+          236.00498962402344,
+          "\u0001 \u0002 \u0002 \u0002\n\u0003 \u0002 \u0002 \u0002\n\u0004 \u0002 \u0002 \u0002\n\u0005 \u0002 \u0002 \u0002\n\u0006 \u0002 \u0002 \u0002\n\u0007 \u0002 \u0002 \u0002\n\b \u0002 \u0002 \u0002\n",
+          5,
+          0
+        ],
+        [
+          73.91690063476562,
+          203.19180297851562,
+          73.91690063476562,
+          212.6103973388672,
+          "\u0006",
+          6,
+          0
+        ],
+        [
+          68.65840148925781,
+          162.64273071289062,
+          73.89325714111328,
+          172.0613250732422,
+          "\u0001 \u0002\n",
+          7,
+          0
+        ],
+        [
+          68.65840148925781,
+          122.09323120117188,
+          73.89325714111328,
+          131.51182556152344,
+          "\u0001 \u0006\n",
+          8,
+          0
+        ],
+        [
+          68.65840148925781,
+          81.59121704101562,
+          73.89325714111328,
+          91.00981903076172,
+          "\u0003 \u0002\n",
+          9,
+          0
+        ],
+        [
+          119.49079895019531,
+          239.97799682617188,
+          232.86233520507812,
+          249.39659118652344,
+          "\t \n \u000b\n\f \r \u000e \u000f \u0010 \u0011 \u0012 \u0013 \r \u0014 \u0015 \r \u0016\n\u0017 \u0018 \u000e \u0015 \u0019 \u0014 \u001a \r \u001b\n",
+          10,
+          0
+        ],
+        [
+          52.87820053100586,
+          76.66778564453125,
+          63.72241973876953,
+          211.63818359375,
+          "\u001c \u001d \r \u000e \u0018 \u001e \r\n\u001f\n \u001a \u0015 \u0019  \u001a \u0019 \u0014 \u0018 \u0015 \u0019 \u000f \u0012\n! \u0018 \u0019 \u0012\n\" !\n#\r\n",
+          11,
+          0
+        ],
+        [
+          50.06549072265625,
+          260.89849853515625,
+          295.5570373535156,
+          288.1336669921875,
+          "FIG. 2. \u0001Color online\u0002 Calculated average gain values for different reverse\nbias voltages as a function of the number of realizations \u0001carrier multiplica-\ntion history\u0002 employed in the FBMC run.\n",
+          12,
+          0
+        ],
+        [
+          313.48260498046875,
+          49.660396575927734,
+          558.966552734375,
+          87.5767593383789,
+          "TABLE I. Summary of the experimental data available in literature for some\nAPD devices. The device types are SACM and PIN. The carrier type injec-\ntions are electrons \u0001elec.\u0002 and holes \u0001holes\u0002. \u0002xm is the nominal multiplica-\ntion region thickness.\n",
+          13,
+          0
+        ],
+        [
+          313.48260498046875,
+          100.25336456298828,
+          557.2008056640625,
+          119.90049743652344,
+          "Source\nDevice\ntype\nCarrier\ninjected\nGain at\nVbias \u0001V\u0002\n\u0002xm\n\u0001\u0003m\u0002\n",
+          14,
+          0
+        ],
+        [
+          313.482177734375,
+          128.1917724609375,
+          555.60986328125,
+          213.29946899414062,
+          "Carrano et al. \u0001Ref. 6\u0002\nSACM\nElec.\n28 at 49.5\n0.1\nVerghese et al. \u0001Ref. 3\u0002\nPIN\nElec.\n\u0004 at 101\n0.25\nLimb et al. \u0001Ref. 2\u0002\nPIN\nElec.\n1000 at 86.5\n0.3\nMcClintock et al. \u0001A\u0002 \u0001Ref. 4\u0002\nPIN\nHole\n43 at 108\n0.2\nMcClintock et al. \u0001A\u0002 \u0001Ref. 4\u0002\nPIN\nElec.\n9 at 108\n0.2\nMcClintock et al. \u0001B\u0002 \u0001Ref. 4\u0002\nPIN\nHole\n70 at 81\n0.15\nMcClintock et al. \u0001B\u0002 \u0001Ref. 4\u0002\nPIN\nElec.\n7 at 81\n0.15\nDupuis et al. \u0001Ref. 5\u0002\nPIN\nElec.\n493 at 98.7\n0.26\n",
+          15,
+          0
+        ],
+        [
+          50.06549835205078,
+          25.41876792907715,
+          559.0001831054688,
+          33.59101867675781,
+          "063719-3\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n",
+          16,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 03 November 2026 05:28:16\n",
+          17,
+          0
+        ]
+      ],
+      "rendered": "rendered/ganII-p04.png"
+    },
+    {
+      "pdf_page": 5,
+      "captions": [
+        {
+          "number": 3,
+          "text_excerpt": "FIG. 3. \u0001Color online\u0002 Measured electron and hole multiplication gain data\navailable in literature: \u0001a\u0002 Dupuis et al. \u0001Ref. 5\u0002, \u0001b\u0002 Carrano et al. \u0001Ref. 6\u0002,\n\u0001c\u0002 McClintock et al. \u0001Ref. 4\u0002, and \u0001d\u0002 Limb et al. \u0001Ref. 2\u0002.\n\u0001\n\u0002 \u0001\n\u0003 \u0001\n\u0004 \u0001\n\u0005 \u0001\n\u0006 \u0001 \u0001\n\u0006 \u0002 \u0001\n\u0006\n\u0006 \u0001\n\u0006 \u0001 \u0001\n\u0006 \u0001 \u0001 \u0001\n\u0007 \b \b \t \n \u000b \f\n\r \u000e \t \u000f \u0010 \u0011 \u000b\n\u0012 \r \u0013\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 \u0010 \u0013 \u0019 \u001a\n\u000b\n\u001b \u001c \n \u001d \u001e\n\u000e \u001f  \u0019 !\n\"\n\u0019 \u001f \u000b \u0018 \u0016 \u0012 \u0010 \u0013\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 # \u0013\n\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\n\u0019 \u0017 \u000b \u0018 \u0016 \u0012 # \u0013\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 & \u000b ' \u0016 (\n\u0019 \u001a\n\u000b\n\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\n\u0019 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 \u001a\n\u000b\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 & \u000b ' \u0016 (\n\u0019 \u001a\n\u001c\n\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\n\u0019 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 \u001a\n\u001c\n\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\n\u0019 \u0017 \u000b \u0018 \u0016 \u0012 \f \u0013 \u0019 \u001a\n\u000b\n!\n) \t \u000f \n \b \t \n % \u0010 \u000f \n \u000e *\n\u001a \u0010 \n *\n\u0019 + \u001a\n,\u000b\n\u0019 + \u001a\n,\u001c\nFIG. 4. \u0001Color online\u0002 Comparison between the experimental electron and\nhole multiplication gains and the calculated values obtained using the pro-\nposed FBMC model: \u0001a\u0002 measured \u0001black pentagons\u0002 and calculated \u0001red\ndashed-dotted line\u0002 electron multiplication gains for the device of Dupuis et\nal. \u0001Ref. 5\u0002, \u0001b\u0002 measured \u0001red circles\u0002 and calculated \u0001dashed orange line\u0002\nelectron multiplication gains for the device reported by Carrano et al. \u0001Ref.\n6\u0002, \u0001c\u0002 measured \u0001green diamond\u0002 and calculated \u0001red solid line\u0002 hole mul-\ntiplication gains, measured \u0001blue crosses\u0002 and calculated \u0001black dashed-two-\ndotted line\u0002 electron multiplication gains for the device fabricated by Mc-\nClintock et al. \u0001Ref. 4\u0002, and \u0001d\u0002 calculated electron multiplication gain \u0001gray\ndashed-three-dotted line\u0002 for the device presented by Verghese et al. \u0001Ref.\n3\u0002.\n063719-4\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u0002200"
+        },
+        {
+          "number": 4,
+          "text_excerpt": "FIG. 4. \u0001Color online\u0002 Comparison between the experimental electron and\nhole multiplication gains and the calculated values obtained using the pro-\nposed FBMC model: \u0001a\u0002 measured \u0001black pentagons\u0002 and calculated \u0001red\ndashed-dotted line\u0002 electron multiplication gains for the device of Dupuis et\nal. \u0001Ref. 5\u0002, \u0001b\u0002 measured \u0001red circles\u0002 and calculated \u0001dashed orange line\u0002\nelectron multiplication gains for the device reported by Carrano et al. \u0001Ref.\n6\u0002, \u0001c\u0002 measured \u0001green diamond\u0002 and calculated \u0001red solid line\u0002 hole mul-\ntiplication gains, measured \u0001blue crosses\u0002 and calculated \u0001black dashed-two-\ndotted line\u0002 electron multiplication gains for the device fabricated by Mc-\nClintock et al. \u0001Ref. 4\u0002, and \u0001d\u0002 calculated electron multiplication gain \u0001gray\ndashed-three-dotted line\u0002 for the device presented by Verghese et al. \u0001Ref.\n3\u0002.\n063719-4\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n"
+        }
+      ],
+      "text": "for some relevant GaN APD structures. The measured elec-\ntron and hole multiplication gains for all these devices are\nreported in Fig. 3.\nCarrano et al.6 employed a separate absorption charge\nmultiplication \u0001SACM\u0002 structure and reported a gain of 30\nfor an applied bias of 49 V. Vergherse et al.3 opted for a\nconventional PIN structure. Based on their data, the break-\ndown voltage for their device is around 101 V at 300 K.\nLimb et al.2 fabricated a PIN structure that exhibited a gain\nof 1000 for an applied voltage of 86.5 V. Only McClintock et\nal.4 measured the multiplication coefﬁcients for both electron\nand hole injections separately. They reported two device\nstructures with different multiplication regions: 0.2 and\n0.15 \u0003m. Also in this case a PIN structure was adopted.\nFinally Dupuis et al.5 recently published some experimental\nresults on a PIN structure that exhibits a gain of \u0007493 for an\napplied voltage of 98.7 V. All the devices described were\ngrown along the \u00010001\u0002 crystallographic direction.\nThe ﬁrst device structure considered is the APD reported\nby Carrano et al.6 The comparison between the numerical\nresults and the measured data is complicated by the fact that\nthis is a SACM APD structure and not all the geometrical\nand doping information about this device is available. From\na careful analysis of the data presented in Ref. 6, it can be\ninferred that the operation of this device is similar to what it\nis found in a standard PIN structure. In fact, although this\ndevice has a nominal multiplication region thickness of 100\nnm, the Poisson–Fermi solution \u0001including partial ionization\u0002\nbased on the SIMS data reported in Fig. 3 of Ref. 6 indicates\nthat the electric ﬁeld proﬁle \u0001presented in Fig. 4 of the same\nreference\u0002 is similar to the electric ﬁeld in a PIN device with\nan\neffective\nmultiplication\nregion\nthickness\nequal\nto\n\u000765 nm. Figure 4 presents the experimental \u0001open circles,\nred in color\u0002 and calculated \u0001dashed line, orange in color\u0002\nelectron multiplication gains for the APD fabricated by Car-\nrano et al.6 Note that at low gains there is a substantial agree-\nment between the measurements and the calculated values\nwhile at higher gains the discrepancy increases. However,\nthe difference in voltages at which the same gain is obtained\nis smaller than 5 V, which is probably well within the experi-\nmental errors and device related variations.\nWe have also simulated the APD fabricated by Verghese\net al. described in Ref. 3. The device design consists of a\nGaN PIN structure with a 0.25 \u0003m thick multiplication re-\ngion unintentionally doped. These APD structures are well\ncharacterized and were grown on a hydride vapor phase ep-\nitaxy GaN template. The active region itself is composed of\na 0.5 \u0003m thick, 4\u00011018 cm−3 n-doped layer; a 0.25 \u0003m\nintrinsic layer with a residual donor concentration of 8\n\u00011016 cm−3; and a 0.25 \u0003m thick, 1019 cm−3 Zn-p-doped\ncap layer. In this case the device was front illuminated with a\n325 nm light source.\nIt is particularly interesting to examine the role that the\npartial acceptor ionization in the p-type cap layer plays in\ndetermining the electric ﬁeld proﬁle. As pointed out in Ref.\n3, because Zn is a deep acceptor \u0001activation energy\n\u0007400 meV\u0002 only a tiny fraction \u0001\u00071%\u0002 of the acceptor is\nionized at equilibrium. This means that at room temperature\nan acceptor concentration of 1019 cm−3 results in an equilib-\nrium net hole density of 1015 cm−3. If the equilibrium accep-\ntor activation is assumed for the p-layer, a weak electric ﬁeld\nconﬁnement would be obtained in the multiplication region\nof the APD. However, if the quasi-Fermi levels are not con-\n\u0001\n\u0002 \u0001\n\u0003 \u0001\n\u0004 \u0001\n\u0005 \u0001\n\u0006 \u0001 \u0001\n\u0006 \u0002 \u0001\n\u0006\n\u0006 \u0001\n\u0006 \u0001 \u0001\n\u0006 \u0001 \u0001 \u0001\n\u0007 \b \b \t \n \u000b \f\n\r \u000e \t \u000f \u0010 \u0011 \u000b\n\u0012 \r \u0013\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 \u0010 \u0013 \u0019 \u001a\n\u000b\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 \u001b \u0013 \u0019 \u001a\n\u000b\n\u0014 \u0015 \b \u0016 \u001c \u000b \u001d \u0016 \u001e\n\u0017 \u000b \u0018 \u0016 \u0012 \u001f \u0013 \u0019 \u001a\n\u000b\n\u0014 \u0015 \b \u0016 \u001c \u000b \u001d \u0016 \u001e\n\u0017 \u000b \u0018 \u0016 \u0012 \u001f \u0013 \u0019 \u001a\n \n\u0014 \u0015 \b \u0016 \u001c \u000b \u001d \u0016 \u0007\n\u0017 \u000b \u0018 \u0016 \u0012 \u001f \u0013 \u0019 \u001a\n\u000b\n\u0014 \u0015 \b \u0016 \u001c \u000b \u001d \u0016 \u0007\n\u0017 \u000b \u0018 \u0016 \u0012 \u001f \u0013 \u0019 \u001a\n \n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 \f \u0013 \u0019 \u001a\n\u000b\n!\n\" \t \u000f \n \b \t \n \u001f \u0010 \u000f \n \u000e #\n\u001a \u0010 \n #\n\u0019 $ \u001a\n%\u000b\n\u0019 $ \u001a\n% \nFIG. 3. \u0001Color online\u0002 Measured electron and hole multiplication gain data\navailable in literature: \u0001a\u0002 Dupuis et al. \u0001Ref. 5\u0002, \u0001b\u0002 Carrano et al. \u0001Ref. 6\u0002,\n\u0001c\u0002 McClintock et al. \u0001Ref. 4\u0002, and \u0001d\u0002 Limb et al. \u0001Ref. 2\u0002.\n\u0001\n\u0002 \u0001\n\u0003 \u0001\n\u0004 \u0001\n\u0005 \u0001\n\u0006 \u0001 \u0001\n\u0006 \u0002 \u0001\n\u0006\n\u0006 \u0001\n\u0006 \u0001 \u0001\n\u0006 \u0001 \u0001 \u0001\n\u0007 \b \b \t \n \u000b \f\n\r \u000e \t \u000f \u0010 \u0011 \u000b\n\u0012 \r \u0013\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 \u0010 \u0013 \u0019 \u001a\n\u000b\n\u001b \u001c \n \u001d \u001e\n\u000e \u001f  \u0019 !\n\"\n\u0019 \u001f \u000b \u0018 \u0016 \u0012 \u0010 \u0013\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 # \u0013\n\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\n\u0019 \u0017 \u000b \u0018 \u0016 \u0012 # \u0013\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 & \u000b ' \u0016 (\n\u0019 \u001a\n\u000b\n\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\n\u0019 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 \u001a\n\u000b\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 & \u000b ' \u0016 (\n\u0019 \u001a\n\u001c\n\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\n\u0019 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 \u001a\n\u001c\n\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\n\u0019 \u0017 \u000b \u0018 \u0016 \u0012 \f \u0013 \u0019 \u001a\n\u000b\n!\n) \t \u000f \n \b \t \n % \u0010 \u000f \n \u000e *\n\u001a \u0010 \n *\n\u0019 + \u001a\n,\u000b\n\u0019 + \u001a\n,\u001c\nFIG. 4. \u0001Color online\u0002 Comparison between the experimental electron and\nhole multiplication gains and the calculated values obtained using the pro-\nposed FBMC model: \u0001a\u0002 measured \u0001black pentagons\u0002 and calculated \u0001red\ndashed-dotted line\u0002 electron multiplication gains for the device of Dupuis et\nal. \u0001Ref. 5\u0002, \u0001b\u0002 measured \u0001red circles\u0002 and calculated \u0001dashed orange line\u0002\nelectron multiplication gains for the device reported by Carrano et al. \u0001Ref.\n6\u0002, \u0001c\u0002 measured \u0001green diamond\u0002 and calculated \u0001red solid line\u0002 hole mul-\ntiplication gains, measured \u0001blue crosses\u0002 and calculated \u0001black dashed-two-\ndotted line\u0002 electron multiplication gains for the device fabricated by Mc-\nClintock et al. \u0001Ref. 4\u0002, and \u0001d\u0002 calculated electron multiplication gain \u0001gray\ndashed-three-dotted line\u0002 for the device presented by Verghese et al. \u0001Ref.\n3\u0002.\n063719-4\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n",
+      "blocks": [
+        [
+          50.064056396484375,
+          337.46417236328125,
+          295.5647277832031,
+          758.5054931640625,
+          "for some relevant GaN APD structures. The measured elec-\ntron and hole multiplication gains for all these devices are\nreported in Fig. 3.\nCarrano et al.6 employed a separate absorption charge\nmultiplication \u0001SACM\u0002 structure and reported a gain of 30\nfor an applied bias of 49 V. Vergherse et al.3 opted for a\nconventional PIN structure. Based on their data, the break-\ndown voltage for their device is around 101 V at 300 K.\nLimb et al.2 fabricated a PIN structure that exhibited a gain\nof 1000 for an applied voltage of 86.5 V. Only McClintock et\nal.4 measured the multiplication coefﬁcients for both electron\nand hole injections separately. They reported two device\nstructures with different multiplication regions: 0.2 and\n0.15 \u0003m. Also in this case a PIN structure was adopted.\nFinally Dupuis et al.5 recently published some experimental\nresults on a PIN structure that exhibits a gain of \u0007493 for an\napplied voltage of 98.7 V. All the devices described were\ngrown along the \u00010001\u0002 crystallographic direction.\nThe ﬁrst device structure considered is the APD reported\nby Carrano et al.6 The comparison between the numerical\nresults and the measured data is complicated by the fact that\nthis is a SACM APD structure and not all the geometrical\nand doping information about this device is available. From\na careful analysis of the data presented in Ref. 6, it can be\ninferred that the operation of this device is similar to what it\nis found in a standard PIN structure. In fact, although this\ndevice has a nominal multiplication region thickness of 100\nnm, the Poisson–Fermi solution \u0001including partial ionization\u0002\nbased on the SIMS data reported in Fig. 3 of Ref. 6 indicates\nthat the electric ﬁeld proﬁle \u0001presented in Fig. 4 of the same\nreference\u0002 is similar to the electric ﬁeld in a PIN device with\nan\neffective\nmultiplication\nregion\nthickness\nequal\nto\n\u000765 nm. Figure 4 presents the experimental \u0001open circles,\nred in color\u0002 and calculated \u0001dashed line, orange in color\u0002\nelectron multiplication gains for the APD fabricated by Car-\n",
+          0,
+          0
+        ],
+        [
+          313.4822082519531,
+          416.0405578613281,
+          558.9733276367188,
+          758.4873046875,
+          "rano et al.6 Note that at low gains there is a substantial agree-\nment between the measurements and the calculated values\nwhile at higher gains the discrepancy increases. However,\nthe difference in voltages at which the same gain is obtained\nis smaller than 5 V, which is probably well within the experi-\nmental errors and device related variations.\nWe have also simulated the APD fabricated by Verghese\net al. described in Ref. 3. The device design consists of a\nGaN PIN structure with a 0.25 \u0003m thick multiplication re-\ngion unintentionally doped. These APD structures are well\ncharacterized and were grown on a hydride vapor phase ep-\nitaxy GaN template. The active region itself is composed of\na 0.5 \u0003m thick, 4\u00011018 cm−3 n-doped layer; a 0.25 \u0003m\nintrinsic layer with a residual donor concentration of 8\n\u00011016 cm−3; and a 0.25 \u0003m thick, 1019 cm−3 Zn-p-doped\ncap layer. In this case the device was front illuminated with a\n325 nm light source.\nIt is particularly interesting to examine the role that the\npartial acceptor ionization in the p-type cap layer plays in\ndetermining the electric ﬁeld proﬁle. As pointed out in Ref.\n3, because Zn is a deep acceptor \u0001activation energy\n\u0007400 meV\u0002 only a tiny fraction \u0001\u00071%\u0002 of the acceptor is\nionized at equilibrium. This means that at room temperature\nan acceptor concentration of 1019 cm−3 results in an equilib-\nrium net hole density of 1015 cm−3. If the equilibrium accep-\ntor activation is assumed for the p-layer, a weak electric ﬁeld\nconﬁnement would be obtained in the multiplication region\nof the APD. However, if the quasi-Fermi levels are not con-\n",
+          1,
+          0
+        ],
+        [
+          81.77999877929688,
+          239.97711181640625,
+          286.5740966796875,
+          264.93890380859375,
+          "\u0001\u0002 \u0001\n\u0003 \u0001\n\u0004 \u0001\n\u0005 \u0001\n\u0006 \u0001 \u0001\n\u0006 \u0002 \u0001\n\u0006",
+          2,
+          0
+        ],
+        [
+          75.73179626464844,
+          176.41900634765625,
+          81.75395202636719,
+          187.285400390625,
+          "\u0006 \u0001\n",
+          3,
+          0
+        ],
+        [
+          69.70919799804688,
+          112.45049285888672,
+          81.75350952148438,
+          123.31689453125,
+          "\u0006 \u0001 \u0001\n",
+          4,
+          0
+        ],
+        [
+          63.6609001159668,
+          48.892452239990234,
+          81.72737121582031,
+          59.75885009765625,
+          "\u0006 \u0001 \u0001 \u0001\n",
+          5,
+          0
+        ],
+        [
+          139.72560119628906,
+          265.32330322265625,
+          228.78366088867188,
+          276.18975830078125,
+          "\u0007 \b \b \t \n \u000b \f\n\r \u000e \t \u000f \u0010 \u0011 \u000b\n\u0012 \r \u0013\n",
+          6,
+          0
+        ],
+        [
+          113.17459869384766,
+          58.60081100463867,
+          188.4188995361328,
+          148.48899841308594,
+          "\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 \u0010 \u0013 \u0019 \u001a\n\u000b\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 \u001b \u0013 \u0019 \u001a\n\u000b\u0014 \u0015 \b \u0016 \u001c \u000b \u001d \u0016 \u001e\n\u0017 \u000b \u0018 \u0016 \u0012 \u001f \u0013 \u0019 \u001a\n\u000b\u0014 \u0015 \b \u0016 \u001c \u000b \u001d \u0016 \u001e\n\u0017 \u000b \u0018 \u0016 \u0012 \u001f \u0013 \u0019 \u001a\n \u0014 \u0015 \b \u0016 \u001c \u000b \u001d \u0016 \u0007\n\u0017 \u000b \u0018 \u0016 \u0012 \u001f \u0013 \u0019 \u001a\n\u000b\u0014 \u0015 \b \u0016 \u001c \u000b \u001d \u0016 \u0007\n\u0017 \u000b \u0018 \u0016 \u0012 \u001f \u0013 \u0019 \u001a\n \u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 \f \u0013 \u0019 \u001a\n\u000b",
+          7,
+          0
+        ],
+        [
+          52.27677917480469,
+          78.267333984375,
+          67.24884033203125,
+          229.29522705078125,
+          "!\" \t \u000f \n \b \t \n \u001f \u0010 \u000f \n \u000e #\n\u001a \u0010 \n #\n\u0019 $ \u001a\n%\u000b\n\u0019 $ \u001a\n% \n",
+          8,
+          0
+        ],
+        [
+          50.06549835205078,
+          287.8389892578125,
+          295.53466796875,
+          315.0741271972656,
+          "FIG. 3. \u0001Color online\u0002 Measured electron and hole multiplication gain data\navailable in literature: \u0001a\u0002 Dupuis et al. \u0001Ref. 5\u0002, \u0001b\u0002 Carrano et al. \u0001Ref. 6\u0002,\n\u0001c\u0002 McClintock et al. \u0001Ref. 4\u0002, and \u0001d\u0002 Limb et al. \u0001Ref. 2\u0002.\n",
+          9,
+          0
+        ],
+        [
+          344.83990478515625,
+          242.2544403076172,
+          550.7572021484375,
+          264.4363098144531,
+          "\u0001\u0002 \u0001\n\u0003 \u0001\n\u0004 \u0001\n\u0005 \u0001\n\u0006 \u0001 \u0001\n\u0006 \u0002 \u0001\n\u0006",
+          10,
+          0
+        ],
+        [
+          339.62469482421875,
+          177.7721405029297,
+          344.81707763671875,
+          187.13624572753906,
+          "\u0006 \u0001\n",
+          11,
+          0
+        ],
+        [
+          334.4327087402344,
+          113.63774871826172,
+          344.7940673828125,
+          123.00184631347656,
+          "\u0006 \u0001 \u0001\n",
+          12,
+          0
+        ],
+        [
+          329.2408142089844,
+          49.50273895263672,
+          344.7945556640625,
+          58.86684036254883,
+          "\u0006 \u0001 \u0001 \u0001\n",
+          13,
+          0
+        ],
+        [
+          409.32220458984375,
+          264.8070068359375,
+          486.02001953125,
+          274.1711120605469,
+          "\u0007 \b \b \t \n \u000b \f\n\r \u000e \t \u000f \u0010 \u0011 \u000b\n\u0012 \r \u0013\n",
+          14,
+          0
+        ],
+        [
+          371.88909912109375,
+          58.24085998535156,
+          452.7587890625,
+          149.9390106201172,
+          "\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 \u0010 \u0013 \u0019 \u001a\n\u000b\u001b \u001c \n \u001d \u001e\n\u000e \u001f  \u0019 !\n\"\u0019 \u001f \u000b \u0018 \u0016 \u0012 \u0010 \u0013\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 # \u0013\n\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\u0019 \u0017 \u000b \u0018 \u0016 \u0012 # \u0013\n\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 & \u000b ' \u0016 (\n\u0019 \u001a\n\u000b\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\u0019 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 \u001a\n\u000b\u0014 \u0015 \b \u0016 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 & \u000b ' \u0016 (\n\u0019 \u001a\n\u001c\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\u0019 \u0017 \u000b \u0018 \u0016 \u0012 % \u0013 \u0019 \u001a\n\u001c\u001b \u001c \n \u001d $ \u000e \u001f  \u0019 !\n\"\u0019 \u0017 \u000b \u0018 \u0016 \u0012 \f \u0013 \u0019 \u001a\n\u000b",
+          15,
+          0
+        ],
+        [
+          315.7695007324219,
+          94.33367919921875,
+          329.3103332519531,
+          230.9249267578125,
+          "!) \t \u000f \n \b \t \n % \u0010 \u000f \n \u000e *\n\u001a \u0010 \n *\n\u0019 + \u001a\n,\u000b\n\u0019 + \u001a\n,\u001c\n",
+          16,
+          0
+        ],
+        [
+          313.4833984375,
+          285.84326171875,
+          558.9662475585938,
+          398.3902587890625,
+          "FIG. 4. \u0001Color online\u0002 Comparison between the experimental electron and\nhole multiplication gains and the calculated values obtained using the pro-\nposed FBMC model: \u0001a\u0002 measured \u0001black pentagons\u0002 and calculated \u0001red\ndashed-dotted line\u0002 electron multiplication gains for the device of Dupuis et\nal. \u0001Ref. 5\u0002, \u0001b\u0002 measured \u0001red circles\u0002 and calculated \u0001dashed orange line\u0002\nelectron multiplication gains for the device reported by Carrano et al. \u0001Ref.\n6\u0002, \u0001c\u0002 measured \u0001green diamond\u0002 and calculated \u0001red solid line\u0002 hole mul-\ntiplication gains, measured \u0001blue crosses\u0002 and calculated \u0001black dashed-two-\ndotted line\u0002 electron multiplication gains for the device fabricated by Mc-\nClintock et al. \u0001Ref. 4\u0002, and \u0001d\u0002 calculated electron multiplication gain \u0001gray\ndashed-three-dotted line\u0002 for the device presented by Verghese et al. \u0001Ref.\n3\u0002.\n",
+          17,
+          0
+        ],
+        [
+          50.07305908203125,
+          25.41742515563965,
+          559.0077514648438,
+          33.58967590332031,
+          "063719-4\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n",
+          18,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 03 November 2026 05:28:16\n",
+          19,
+          0
+        ]
+      ],
+      "rendered": "rendered/ganII-p05.png"
+    },
+    {
+      "pdf_page": 6,
+      "captions": [
+        {
+          "number": 5,
+          "text_excerpt": "FIG. 5. \u0001Color online\u0002 Ionized dopant concentration of the device fabricated\nby Verghese et al. \u0001Ref. 3\u0002 in reverse bias.\n063719-5\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n"
+        }
+      ],
+      "text": "stant in the device, for example, as a result of a nonequilib-\nrium condition induced by an external applied voltage, then\nthe fraction of ionized acceptors may spatially change inside\nthe device. Figure 5 presents the calculated \u0001solid black line\u0002\nionized dopant concentration for the device structure of\nVerghese et al.3 in reverse bias conditions. The red dashed\nline is the acceptor concentration while the blue dotted-\ndashed is the donor concentration. It can be immediately\nnoticed that there are two “ﬁeld stop regions” on both sides\nof the intrinsic multiplication region. On the right side and\nclose to the edge of the multiplication region, as a result of\nthe reverse bias, the hole quasi-Fermi energy gets closer to\nthe valence band edge and the local acceptor ionization is\npractically complete. Moving toward the p-contact \u0001right\nside\u0002, where the device is quasineutral, the ionized acceptor\nconcentration drops to the equilibrium value. Therefore, the\nelectric ﬁeld is effectively screened by the p-layer and con-\nﬁned in the multiplication region. A similar argument holds\nfor the n-side of the device, although the lower activation\nenergy of the donor makes the role of the partial ionization\nless relevant in this case. According to our FBMC model the\nbreakdown of the APD fabricated by Verghese et al.3 occurs\nat a voltage equal to 97 V at T=300 K. The result we ob-\ntained is within 5% from the value reported by Verghese et\nal.3 \u0001101 V\u0002. The calculated electron multiplication gain for\nthe same device is also reported in Fig. 4 \u0001gray dashed-three-\ndotted line\u0002.\nDupuis and co-workers2,5 recently presented a set of\nmeasured electron multiplication gains of front-illuminated\nGaN APDs. As in the case of the previous device, these\nemploy a thin \u0001100 nm\u0002 heavily p-doped GaN layer. As re-\nported in Ref. 5 the hole concentration of similar layers\ngrown on sapphire was 1\u00011018 cm−3, which, for MOCVD\ngrown GaN, can be obtained assuming a total acceptor con-\ncentration in the range \u00012–5\u0002\u00011019 cm−3 and an ionization\nfraction around 2%–5%. Also in this case, as it was for the\ndevice of Verghese et al.,3 the electric ﬁeld is effectively\nconﬁned in the unintentionally doped region by the complete\nionization of the acceptors in the p-side next to the depletion\nregion. The calculated gain values for an \u0007260 nm thick\nmultiplication region are reported in Fig. 4 \u0001red dotted-\ndashed line\u0002, and are within 2 V of the measured data.\nMcClintock et al.4 fabricated back-illuminated GaN\nAPDs from PIN GaN heteroepitaxial structures on transpar-\nent AlN templates and measured both the electron- and hole-\ninitiated multiplication gains for two APD structures. The\nﬁrst structure, thereafter identiﬁed as A, consists of a 0.1 \u0003m\nthick, 2\u00011018 cm−3 n-doped layer grown on an AlN buffer;\na 0.2 \u0003m intrinsic layer with a residual donor concentration\nequal to 1016 cm−3; and a 0.1 \u0003m thick, 3\u00011018 cm−3\np-doped layer. The second device structure, thereafter iden-\ntiﬁed as B, is composed of a 0.4 \u0003m thick, 2\u00011018 cm−3\nn-doped layer; a 0.15 \u0003m intrinsic layer with a residual do-\nnor concentration equal to 1016 cm−3; and a 0.285 \u0003m\nthick, 3\u00011018 cm−3 p-doped layer. Since the excitation\nwavelength used in the experimental setup was 244 nm, both\ncarrier species are injected with a signiﬁcant initial energy. In\nfact, photons at this wavelength have an energy equal to 5.08\neV, and, since the band gap for wurtzite GaN is 3.52 eV, the\nenergy in excess is redistributed between the electron-hole\npair, according to the momentum conservation rule. It is im-\nportant to include this aspect in the numerical simulation\nsince the multiplication factor and the excess noise critically\ndepend on the initial carrier energy. The GaN absorption\ncoefﬁcient34 for incident photons with energy around 5 eV is\nabout 2\u0001105 cm−1. Therefore we can safely assume that the\nincident beam is almost entirely absorbed in the ﬁrst 50 nm\nregion \u0001p-type or n-type\u0002 of the structure. This justiﬁes our\nassumption of pure electron \u0001hole\u0002 injection since only mi-\nnority carriers reach the multiplication region.\nThe calculated electron multiplication gain of structure B\nis presented in Fig. 4 \u0001black dashed-two-dotted line\u0002, and it is\nin good agreement with the measured values \u0001blue crosses\u0002.\nThe calculated hole multiplication gain \u0001red solid line\u0002 for\nthe same structure agrees well with the experimental data up\nto a gain of 4, above which the model predicts a higher gain\nthan the experimental data. It is also important to point out\nthat the voltage difference between theoretical and experi-\nmental hole gains is 4 V, which is less than 5% error. We\nbelieve that this is within the experimental error and device-\nto-device variation.\nTurning our attention to device A, we can immediately\nnotice that the gain-voltage characteristics reported in Ref. 4\nincrease much more slowly when compared to other APDs\nand, in particular, device B. Furthermore, from the analysis\nof the multiplication and dark current data in Ref. 4, it is not\nclear if this device actually reaches breakdown, if the gain\nsaturates, or if it simply exhibits an unusually high reverse\ndark current. Moreover, the nominal multiplication region\nthickness of 200 nm would place the breakdown voltage be-\ntween 85 and 90 V, while the experimental data seem to\nindicate that the breakdown occurs, if it does, beyond 110 V.\nWe will postpone any investigation on device A until more\nexperimental information on this structure is made available.\nThe last device we have analyzed was presented by\nLimb et al.2 and has a multiplication region with a nominal\nthickness of 300 nm with the remaining features similar to\n\u0001\n\u0001 \u0002 \u0003\n\u0001 \u0002 \u0004\n\u0001 \u0002 \u0005\n\u0001 \u0002 \u0006\n\u0001 \u0002 \u0007\n\u0001 \u0002 \b\n\u0003 \u0001\n\u0003 \u0006\n\u0003 \u0001\n\u0003 \u0007\n\u0003 \u0001\n\u0003 \b\n\u0003 \u0001\n\u0003 \t\n\u0003 \u0001\n\u0003 \n\u0003 \u0001\n\u0003 \u000b\n\u0003 \u0001\n\u0004 \u0001\n\f \r \u0001 \u000e\n\u000f\n\u0010 \u0011 \u0012 \u0013 \u0014 \u0012 \u0015 \u0016 \u0017 \u0015 \u0018 \u0011 \u0012\n\r \u0013 \u000e\n\u0019 \u0005 \u000f\n\u001a\n\u001b\n\u001a\n\u001c\n\u001d \u001a \u001b\n\u001e \u0019 \u001a\n\u001d\u001c\n\u0019\n\u001f\n\u0001\n\u001a\nFIG. 5. \u0001Color online\u0002 Ionized dopant concentration of the device fabricated\nby Verghese et al. \u0001Ref. 3\u0002 in reverse bias.\n063719-5\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n",
+      "blocks": [
+        [
+          50.06317138671875,
+          303.040283203125,
+          295.5632629394531,
+          758.4998779296875,
+          "stant in the device, for example, as a result of a nonequilib-\nrium condition induced by an external applied voltage, then\nthe fraction of ionized acceptors may spatially change inside\nthe device. Figure 5 presents the calculated \u0001solid black line\u0002\nionized dopant concentration for the device structure of\nVerghese et al.3 in reverse bias conditions. The red dashed\nline is the acceptor concentration while the blue dotted-\ndashed is the donor concentration. It can be immediately\nnoticed that there are two “ﬁeld stop regions” on both sides\nof the intrinsic multiplication region. On the right side and\nclose to the edge of the multiplication region, as a result of\nthe reverse bias, the hole quasi-Fermi energy gets closer to\nthe valence band edge and the local acceptor ionization is\npractically complete. Moving toward the p-contact \u0001right\nside\u0002, where the device is quasineutral, the ionized acceptor\nconcentration drops to the equilibrium value. Therefore, the\nelectric ﬁeld is effectively screened by the p-layer and con-\nﬁned in the multiplication region. A similar argument holds\nfor the n-side of the device, although the lower activation\nenergy of the donor makes the role of the partial ionization\nless relevant in this case. According to our FBMC model the\nbreakdown of the APD fabricated by Verghese et al.3 occurs\nat a voltage equal to 97 V at T=300 K. The result we ob-\ntained is within 5% from the value reported by Verghese et\nal.3 \u0001101 V\u0002. The calculated electron multiplication gain for\nthe same device is also reported in Fig. 4 \u0001gray dashed-three-\ndotted line\u0002.\nDupuis and co-workers2,5 recently presented a set of\nmeasured electron multiplication gains of front-illuminated\nGaN APDs. As in the case of the previous device, these\nemploy a thin \u0001100 nm\u0002 heavily p-doped GaN layer. As re-\nported in Ref. 5 the hole concentration of similar layers\ngrown on sapphire was 1\u00011018 cm−3, which, for MOCVD\ngrown GaN, can be obtained assuming a total acceptor con-\ncentration in the range \u00012–5\u0002\u00011019 cm−3 and an ionization\nfraction around 2%–5%. Also in this case, as it was for the\ndevice of Verghese et al.,3 the electric ﬁeld is effectively\nconﬁned in the unintentionally doped region by the complete\n",
+          0,
+          0
+        ],
+        [
+          313.4818115234375,
+          50.02866744995117,
+          558.981689453125,
+          192.91151428222656,
+          "ionization of the acceptors in the p-side next to the depletion\nregion. The calculated gain values for an \u0007260 nm thick\nmultiplication region are reported in Fig. 4 \u0001red dotted-\ndashed line\u0002, and are within 2 V of the measured data.\nMcClintock et al.4 fabricated back-illuminated GaN\nAPDs from PIN GaN heteroepitaxial structures on transpar-\nent AlN templates and measured both the electron- and hole-\ninitiated multiplication gains for two APD structures. The\nﬁrst structure, thereafter identiﬁed as A, consists of a 0.1 \u0003m\nthick, 2\u00011018 cm−3 n-doped layer grown on an AlN buffer;\na 0.2 \u0003m intrinsic layer with a residual donor concentration\nequal to 1016 cm−3; and a 0.1 \u0003m thick, 3\u00011018 cm−3\n",
+          1,
+          0
+        ],
+        [
+          313.48431396484375,
+          194.9051971435547,
+          558.9553833007812,
+          217.0569610595703,
+          "p-doped layer. The second device structure, thereafter iden-\ntiﬁed as B, is composed of a 0.4 \u0003m thick, 2\u00011018 cm−3\n",
+          2,
+          0
+        ],
+        [
+          313.48248291015625,
+          218.78358459472656,
+          558.985595703125,
+          758.545166015625,
+          "n-doped layer; a 0.15 \u0003m intrinsic layer with a residual do-\nnor concentration equal to 1016 cm−3; and a 0.285 \u0003m\nthick, 3\u00011018 cm−3 p-doped layer. Since the excitation\nwavelength used in the experimental setup was 244 nm, both\ncarrier species are injected with a signiﬁcant initial energy. In\nfact, photons at this wavelength have an energy equal to 5.08\neV, and, since the band gap for wurtzite GaN is 3.52 eV, the\nenergy in excess is redistributed between the electron-hole\npair, according to the momentum conservation rule. It is im-\nportant to include this aspect in the numerical simulation\nsince the multiplication factor and the excess noise critically\ndepend on the initial carrier energy. The GaN absorption\ncoefﬁcient34 for incident photons with energy around 5 eV is\nabout 2\u0001105 cm−1. Therefore we can safely assume that the\nincident beam is almost entirely absorbed in the ﬁrst 50 nm\nregion \u0001p-type or n-type\u0002 of the structure. This justiﬁes our\nassumption of pure electron \u0001hole\u0002 injection since only mi-\nnority carriers reach the multiplication region.\nThe calculated electron multiplication gain of structure B\nis presented in Fig. 4 \u0001black dashed-two-dotted line\u0002, and it is\nin good agreement with the measured values \u0001blue crosses\u0002.\nThe calculated hole multiplication gain \u0001red solid line\u0002 for\nthe same structure agrees well with the experimental data up\nto a gain of 4, above which the model predicts a higher gain\nthan the experimental data. It is also important to point out\nthat the voltage difference between theoretical and experi-\nmental hole gains is 4 V, which is less than 5% error. We\nbelieve that this is within the experimental error and device-\nto-device variation.\nTurning our attention to device A, we can immediately\nnotice that the gain-voltage characteristics reported in Ref. 4\nincrease much more slowly when compared to other APDs\nand, in particular, device B. Furthermore, from the analysis\nof the multiplication and dark current data in Ref. 4, it is not\nclear if this device actually reaches breakdown, if the gain\nsaturates, or if it simply exhibits an unusually high reverse\ndark current. Moreover, the nominal multiplication region\nthickness of 200 nm would place the breakdown voltage be-\ntween 85 and 90 V, while the experimental data seem to\nindicate that the breakdown occurs, if it does, beyond 110 V.\nWe will postpone any investigation on device A until more\nexperimental information on this structure is made available.\nThe last device we have analyzed was presented by\nLimb et al.2 and has a multiplication region with a nominal\nthickness of 300 nm with the remaining features similar to\n",
+          3,
+          0
+        ],
+        [
+          70.21649932861328,
+          215.11778259277344,
+          277.7021789550781,
+          238.5020751953125,
+          "\u0001\u0001 \u0002 \u0003\n\u0001 \u0002 \u0004\n\u0001 \u0002 \u0005\n\u0001 \u0002 \u0006\n\u0001 \u0002 \u0007\n\u0001 \u0002 \b\n\u0003 \u0001\n\u0003 \u0006\n",
+          4,
+          0
+        ],
+        [
+          70.21649932861328,
+          187.0535125732422,
+          87.2176513671875,
+          202.35736083984375,
+          "\u0003 \u0001\n\u0003 \u0007\n",
+          5,
+          0
+        ],
+        [
+          70.21649932861328,
+          159.3959197998047,
+          87.2176513671875,
+          174.69976806640625,
+          "\u0003 \u0001\n\u0003 \b\n",
+          6,
+          0
+        ],
+        [
+          70.21649932861328,
+          131.73851013183594,
+          87.2176513671875,
+          147.04205322265625,
+          "\u0003 \u0001\n\u0003 \t\n",
+          7,
+          0
+        ],
+        [
+          70.21649932861328,
+          104.10746765136719,
+          87.2176513671875,
+          119.41204833984375,
+          "\u0003 \u0001\n\u0003 \n",
+          8,
+          0
+        ],
+        [
+          70.21649932861328,
+          76.45048522949219,
+          87.2176513671875,
+          91.75408935546875,
+          "\u0003 \u0001\n\u0003 \u000b\n",
+          9,
+          0
+        ],
+        [
+          70.21649932861328,
+          52.6262092590332,
+          76.58808135986328,
+          64.12310791015625,
+          "\u0003 \u0001\n",
+          10,
+          0
+        ],
+        [
+          82.96070098876953,
+          48.81950759887695,
+          87.2176513671875,
+          56.466007232666016,
+          "\u0004 \u0001\n",
+          11,
+          0
+        ],
+        [
+          176.21060180664062,
+          238.90879821777344,
+          204.46432495117188,
+          251.13775634765625,
+          "\f \r \u0001 \u000e\n\u000f",
+          12,
+          0
+        ],
+        [
+          51.58287811279297,
+          98.21270751953125,
+          68.04187774658203,
+          200.0308837890625,
+          "\u0010 \u0011 \u0012 \u0013 \u0014 \u0012 \u0015 \u0016 \u0017 \u0015 \u0018 \u0011 \u0012\n\r \u0013 \u000e\n\u0019 \u0005 \u000f\n",
+          13,
+          0
+        ],
+        [
+          117.01750183105469,
+          162.28086853027344,
+          153.56857299804688,
+          220.80113220214844,
+          "\u001a\u001b\u001a\u001c\u001d \u001a \u001b\n\u001e \u0019 \u001a\n\u001d\u001c\n\u0019",
+          14,
+          0
+        ],
+        [
+          120.13611602783203,
+          70.76065826416016,
+          255.95660400390625,
+          78.65233612060547,
+          "\u001f\u0001\u001a",
+          15,
+          0
+        ],
+        [
+          50.06549072265625,
+          262.89410400390625,
+          295.5338134765625,
+          280.6501770019531,
+          "FIG. 5. \u0001Color online\u0002 Ionized dopant concentration of the device fabricated\nby Verghese et al. \u0001Ref. 3\u0002 in reverse bias.\n",
+          16,
+          0
+        ],
+        [
+          50.06549835205078,
+          25.4177303314209,
+          559.0001831054688,
+          33.58998107910156,
+          "063719-5\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n",
+          17,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 03 November 2026 05:28:16\n",
+          18,
+          0
+        ]
+      ],
+      "rendered": "rendered/ganII-p06.png"
+    },
+    {
+      "pdf_page": 7,
+      "captions": [],
+      "text": "the one presented by Dupuis et al.5 The measured data for\nthis APD indicated that the onset of the avalanche break-\ndown occurs for an applied voltage of 80 V and a gain of\n1000 at 87.6 V. Based on our numerical model such a device\nwith a 300 nm wide multiplication region would have a\nbreakdown voltage between 110 and 120 V depending on the\ndetails of the structure. We also note that the measured\nbreakdown voltage for this APD is lower than the one pre-\nsented by the same group5 with a narrower multiplication\nregion. The experimental result presented by Dupuis et al.,5\nwhose device exhibits a nearly theoretical behavior, is prob-\nably due to the very good quality of their material and the\nuse of a bulk GaN substrate. We believe that, because of the\nexcellent multiplication characteristic that this device exhib-\nits, the discrepancy may be traced back to the on wafer thick-\nness variation of the multiplication layer. In any case, addi-\ntional information of the device structure is needed to\nperform a more detailed comparison between theoretical and\nexperimental data.\nIII. DEAD SPACE MULTIPLICATION THEORY\nIn Sec. II, we have shown that the FBMC model pre-\nsented in Ref. 18 can predict with reasonable accuracy the\nexperimental gain and breakdown voltage properties of fab-\nricated GaN APD structures. However, FBMC simulations\nare computationally intensive. In this section, based on our\nFBMC results, we set up an efﬁcient macroscopic model for\nthe design and optimization of GaN APDs. Several macro-\nscopic approaches have been developed to compute the gain\nand noise characteristics of APDs. The precursor of all these\nmethods is the conventional multiplication theory developed\nby McIntyre.35 A fundamental assumption implicit in this\nmodel is that the probability of impact ionization by a carrier\nis independent of its ionization history; i.e., carrier multipli-\ncation is treated as a local process in which the ionization\ncoefﬁcients are functions only of the local value of the elec-\ntric ﬁeld. From a physical point of view, however, a newly\ngenerated carrier must travel some distance, the dead space,\nin order to build up sufﬁcient energy to initiate an ionization.\nAs many authors20,36 pointed out, the local ionization model\noverestimates the gain and noise ﬁgures in thin structures in\nwhich the dead space is a signiﬁcant fraction of the multipli-\ncation region. Recently, history dependent models have been\nproposed in literature to deal with the NL nature of the im-\npact ionization process.37,38 A rigorous account of dead space\neffects can be obtained by using the recursive technique de-\nveloped by Hayat et al.20,39 Key aspects of the NL model are\nthe concepts of dead space and the carrier enabled impact\nionization coefﬁcients.40–42 These enabled coefﬁcients are\ndeﬁned as the ionization probability per unit distance expe-\nrienced by carriers after traveling the dead space distance.\nHaving computed the device-independent enabled ionization\ncoefﬁcients and dead space distances from our FBMC simu-\nlations, we will develop an efﬁcient recurrence equation\nmodel for the APD structures considered in Sec. II B.\nA. The universal model for the ionization coefﬁcients\nof enabled carriers\nConsider a multiplication region extending from x=0 to\nx=W with a nonuniform electric ﬁeld in the multiplication\nregion pointing along the −x direction. Electrons travel from\nleft to right and holes from right to left. An electron injected\nat x=0 will travel a distance equal to the dead space before it\nwill reach a nonzero probability to create a new pair by im-\npact ionization. After a random distance an impact ionization\noccurs. Following an ionization event, an electron-hole pair\nis generated, so that the hot ionizing electron is replaced with\ntwo cold electrons and one cold hole. Such new carriers are\nthen accelerated under the effect of the electric ﬁeld and may\nionize similarly to their parents. The process terminates\nwhen all possible carriers have reached the edges of the mul-\ntiplication region. Suppose that an electron \u0001hole\u0002 is gener-\nated at location x and let Xe\u0001x\u0002\u0003Xh\u0001x\u0002\u0004 be the random distance\nat which the impact ionization occurs. The probability den-\nsity function \u0001PDF\u0002 of the random free-path distance is de-\nﬁned as the probability that a carrier undergoes the ﬁrst ion-\nization collision at the spatial coordinate \u0005 within the\nincremental length d\u0005, given that the particle was generated\nat x. Assuming a hard ionization threshold, the ionization\nprobability density can be modeled as20\nhe\u0001x,\u0005\u0002 = u\u0003\u0005 −de\u0001x\u0002\u0004\u0006en\u0001x + \u0005\u0002e−\bde\u0001x\u0002\n\u0005\n\u0006en\u0001x+\u0007\u0002d\u0007,\n\u00011a\u0002\nhh\u0001x,\u0005\u0002 = u\u0003\u0005 −dh\u0001x\u0002\u0004\ben\u0001x −\u0005\u0002e−\bdh\u0001x\u0002\n\u0005\n\ben\u0001x−\u0007\u0002d\u0007,\n\u00011b\u0002\nwhere u\u0001x\u0002 is the unit step function \u0003u\u0001x\u0002=1 if x\t0, and\nu\u0001x\u0002=0\notherwise\u0004,\nde\u0001x\u0002\nand\ndh\u0001x\u0002\nare\nthe\nposition-\ndependent electron and hole dead spaces, and \u0006en\u0001x\u0002 and\n\ben\u0001x\u0002 are the so called enabled ionization coefﬁcients of\nelectrons and holes, respectively. Equation \u00011\u0002 assumes that\nthe ionization probability density is equal to zero for dis-\ntances smaller than the dead space \u0001hard-threshold limit\u0002,\nwhile for \u0005 larger than the dead space, the PDF is the prod-\nuct of the enabled ionization coefﬁcient and the survival\nprobability that the carrier has traveled from x to \u0005 without\nundergoing any ionization collision.\nA more realistic form of the ionization probability den-\nsity for a given electric ﬁeld proﬁle can be evaluated within\nthe framework of the FBMC model. In particular this can be\nobtained by simulating an ensemble of particles, starting\nfrom thermal equilibrium, and collecting the statistics on the\ndistances at which the ﬁrst impact ionization event occurs.\nAs an example, Fig. 6 compares the calculated electron and\nhole ionization probability densities with analytical hard-\nthreshold approximation \u00011\u0002 for a constant electric ﬁeld of 4\nMV/cm.\nIt is important to note that the enabled ionization coefﬁ-\ncients in Eq. \u00011\u0002 are different from the bulk coefﬁcients \u0006\nand \b introduced in Part I. The Monte Carlo determined bulk\ncoefﬁcients \u0006 and \b are deﬁned as the reciprocal of the mean\nfree path between ionizing collisions, and, therefore, they\ninclude the dead space. The NL coefﬁcients \u0006en and \ben cor-\nrespond to enabled carriers that have traveled the dead space,\nand they can be extracted from the bulk ionization coefﬁcient\nas43\n063719-6\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n",
+      "blocks": [
+        [
+          50.06427001953125,
+          45.39359664916992,
+          295.5430603027344,
+          168.7657012939453,
+          "the one presented by Dupuis et al.5 The measured data for\nthis APD indicated that the onset of the avalanche break-\ndown occurs for an applied voltage of 80 V and a gain of\n1000 at 87.6 V. Based on our numerical model such a device\nwith a 300 nm wide multiplication region would have a\nbreakdown voltage between 110 and 120 V depending on the\ndetails of the structure. We also note that the measured\nbreakdown voltage for this APD is lower than the one pre-\nsented by the same group5 with a narrower multiplication\nregion. The experimental result presented by Dupuis et al.,5\n",
+          0,
+          0
+        ],
+        [
+          50.06549835205078,
+          170.8607635498047,
+          295.55230712890625,
+          277.4178466796875,
+          "whose device exhibits a nearly theoretical behavior, is prob-\nably due to the very good quality of their material and the\nuse of a bulk GaN substrate. We believe that, because of the\nexcellent multiplication characteristic that this device exhib-\nits, the discrepancy may be traced back to the on wafer thick-\nness variation of the multiplication layer. In any case, addi-\ntional information of the device structure is needed to\nperform a more detailed comparison between theoretical and\nexperimental data.\n",
+          1,
+          0
+        ],
+        [
+          50.06549835205078,
+          326.6625671386719,
+          249.8309783935547,
+          336.14166259765625,
+          "III. DEAD SPACE MULTIPLICATION THEORY\n",
+          2,
+          0
+        ],
+        [
+          50.06452178955078,
+          350.4184875488281,
+          295.5631408691406,
+          758.4988403320312,
+          "In Sec. II, we have shown that the FBMC model pre-\nsented in Ref. 18 can predict with reasonable accuracy the\nexperimental gain and breakdown voltage properties of fab-\nricated GaN APD structures. However, FBMC simulations\nare computationally intensive. In this section, based on our\nFBMC results, we set up an efﬁcient macroscopic model for\nthe design and optimization of GaN APDs. Several macro-\nscopic approaches have been developed to compute the gain\nand noise characteristics of APDs. The precursor of all these\nmethods is the conventional multiplication theory developed\nby McIntyre.35 A fundamental assumption implicit in this\nmodel is that the probability of impact ionization by a carrier\nis independent of its ionization history; i.e., carrier multipli-\ncation is treated as a local process in which the ionization\ncoefﬁcients are functions only of the local value of the elec-\ntric ﬁeld. From a physical point of view, however, a newly\ngenerated carrier must travel some distance, the dead space,\nin order to build up sufﬁcient energy to initiate an ionization.\nAs many authors20,36 pointed out, the local ionization model\noverestimates the gain and noise ﬁgures in thin structures in\nwhich the dead space is a signiﬁcant fraction of the multipli-\ncation region. Recently, history dependent models have been\nproposed in literature to deal with the NL nature of the im-\npact ionization process.37,38 A rigorous account of dead space\neffects can be obtained by using the recursive technique de-\nveloped by Hayat et al.20,39 Key aspects of the NL model are\nthe concepts of dead space and the carrier enabled impact\nionization coefﬁcients.40–42 These enabled coefﬁcients are\ndeﬁned as the ionization probability per unit distance expe-\nrienced by carriers after traveling the dead space distance.\nHaving computed the device-independent enabled ionization\ncoefﬁcients and dead space distances from our FBMC simu-\nlations, we will develop an efﬁcient recurrence equation\nmodel for the APD structures considered in Sec. II B.\n",
+          3,
+          0
+        ],
+        [
+          313.4833984375,
+          49.39174270629883,
+          555.2098999023438,
+          69.84667205810547,
+          "A. The universal model for the ionization coefﬁcients\nof enabled carriers\n",
+          4,
+          0
+        ],
+        [
+          313.48126220703125,
+          77.97044372558594,
+          558.9752197265625,
+          339.5732727050781,
+          "Consider a multiplication region extending from x=0 to\nx=W with a nonuniform electric ﬁeld in the multiplication\nregion pointing along the −x direction. Electrons travel from\nleft to right and holes from right to left. An electron injected\nat x=0 will travel a distance equal to the dead space before it\nwill reach a nonzero probability to create a new pair by im-\npact ionization. After a random distance an impact ionization\noccurs. Following an ionization event, an electron-hole pair\nis generated, so that the hot ionizing electron is replaced with\ntwo cold electrons and one cold hole. Such new carriers are\nthen accelerated under the effect of the electric ﬁeld and may\nionize similarly to their parents. The process terminates\nwhen all possible carriers have reached the edges of the mul-\ntiplication region. Suppose that an electron \u0001hole\u0002 is gener-\nated at location x and let Xe\u0001x\u0002\u0003Xh\u0001x\u0002\u0004 be the random distance\nat which the impact ionization occurs. The probability den-\nsity function \u0001PDF\u0002 of the random free-path distance is de-\nﬁned as the probability that a carrier undergoes the ﬁrst ion-\nization collision at the spatial coordinate \u0005 within the\nincremental length d\u0005, given that the particle was generated\nat x. Assuming a hard ionization threshold, the ionization\nprobability density can be modeled as20\n",
+          5,
+          0
+        ],
+        [
+          330.4458923339844,
+          347.392578125,
+          558.767578125,
+          363.3270568847656,
+          "he\u0001x,\u0005\u0002 = u\u0003\u0005 −de\u0001x\u0002\u0004\u0006en\u0001x + \u0005\u0002e−\bde\u0001x\u0002\n\u0005\n\u0006en\u0001x+\u0007\u0002d\u0007,\n\u00011a\u0002\n",
+          6,
+          0
+        ],
+        [
+          330.4449768066406,
+          376.1585693359375,
+          558.7667846679688,
+          392.0930480957031,
+          "hh\u0001x,\u0005\u0002 = u\u0003\u0005 −dh\u0001x\u0002\u0004\ben\u0001x −\u0005\u0002e−\bdh\u0001x\u0002\n\u0005\n\ben\u0001x−\u0007\u0002d\u0007,\n\u00011b\u0002\n",
+          7,
+          0
+        ],
+        [
+          312.92950439453125,
+          400.61785888671875,
+          560.9725952148438,
+          758.51416015625,
+          "where u\u0001x\u0002 is the unit step function \u0003u\u0001x\u0002=1 if x\t0, and\nu\u0001x\u0002=0\notherwise\u0004,\nde\u0001x\u0002\nand\ndh\u0001x\u0002\nare\nthe\nposition-\ndependent electron and hole dead spaces, and \u0006en\u0001x\u0002 and\n\ben\u0001x\u0002 are the so called enabled ionization coefﬁcients of\nelectrons and holes, respectively. Equation \u00011\u0002 assumes that\nthe ionization probability density is equal to zero for dis-\ntances smaller than the dead space \u0001hard-threshold limit\u0002,\nwhile for \u0005 larger than the dead space, the PDF is the prod-\nuct of the enabled ionization coefﬁcient and the survival\nprobability that the carrier has traveled from x to \u0005 without\nundergoing any ionization collision.\nA more realistic form of the ionization probability den-\nsity for a given electric ﬁeld proﬁle can be evaluated within\nthe framework of the FBMC model. In particular this can be\nobtained by simulating an ensemble of particles, starting\nfrom thermal equilibrium, and collecting the statistics on the\ndistances at which the ﬁrst impact ionization event occurs.\nAs an example, Fig. 6 compares the calculated electron and\nhole ionization probability densities with analytical hard-\nthreshold approximation \u00011\u0002 for a constant electric ﬁeld of 4\nMV/cm.\nIt is important to note that the enabled ionization coefﬁ-\ncients in Eq. \u00011\u0002 are different from the bulk coefﬁcients \u0006\nand \b introduced in Part I. The Monte Carlo determined bulk\ncoefﬁcients \u0006 and \b are deﬁned as the reciprocal of the mean\nfree path between ionizing collisions, and, therefore, they\ninclude the dead space. The NL coefﬁcients \u0006en and \ben cor-\nrespond to enabled carriers that have traveled the dead space,\nand they can be extracted from the bulk ionization coefﬁcient\nas43\n",
+          8,
+          0
+        ],
+        [
+          50.06549835205078,
+          25.41876792907715,
+          559.0001831054688,
+          33.59101867675781,
+          "063719-6\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n",
+          9,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 03 November 2026 05:28:16\n",
+          10,
+          0
+        ]
+      ]
+    },
+    {
+      "pdf_page": 8,
+      "captions": [
+        {
+          "number": 6,
+          "text_excerpt": "FIG. 6. \u0001Color online\u0002 Ionization PDF computed with the FBMC method\n\u0001solid line\u0002 and with hard-threshold model \u00011\u0002 \u0001dashed line\u0002 for a uniform\nelectric ﬁeld of 4 MV/cm. Electron-hole pairs are created at x=0 \u0003m.\nTABLE II. Fitting parameters for the enabled electron and hole ionization\ncoefﬁcients along the \u000b−A and the corresponding threshold energies deﬁned\nin Sec. III A.\nElectrons\nUnits\n\u000b−A\nAe\nen\ncm−1\n6.138\u0001105\nEe\nen\nV/cm\n6.656\u0001106\nme\nen\n1.562\nEie\neV\n3.5\nHoles\nUnits\n\u000b−A\nAh\nen\ncm−1\n4.181\u0001106\nEh\nen\nV/cm\n1.181\u0001107\nmh\nen\n1.244\nEih\neV\n3.5\n063719-7\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n"
+        }
+      ],
+      "text": "1/\u0006en = 1/\u0006 −de,\n\u00012a\u0002\n1/\ben = 1/\b −dh.\n\u00012b\u0002\nThe electron and hole dead spaces de and dh can be estimated\nas a function of the applied electric ﬁeld E from the ioniza-\ntion PDFs computed with the FBMC method. The depen-\ndence of the dead space on the applied electric ﬁeld E can be\nﬁtted for convenience with a simple ballistic model40\nde,h = Eie,h\nqE ,\n\u00013\u0002\nwhere Eie and Eih are the ionization threshold energies for\nelectrons and holes, respectively, and q is the electron\ncharge.40,41 The dependence of the enabled electron and hole\nionization coefﬁcients \u0006en and \ben on the electric ﬁeld E is\noften modeled as44\n\u0006en,\ben = Ae,h\nen exp\t−\nEe,h\nen\nE \nme,h\nen\n.\n\u00014\u0002\nThe ﬁtting parameters Ae,h\nen , Ee,h\nen , me,h\nen , and Eie,h for electrons\nand holes are reported in Table II. The calculated material-\nspeciﬁc ionization coefﬁcients of the enabled carriers do not\ndepend on the device structure for which they are evaluated,\nand they are shown to be a universal property of the material.\nWith the use of universal model \u00014\u0002 in conjunction with the\ntheory of recurrence equations, it is possible to derive a\nsimple analytical model, which accurately reproduces the\nAPD gain characteristics predicted by computationally inten-\nsive FBMC simulations.\nB. Recurrence equations\nLet Z\u0001x\u0002 be the total number of electrons and holes gen-\nerated by an electron injected at position x, including the\ninitiating electron itself. Similarly we deﬁne Y\u0001x\u0002 as the total\nnumber of electrons and holes generated by a hole injected at\nposition x, including the hole itself. The total number of\nelectron-hole pairs generated within the device as a result of\nthe original carrier pair at location x, including the original\nelectron-hole pair that initiated the entire multiplication pro-\ncess, is a random number M\u0001x\u0002 deﬁned as20\nM\u0001x\u0002 = Z\u0001x\u0002 + Y\u0001x\u0002\n2\n.\n\u00015\u0002\nOur objective is to determine the statistics of M. The aver-\nages of Z\u0001x\u0002 and Y\u0001x\u0002 denoted by z\u0001x\u0002 and y\u0001x\u0002, respectively,\nobey the following recurrence equations:20\nz\u0001x\u0002 = 1 −\u000b\n−\u0004\nW−x\nhe\u0001x,\n\u0002d\n+\u000b\nx\nW\n\f2z\u0001\n\u0002 + y\u0001\n\u0002\rhe\u0001x,\n −x\u0002d\n,\n\u00016a\u0002\ny\u0001x\u0002 = 1 −\u000b\n−\u0004\nx\nhh\u0001x,\n\u0002d\n+\u000b\n0\nx\n\f2y\u0001\n\u0002 + z\u0001\n\u0002\rhh\u0001x,x −\n\u0002d\n,\n\u00016b\u0002\nwith the boundary conditions z\u0001W\u0002=1 and y\u00010\u0002=1. If the\nelectron-hole pair is injected at x=0, the gain of the device is\nG = M\u00010\u0002 = Z\u00010\u0002 + Y\u00010\u0002\n2\n.\n\u00017\u0002\nSince a hole at x=0 does not travel into the device and can-\nnot ionize, Y\u00010\u0002=1 and\nG = M\u00010\u0002 = Z\u00010\u0002 + 1\n2\n.\n\u00018\u0002\nThe mean gain \u0005G\u0006 is therefore given by\n\u0005G\u0006 = z\u00010\u0002 + 1\n2\n.\n\u00019\u0002\nA similar expression for \u0005G\u0006 applies if the avalanche multi-\nplication process is initiated by an electron-hole pair injected\n\u0001 \u0002 \u0003 \u0004\n\u0001 \u0002 \u0003 \u0005\n\u0002\n\u0002 \u0003 \u0005\n\u0002 \u0003 \u0004\n\u0002\n\u0005\n\u0004\n\u0006\n\u0007\n\b \u0002\n\t \n \u0001 \u000b\n\f\n\r \u000e \u000f \u0010 \u0011 \u0012 \u0013 \u0010 \u000e \u000f\n\u0014 \u0015 \u000e \u0016 \u0012 \u0016 \u0010 \u0017 \u0010 \u0013 \u0018 \u0019 \u001a \u000f \u001b \u0010 \u0013 \u0018\n\u001c\n\u000e \u000f \u0013 \u001a\n\u001d \u0012 \u0015 \u0017 \u000e\n\u001e \u0012 \u0015 \u001f \u0001  ! \u0015 \u001a \u001b ! \u000e \u0017 \u001f\n!\n\" \t #\n\u001a\n!\n\" \t #\n!\n$ \u0017 \u001a % \u0013 \u0015 \u000e \u000f \u001b\n\u001e \u000e \u0017 \u001a \u001b\nFIG. 6. \u0001Color online\u0002 Ionization PDF computed with the FBMC method\n\u0001solid line\u0002 and with hard-threshold model \u00011\u0002 \u0001dashed line\u0002 for a uniform\nelectric ﬁeld of 4 MV/cm. Electron-hole pairs are created at x=0 \u0003m.\nTABLE II. Fitting parameters for the enabled electron and hole ionization\ncoefﬁcients along the \u000b−A and the corresponding threshold energies deﬁned\nin Sec. III A.\nElectrons\nUnits\n\u000b−A\nAe\nen\ncm−1\n6.138\u0001105\nEe\nen\nV/cm\n6.656\u0001106\nme\nen\n1.562\nEie\neV\n3.5\nHoles\nUnits\n\u000b−A\nAh\nen\ncm−1\n4.181\u0001106\nEh\nen\nV/cm\n1.181\u0001107\nmh\nen\n1.244\nEih\neV\n3.5\n063719-7\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n",
+      "blocks": [
+        [
+          67.02799987792969,
+          333.19549560546875,
+          295.3274841308594,
+          345.62518310546875,
+          "1/\u0006en = 1/\u0006 −de,\n\u00012a\u0002\n",
+          0,
+          0
+        ],
+        [
+          67.02786254882812,
+          356.91021728515625,
+          295.3275146484375,
+          369.33978271484375,
+          "1/\ben = 1/\b −dh.\n\u00012b\u0002\n",
+          1,
+          0
+        ],
+        [
+          50.06465148925781,
+          375.53729248046875,
+          295.55242919921875,
+          433.5107727050781,
+          "The electron and hole dead spaces de and dh can be estimated\nas a function of the applied electric ﬁeld E from the ioniza-\ntion PDFs computed with the FBMC method. The depen-\ndence of the dead space on the applied electric ﬁeld E can be\nﬁtted for convenience with a simple ballistic model40\n",
+          2,
+          0
+        ],
+        [
+          67.02799987792969,
+          440.7598571777344,
+          108.67311096191406,
+          460.2043762207031,
+          "de,h = Eie,h\n",
+          3,
+          0
+        ],
+        [
+          94.91809844970703,
+          447.7748107910156,
+          295.3262023925781,
+          465.3719787597656,
+          "qE ,\n\u00013\u0002\n",
+          4,
+          0
+        ],
+        [
+          50.06480407714844,
+          474.5513916015625,
+          295.53759765625,
+          532.5247802734375,
+          "where Eie and Eih are the ionization threshold energies for\nelectrons and holes, respectively, and q is the electron\ncharge.40,41 The dependence of the enabled electron and hole\nionization coefﬁcients \u0006en and \ben on the electric ﬁeld E is\noften modeled as44\n",
+          5,
+          0
+        ],
+        [
+          66.47412109375,
+          535.2808227539062,
+          166.82220458984375,
+          566.1104125976562,
+          "\u0006en,\ben = Ae,h\nen exp\t−\nEe,h\nen\n",
+          6,
+          0
+        ],
+        [
+          157.11300659179688,
+          535.2808227539062,
+          173.3274383544922,
+          572.2587890625,
+          "E \n",
+          7,
+          0
+        ],
+        [
+          173.82049560546875,
+          538.1245727539062,
+          186.38941955566406,
+          550.157470703125,
+          "me,h\nen\n",
+          8,
+          0
+        ],
+        [
+          187.1072998046875,
+          550.9302978515625,
+          295.3386535644531,
+          561.2764892578125,
+          ".\n\u00014\u0002\n",
+          9,
+          0
+        ],
+        [
+          50.06455993652344,
+          573.4175415039062,
+          295.5583190917969,
+          695.4776611328125,
+          "The ﬁtting parameters Ae,h\nen , Ee,h\nen , me,h\nen , and Eie,h for electrons\nand holes are reported in Table II. The calculated material-\nspeciﬁc ionization coefﬁcients of the enabled carriers do not\ndepend on the device structure for which they are evaluated,\nand they are shown to be a universal property of the material.\nWith the use of universal model \u00014\u0002 in conjunction with the\ntheory of recurrence equations, it is possible to derive a\nsimple analytical model, which accurately reproduces the\nAPD gain characteristics predicted by computationally inten-\nsive FBMC simulations.\n",
+          10,
+          0
+        ],
+        [
+          50.06549835205078,
+          718.824462890625,
+          162.77865600585938,
+          728.3035888671875,
+          "B. Recurrence equations\n",
+          11,
+          0
+        ],
+        [
+          50.067386627197266,
+          736.1602783203125,
+          295.53021240234375,
+          758.5598754882812,
+          "Let Z\u0001x\u0002 be the total number of electrons and holes gen-\nerated by an electron injected at position x, including the\n",
+          12,
+          0
+        ],
+        [
+          313.4875793457031,
+          249.7018585205078,
+          558.9767456054688,
+          331.9694519042969,
+          "initiating electron itself. Similarly we deﬁne Y\u0001x\u0002 as the total\nnumber of electrons and holes generated by a hole injected at\nposition x, including the hole itself. The total number of\nelectron-hole pairs generated within the device as a result of\nthe original carrier pair at location x, including the original\nelectron-hole pair that initiated the entire multiplication pro-\ncess, is a random number M\u0001x\u0002 deﬁned as20\n",
+          13,
+          0
+        ],
+        [
+          330.5932922363281,
+          339.03179931640625,
+          406.72442626953125,
+          356.7596740722656,
+          "M\u0001x\u0002 = Z\u0001x\u0002 + Y\u0001x\u0002\n",
+          14,
+          0
+        ],
+        [
+          381.7814025878906,
+          346.4134216308594,
+          558.7442626953125,
+          363.93975830078125,
+          "2\n.\n\u00015\u0002\n",
+          15,
+          0
+        ],
+        [
+          313.4840087890625,
+          372.22119140625,
+          558.953857421875,
+          406.3273010253906,
+          "Our objective is to determine the statistics of M. The aver-\nages of Z\u0001x\u0002 and Y\u0001x\u0002 denoted by z\u0001x\u0002 and y\u0001x\u0002, respectively,\nobey the following recurrence equations:20\n",
+          16,
+          0
+        ],
+        [
+          330.4458923339844,
+          408.9820861816406,
+          386.2237243652344,
+          440.53997802734375,
+          "z\u0001x\u0002 = 1 −\u000b\n−\u0004\n",
+          17,
+          0
+        ],
+        [
+          379.69873046875,
+          411.9210510253906,
+          437.05047607421875,
+          432.8724060058594,
+          "W−x\nhe\u0001x,\n\u0002d\n",
+          18,
+          0
+        ],
+        [
+          356.00311279296875,
+          443.9927978515625,
+          373.4033508300781,
+          475.4798889160156,
+          "+\u000b\nx\n",
+          19,
+          0
+        ],
+        [
+          372.5107116699219,
+          446.9317321777344,
+          558.7593383789062,
+          467.8830871582031,
+          "W\n\f2z\u0001\n\u0002 + y\u0001\n\u0002\rhe\u0001x,\n −x\u0002d\n,\n\u00016a\u0002\n",
+          20,
+          0
+        ],
+        [
+          330.54449462890625,
+          484.9902038574219,
+          387.0191345214844,
+          516.5481567382812,
+          "y\u0001x\u0002 = 1 −\u000b\n−\u0004\n",
+          21,
+          0
+        ],
+        [
+          380.494140625,
+          487.9292297363281,
+          431.6247863769531,
+          508.8804931640625,
+          "x\nhh\u0001x,\n\u0002d\n",
+          22,
+          0
+        ],
+        [
+          356.802490234375,
+          520.0008544921875,
+          374.5939025878906,
+          551.558837890625,
+          "+\u000b\n0\n",
+          23,
+          0
+        ],
+        [
+          373.31011962890625,
+          522.93994140625,
+          558.7582397460938,
+          543.8912353515625,
+          "x\n\f2y\u0001\n\u0002 + z\u0001\n\u0002\rhh\u0001x,x −\n\u0002d\n,\n\u00016b\u0002\n",
+          24,
+          0
+        ],
+        [
+          313.4830322265625,
+          559.9703369140625,
+          558.94873046875,
+          582.3699951171875,
+          "with the boundary conditions z\u0001W\u0002=1 and y\u00010\u0002=1. If the\nelectron-hole pair is injected at x=0, the gain of the device is\n",
+          25,
+          0
+        ],
+        [
+          330.4447326660156,
+          589.3515625,
+          425.6129150390625,
+          607.0794677734375,
+          "G = M\u00010\u0002 = Z\u00010\u0002 + Y\u00010\u0002\n",
+          26,
+          0
+        ],
+        [
+          400.1101989746094,
+          596.7324829101562,
+          558.7444458007812,
+          614.2588500976562,
+          "2\n.\n\u00017\u0002\n",
+          27,
+          0
+        ],
+        [
+          313.48419189453125,
+          622.5403442382812,
+          558.9283447265625,
+          644.5929565429688,
+          "Since a hole at x=0 does not travel into the device and can-\nnot ionize, Y\u00010\u0002=1 and\n",
+          28,
+          0
+        ],
+        [
+          330.44683837890625,
+          651.6544189453125,
+          412.37921142578125,
+          669.38232421875,
+          "G = M\u00010\u0002 = Z\u00010\u0002 + 1\n",
+          29,
+          0
+        ],
+        [
+          393.4913024902344,
+          659.0352172851562,
+          558.7439575195312,
+          676.5615844726562,
+          "2\n.\n\u00018\u0002\n",
+          30,
+          0
+        ],
+        [
+          313.48370361328125,
+          684.575927734375,
+          480.3050537109375,
+          694.922119140625,
+          "The mean gain \u0005G\u0006 is therefore given by\n",
+          31,
+          0
+        ],
+        [
+          330.44732666015625,
+          702.5612182617188,
+          386.7093200683594,
+          720.2891845703125,
+          "\u0005G\u0006 = z\u00010\u0002 + 1\n",
+          32,
+          0
+        ],
+        [
+          368.65130615234375,
+          709.9425048828125,
+          558.7442016601562,
+          727.4688720703125,
+          "2\n.\n\u00019\u0002\n",
+          33,
+          0
+        ],
+        [
+          313.4839172363281,
+          735.6807861328125,
+          558.9710083007812,
+          758.559326171875,
+          "A similar expression for \u0005G\u0006 applies if the avalanche multi-\nplication process is initiated by an electron-hole pair injected\n",
+          34,
+          0
+        ],
+        [
+          70.18930053710938,
+          239.28846740722656,
+          286.4342956542969,
+          259.5561828613281,
+          "\u0001 \u0002 \u0003 \u0004\n\u0001 \u0002 \u0003 \u0005\n\u0002\u0002 \u0003 \u0005\n\u0002 \u0003 \u0004\n\u0002",
+          35,
+          0
+        ],
+        [
+          73.72139739990234,
+          201.0235137939453,
+          73.72139739990234,
+          212.90940856933594,
+          "\u0005",
+          36,
+          0
+        ],
+        [
+          73.72139739990234,
+          162.7591094970703,
+          73.72139739990234,
+          174.64500427246094,
+          "\u0004",
+          37,
+          0
+        ],
+        [
+          73.72139739990234,
+          124.94208526611328,
+          73.72139739990234,
+          136.82798767089844,
+          "\u0006",
+          38,
+          0
+        ],
+        [
+          73.72139739990234,
+          86.67810821533203,
+          73.72139739990234,
+          98.56401062011719,
+          "\u0007",
+          39,
+          0
+        ],
+        [
+          67.10569763183594,
+          48.83307647705078,
+          73.69286346435547,
+          60.71897506713867,
+          "\b \u0002\n",
+          40,
+          0
+        ],
+        [
+          161.82879638671875,
+          262.35943603515625,
+          193.11279296875,
+          275.2825927734375,
+          "\t \n \u0001 \u000b\n\f",
+          41,
+          0
+        ],
+        [
+          52.382720947265625,
+          71.71392822265625,
+          64.8293228149414,
+          224.80108642578125,
+          "\r \u000e \u000f \u0010 \u0011 \u0012 \u0013 \u0010 \u000e \u000f\n\u0014 \u0015 \u000e \u0016 \u0012 \u0016 \u0010 \u0017 \u0010 \u0013 \u0018 \u0019 \u001a \u000f \u001b \u0010 \u0013 \u0018\n",
+          42,
+          0
+        ],
+        [
+          107.55709838867188,
+          60.02363967895508,
+          169.19908142089844,
+          82.56206512451172,
+          "\u001c\u000e \u000f \u0013 \u001a\n\u001d \u0012 \u0015 \u0017 \u000e\n\u001e \u0012 \u0015 \u001f \u0001  ! \u0015 \u001a \u001b ! \u000e \u0017 \u001f\n",
+          43,
+          0
+        ],
+        [
+          140.94410705566406,
+          108.65550994873047,
+          161.63160705566406,
+          124.1796646118164,
+          "!\" \t #\n\u001a",
+          44,
+          0
+        ],
+        [
+          195.63670349121094,
+          68.20354461669922,
+          216.32420349121094,
+          86.30777740478516,
+          "!\" \t #\n!",
+          45,
+          0
+        ],
+        [
+          135.00120544433594,
+          209.14755249023438,
+          212.70849609375,
+          218.56655883789062,
+          "$ \u0017 \u001a % \u0013 \u0015 \u000e \u000f \u001b\n\u001e \u000e \u0017 \u001a \u001b\n",
+          46,
+          0
+        ],
+        [
+          50.06549835205078,
+          286.8411865234375,
+          295.54351806640625,
+          314.0763244628906,
+          "FIG. 6. \u0001Color online\u0002 Ionization PDF computed with the FBMC method\n\u0001solid line\u0002 and with hard-threshold model \u00011\u0002 \u0001dashed line\u0002 for a uniform\nelectric ﬁeld of 4 MV/cm. Electron-hole pairs are created at x=0 \u0003m.\n",
+          47,
+          0
+        ],
+        [
+          313.4833679199219,
+          49.660396575927734,
+          558.9586181640625,
+          77.5988540649414,
+          "TABLE II. Fitting parameters for the enabled electron and hole ionization\ncoefﬁcients along the \u000b−A and the corresponding threshold energies deﬁned\nin Sec. III A.\n",
+          48,
+          0
+        ],
+        [
+          313.4833679199219,
+          90.27570343017578,
+          523.5849609375,
+          98.55265045166016,
+          "Electrons\nUnits\n\u000b−A\n",
+          49,
+          0
+        ],
+        [
+          313.48260498046875,
+          107.06913757324219,
+          534.0658569335938,
+          118.04039001464844,
+          "Ae\nen\ncm−1\n6.138\u0001105\n",
+          50,
+          0
+        ],
+        [
+          313.4833984375,
+          118.04496765136719,
+          534.0658569335938,
+          129.01622009277344,
+          "Ee\nen\nV/cm\n6.656\u0001106\n",
+          51,
+          0
+        ],
+        [
+          313.482666015625,
+          129.02061462402344,
+          524.6419067382812,
+          150.48008728027344,
+          "me\nen\n1.562\nEie\neV\n3.5\n",
+          52,
+          0
+        ],
+        [
+          313.48284912109375,
+          163.11468505859375,
+          523.5844116210938,
+          171.39163208007812,
+          "Holes\nUnits\n\u000b−A\n",
+          53,
+          0
+        ],
+        [
+          313.4820556640625,
+          179.9081268310547,
+          534.0658569335938,
+          190.87937927246094,
+          "Ah\nen\ncm−1\n4.181\u0001106\n",
+          54,
+          0
+        ],
+        [
+          313.4833984375,
+          190.8839569091797,
+          534.0658569335938,
+          201.85520935058594,
+          "Eh\nen\nV/cm\n1.181\u0001107\n",
+          55,
+          0
+        ],
+        [
+          313.482666015625,
+          201.8596649169922,
+          524.6419067382812,
+          223.31907653808594,
+          "mh\nen\n1.244\nEih\neV\n3.5\n",
+          56,
+          0
+        ],
+        [
+          50.06549835205078,
+          25.41876792907715,
+          559.0001831054688,
+          33.59101867675781,
+          "063719-7\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n",
+          57,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 03 November 2026 05:28:16\n",
+          58,
+          0
+        ]
+      ],
+      "rendered": "rendered/ganII-p08.png"
+    },
+    {
+      "pdf_page": 9,
+      "captions": [
+        {
+          "number": 7,
+          "text_excerpt": "FIG. 7. \u0001Color online\u0002 Electron multiplication gain calculated with the\nFBMC model and recurrence model \u00016\u0002 as a function of the reverse bias\nvoltage for the APD structures presented in \u0001a\u0002 Ref. 5 and \u0001b\u0002 Ref. 6.\n063719-8\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n"
+        }
+      ],
+      "text": "at x=W. By using the enabled ionization coefﬁcients given\nabove in conjunction with the recurrence equation formalism\ndeveloped by Hayat, it is possible to reproduce the FBMC\nmultiplication gain properties of the structures examined in\nSec. II B at a fraction of the computational cost of the FBMC\nsolution. Figure 7 shows a comparison between the electron\nmultiplication gain as a function of the reverse bias voltage\ncalculated with the FBMC approach and with recurrence\nequation model \u00016\u0002 for the device structures presented in\nRefs. 5 and 6. The electric ﬁeld proﬁle has been computed\nwith a Poisson–Fermi code including incomplete ionization\nas discussed in Sec. II B. The proposed recurrence model can\nbe readily integrated in technology computer-aided design\n\u0001TCAD\u0002 tools for the design and optimization of GaN APDs.\nIV. CONCLUSIONS\nThis article has presented the second part of a tow-part\nseries that has investigated high ﬁeld carrier transport and\nimpact ionization properties in wurtzite GaN. In particular,\nthis second part has applied the transport model developed in\nPart I \u0001Ref. 18\u0002 to the analysis of GaN-based APDs. FBMC\ncalculations of multiplication gain properties of GaN APD\nstructures fabricated by several research groups have been\nperformed and compared to the experimental data reported in\nliterature.2–5 We ﬁnd that the model predicts, with reasonable\nagreement, the measured values of the electron and hole\nmultiplication gains and breakdown voltages. This outcome\nis noteworthy since the simulation model does not include\nany ﬁtting parameter. The present calculations indicate that,\nfor these device structures, the hole ionization coefﬁcient is\nlarger, albeit marginally, than the electron coefﬁcient. For\nthis reason APDs grown along the \u00010001\u0002 wurtzite crystallo-\ngraphic direction could potentially have marginally higher\ngain if holes are used as the primary injection carriers rather\nthan electrons. Instead, for devices fabricated with carrier\ntransport primarily in the basal plane, electron injection\nshould be preferred.\nThe proposed device FBMC model provides a detailed\ndescription of the transport phenomena and multiplication\nprocesses in APDs with narrow multiplication regions. How-\never, this approach is computationally intensive and cannot\nbe easily included in TCAD tools for device analysis and\noptimization. Starting from our FBMC simulations, we have\ndeveloped a fast and accurate macroscopic model, based on\nthe recurrence equation formalism and the concept of en-\nabled ionization coefﬁcients. The standard approach is to ob-\ntain the enabled coefﬁcients in the recurrence model by ﬁt-\nting the experimental multiplication gain and excess noise\nfactors. In this work we have derived the enabled coefﬁcients\nfrom the Monte Carlo ionization coefﬁcients calculated in\nPart I by eliminating the contribution of the dead space. The\ncomputed enabled ionization coefﬁcients do not depend on\nthe device geometry but represent a universal property of the\nmaterial considered.\nThe present work has presented a comprehensive study\nof high ﬁeld carrier transport and impact ionization phenom-\nena in homojunction GaN APDs. In spite of this progress,\nfurther\nexperimental\nand\ntheoretical\ninvestigations\nare\nneeded. In particular, additional experimental evaluation of\nthe electron and hole multiplication gains in the same struc-\nture is necessary to conﬁrm the marginally higher ionization\ncoefﬁcients for holes in the \u00010001\u0002 direction. Furthermore,\nno measurement has been performed to determine the multi-\nplication gain of structures fabricated in the wurtzite GaN\nbasal plane. From the theoretical standpoint it is critical to\nextent this work to the analysis of APD structures with Al-\nGaN absorption and multiplication regions since these are\nnecessary for the design of solar blind UV APDs.\nACKNOWLEDGMENTS\nE.B. and M.M. were supported by the 2005 NSF CA-\nREER Award No. ECS-0449232. F.B. was supported by the\nBoston University Photonics Center and ARL. Computations\nat Politecnico di Torino were performed in part on a proto-\ntype cluster provided by Emilio Billi Engineering. The au-\nthors would like to thank Dr. M. Wraback for many useful\ndiscussion on various aspects of APD testing and Professor\nM. Goano for revising the manuscript.\n1I. Vurgaftman and J. R. Meyer, in Nitride Semiconductor Devices: Prin-\nciples and Simulation, edited by J. Piprek \u0001Wiley-VCH, Weinheim, 2007\u0002,\nChap. 2, pp. 13–48.\n2J. B. Limb, D. Yoo, J. H. Ryou, W. Lee, S. C. Shen, R. D. Dupuis, M. L.\nReed, C. J. Collins, M. Wraback, D. Hanser, E. Preble, N. M. Williams,\nand K. Evans, Appl. Phys. Lett. 89, 011112 \u00012006\u0002.\n3S. Verghese, K. McIntosh, R. Molnar, L. Mahoney, R. Aggarwal, M. Geis,\nK. Molvar, E. Duerr, and I. Melngailis, IEEE Trans. Electron Devices 48,\n502 \u00012001\u0002.\n4R. McClintock, J. L. Pau, K. Minder, C. Bayram, P. Kung, and M.\nRazeghi, Appl. Phys. Lett. 90, 141112 \u00012007\u0002.\n5R. Dupuis, J.-H. Ryoua, S.-C. Shena, P. D. Yoder, Y. Zhanga, H.-J. Kima,\nS. Choia, and Z. Lochner, J. Cryst. Growth 310, 5217 \u00012008\u0002.\n6J. C. Carrano, D. J. H. Lambert, C. J. Eiting, C. J. Collins, T. Li, S. Wang,\nB. Yang, A. L. Beck, R. D. Dupuis, and J. C. Campbell, Appl. Phys. Lett.\n76, 924 \u00012000\u0002.\n7D. Yoo, J. Limb, J. Ryou, Y. Zhang, S. Shen, R. D. Dupuis, D. Hanser, E.\n\u0001 \u0002\n\u0003 \u0002\n\u0004 \u0002\n\u0005 \u0002\n\u0006 \u0002 \u0002\n\u0006\n\u0006 \u0002\n\u0006 \u0002 \u0002\n\u0007 \b \b \t \n \u000b \f\n\r \u000e \t \u000f \u0010 \u0011 \u000b\n\u0012 \r \u0013\n\u0014\n\u0015 \t \u000f \n \b \t \n \u0016 \u0010 \u000f \n \u000e \u0017\n\u0018 \u0010 \n \u0017\n\u0019 \u001a \u0018\n\u001b\u000b\n\u001c \u001d \n \u001e \u001f \u000e  ! \u0019 \u0014\n\"\n\u0019 # \u000b $ % \u0012 \u0010 \u0013\n\u001c \u001d \n \u001e \u001f \u000e  ! \u0019 # % & ' \u0017 \u001e % \u0019 # \u000b $ % \u0012 \u0010 \u0013\n\u001c \u001d \n \u001e \u001f \u000e  ! \u0019 \u0014\n\"\n\u0019 # \u000b $ % \u0012 ( \u0013\n\u001c \u001d \n \u001e \u001f \u000e  ! \u0019 # % & ' \u0017 \u001e % \u0019 # \u000b $ % \u0012 ( \u0013\nFIG. 7. \u0001Color online\u0002 Electron multiplication gain calculated with the\nFBMC model and recurrence model \u00016\u0002 as a function of the reverse bias\nvoltage for the APD structures presented in \u0001a\u0002 Ref. 5 and \u0001b\u0002 Ref. 6.\n063719-8\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n",
+      "blocks": [
+        [
+          50.06449890136719,
+          320.5111083984375,
+          295.5583190917969,
+          486.24700927734375,
+          "at x=W. By using the enabled ionization coefﬁcients given\nabove in conjunction with the recurrence equation formalism\ndeveloped by Hayat, it is possible to reproduce the FBMC\nmultiplication gain properties of the structures examined in\nSec. II B at a fraction of the computational cost of the FBMC\nsolution. Figure 7 shows a comparison between the electron\nmultiplication gain as a function of the reverse bias voltage\ncalculated with the FBMC approach and with recurrence\nequation model \u00016\u0002 for the device structures presented in\nRefs. 5 and 6. The electric ﬁeld proﬁle has been computed\nwith a Poisson–Fermi code including incomplete ionization\nas discussed in Sec. II B. The proposed recurrence model can\nbe readily integrated in technology computer-aided design\n\u0001TCAD\u0002 tools for the design and optimization of GaN APDs.\n",
+          0,
+          0
+        ],
+        [
+          50.06549835205078,
+          523.2849731445312,
+          133.98397827148438,
+          532.7640991210938,
+          "IV. CONCLUSIONS\n",
+          1,
+          0
+        ],
+        [
+          50.064754486083984,
+          544.9573974609375,
+          295.5575256347656,
+          758.4862060546875,
+          "This article has presented the second part of a tow-part\nseries that has investigated high ﬁeld carrier transport and\nimpact ionization properties in wurtzite GaN. In particular,\nthis second part has applied the transport model developed in\nPart I \u0001Ref. 18\u0002 to the analysis of GaN-based APDs. FBMC\ncalculations of multiplication gain properties of GaN APD\nstructures fabricated by several research groups have been\nperformed and compared to the experimental data reported in\nliterature.2–5 We ﬁnd that the model predicts, with reasonable\nagreement, the measured values of the electron and hole\nmultiplication gains and breakdown voltages. This outcome\nis noteworthy since the simulation model does not include\nany ﬁtting parameter. The present calculations indicate that,\nfor these device structures, the hole ionization coefﬁcient is\nlarger, albeit marginally, than the electron coefﬁcient. For\nthis reason APDs grown along the \u00010001\u0002 wurtzite crystallo-\ngraphic direction could potentially have marginally higher\ngain if holes are used as the primary injection carriers rather\n",
+          2,
+          0
+        ],
+        [
+          313.48388671875,
+          50.13010787963867,
+          558.9879150390625,
+          455.2364196777344,
+          "than electrons. Instead, for devices fabricated with carrier\ntransport primarily in the basal plane, electron injection\nshould be preferred.\nThe proposed device FBMC model provides a detailed\ndescription of the transport phenomena and multiplication\nprocesses in APDs with narrow multiplication regions. How-\never, this approach is computationally intensive and cannot\nbe easily included in TCAD tools for device analysis and\noptimization. Starting from our FBMC simulations, we have\ndeveloped a fast and accurate macroscopic model, based on\nthe recurrence equation formalism and the concept of en-\nabled ionization coefﬁcients. The standard approach is to ob-\ntain the enabled coefﬁcients in the recurrence model by ﬁt-\nting the experimental multiplication gain and excess noise\nfactors. In this work we have derived the enabled coefﬁcients\nfrom the Monte Carlo ionization coefﬁcients calculated in\nPart I by eliminating the contribution of the dead space. The\ncomputed enabled ionization coefﬁcients do not depend on\nthe device geometry but represent a universal property of the\nmaterial considered.\nThe present work has presented a comprehensive study\nof high ﬁeld carrier transport and impact ionization phenom-\nena in homojunction GaN APDs. In spite of this progress,\nfurther\nexperimental\nand\ntheoretical\ninvestigations\nare\nneeded. In particular, additional experimental evaluation of\nthe electron and hole multiplication gains in the same struc-\nture is necessary to conﬁrm the marginally higher ionization\ncoefﬁcients for holes in the \u00010001\u0002 direction. Furthermore,\nno measurement has been performed to determine the multi-\nplication gain of structures fabricated in the wurtzite GaN\nbasal plane. From the theoretical standpoint it is critical to\nextent this work to the analysis of APD structures with Al-\nGaN absorption and multiplication regions since these are\nnecessary for the design of solar blind UV APDs.\n",
+          3,
+          0
+        ],
+        [
+          313.4833984375,
+          472.6326904296875,
+          416.6918029785156,
+          482.1117858886719,
+          "ACKNOWLEDGMENTS\n",
+          4,
+          0
+        ],
+        [
+          313.4832763671875,
+          491.1302795410156,
+          558.9783935546875,
+          584.9234619140625,
+          "E.B. and M.M. were supported by the 2005 NSF CA-\nREER Award No. ECS-0449232. F.B. was supported by the\nBoston University Photonics Center and ARL. Computations\nat Politecnico di Torino were performed in part on a proto-\ntype cluster provided by Emilio Billi Engineering. The au-\nthors would like to thank Dr. M. Wraback for many useful\ndiscussion on various aspects of APD testing and Professor\nM. Goano for revising the manuscript.\n",
+          5,
+          0
+        ],
+        [
+          316.7262878417969,
+          596.581298828125,
+          558.9823608398438,
+          758.0667724609375,
+          "1I. Vurgaftman and J. R. Meyer, in Nitride Semiconductor Devices: Prin-\nciples and Simulation, edited by J. Piprek \u0001Wiley-VCH, Weinheim, 2007\u0002,\nChap. 2, pp. 13–48.\n2J. B. Limb, D. Yoo, J. H. Ryou, W. Lee, S. C. Shen, R. D. Dupuis, M. L.\nReed, C. J. Collins, M. Wraback, D. Hanser, E. Preble, N. M. Williams,\nand K. Evans, Appl. Phys. Lett. 89, 011112 \u00012006\u0002.\n3S. Verghese, K. McIntosh, R. Molnar, L. Mahoney, R. Aggarwal, M. Geis,\nK. Molvar, E. Duerr, and I. Melngailis, IEEE Trans. Electron Devices 48,\n502 \u00012001\u0002.\n4R. McClintock, J. L. Pau, K. Minder, C. Bayram, P. Kung, and M.\nRazeghi, Appl. Phys. Lett. 90, 141112 \u00012007\u0002.\n5R. Dupuis, J.-H. Ryoua, S.-C. Shena, P. D. Yoder, Y. Zhanga, H.-J. Kima,\nS. Choia, and Z. Lochner, J. Cryst. Growth 310, 5217 \u00012008\u0002.\n6J. C. Carrano, D. J. H. Lambert, C. J. Eiting, C. J. Collins, T. Li, S. Wang,\nB. Yang, A. L. Beck, R. D. Dupuis, and J. C. Campbell, Appl. Phys. Lett.\n76, 924 \u00012000\u0002.\n7D. Yoo, J. Limb, J. Ryou, Y. Zhang, S. Shen, R. D. Dupuis, D. Hanser, E.\n",
+          6,
+          0
+        ],
+        [
+          74.45140075683594,
+          233.10577392578125,
+          287.3352966308594,
+          250.5560302734375,
+          "\u0001 \u0002\n\u0003 \u0002\n\u0004 \u0002\n\u0005 \u0002\n\u0006 \u0002 \u0002\n\u0006",
+          7,
+          0
+        ],
+        [
+          68.74729919433594,
+          140.92437744140625,
+          74.42662811279297,
+          151.17218017578125,
+          "\u0006 \u0002\n",
+          8,
+          0
+        ],
+        [
+          63.06760025024414,
+          48.742431640625,
+          74.42626190185547,
+          58.990234375,
+          "\u0006 \u0002 \u0002\n",
+          9,
+          0
+        ],
+        [
+          138.9593963623047,
+          250.9427490234375,
+          222.97219848632812,
+          261.1905517578125,
+          "\u0007 \b \b \t \n \u000b \f\n\r \u000e \t \u000f \u0010 \u0011 \u000b\n\u0012 \r \u0013\n",
+          10,
+          0
+        ],
+        [
+          52.76666259765625,
+          90.994873046875,
+          66.69307708740234,
+          200.16778564453125,
+          "\u0014\u0015 \t \u000f \n \b \t \n \u0016 \u0010 \u000f \n \u000e \u0017\n\u0018 \u0010 \n \u0017\n\u0019 \u001a \u0018\n\u001b\u000b\n",
+          11,
+          0
+        ],
+        [
+          139.3459930419922,
+          58.752864837646484,
+          241.5330352783203,
+          98.97029113769531,
+          "\u001c \u001d \n \u001e \u001f \u000e  ! \u0019 \u0014\n\"\u0019 # \u000b $ % \u0012 \u0010 \u0013\n\u001c \u001d \n \u001e \u001f \u000e  ! \u0019 # % & ' \u0017 \u001e % \u0019 # \u000b $ % \u0012 \u0010 \u0013\n\u001c \u001d \n \u001e \u001f \u000e  ! \u0019 \u0014\n\"\u0019 # \u000b $ % \u0012 ( \u0013\n\u001c \u001d \n \u001e \u001f \u000e  ! \u0019 # % & ' \u0017 \u001e % \u0019 # \u000b $ % \u0012 ( \u0013\n",
+          12,
+          0
+        ],
+        [
+          50.06549072265625,
+          272.8719482421875,
+          295.5323181152344,
+          300.1070861816406,
+          "FIG. 7. \u0001Color online\u0002 Electron multiplication gain calculated with the\nFBMC model and recurrence model \u00016\u0002 as a function of the reverse bias\nvoltage for the APD structures presented in \u0001a\u0002 Ref. 5 and \u0001b\u0002 Ref. 6.\n",
+          13,
+          0
+        ],
+        [
+          50.06791687011719,
+          25.41754722595215,
+          559.0025634765625,
+          33.58979797363281,
+          "063719-8\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n",
+          14,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 03 November 2026 05:28:16\n",
+          15,
+          0
+        ]
+      ],
+      "rendered": "rendered/ganII-p09.png"
+    },
+    {
+      "pdf_page": 10,
+      "captions": [],
+      "text": "Preble, and K. Evans, IEEE Photonics Technol. Lett. 19, 1313 \u00012007\u0002.\n8F. Ma, N. Li, and J. C. Campbell, IEEE Trans. Electron Devices 50, 2291\n\u00012003\u0002.\n9J. C. Campbell, S. Demiguel, F. Ma, A. Beck, X. Guo, S. Wang, X. Zheng,\nX. Li, J. D. Beck, M. A. Kinch, A. Huntington, L. A. Coldren, J. Decobert,\nand N. Tscherptner, IEEE J. Sel. Top. Quantum Electron. 10, 777 \u00012004\u0002.\n10C. Bayram, J. L. Pau, R. McClintock, and M. Razeghi, Appl. Phys. Lett.\n92, 241103 \u00012008\u0002.\n11C. Sevik and C. Bulutay, Appl. Phys. Lett. 83, 1382 \u00012003\u0002.\n12D. Yoder, S. Sidharan, S. Chen, J. Ryou, and R. Dupuis, in Proceedings of\nthe International Workshop on Nitride Semiconductors, Montreux, Swit-\nzerland, 2008 \u0001unpublished\u0002, p. 463.\n13H. Shichijo and K. Hess, Phys. Rev. B 23, 4197 \u00011981\u0002.\n14G. Dunn, G. Rees, J. David, S. Plimmer, and D. Herbert, Semicond. Sci.\nTechnol. 12, 111 \u00011997\u0002.\n15D. Ong, K. Li, G. Rees, G. Dunn, J. David, and P. Robson, IEEE Trans.\nElectron Devices 45, 1804 \u00011998\u0002.\n16D. S. Ong, K. F. Li, S. A. Plimmer, G. J. Rees, J. P. R. David, and P. N.\nRobson, J. Appl. Phys. 87, 7885 \u00012000\u0002.\n17F. Ma, S. Wang, X. Li, K. Anselm, X. Zheng, J. A. L. Holmes, and J.\nCampbell, J. Appl. Phys. 92, 4791 \u00012002\u0002.\n18F. Bertazzi, M. Moresco, and E. Bellotti, J. Appl. Phys. 106, 063718\n\u00012009\u0002.\n19J. L. Pau, C. Bayram, R. McClintock, M. Razeghi, and D. Silversmith,\nAppl. Phys. Lett. 92, 101120 \u00012008\u0002.\n20M. Hayat, W. Sargent, and B. Saleh, IEEE J. Quantum Electron. 28, 1360\n\u00011992\u0002.\n21M. Reigrotzki, R. Redmer, N. Fitzer, S. M. Goodnick, M. Dür, and F.\nSchattke, J. Appl. Phys. 86, 4458 \u00011999\u0002.\n22H. K. Jung, K. Taniguchi, and C. Hamaguchi, J. Appl. Phys. 79, 2473\n\u00011996\u0002.\n23J. Kolník, İ. H. Oğuzman, K. F. Brennan, R. P. Wang, P. P. Ruden, and Y.\nWang, J. Appl. Phys. 78, 1033 \u00011995\u0002.\n24J. Kolník, İ. H. Oğuzman, K. F. Brennan, R. Wang, and P. P. Ruden, J.\nAppl. Phys. 81, 726 \u00011997\u0002.\n25İ. H. Oğuzman, J. Kolník, K. F. Brennan, R. Wang, T.-N. Fang, and P. P.\nRuden, J. Appl. Phys. 80, 4429 \u00011996\u0002.\n26K. F. Brennan, E. Bellotti, M. Farahmand, H.-E. Nilsson, P. P. Ruden, and\nY. Zhang, IEEE Trans. Electron Devices ED-47, 1882 \u00012000\u0002.\n27E. Bellotti, M. Farahmand, M. Goano, E. Ghillino, C. Garetto, G. Ghione,\nH.-E. Nilsson, K. F. Brennan, and P. P. Ruden, Int. J. High Speed Electron.\nSyst. 11, 525 \u00012001\u0002.\n28E. Bellotti and F. Bertazzi, Nitride Semiconductor Devices: Principles and\nSimulation, edited by J. Piprek \u0001Wiley-VCH, Weinheim, 2007\u0002, Chap. 4,\npp. 69–93.\n29M. Goano, E. Bellotti, E. Ghillino, G. Ghione, and K. F. Brennan, J. Appl.\nPhys. 88, 6467 \u00012000\u0002.\n30X. Gonze and C. Lee, Phys. Rev. B 55, 10355 \u00011997\u0002.\n31S. Baroni, S. S. de Gironcoli, and A. Dal Corso, Rev. Mod. Phys. 73, 515\n\u00012001\u0002.\n32D. C. Herbert, P. A. Childs, R. A. Abram, G. C. Crow, and M. Walmsley,\nIEEE Trans. Electron Devices 52, 2175 \u00012005\u0002.\n33S. M. Sze, Physics of Semiconductor Devices \u0001Wiley, New York, 1981\u0002.\n34J. F. Muth, J. D. Brown, M. A. L. Johnson, Z. Yu, R. M. Kolbas, J. W.\nCook, and J. F. Schetzina, MRS Internet J. Nitride Semicond. Res. 4, G5.2\n\u00011999\u0002.\n35R. J. McIntyre, IEEE Trans. Electron Devices 13, 164 \u00011966\u0002.\n36Y. Okuto and C. R. Crowell, Phys. Rev. B 6, 3076 \u00011972\u0002.\n37R. McIntyre, IEEE Trans. Electron Devices 46, 1623 \u00011999\u0002.\n38P. Yuan, K. A. Anselm, C. Hu, H. Nie, C. Lenox, A. L. H. B. G. Street-\nman, J. C. Campbell, and R. McIntyre, IEEE Trans. Electron Devices 46,\n1632 \u00011999\u0002.\n39M. Hayat, B. Saleh, and M. Teich, IEEE Trans. Electron Devices 39, 546\n\u00011992\u0002.\n40M. A. Saleh, M. M. Hayat, B. E. A. Saleh, and M. C. Teich, IEEE Trans.\nElectron Devices 47, 625 \u00012000\u0002.\n41A. Spinelli and A. L. Lacaita, IEEE Trans. Electron Devices 43, 23 \u00011996\u0002.\n42S. Plimmer, J. P. R. David, D. S. Ong, and K. F. Li, IEEE Trans. Electron\nDevices 46, 769 \u00011999\u0002.\n43J. S. Ng, C. H. Tan, B. K. Ng, P. J. Hambleton, J. P. R. David, G. J. Rees,\nA. H. You, and D. S. Ong, IEEE Trans. Electron Devices 49, 544 \u00012002\u0002.\n44M. M. Hayat, O. Kwon, Y. Pan, P. Sotirelis, J. C. Campbell, B. E. A.\nSaleh, and M. C. Teich, IEEE Trans. Electron Devices 49, 770 \u00012002\u0002.\n063719-9\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n 03 November 2026 05:28:16\n",
+      "blocks": [
+        [
+          50.56439971923828,
+          49.365848541259766,
+          295.5537414550781,
+          114.51712799072266,
+          "Preble, and K. Evans, IEEE Photonics Technol. Lett. 19, 1313 \u00012007\u0002.\n8F. Ma, N. Li, and J. C. Campbell, IEEE Trans. Electron Devices 50, 2291\n\u00012003\u0002.\n9J. C. Campbell, S. Demiguel, F. Ma, A. Beck, X. Guo, S. Wang, X. Zheng,\nX. Li, J. D. Beck, M. A. Kinch, A. Huntington, L. A. Coldren, J. Decobert,\nand N. Tscherptner, IEEE J. Sel. Top. Quantum Electron. 10, 777 \u00012004\u0002.\n10C. Bayram, J. L. Pau, R. McClintock, and M. Razeghi, Appl. Phys. Lett.\n",
+          0,
+          0
+        ],
+        [
+          50.56439971923828,
+          115.71930694580078,
+          295.55059814453125,
+          275.6611022949219,
+          "92, 241103 \u00012008\u0002.\n11C. Sevik and C. Bulutay, Appl. Phys. Lett. 83, 1382 \u00012003\u0002.\n12D. Yoder, S. Sidharan, S. Chen, J. Ryou, and R. Dupuis, in Proceedings of\nthe International Workshop on Nitride Semiconductors, Montreux, Swit-\nzerland, 2008 \u0001unpublished\u0002, p. 463.\n13H. Shichijo and K. Hess, Phys. Rev. B 23, 4197 \u00011981\u0002.\n14G. Dunn, G. Rees, J. David, S. Plimmer, and D. Herbert, Semicond. Sci.\nTechnol. 12, 111 \u00011997\u0002.\n15D. Ong, K. Li, G. Rees, G. Dunn, J. David, and P. Robson, IEEE Trans.\nElectron Devices 45, 1804 \u00011998\u0002.\n16D. S. Ong, K. F. Li, S. A. Plimmer, G. J. Rees, J. P. R. David, and P. N.\nRobson, J. Appl. Phys. 87, 7885 \u00012000\u0002.\n17F. Ma, S. Wang, X. Li, K. Anselm, X. Zheng, J. A. L. Holmes, and J.\nCampbell, J. Appl. Phys. 92, 4791 \u00012002\u0002.\n18F. Bertazzi, M. Moresco, and E. Bellotti, J. Appl. Phys. 106, 063718\n\u00012009\u0002.\n19J. L. Pau, C. Bayram, R. McClintock, M. Razeghi, and D. Silversmith,\n",
+          1,
+          0
+        ],
+        [
+          50.56439971923828,
+          276.8632507324219,
+          295.540283203125,
+          398.8888244628906,
+          "Appl. Phys. Lett. 92, 101120 \u00012008\u0002.\n20M. Hayat, W. Sargent, and B. Saleh, IEEE J. Quantum Electron. 28, 1360\n\u00011992\u0002.\n21M. Reigrotzki, R. Redmer, N. Fitzer, S. M. Goodnick, M. Dür, and F.\nSchattke, J. Appl. Phys. 86, 4458 \u00011999\u0002.\n22H. K. Jung, K. Taniguchi, and C. Hamaguchi, J. Appl. Phys. 79, 2473\n\u00011996\u0002.\n23J. Kolník, İ. H. Oğuzman, K. F. Brennan, R. P. Wang, P. P. Ruden, and Y.\nWang, J. Appl. Phys. 78, 1033 \u00011995\u0002.\n24J. Kolník, İ. H. Oğuzman, K. F. Brennan, R. Wang, and P. P. Ruden, J.\nAppl. Phys. 81, 726 \u00011997\u0002.\n25İ. H. Oğuzman, J. Kolník, K. F. Brennan, R. Wang, T.-N. Fang, and P. P.\nRuden, J. Appl. Phys. 80, 4429 \u00011996\u0002.\n",
+          2,
+          0
+        ],
+        [
+          313.9822998046875,
+          47.82225036621094,
+          558.9658203125,
+          184.73983764648438,
+          "26K. F. Brennan, E. Bellotti, M. Farahmand, H.-E. Nilsson, P. P. Ruden, and\nY. Zhang, IEEE Trans. Electron Devices ED-47, 1882 \u00012000\u0002.\n27E. Bellotti, M. Farahmand, M. Goano, E. Ghillino, C. Garetto, G. Ghione,\nH.-E. Nilsson, K. F. Brennan, and P. P. Ruden, Int. J. High Speed Electron.\nSyst. 11, 525 \u00012001\u0002.\n28E. Bellotti and F. Bertazzi, Nitride Semiconductor Devices: Principles and\nSimulation, edited by J. Piprek \u0001Wiley-VCH, Weinheim, 2007\u0002, Chap. 4,\npp. 69–93.\n29M. Goano, E. Bellotti, E. Ghillino, G. Ghione, and K. F. Brennan, J. Appl.\nPhys. 88, 6467 \u00012000\u0002.\n30X. Gonze and C. Lee, Phys. Rev. B 55, 10355 \u00011997\u0002.\n31S. Baroni, S. S. de Gironcoli, and A. Dal Corso, Rev. Mod. Phys. 73, 515\n\u00012001\u0002.\n32D. C. Herbert, P. A. Childs, R. A. Abram, G. C. Crow, and M. Walmsley,\n",
+          3,
+          0
+        ],
+        [
+          313.9822998046875,
+          186.23974609375,
+          558.9785766601562,
+          398.6368713378906,
+          "IEEE Trans. Electron Devices 52, 2175 \u00012005\u0002.\n33S. M. Sze, Physics of Semiconductor Devices \u0001Wiley, New York, 1981\u0002.\n34J. F. Muth, J. D. Brown, M. A. L. Johnson, Z. Yu, R. M. Kolbas, J. W.\nCook, and J. F. Schetzina, MRS Internet J. Nitride Semicond. Res. 4, G5.2\n\u00011999\u0002.\n35R. J. McIntyre, IEEE Trans. Electron Devices 13, 164 \u00011966\u0002.\n36Y. Okuto and C. R. Crowell, Phys. Rev. B 6, 3076 \u00011972\u0002.\n37R. McIntyre, IEEE Trans. Electron Devices 46, 1623 \u00011999\u0002.\n38P. Yuan, K. A. Anselm, C. Hu, H. Nie, C. Lenox, A. L. H. B. G. Street-\nman, J. C. Campbell, and R. McIntyre, IEEE Trans. Electron Devices 46,\n1632 \u00011999\u0002.\n39M. Hayat, B. Saleh, and M. Teich, IEEE Trans. Electron Devices 39, 546\n\u00011992\u0002.\n40M. A. Saleh, M. M. Hayat, B. E. A. Saleh, and M. C. Teich, IEEE Trans.\nElectron Devices 47, 625 \u00012000\u0002.\n41A. Spinelli and A. L. Lacaita, IEEE Trans. Electron Devices 43, 23 \u00011996\u0002.\n42S. Plimmer, J. P. R. David, D. S. Ong, and K. F. Li, IEEE Trans. Electron\nDevices 46, 769 \u00011999\u0002.\n43J. S. Ng, C. H. Tan, B. K. Ng, P. J. Hambleton, J. P. R. David, G. J. Rees,\nA. H. You, and D. S. Ong, IEEE Trans. Electron Devices 49, 544 \u00012002\u0002.\n44M. M. Hayat, O. Kwon, Y. Pan, P. Sotirelis, J. C. Campbell, B. E. A.\nSaleh, and M. C. Teich, IEEE Trans. Electron Devices 49, 770 \u00012002\u0002.\n",
+          4,
+          0
+        ],
+        [
+          50.064971923828125,
+          25.41742515563965,
+          558.9996337890625,
+          33.58967590332031,
+          "063719-9\nMoresco, Bertazzi, and Bellotti\nJ. Appl. Phys. 106, 063719 \u00022009\u0001\n",
+          5,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 03 November 2026 05:28:16\n",
+          6,
+          0
+        ]
+      ]
+    }
+  ]
+}

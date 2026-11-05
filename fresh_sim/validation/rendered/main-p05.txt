@@ -1,0 +1,67 @@
+Article                                                                                 https://doi.org/10.1038/s41565-024-01831-x
+
+          a                               b
+                                        PropaneDT
+
+                                                                                                              (eV)
+            nm                                                                                                                            energy                                           [IPb–VPb–IPb]–1                                                     Pb                                                                                                                                                                         Eth                  2.1                                                                                                                    [IPb–VPb ] 0             [IPb]–1
+                                                   S                                                                                                                          +1                       –1                                                                                                                                                                                                                             Reaction                                                             [VPb]             2[IPb]
+                                            C                     Stage l            Stage ll         Stage lll
+                                            H
+                                                                                                   Reaction coordinates
+
+          c                  d                             e
+                                                                                     Multiplication factor
+                                                                                                     350                                                                              hopping                                                     3             Eﬀective                                                                                                                                                                            cm–2)                                                                                                         0.8                                                                                     probability                                                                                                300                      437                                                                                                                                                                                                                                                                                            Eﬀective                                                                                                               factor                                                                                                                (mA  250
+                                                                                                        0.6                             (meV)                                      2                                               200
+                             224                                                                                                                                                                                                                                                        hopping               Eth                                                                                                                                                                                                                                                                      density  150                                      189                                                         0.4
+                                                                                                           100
+                                                                                                                                                 Simulation                                                                                                                                                                                                                                                                    Multiplication  1                                                50                                                                                                            0.2                               Experiment                                                                                                                                                                                                                                                                      Current                                                                                                                                                                                                                                                                                                                                                                                                      probability        0
+                          3.86    4.06    4.30                   3.86         4.06           4.30                           3.86         4.06            4.30
+                                dDtoD (nm)                                    dDtoD (nm)                                                  dDtoD (nm)
+               f
+                                  Short dDtoD between CQDs                                 Long dDtoD between CQDs
+                                                                        Auger
+                                                                          recombination
+
+                                                                                                                                                               Radiative
+                                                                                                                                              recombination
+                  ECB                                                   ECB     ECB                                                       ECB
+
+
+                     EF                                                      EF        EF                                                          EF
+
+
+                   EVB                                                     EVB     EVB                                                         EVB
+                                      EthaneDT                                               OctaneDT
+                                           Wide accumulate zone                                      Narrow accumulate zone
+                    CQD                  CQD                  CQD                    CQD
+
+Fig. 3 | DFT calculations for thiol-treated CQDs. a, Optimized atomic structures    probability (green) of CQDs as a function of dDtoD e, Comparison between the
+of PropaneDT-capped CQD. The CQDs with a diameter of 2.1 nm were utilized,       experimental (black squares) and calculated (red triangles) current densities
+as confirmed through TEM and ultraviolet–visible measurements (Fig. 2a,e).         at the maximum operating voltage as a function of dDtoD. The current density
+b, Schematic and energy landscape depicting electron generation through             is calculated using COMSOL Multiphysics version 6.0. A light source with a
+impact ionization in thiol-treated CQDs. Frenkel pairs ([IPb − VPb]0) and mobile       wavelength of 940 nm and power of 24 µW is utilized. f, Schematic of the carrier
+charged defects including [VPb]+1 or [IPb]−1 are depicted. c, Threshold energies       dynamics balancing kinetically pumped avalanche multiplication and electron
+for CQDs passivated with various thiol ligands: EthaneDT (green), PropaneDT      hopping with a variation in dDtoD values in thiol-treated CQDs.
+(blue) and PentaneDT (red). d, Multiplication factor (blue) and effective hopping
+
+
+reverse bias in all the CQD devices, indicating that the applied electric  Theory for CQD nanoparticles based on
+field facilitates charge extraction in the CQD layer. In thermal equi-  dDtoD values
+librium, the elongated dDtoD value tends to increase the PL intensity,  We developed DFT models to understand the charge transport and mul-
+which originates from the quenching of unextracted electrons in our   tiplication dynamics among CQDs with different dDtoD values (Fig. 3a and
+thiol-treated CQD devices41,42. With increasing reverse bias, electrons   Supplementary Note 4). All the thiol-treated CQDs exhibited the density
+acquire a drift velocity, which facilitates their extraction through each   of states characteristics of semiconductors devoid of midgap states
+electrode, leading to a decrease in the PL intensity43,44. However, a  (Supplementary Fig. 12). The threshold energy (Eth) was calculated
+marked increase in Inorm was observed when the reverse bias exceeded   to elucidate the impact ionization process, which creates the charge
+specific critical thresholds: 13 V for EthaneDT, 21 V for PropaneDT,   defects, including the vacancy ([VPb]+1) and interstitial ([IPb]−1) in each
+24.5 V for PentaneDT and 38.5 V for OctaneDT. We hypothesized that   thiol-treated CQD (Fig. 3b and Supplementary Note 5)46. A reduction in
+the increase in Inorm is attributable to the initiation of charge multiplica-    Eth was observed with increasing dDtoD values: 437, 224 and 189 meV for
+tion coupled with inferior charge transport properties, culminating in  EthaneDT (3.86 nm), PropaneDT (4.06 nm) and PentaneDT (4.30 nm),
+elevated rates of radiative recombination under these conditions45.   respectively (Fig. 3c). This suggests that lower work functions, indica-
+The time-resolved PL spectra elucidate that the elongated dDtoD value   tive of strong dipole moments in CQD solids with elongated dDtoD values,
+leads to the suppression of Auger recombination in thiol-treated CQD   facilitate electron migration at the CQD–ligand interfaces (Supple-
+devices (Supplementary Fig. 11).                                mentary Fig. 13 and Fig. 2e). This led to elevated solid-state reactions
+
+Nature Nanotechnology | Volume 20 | February 2025 | 237–245                                                              241

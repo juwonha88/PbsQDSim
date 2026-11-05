@@ -1,0 +1,61 @@
+{
+  "schema": "cp2k-pipeline-v1",
+  "status": "completed",
+  "stage": "complete",
+  "started_unix": 1793633445.269699,
+  "name": "Water UI validation; NOT PbS",
+  "stages": {
+    "electronic": {
+      "status": "completed",
+      "started_unix": 1793633445.3320842,
+      "threads": 2,
+      "input_sha256": "3a2ccd5c4f6e723edfa351a0d1b5ad5fffc8712acdbd6c82eda2b47d698c53e1",
+      "engine_sha256": "744f54c5294a014fcd7cdaab5b56082d7177781c8e3a370e31b94b95b82479b3",
+      "engine": "C:\\Users\\juwon\\Desktop\\dft\\tools\\dft\\cp2k-2025.2.x64\\bin\\cp2k.ssmp.exe",
+      "exit_code": 0,
+      "scf_converged": true,
+      "run_type": "ENERGY",
+      "geometry_converged": null,
+      "program_ended": true,
+      "total_energy_hartree": -17.207273021587028,
+      "elapsed_seconds": 38.915709018707275
+    }
+  },
+  "source": "actual_CP2K_execution",
+  "input_xyz_sha256": "128138629124a73a06bef983333fecfd20fb089e071af4dc684e311fdee4f1d7",
+  "resources": {
+    "atom_count": 3,
+    "elements": {
+      "O": 1,
+      "H": 2
+    },
+    "extent_angstrom": [
+      1.516,
+      0.0,
+      0.504
+    ],
+    "bounds_angstrom": [
+      [
+        -0.758,
+        0.758
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.504
+      ]
+    ],
+    "sha256": "128138629124a73a06bef983333fecfd20fb089e071af4dc684e311fdee4f1d7",
+    "status": "prepared_unexecuted_PBE_no_SOC_ENERGY",
+    "valence_electrons": 8,
+    "restricted_occupied_orbitals": 4,
+    "basis_functions": 23,
+    "one_dense_real_matrix_gib": 3.941357135772705e-06,
+    "resource_note": "Single hypothetical dense basis matrix; not peak RAM. Sparse algorithms differ; grids and multiple work arrays add costs.",
+    "note": "No geometry optimization, convergence or trap attribution has been performed."
+  },
+  "elapsed_seconds": 38.999231815338135
+}

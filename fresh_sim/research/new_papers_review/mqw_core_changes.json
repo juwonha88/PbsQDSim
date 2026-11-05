@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-04",
+  "authorization": "User requested MQW 6c -> 5 -> 7 -> 4 implementation after feasibility review.",
+  "changes": {
+    "paper-figure.mjs": {
+      "before": "e5c73d8bfe89c866aaa707ad3eced993ab79e24c65688dc872cf5d9a0ca85b10",
+      "after": "4c9a1431417f77540d10312f206af5ee2893ec91a9e0b5fa96cb12013f14614c",
+      "reason": "New ratio presentation delegates to existing coefficients core; uniform gain Figure orchestration delegates to multiplication and explicit generation integral."
+    },
+    "uniform-gain.mjs": {
+      "before": null,
+      "after": "b299fe15864f99312c2af9b83c425cb2b27e7389662e0ae227cef17b32633480",
+      "reason": "MQW Eqs.3-7 exact uniform local generation average; tested against existing nonlocal zero-dead-space solver."
+    }
+  }
+}

@@ -1,0 +1,67 @@
+Research Article
+Vol. 10, No. 2 / February 2023 / Optica
+150
+Fig. 3.
+(a) Measured CV result of the SACM APD. The inset shows the calculated doping proﬁle. (b) Bias-dependent dark current for different diode
+sizes and photocurrent (Iph) for 200 µm diameter device at room temperature. Punch-through occurs around 42–45 V, with the photocurrent suddenly
+increasing by two orders of magnitude higher than the dark current. (c) M obtained with a 1550 nm illumination showing a maximum gain of 278. The
+random path length (RPL) model ﬁts the measured M curve well. (d) Measured QE spectra of the SACM APD at various reverse bias voltages. (e) Excess
+noise factor, F , as a function of the multiplication gain, M. Notice that the commercial infrared multiplier, InP, has very large F . The AlGaAsSb layer has an
+F that is even better than Si.
+breakdown around 70 V. There is a slight increase in the photocur-
+rent at 53 V, which is probably due to the grading layers’ steps that
+impede electron transport. This phenomenon can be mitigated
+by linear grading. Accurate determination of the multiplication
+as a function of bias requires knowledge of the gain at a particular
+bias. Since the photocurrent is unreliable below 54 V, all analyses
+on M and F used data from 54 V onwards. At 54 V, the device is
+fully depleted, and the electric ﬁeld in the multiplication region is
+high enough to give rise to some gain. The M of the SACM APDs
+was calculated using the electric ﬁeld distribution obtained from
+CV modeling [Fig. 3(a)], and the impact ionization coefﬁcients
+of AlGaAsSb [16], using a random path length (RPL) model
+[19]. This gave an M of 3.6 at 54 V, which was used to convert the
+photocurrent shown in Fig. 3(b) into a bias-dependent M. The
+modeled multiplication at voltages ≥54 V agrees well with the
+measured photocurrentresultsasshowninFig.3(c).
+The maximum measured M was 278, an order of magnitude
+improvement over commercial 1550 nm APDs. Figure 3(d) shows
+the measured QE spectra of the SACM APD as a function of wave-
+length at various reverse biases and hence gains. Comparing the
+value of the photocurrent at 54 V using 1550 nm in the SACM
+APD to those in PIN1 and PIN2 at unity gain further corroborated
+the M value of 3.6.
+The QE deduced in the SACM APD at unity gain is relatively
+low at 21.35% (due primarily to the thin 460 nm GaAsSb layer
+used) but nevertheless can still achieve 5935.3% (responsivity of
+7418 A/W) with gain. One interesting feature in the QE spectra
+is that the cut-off tail becomes slightly extended to longer wave-
+lengths (∼1900 nm) as the applied reverse bias voltage increases,
+due to the Franz–Keldysh effect [20,21]. This could be useful
+for other applications such as detection of methane (1650 nm),
+hydrogen chloride (1742 nm), nitrogen oxide (1814 nm), and
+watervapor(1854nm,1877nm)[22].
+The measured F of the SACM APD structure, shown in
+Fig. 3(e), does not follow McIntyre’s curve, increasing more slowly
+with M at low M and appears to have the same F versus M char-
+acteristic as seen in PIN5 [Fig. 2(e)]. F is approximately 5× lower
+than that of commercial InP APDs and even lower than that of a
+lownoisecommercialSiAPDfor M > 25.
+B. Results of Bandwidth and Temperature Coefficient
+of Breakdown
+The frequency response and the −3 dB bandwidth of the 200 µm
+devices are shown in Fig. 4(a) and 4(b), respectively. Measurements
+were undertaken using a CW 1.55 µm semiconductor laser
+that was modulated by a Mach–Zehnder modulator (MZM)
+driven by a vector network analyzer (VNA). Further details are
+provided in Section 5. We focus on 200 µm devices because
+commercial APD technology for lidar systems typically requires
+a large optical window to enhance the input signal. The band-
+width gradually increases from 0.2 GHz (M ∼8), saturates at
+∼0.7 GHz (M ∼25), and then starts dropping (M ∼100) due
+to the avalanche build-up time. With 65 V reverse bias, the highest
+−3 dB bandwidth and gain–bandwidth product (GBP) were
+determined to be 0.7 and 11 GHz, respectively. This bandwidth
+value is comparable to commercial InP-based APDs (∼0.9 GHz)
+[5] with a similar diameter and capacitance. The bandwidths of
+these SACM APDs increase with reducing device diameter, which

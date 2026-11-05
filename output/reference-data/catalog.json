@@ -1,0 +1,1238 @@
+[
+  {
+    "file": "41565_2024_1831_MOESM2_ESM (1).xlsx",
+    "sha256": "95cb8a143e6ced84f2d2914dbd16f0de5d5ee95be9a9c0d6fb5dcb3d3acccff9",
+    "origin": "published_reference_not_client_sample",
+    "sheets": [
+      {
+        "name": "Fig1b",
+        "nonempty_rows": 14,
+        "columns": 4,
+        "headers": [
+          [
+            1,
+            [
+              "Fig1b",
+              "Voltage [V]",
+              "Activation energy [eV]",
+              "Dark current [A]"
+            ]
+          ],
+          [
+            2,
+            [
+              null,
+              0,
+              0.38,
+              9.35e-11
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              -1.1,
+              0.32,
+              8.35001e-09
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              -3.2,
+              0.27,
+              8.872e-08
+            ]
+          ]
+        ],
+        "csv": "paper-2-Fig1b.csv"
+      },
+      {
+        "name": "Fig1c",
+        "nonempty_rows": 6,
+        "columns": 5,
+        "headers": [
+          [
+            1,
+            [
+              "Fig1c",
+              "Temperature [K]",
+              "VB/VB@300K",
+              null,
+              null
+            ]
+          ],
+          [
+            2,
+            [
+              null,
+              null,
+              "360 nm",
+              "495 nm",
+              "585 nm"
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              303,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              313,
+              -0.5,
+              -0.3,
+              0.2
+            ]
+          ]
+        ],
+        "csv": "paper-2-Fig1c.csv"
+      },
+      {
+        "name": "Fig1d",
+        "nonempty_rows": 121,
+        "columns": 8,
+        "headers": [
+          [
+            1,
+            [
+              "Fig1d",
+              "Thickness [nm]",
+              "Voltage [V]",
+              "Amplification contribution [%]",
+              null,
+              "Thickness [nm]",
+              "VBR, T",
+              "VBR, A"
+            ]
+          ],
+          [
+            2,
+            [
+              null,
+              200,
+              16.2,
+              10,
+              null,
+              200,
+              17.5,
+              23.2
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              200,
+              17.5,
+              10,
+              null,
+              250,
+              19.6,
+              23.7
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              200,
+              18.7,
+              4.3311,
+              null,
+              300,
+              21.3,
+              24.3
+            ]
+          ]
+        ],
+        "csv": "paper-2-Fig1d.csv"
+      }
+    ]
+  },
+  {
+    "file": "41565_2024_1831_MOESM3_ESM.xlsx",
+    "sha256": "7f18cde9099a6110e4e2944d41f66dcdbcec3b553c63422a1a38404a0efb4974",
+    "origin": "published_reference_not_client_sample",
+    "sheets": [
+      {
+        "name": "Fig2b",
+        "nonempty_rows": 562,
+        "columns": 28,
+        "headers": [
+          [
+            1,
+            [
+              "Q conversion formular",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ],
+          [
+            2,
+            [
+              "Fig2. b",
+              "EthaneDT",
+              null,
+              null,
+              "EthaneDT",
+              null,
+              null,
+              null,
+              "PropnaeDT",
+              null,
+              null,
+              "PropaneDT",
+              null,
+              null,
+              null,
+              "PentaneDT",
+              null,
+              null,
+              "PentaneDT",
+              null,
+              null,
+              null,
+              "OctaneDT",
+              null,
+              null,
+              "OctaneDT",
+              null,
+              null
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              "Qz-convert",
+              null,
+              null,
+              "Qy-convert",
+              null,
+              null,
+              null,
+              "Qz-convert",
+              null,
+              null,
+              "Qy-convert",
+              null,
+              null,
+              null,
+              "Qz-convert",
+              null,
+              null,
+              "Qy-convert",
+              null,
+              null,
+              null,
+              "Qz-convert",
+              null,
+              null,
+              "Qy-convert",
+              null,
+              null
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              "INT",
+              "Qz",
+              "GISAXS",
+              "INT",
+              "Qz",
+              "GISAXS",
+              null,
+              "INT",
+              "Qz",
+              "GISAXS",
+              "INT",
+              "Qz",
+              "GISAXS",
+              null,
+              "INT",
+              "Qz",
+              "GISAXS",
+              "INT",
+              "Qz",
+              "GISAXS",
+              null,
+              "INT",
+              "Qz",
+              "GISAXS",
+              "INT",
+              "Qz",
+              "GISAXS"
+            ]
+          ]
+        ],
+        "csv": "paper-3-Fig2b.csv"
+      },
+      {
+        "name": "Fig2c",
+        "nonempty_rows": 459,
+        "columns": 6,
+        "headers": [
+          [
+            2,
+            [
+              "Fig2.c ",
+              "Inter-dot spacing",
+              "Azimuthally integrated intensity",
+              null,
+              null,
+              null
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              "nm",
+              "Arb. Unit",
+              null,
+              null,
+              null
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              null,
+              "EthaneDT",
+              "PropaneDT",
+              "PentaneDT",
+              "OctaneDT"
+            ]
+          ],
+          [
+            5,
+            [
+              null,
+              6.99998,
+              40.0211,
+              56.61109,
+              42.95257,
+              91.51799
+            ]
+          ]
+        ],
+        "csv": "paper-3-Fig2c.csv"
+      },
+      {
+        "name": "Fig2d-1",
+        "nonempty_rows": 385,
+        "columns": 9,
+        "headers": [
+          [
+            1,
+            [
+              "Fig2d.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ],
+          [
+            2,
+            [
+              "C1s",
+              "Binding energy",
+              "Intensity",
+              "Binding energy",
+              "Intensity",
+              "Binding energy",
+              "Intensity",
+              "Binding energy",
+              "Intensity"
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              "eV",
+              "a. u.",
+              "eV",
+              "a. u.",
+              "eV",
+              "a. u.",
+              "eV",
+              "a. u."
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              null,
+              "EthaneDT",
+              null,
+              "PropaneDT",
+              null,
+              "PentaneDT",
+              null,
+              "OctaneDT"
+            ]
+          ]
+        ],
+        "csv": "paper-3-Fig2d-1.csv"
+      },
+      {
+        "name": "Fig2d-2",
+        "nonempty_rows": 272,
+        "columns": 47,
+        "headers": [
+          [
+            1,
+            [
+              "Fig2.d",
+              "Binding energy",
+              "Intensity",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "Binding energy",
+              "Intensity",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "Binding energy",
+              "Intensity",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "Binding energy",
+              "Intensity",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ],
+          [
+            2,
+            [
+              "EthaneDT",
+              "eV",
+              "Arb. Unit.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "PropaneDT",
+              "eV",
+              "Arb. Unit.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "PentaneDT",
+              "eV",
+              "Arb. Unit.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              "OctaneDT",
+              "eV",
+              "Arb. Unit.",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              null,
+              null,
+              "Peak Sum",
+              "Back ground",
+              "Pb-S",
+              "Pb-S",
+              "Pb-O",
+              "Pb-O",
+              "Pb-SO4",
+              "Pb-SO4",
+              null,
+              null,
+              null,
+              null,
+              "Peak Sum",
+              "Back ground",
+              "Pb-S",
+              "Pb-S",
+              "Pb-O",
+              "Pb-O",
+              "Pb-SO4",
+              "Pb-SO4",
+              null,
+              null,
+              null,
+              null,
+              "Peak Sum",
+              "Back ground",
+              "Pb-S",
+              "Pb-S",
+              "Pb-O",
+              "Pb-O",
+              "Pb-SO4",
+              "Pb-SO4",
+              null,
+              null,
+              null,
+              null,
+              "Peak Sum",
+              "Back ground",
+              "Pb-S",
+              "Pb-S",
+              "Pb-O",
+              "Pb-O",
+              "Pb-SO4",
+              "Pb-SO4"
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              148.03,
+              61285.5,
+              62169.86,
+              61285.5,
+              61599.26,
+              61852.01,
+              61285.5,
+              61285.5,
+              61289.59,
+              61285.5,
+              null,
+              null,
+              147.99,
+              68213.2,
+              69261.5,
+              68213.2,
+              68523.77,
+              68685.17,
+              68213.2,
+              68381.48,
+              68264.91,
+              68258.98,
+              null,
+              null,
+              148.03,
+              49787.6,
+              50428.41,
+              49787.6,
+              50014.31,
+              50180.26,
+              49787.6,
+              49787.6,
+              49792.2,
+              49804.45,
+              null,
+              null,
+              148.18,
+              33118.4,
+              33540.71,
+              33118.4,
+              33242.56,
+              33331.56,
+              33118.4,
+              33118.4,
+              33141.57,
+              33180.21
+            ]
+          ]
+        ],
+        "csv": "paper-3-Fig2d-2.csv"
+      },
+      {
+        "name": "Fig2f",
+        "nonempty_rows": 3325,
+        "columns": 6,
+        "headers": [
+          [
+            1,
+            [
+              "Fig2f",
+              "Wavelength",
+              "Intensity",
+              null,
+              null,
+              null
+            ]
+          ],
+          [
+            2,
+            [
+              " ",
+              "nm",
+              "a. u.",
+              null,
+              null,
+              null
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              null,
+              "EthaneDT",
+              "PropaneDT",
+              "PentaneDT",
+              "OctaneDT"
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              750.02,
+              5,
+              5,
+              5,
+              5
+            ]
+          ]
+        ],
+        "csv": "paper-3-Fig2f.csv"
+      },
+      {
+        "name": "Fig2f inset",
+        "nonempty_rows": 3352,
+        "columns": 8,
+        "headers": [
+          [
+            1,
+            [
+              "Fig2f inset",
+              "Wavelength",
+              "Norm, Intensity",
+              "Wavelength",
+              "Norm, Intensity",
+              null,
+              null,
+              null
+            ]
+          ],
+          [
+            2,
+            [
+              null,
+              "nm",
+              "a. u.",
+              "nm",
+              "a. u.",
+              null,
+              null,
+              null
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              null,
+              "Oleic acid",
+              null,
+              "EthaneDT",
+              "PropaneDT",
+              "PentaneDT",
+              "OctaneDT"
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              800,
+              0.000358895,
+              800.091,
+              0.13786,
+              0.04144,
+              0.05287,
+              0.02458
+            ]
+          ]
+        ],
+        "csv": "paper-3-Fig2f_inset.csv"
+      },
+      {
+        "name": "Fig2g",
+        "nonempty_rows": 13,
+        "columns": 6,
+        "headers": [
+          [
+            1,
+            [
+              "Fig2g",
+              "Voltage [V]",
+              "Inorm [%]",
+              null,
+              null,
+              null
+            ]
+          ],
+          [
+            2,
+            [
+              null,
+              null,
+              "EthaneDT",
+              "PropaneDT",
+              "PentaneDT",
+              "OctaneDT"
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              0,
+              100,
+              100,
+              100,
+              100
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              5,
+              97.4359,
+              93.63636,
+              90,
+              83.78378
+            ]
+          ]
+        ],
+        "csv": "paper-3-Fig2g.csv"
+      }
+    ]
+  },
+  {
+    "file": "41565_2024_1831_MOESM4_ESM.xlsx",
+    "sha256": "aeea73c376a252237409681a8f3ad332477b4f7135d7b7f94338b4cfe5d5be62",
+    "origin": "published_reference_not_client_sample",
+    "sheets": [
+      {
+        "name": "Fig.3.c",
+        "nonempty_rows": 4,
+        "columns": 3,
+        "headers": [
+          [
+            4,
+            [
+              "Fig.3c",
+              "Dot-to-dot distance [nm]",
+              "Eth [meV]"
+            ]
+          ],
+          [
+            5,
+            [
+              null,
+              3.86,
+              437
+            ]
+          ],
+          [
+            6,
+            [
+              null,
+              4.06,
+              224
+            ]
+          ],
+          [
+            7,
+            [
+              null,
+              4.3,
+              189
+            ]
+          ]
+        ],
+        "csv": "paper-4-Fig.3.c.csv"
+      },
+      {
+        "name": "Fig.3d",
+        "nonempty_rows": 4,
+        "columns": 4,
+        "headers": [
+          [
+            4,
+            [
+              "Fig.3d",
+              "Dot-to-dot distance [nm]",
+              "Multiplication factor",
+              "Effective hopping probability [%]"
+            ]
+          ],
+          [
+            5,
+            [
+              null,
+              3.86,
+              1.364,
+              0.792
+            ]
+          ],
+          [
+            6,
+            [
+              null,
+              4.06,
+              2.366,
+              0.452
+            ]
+          ],
+          [
+            7,
+            [
+              null,
+              4.3,
+              3.629,
+              0.285
+            ]
+          ]
+        ],
+        "csv": "paper-4-Fig.3d.csv"
+      },
+      {
+        "name": "Fig.3e",
+        "nonempty_rows": 4,
+        "columns": 4,
+        "headers": [
+          [
+            4,
+            [
+              "Fig.3e",
+              "Dot-to-dot distance [nm]",
+              "Simulation",
+              "Experiment"
+            ]
+          ],
+          [
+            5,
+            [
+              null,
+              3.86,
+              102.9,
+              125.68963
+            ]
+          ],
+          [
+            6,
+            [
+              null,
+              4.06,
+              275.6,
+              372.53719
+            ]
+          ],
+          [
+            7,
+            [
+              null,
+              4.3,
+              69.8,
+              39.66766
+            ]
+          ]
+        ],
+        "csv": "paper-4-Fig.3e.csv"
+      }
+    ]
+  },
+  {
+    "file": "41565_2024_1831_MOESM5_ESM (1).xlsx",
+    "sha256": "89f47fae389df84165d90af6c54d3b1defed7c779f2e96fd2cda24dbfb01799e",
+    "origin": "published_reference_not_client_sample",
+    "sheets": [
+      {
+        "name": "Fig4a",
+        "nonempty_rows": 3127,
+        "columns": 9,
+        "headers": [
+          [
+            1,
+            [
+              "Fig4a",
+              "Time [s]",
+              "Normalized Current [%]",
+              "Time [s]",
+              "Normalized Current [%]",
+              "Time [s]",
+              "Normalized Current [%]",
+              "Time [s]",
+              "Normalized Current [%]"
+            ]
+          ],
+          [
+            2,
+            [
+              null,
+              null,
+              "EthaneDT",
+              null,
+              "PropaneDT",
+              null,
+              "PentaneDT",
+              null,
+              "OctaneDT"
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              -2e-05,
+              0.6135,
+              -2e-05,
+              0,
+              -2e-05,
+              0,
+              -0.002,
+              0.87719
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              -1.9968e-05,
+              0.6135,
+              -1.9968e-05,
+              0.72464,
+              -1.9968e-05,
+              -0.55249,
+              -0.002,
+              -3.50877
+            ]
+          ]
+        ],
+        "csv": "paper-5-Fig4a.csv"
+      },
+      {
+        "name": "Fig4b",
+        "nonempty_rows": 5,
+        "columns": 5,
+        "headers": [
+          [
+            1,
+            [
+              "Fig4b",
+              "Dot-to-dot distance [nm]",
+              "Noise current [nA]",
+              "Detectivity [Jones]",
+              "Carrier mobility [cm2/Vs]"
+            ]
+          ],
+          [
+            2,
+            [
+              null,
+              3.75,
+              3,
+              11200000000000,
+              0.033
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              4.03,
+              4.3,
+              7630000000000,
+              0.0038
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              4.18,
+              12,
+              54300000000,
+              0.000165
+            ]
+          ]
+        ],
+        "csv": "paper-5-Fig4b.csv"
+      },
+      {
+        "name": "Fig4c",
+        "nonempty_rows": 5,
+        "columns": 5,
+        "headers": [
+          [
+            1,
+            [
+              "Fig4c",
+              "Dot-to-dot distance [nm]",
+              "Gain",
+              "Detectivity [Jones]",
+              "Bandwidth [Hz]"
+            ]
+          ],
+          [
+            2,
+            [
+              null,
+              3.75,
+              14,
+              19700000000000,
+              1290000
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              4.03,
+              85,
+              102000000000000,
+              1100000
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              4.18,
+              17,
+              1940000000000,
+              595000
+            ]
+          ]
+        ],
+        "csv": "paper-5-Fig4c.csv"
+      },
+      {
+        "name": "Fig4d",
+        "nonempty_rows": 50,
+        "columns": 3,
+        "headers": [
+          [
+            1,
+            [
+              "Fig4d",
+              "Voltage [V]",
+              "Detectivity [1013 Jones]"
+            ]
+          ],
+          [
+            2,
+            [
+              null,
+              1,
+              0.00339
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              0.48,
+              0.0012
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              -0.04,
+              0.000835223
+            ]
+          ]
+        ],
+        "csv": "paper-5-Fig4d.csv"
+      },
+      {
+        "name": "Fig4e",
+        "nonempty_rows": 18,
+        "columns": 3,
+        "headers": [
+          [
+            1,
+            [
+              "Fig4e",
+              "Light intensity [W]",
+              "Current density [mA/cm2]"
+            ]
+          ],
+          [
+            2,
+            [
+              null,
+              2.4e-07,
+              0.00928
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              3.9e-05,
+              0.6705
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              5.2e-05,
+              0.95414
+            ]
+          ]
+        ],
+        "csv": "paper-5-Fig4e.csv"
+      },
+      {
+        "name": "Fig4f",
+        "nonempty_rows": 401,
+        "columns": 6,
+        "headers": [
+          [
+            1,
+            [
+              "Fig4f",
+              "Time [us]",
+              "Current [mA]",
+              null,
+              "Time [us]",
+              "Current [mA]"
+            ]
+          ],
+          [
+            2,
+            [
+              null,
+              null,
+              "10 kHz",
+              "50 kHz",
+              null,
+              "200 kHz"
+            ]
+          ],
+          [
+            3,
+            [
+              null,
+              0,
+              0.038575,
+              0.12466,
+              0,
+              0.17571
+            ]
+          ],
+          [
+            4,
+            [
+              null,
+              1.31,
+              0.044575,
+              0.056725,
+              0.5249999999999999,
+              0.35928
+            ]
+          ]
+        ],
+        "csv": "paper-5-Fig4f.csv"
+      }
+    ]
+  }
+]

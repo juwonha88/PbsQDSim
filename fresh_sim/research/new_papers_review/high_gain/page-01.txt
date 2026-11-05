@@ -1,0 +1,86 @@
+Research Article
+Vol. 10, No. 2 / February 2023 / Optica
+147
+High gain, low noise 1550 nm GaAsSb/AlGaAsSb
+avalanche photodiodes
+S. Lee,1,†
+X. Jin,2,† H. Jung,1,† H. Lewis,2 Y. Liu,2 B. Guo,3
+S. H. Kodati,1 M. Schwartz,1
+C. Grein,4 T. J. Ronningen,1
+J. P. R. David,2 Joe. C. Campbell,3
+AND S. Krishna1,*
+1Department of Electrical and Computer Engineering, The Ohio State University, Columbus, Ohio 43210, USA
+2Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield S1 3JD, UK
+3Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, Virginia 22904, USA
+4Department of Physics, University of Illinois, Chicago, Illinois 60607, USA
+*Corresponding author: krishna.53@osu.edu
+Received 29 September 2022; revised 27 November 2022; accepted 6 December 2022; published 24 January 2023
+High sensitivity avalanche photodiodes (APDs) operating at eye-safe infrared wavelengths (1400–1650 nm) are
+essential components in many communications and sensing systems. We report the demonstration of a room tem-
+perature, ultrahigh gain (M = 278, λ = 1550 nm, V = 69.5 V, T = 296 K) linear mode APD on an InP substrate using
+a GaAs0.5Sb0.5/Al0.85Ga0.15As0.56Sb0.44 separate absorption, charge, and multiplication (SACM) heterostructure. This
+represents ∼10× gain improvement (M = 278) over commercial, state-of-the-art InGaAs/InP-based APDs (M ∼30)
+operating at 1550 nm. The excess noise factor is extremely low (F < 3) at M = 70, which is even lower than Si APDs.
+This designgivesaquantumefﬁciencyof5935.3%atmaximumgain.ThisSACMAPDalsoshowsanextremelylowtem-
+perature breakdown sensitivity (Cbd) of ∼11.83 mV/K, which is ∼10× lower than equivalent InGaAs/InP commercial
+APDs. These major improvements in APD performance are likely to lead to their wide adoption in many photon-starved
+applications.
+Published by Optica Publishing Group under the terms of the Creative Commons Attribution 4.0 License. Further distribution of this work
+must maintain attribution to the author(s) and the published article’s title, journal citation, and DOI.
+https://doi.org/10.1364/OPTICA.476963
+1. INTRODUCTION
+There is signiﬁcant interest in lidar systems for applications rang-
+ing from space-borne instruments for greenhouse gas emission
+[1,2] to accurate 3D sensing [2] and mapping [2] in urban envi-
+ronments for next-generation fully autonomous vehicles. For these
+photon-starved applications, avalanche photodiodes (APD) can
+provide high detection sensitivity due to their internal gain (M).
+However, this gain often comes at the cost of excess noise due to the
+stochastic nature of the impact ionization process. McIntyre’s local
+ﬁeldtheory [3] deﬁnestheexcessnoisefactor(F )as
+F = kM + (1 −k) (2 −1/M) ,
+where k = β/α (the ratio of impact ionization coefﬁcient of
+the hole, β, and electron, α). This F sets a limit on the maxi-
+mum useful gain of a given device, meaning that high sensitivity
+APDs requiring a large signal-to-noise ratio necessitate the use of
+avalanche materials withasmallk.
+Currently available lidar systems primarily operate at 905 nm
+using silicon APD receivers due to their high sensitivity, reliability,
+and low cost. However, the wavelength of these lidar systems is
+limited by the bandgap of silicon to less than 1100 nm. Recently,
+there is growing interest in developing longer wavelength lidar
+systems. The wavelength of 1550 nm is relevant for long distance
+applications because higher laser powers can be used (being eye-
+safe), and because it is less affected by the solar background and
+atmosphericturbulence.
+The best commercially available linear mode APDs at 1550 nm
+consist of an In0.53Ga0.47As (InGaAs) absorber and InP or InAlAs
+multiplier in a separate absorption, charge, and multiplication
+(SACM) architecture. These typically exhibit M of 30 and a large
+F > 10 [4,5]. This relatively small gain and large excess noise limit
+theperformanceoftheseAPDs.
+In this work, we report a signiﬁcant advancement in the gain
+and excess noise of a room temperature (RT, T = 296 K), 1550 nm
+APD
+using
+a
+novel
+GaAs0.5Sb0.5/Al0.85Ga0.15As0.56Sb0.44
+(GaAsSb/AlGaAsSb)
+SACM
+architecture.
+In
+this
+design,
+the AlGaAsSb multiplier experiences a high electric ﬁeld
+(<600 kV/cm)toachievealargeavalanchegain,whiletheGaAsSb
+absorber has a low electric ﬁeld (<200 kV/cm) region to minimize
+the tunneling leakage current. The grading from the absorber to
+the multiplier is accomplished by inserting thin AlGaAsSb layers
+withtwodifferentAlcompositionsbetween0%and85%.
+Figure 1 shows the heterostructure design (a), a microscope
+image of the devices (b), the modeled electric ﬁeld proﬁle (c), and
+the band proﬁle of the device (d). The structure builds on recent
+work on the AlGaAsSb multiplier [6,7] and our new work on the
+GaAsSb absorber. The structure was grown on semi-insulating InP
+2334-2536/23/020147-08 Journal © 2023 Optica Publishing Group

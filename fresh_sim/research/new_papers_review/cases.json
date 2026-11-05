@@ -1,0 +1,141 @@
+{
+  "sources": [
+    {
+      "id": "high_gain",
+      "file": "새논문\\High gain, low noise 1550 nm GaAsSb_AlGaAsSb avalanche photodiodes.pdf",
+      "sha256": "c0936e16150402ad0626e320336c206c33ba33e9776463c63c952889d6d44449",
+      "pageCount": 8
+    },
+    {
+      "id": "low_noise",
+      "file": "새논문\\Very low excess noise Al0.75Ga0.25As0.56Sb0.44 avalanche photodiode.pdf",
+      "sha256": "d2fe37d6cdd13df612bbadcafb9562d2dae5ac1d049405d2702d60e847888252",
+      "pageCount": 9
+    },
+    {
+      "id": "mqw",
+      "file": "새논문\\Engineering of Impact Ionization Characteristics in GaAs_GaAsBi Multiple Quantum Well Avalanche Photodiodes.pdf",
+      "sha256": "aa53cfecfa6a647a71f0996812c5ea3af46f80afaa249416617c74abcb436f14",
+      "pageCount": 8
+    },
+    {
+      "id": "mqw_supplement",
+      "file": "새논문\\Supply_Engineering of Impact Ionization Characteristics in GaAs_GaAsBi Multiple Quantum Well Avalanche Photodiodes.pdf",
+      "sha256": "811681939af896e17565dc0f5c251776225aa2f2ed110228504d587c0dfc2d98",
+      "pageCount": 5
+    }
+  ],
+  "mqw": {
+    "QW05": {
+      "widthM": 6.3e-07,
+      "electron": {
+        "A": 21000000.0,
+        "Ecrit": 58000000.0,
+        "exponent": 1.86
+      },
+      "hole": {
+        "A": 20000000.0,
+        "Ecrit": 64500000.0,
+        "exponent": 1.9
+      }
+    },
+    "QW20": {
+      "widthM": 6.05e-07,
+      "electron": {
+        "A": 20500000.0,
+        "Ecrit": 58100000.0,
+        "exponent": 1.86
+      },
+      "hole": {
+        "A": 17000000.0,
+        "Ecrit": 61500000.0,
+        "exponent": 2.06
+      }
+    },
+    "QW40": {
+      "widthM": 6.05e-07,
+      "electron": {
+        "A": 22500000.0,
+        "Ecrit": 60500000.0,
+        "exponent": 1.81
+      },
+      "hole": {
+        "A": 17800000.0,
+        "Ecrit": 64000000.0,
+        "exponent": 2.06
+      }
+    },
+    "QW54": {
+      "widthM": 6.2e-07,
+      "electron": {
+        "A": 22000000.0,
+        "Ecrit": 60700000.0,
+        "exponent": 1.81
+      },
+      "hole": {
+        "A": 21500000.0,
+        "Ecrit": 69000000.0,
+        "exponent": 2.04
+      }
+    },
+    "QW63": {
+      "widthM": 5.82e-07,
+      "electron": {
+        "A": 20000000.0,
+        "Ecrit": 60000000.0,
+        "exponent": 1.83
+      },
+      "hole": {
+        "A": 21000000.0,
+        "Ecrit": 70000000.0,
+        "exponent": 2.1
+      }
+    }
+  },
+  "lowNoise": {
+    "low": {
+      "electron": {
+        "A": 68700000.0,
+        "Ecrit": 121000000.0,
+        "exponent": 1.43
+      },
+      "hole": {
+        "A": 31200000.0,
+        "Ecrit": 170000000.0,
+        "exponent": 1.44
+      }
+    },
+    "high": {
+      "electron": {
+        "A": 100000000.0,
+        "Ecrit": 130000000.0,
+        "exponent": 1.43
+      },
+      "hole": {
+        "A": 56200000.0,
+        "Ecrit": 192000000.0,
+        "exponent": 1.38
+      }
+    }
+  },
+  "coreBaseline": {
+    "analysis.mjs": "68a38a891477e89b74a22b326b24ffcb1ee3bad38efdb19206dd40adcd0963ed",
+    "circuit.mjs": "2dc0ec6cc43df8e0065968564836ac6fc7e9ebe0da8aa137a4e7a3ca7e711dec",
+    "coefficients.mjs": "010433c0a42fd23114859f0756108dd8c0f3c435e43cc6bfdeaa4085abfa8739",
+    "conditions.mjs": "e93fd6a7126fee528365310b5cc57f5f6e38e2b2c511606b86ad27d105319003",
+    "contacts.mjs": "686f3d4bc0928bdd4ec80a93af1d6599d50d34bde72f73d3e913c2c65dc371f0",
+    "coupled.mjs": "89bbce3cd74af140d02ee530699c5d7edd4a6fca46966a89a881ea20f2ac7d45",
+    "dd.mjs": "e792b97dbede3115af677d126311e391eddff9c5abd9b83030731ee261d4e4ce",
+    "device.mjs": "45f559d8eb88ba61a8e910931e931db9e4fee9f964774a4eb364df8695e8b5bf",
+    "energy.mjs": "72ac3eba0490705863e45b1c3a8772b40bbd3bc916e60c64be9542ad7e2ff4fd",
+    "local.mjs": "5b7e21b71ef0f8a61a8cabc25c73550229582988e288f89a06b87fa2311c8e73",
+    "nonlocal.mjs": "e1e84723184867eb7df6257bf012a42237f5273ea75b9f284b40b187d71e660e",
+    "optics.mjs": "b492d1f17e94d9517eb8a633814a277079fff16d3ad2195a0c76790917f085f4",
+    "paper-figure.mjs": "e5c73d8bfe89c866aaa707ad3eced993ab79e24c65688dc872cf5d9a0ca85b10",
+    "path.mjs": "6e068ed68d4d3183dd7868f4db71087533781b08c33520a1056b0cb216a4d103",
+    "photodiode.mjs": "df63417f9a182f81fc91acadb73cb03656abd60ccba4bcff7564f2980b6cfced",
+    "semiconductor.mjs": "2c2ca4be8c2652d85b54069788a45c19f2940488c5b26dd285647de1e9fad6a1",
+    "transient.mjs": "4d8c09f916057830a96f2169b81b1649b5299b3583bd5c430f09b5b6d709c0fe"
+  },
+  "policy": "No parameter fitting; reference pixels independently selected before computation; complete source data/other literature curves are not inferred."
+}

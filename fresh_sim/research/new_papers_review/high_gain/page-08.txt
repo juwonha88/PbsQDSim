@@ -1,0 +1,124 @@
+Research Article
+Vol. 10, No. 2 / February 2023 / Optica
+154
+refraction in n-In0.53Ga0.47As near the band-edge,” J. Electron. Mater. 24,
+1357–1361 (1995).
+14. I. Vurgaftman and J. R. Meyer, “Band parameters for III–V compound
+semiconductors and their alloys,” J. Appl. Phys. 89, 5815–5875 (2001).
+15. P. Delvin, H. M. Heravi, and J. C. Woolley, “Electron effective mass val-
+ues in GaAsxSb1−x alloys,” Can. J. Phys. 59, 939–944 (1981).
+16. B. Guo, X. Jin, S. Lee, S. Z. Ahmed, A. H. Jones, X. Xue, B. Liang, H. I. J.
+Lewis, S. H. Kodati, D. Chen, T. J. Ronningen, C. H. Grein, A. W. Ghosh,
+S. Krishna, J. P. R. David, and J. C. Campbell, “Impact ionization coeffi-
+cients of digital alloy and random alloy Al0.85Ga0.15As0.56Sb0.44 in a
+wide electric field range,” J. Lightwave Technol. 40, 4758–4764 (2022).
+17. D. S. Ong, A. H. Tan, K. Y. Choo, K. H. Yeoh, and J. P. R. David, “Weibull-
+Fréchet random path length model for avalanche gain and noise in pho-
+todiodes,” J. Phys. D 55, 065105 (2021).
+18. “Hamamatsu product datasheet: Si APD (S10341 series),” 2017,
+https://www.hamamatsu.com/resources/pdf/ssd/s10341_series_
+kapd1030e.pdf.
+19. D. S. Ong, K. F. Li, G. J. Rees, J. P. R. David, and P. N. Robson, “A simple
+model to determine multiplication and noise in avalanche photodiodes,”
+J. Appl. Phys. 83, 3426–3428 (1998).
+20. M. J. Sun, K. H. Nichols, W. S. C. Chang, R. O. Gregory, F. J.
+Rosenbaum, and C. M. Wolfe, “Gallium arsenide electroabsorption
+avalanche photodiode waveguide detectors,” Appl. Opt. 17, 1568–1578
+(1978).
+21. T. E. V. Eck, L. M. Walpita, W. S. C. Chang, and H. H. Wieder, “Franz–
+Keldysh electrorefraction and electroabsorption in bulk InP and GaAs,”
+Appl. Phys. Lett. 48, 451–453 (1986).
+22. W. Weng, J. Larsson, J. Bood, M. Alden, and Z. Li, “Quantitative hydro-
+gen chloride detection in combustion environments using tunable diode
+laser absorption spectroscopy with comprehensive investigation of hot
+water interference,” Appl. Spectrosc. 76, 207–215 (2022).
+23. L. J. J. Tan, D. S. G. Ong, J. S. Ng, C. H. Tan, S. K. Jones, Y. Qian, and
+J. P. R. David, “Temperature dependence of avalanche breakdown in InP
+and InAlAs,” IEEE J. Quantum Electron. 46, 1153–1157 (2010).
+24. D. J. Massey, J. P. R. David, and G. J. Rees, “Temperature dependence
+of impact ionization in submicrometer silicon devices,” IEEE Trans.
+Electron Devices 53, 2328–2334 (2006).
+25. X. Jin, S. Xie, B. Liang, X. Yi, H. Lewis, L. W. Lim, Y. Liu, B. K. Ng, D. L.
+Huffaker, C. H. Tan, D. S. Ong, and J. P. R. David, “Temperature depend-
+ence of the impact ionization coefficients in AlAsSb lattice matched to
+InP,” IEEE J. Sel. Top. Quantum Electron. 28, 3801208 (2021).
+26. A. H. Jones, S. D. March, S. R. Bank, and J. C. Campbell, “Low-noise
+high-temperature AlInAsSb/GaSb avalanche photodiodes for 2-µm
+applications,” Nat. Photonics 14, 559–563 (2020).
+27. J. S. L. Ong, J. S. Ng, A. B. Krysa, and J. P. R. David, “Temperature
+dependence of avalanche multiplication and breakdown voltage in
+Al0.52In0.48P,” J. Appl. Phys. 115, 064507 (2014).
+28. D. Chen, K. Sun, Y. Shen, A. H. Jones, A. A. Dadey, B. Guo, J. A.
+McArthur, S. R. Bank, and J. C. Campbell, “Frequency behavior of
+AlInAsSb nBn photodetectors and the development of an equivalent
+circuit model,” Opt. Express 30, 25262–25276 (2022).
+29. S. Xie and C. H. Tan, “AlAsSb avalanche photodiodes with a sub-
+mV/K temperature coefficient of breakdown voltage,” IEEE J. Quantum
+Electron. 47, 1391–1395 (2011).
+30. B. Guo, S. Z. Ahmed, X. Xue, A.-K. Rockwell, J. Ha, S. Lee, B. Liang,
+A. H. Jones, J. A. McArthur, S. H. Kodati, T. J. Ronningen, S. Krishna,
+J. S. Kim, S. R. Bank, A. W. Ghosh, and J. C. Campbell, “Temperature
+dependence of avalanche breakdown of AlGaAsSb and AlInAsSb
+avalanche photodiodes,” J. Lightwave Technol. 40, 5934–5942 (2022).
+31. X. Yi, S. Xie, B. Liang, L. W. Lim, J. S. Cheong, M. C. Debnath, D. L.
+Huffaker, C. H. Tan, and J. P. R. David, “Extremely low excess noise
+and high sensitivity AlAs0.56Sb0.44 avalanche photodiodes,” Nat.
+Photonics 13, 683–686 (2019).
+32. S. H. Kodati, S. Lee, B. Guo, A. H. Jones, M. Schwartz, M. Winslow, N.
+A. Pfiester, C. H. Grein, T. J. Ronningen, J. C. Campbell, and S. Krishna,
+“AlInAsSb avalanche photodiodes on InP substrates,” Appl. Phys. Lett.
+118, 091101 (2021).
+33. K. Alberi, O. D. Dubon, W. Walukiewicz, K. M. Yu, K. Bertulis, and A.
+Krotkus, “Valence band anticrossing in GaBixAs1−x,” Appl. Phys. Lett.
+91, 051909 (2007).
+34. I. H. O ˘guzman, Y. Wang, J. Kolník, and K. F. Brennan, “Theoretical study
+of hole initiated impact ionization in bulk silicon and GaAs using a wave-
+vector-dependent numerical transition rate formulation within an ensem-
+ble Monte Carlo calculation,” J. Appl. Phys. 77, 225–232 (1995).
+35. Y. Liu, X. Yi, N. J. Bailey, Z. Zhou, T. B. O. Rockett, L. W. Lim, C. H. Tan, R.
+D. Richards, and J. P. R. David, “Valence band engineering of GaAsBi for
+low noise avalanche photodiodes,” Nat. Commun. 12, 1–8 (2021).
+36. X. Yi, S. Xie, B. Liang, L. W. Lim, X. Zhou, M. C. Debnath, D. L. Huffaker,
+C. H. Tan, and J. P. R. David, “Demonstration of large ionization coeffi-
+cient ratio in AlAs0.56Sb0.44 lattice matched to InP,” Sci. Rep. 8, 9107
+(2018).
+37. Y. L. Goh, A. R. J. Marshall, D. J. Massey, J. S. Ng, C. H. Tan, M.
+Hopkinson, J. P. R. David, S. K. Jones, C. C. Button, and S. M. Pinches,
+“Excess avalanche noise in In0.52Al0.48As,” IEEE J. Quantum Electron.
+43, 503–507 (2007).
+38. J. Xie, S. Xie, R. C. Tozer, and C. H. Tan, “Excess noise characteristics of
+thin AlAsSb APDs,” IEEE Trans. Electron Devices 59, 1475–1479 (2012).
+39. L. Cao, J. Wang, G. Harden, H. Ye, R. Stillwell, A. J. Hoffman, and P. Fay,
+“Experimental characterization of impact ionization coefficients for elec-
+trons and holes in GaN grown on bulk GaN substrates,” Appl. Phys. Lett.
+112, 262103 (2018).
+40. A. Wolos, Z. Wilamowski, C. Skierbiszewski, A. Drabinska, B. Lucznik, I.
+Grzegory, and S. Porowski, “Electron spin resonance and Rashba field in
+GaN-based materials,” Physica B 406, 2548–2554 (2011).
+41. R. A. Logan and A. G. Chynoweth, “Charge multiplication in GaP p-n
+junctions,” J. Appl. Phys. 33, 1649–1654 (1962).
+42. S. E. Stokowski and D. D. Sell, “Reflectivity and (dR/dE)/R of GaP
+between 2.5 and 6.0 eV,” Phys. Rev. B. 5, 1636 (1972).
+43. C. H. Tan, R. Ghin, J. P. R. David, G. J. Rees, and M. Hopkinson, “The
+effect of dead space on gain and excess noise in In0.48Ga0.52P p+in+
+diodes,” Semicond. Sci. Technol. 18, 803 (2003).
+44. R. G. Alonso, A. Mascarenhas, S. Froyen, G. S. Horner, K. Bertness,
+and J. M. Olson, “Polarized piezomodulated reflectance study of spon-
+taneous ordering in GaInP2,” Solid State Commun. 85, 1021–1024
+(1993).
+45. J. Peretti, H.-J. Drouhin, D. Paget, and A. Mircéa, “Band structure of
+indium phosphide from near-band-gap photoemission,” Phys. Rev. B
+44, 7999 (1991).
+46. M. Levinshtein, Handbook Series on Semiconductor Parameters (World
+Scientific, 1997), Vol. 1.
+47. S. A. Plimmer, J. P. R. David, G. J. Rees, and P. N. Robson, “Ionization
+coefficients in AlxGa1−xAs (x = 0-0.60),” Semicond. Sci. Technol. 15, 692
+(2000).
+48. B. K. Ng, J. P. R. David, S. A. Plimmer, G. J. Rees, R. C. Tozer, M.
+Hopkinson, and G. Hill, “Avalanche multiplication characteristics of
+Al0.8Ga0.2As diodes,” IEEE Trans. Electron Devices 48, 2198–2204
+(2001).
+49. K. S. Lau, C. H. Tan, B. K. Ng, K. F. Li, R. C. Tozer, J. P. R. David, and G.
+J. Rees, “Excess noise measurement in avalanche photodiodes using
+a transimpedance amplifier front-end,” Meas. Sci. Technol. 17, 1941
+(2006).

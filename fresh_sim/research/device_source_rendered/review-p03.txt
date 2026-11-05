@@ -1,0 +1,72 @@
+J. Phys. D: Appl. Phys. 43 (2010) 243001                                                                                              Topical Review
+
+    Early Si APDs were designed for operation with GaAs                                                   w dx′α(x′)⟨M(x′)⟩.  This equation states merely that the                                                                           x
+emitters, at a wavelength of around 800 nm, for which the  mean multiplication associated with carrier pair injection at
+absorption length in Si is around 10 µm. Their multiplication  x results from multiplication chains generated in the interval
+region widths, w, were also made not much smaller, easily   (0, x) from ionization by the primary hole,  contributing
+accomplished by the technology at that time. Consequently   the second term on the right-hand side (RHS), from chains
+an applied bias of around 100 V was required to reduce the   generated in the interval (x, w) from ionization by the primary
+ionization path lengths to comparable dimensions and achieve   electron, contributing the third term, and from the primary pair,
+a multiplication of ⟨M⟩∼100. The dead space, of order a few   contributing unity.
+tenths of a micrometre, could then be ignored and the local      Such recurrence relationships, in which the unknown
+approximation was good.                                      quantity on the left appears again under an integral on the right,
+    InP based APDs are now used extensively to detect   turn up repeatedly in the theory of avalanche multiplication, a
+the longer wavelengths preferred for low loss in optical   process which is self-regenerating. Differentiating this integral
+ﬁbre communications systems.  InP allows epitaxial growth   equation with respect to x yields a differential equation for
+of a  variety of  lattice matched,  or controllably strained  ⟨M(x)⟩which may be solved, using the boundary relations
+III–V alloys, including InGaAsP and InAlAs, and in the   provided by the integral equation at x = 0 and x = w, to
+resulting heterostructure devices the multiplication and optical   yield [8]
+absorption regions can be grown from separate materials.                                         x
+Optical absorption in these materials is stronger because of                      exp −    dx′γ (x′)
+their direct band gaps, so that shorter absorption regions can be  ⟨M(x)⟩=                         0                              ,
+                                                                 w                               x′
+employed. Moreover, the separate multiplication region can                                                              1 −     dx′α(x′) exp −     dx′′γ (x′′)
+be made thin to increase device speed using modern growth                         0                        0
+techniques.                                                                                                                               (1)
+    While the convenient local assumption is often made in
+                                                     where γ (x) ≡α(x) −β(x).
+the analysis and design of InP based APDs it is not always
+                                                                  In this treatment any position dependence of the ionization
+justiﬁed because the ionization dead space can constitute a
+                                                                coefﬁcients, α(x) and β(x) in equation (1), arises because of
+signiﬁcant fraction of the multiplication region. More recently,
+                                                                     that of the electric ﬁeld, which α and β are assumed to track
+other materials systems have been proposed for use in APDs
+                                                                         faithfully, and not from nonlocal effects. When the ﬁeld, and
+under conditions where the local approximation breaks down,
+                                                       hence α and β, are independent of position then equation (1)
+including SiC devices used for visible blind UV detection [2],
+                                                            simpliﬁes to
+Si/SiGe strained layer multiple heterostructures [3] and impact
+ionization engineered structures [4], designed to exploit the                          γ exp(−γ x)
+                                                       ⟨M(x)⟩=                            .             (2)
+beneﬁts which we shall see nonlocal impact ionization confers.                     α exp(−γ w) −β
+Moreover, the submicrometre high ﬁeld regions of modern
+                                                              In particular, when carriers are injected at x = 0 the holes aretransistors are all too short for the parasitic avalanche process
+                                                         immediately collected in the p+-region and only the electronsto be treated locally.
+                                                    go on to ionize, giving a (mean) multiplication    In this paper we review understanding of impact ionization
+and multiplication when the local assumption is not justiﬁed,                            α −β
+contrasting and assessing the predictions of the local and         Me ≡⟨M(0)⟩=                             (3a)                                                                 α exp {(β −α) w} −β
+nonlocal models.   While we  shall focus mostly on the
+consequences  for APDs we  shall  try  to emphasize  the   for pure electron injection. Similarly, for pure hole injection
+underlying physics so that our comments may have more   at x = w
+general application.                                                         α −β
+                                               Mh ≡⟨M(w)⟩=                             (3b)                                                                 α −β exp{(α −β)w}.
+2. Avalanche multiplication
+                                                        Avalanche breakdown,  corresponding  to a divergence  in
+                                                                  multiplication, occurs when the denominators of the RHSs ofThe terminology and analysis of multiplication in the local
+                                                               these equations approach zero in the increasing electric ﬁeld,model follow the physics of the gas discharge process [5] and
+                                                         because of the positive feedback provided by successive impactare described widely in the literature [6, 7]. We consider a
+                                                                 ionization by daughter electrons and holes.multiplication region subject to a high electric ﬁeld, such as
+                                                              Equations (3a)–(3b) may be solved for α and β to ﬁndthe i-region of an idealized, reverse biased pin diode, which
+extends from x = 0 to x = w and in which electrons                                                                    1   Me −1     Me
+drift in the positive x-direction.  The p+-type cap sits on             α =                  ln                  (4a)
+                                              w  Me −Mh    Mh
+top at x = 0 and the n+-type substrate extends beyond
+x = w.  A primary carrier pair injected at x  will, on  and
+                                                                   1   Mh −1     Mhaverage, enjoy a multiplication ⟨M(x)⟩, meaning that an                                                        β =                  ln          ,          (4b)
+average number ⟨M(x)⟩of carrier pairs (including the original            w  Mh −Me     Me
+pair) will be collected at the terminals. This quantity obeys  from which we can deduce the ﬁeld dependence of ionization
+the integral equation [8] ⟨M(x)⟩= 1 +  0x dx′β(x′)⟨M(x′)⟩+   coefﬁcients  from  measurements  of  multiplication made
+
+                                                  2

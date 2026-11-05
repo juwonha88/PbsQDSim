@@ -1,0 +1,74 @@
+IEEE TRANSACTIONS ON ELECTRON DEVICES, VOL. 57, NO. 10, OCTOBER 2010                                                                    2631
+
+        Impact Ionization in InAs Electron
+             Avalanche Photodiodes
+
+      Andrew R. J. Marshall, John P. R. David, Senior Member, IEEE, and Chee Hing Tan, Member, IEEE
+
+
+
+
+  Abstract—A systematic study of impact ionization, avalanche   possible. Ideally, either α or β should be equal to zero, such
+multiplication, and excess noise in InAs diodes has been carried   that the ionization coefﬁcient ratio k = α/β or k = β/α also
+out, conﬁrming that avalanche multiplication is dominated by the                                                     becomes zero. In this ideal case, F asymptotically approaches 2
+impact ionization of electrons. This results in highly desirable
+                                                               as gain increases, under the local model of impact ionization“electron avalanche photodiode” characteristics previously only
+demonstrated in HgCdTe diodes, which are discussed in detail.   [2]. Furthermore, an APD’s bandwidth is also reduced with
+The suppression of excess noise by nonlocal effects, to levels below   increasing values of k [3]. Unfortunately, in established wider
+the local model minimum of F = 2, is explained. An electron  bandgap III–V materials, it has been found that both carrier
+ionization coefﬁcient is calculated and shown to be capable of                                                               types undergo signiﬁcant impact ionization resulting in k values
+modeling the electron impact ionization, which differs character-
+                                                       between approximately 1 and 0.1 [1], [4]. It is for this rea-istically from that in wider bandgap III–V materials.
+                                                         son that III–V APDs suffer from higher levels of noise than
+  Index Terms—Avalanche photodiode (APD), electron avalanche                                                                     silicon APDs.
+photodiode  (e-APD),  impact   ionization,  InAs,   ionization
+                                                    Amongst narrower bandgap materials, Hgx−1CdxTe and, incoefﬁcient.
+                                                                        particular, Hg0.7Cd0.3Te have been the most widely investi-
+                              I. INTRODUCTION                         gated. Hg0.7Cd0.3Te APDs have been demonstrated with highly
+                                                                  desirable and previously unachievable avalanche gain and
+   HE PROCESS of impact ionization and its exploitation
+                                                               noise characteristics [5]. Measurements indicate that electron
+     in avalanche photodiodes (APDs) has been thoroughlyT                                                      impact ionization dominates the avalanche multiplication in
+investigated in most established semiconductor materials with
+                                                         Hg0.7Cd0.3Te APDs, resulting in theoretically minimal excessbandgap energies greater than 1 eV. In contrast, there have been
+                                                               noise and leading to the devices being referred to as electron
+few investigations in semiconductor materials with bandgaps
+                                            APDs (e-APDs). However, Hg1−xCdxTe remains inaccessiblebelow that of In0.53Ga0.47As and few reports of APDs detecting
+                                                                    to many and challenging to grow and process. Hence, it would
+at wavelengths beyond its 1.7-μm cutoff. There are, however,
+                                                        be desirable if similar performance could be achieved using
+emerging applications in the short-wave and midwave infrared,
+                                                           a more widely available III–V material. Recently published
+which could exploit APDs to improve overall system sensi-
+                                                    work has shown that InAs has the potential to meet this desire,
+tivity. These are typically low photon ﬂux or high bandwidth
+                                                                 exhibiting similar electron-dominated avalanche multiplication
+applications such as active imaging, hyperspectral imaging,
+                                                       and commensurate low excess noise [6], [7]. It is noted that
+atmospheric gas monitoring, and free space communications.
+                                                                 the use of InAs in APDs is not without its own issues. TheHence, there is increasing interest in the investigation of impact
+                                              maximum substrate diameter available at present is 3 in; InAsionization in narrower bandgap materials for potential use in
+                                                           has an accepted predisposition for surface leakage currents andAPDs. Furthermore, since the excess noise generated by any
+                                                                               is one of the least well developed of the binary III–V alloys.APD is dependent on the material properties of its gain medium,
+                                                       However, with further development addressing the fabricationthere is a long standing cross-application interest in identifying
+                                                       and surface passivation in particular, they may mature into amaterials with favorable properties [1].
+                                                                 useful technology.  In all APDs, avalanche gain is accompanied by an increase in
+                                                                   Predicting or explaining the impact ionization characteristicsnoise power, characterized by the gain-dependent excess noise
+                                                               of a material from its band structure is difﬁcult, as, usually, thefactor F. In order to minimize F and maximize the extent to
+                                                                energies required for impact ionization to take place lie abovewhich an APD’s gain can be exploited before its noise begins
+                                                                 the ﬁrst conduction band. In InAs and Hg0.7Cd0.3Te, however,to dominate the system noise, the electron ionization coefﬁcient
+                                                           a relatively simple case can be made for preferential electronα and the hole ionization coefﬁcient β should be as disparate as
+                                                          impact ionization [5], [6], [8]. In these materials, electrons
+                                                         can be heated by an electric ﬁeld to energies well in excess  Manuscript received March 31, 2010; revised June  4, 2010; accepted
+June 23, 2010. Date of publication August 9, 2010; date of current version   of the bandgap energy, while  still conﬁned to the Γ valley
+September 22, 2010. This work was supported by the Electro Magnetic Remote   of the ﬁrst conduction band. Due to the low polar optical
+Sensing Defence Technology Centre Patent GB0723858.7. The review of this
+                                                        phonon-dominated scattering experienced by the electrons inpaper was arranged by Editor L. Lunardi.
+  The authors are with the Department of Electronic and Electrical En-   the Γ valley, they should be able to rapidly attain energies
+gineering, The University of Shefﬁeld, S1 3JD Shefﬁeld, U.K.  (e-mail:   well in excess of the bandgap and, hence, have the potential to
+andy.marshall@shefﬁeld.ac.uk; j.p.david@shefﬁeld.ac.uk; c.h.tan@shefﬁeld.
+ac.uk).                                                     impact ionization, as long as suitable states are available for the
+   Digital Object Identiﬁer 10.1109/TED.2010.2058330                        carriers. In contrast, the relatively ﬂat heavy hole band limits the
+
+                                                        0018-9383/$26.00 © 2010 IEEE
+          Authorized licensed use limited to: POSTECH Library. Downloaded on November 03,2026 at 05:13:04 UTC from IEEE Xplore. Restrictions apply.

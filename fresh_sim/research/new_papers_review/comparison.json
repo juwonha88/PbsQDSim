@@ -1,0 +1,4203 @@
+{
+  "date": "2026-11-04T07:39:24.797Z",
+  "fittingPerformed": false,
+  "coreFilesUnchanged": 16,
+  "approvedCoreChanges": {
+    "date": "2026-11-04",
+    "authorization": "User requested MQW 6c -> 5 -> 7 -> 4 implementation after feasibility review.",
+    "changes": {
+      "paper-figure.mjs": {
+        "before": "e5c73d8bfe89c866aaa707ad3eced993ab79e24c65688dc872cf5d9a0ca85b10",
+        "after": "4c9a1431417f77540d10312f206af5ee2893ec91a9e0b5fa96cb12013f14614c",
+        "reason": "New ratio presentation delegates to existing coefficients core; uniform gain Figure orchestration delegates to multiplication and explicit generation integral."
+      },
+      "uniform-gain.mjs": {
+        "before": null,
+        "after": "b299fe15864f99312c2af9b83c425cb2b27e7389662e0ae227cef17b32633480",
+        "reason": "MQW Eqs.3-7 exact uniform local generation average; tested against existing nonlocal zero-dead-space solver."
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "id": "QW05_electron",
+      "paper": "mqw",
+      "figure": "6a",
+      "sample": "QW05",
+      "carrier": "electron",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 228,
+          "yPixel": 143,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 23263.050671536286,
+          "allRuns": [
+            [
+              143
+            ]
+          ],
+          "predicted": 22611.461046537202,
+          "relativeError": -0.02800963786733024,
+          "pixelError": -1.4805649611125442,
+          "pixelTolerance": 3.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 371,
+          "yPixel": 226,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 4731.512589614803,
+          "allRuns": [
+            [
+              226
+            ]
+          ],
+          "predicted": 4548.990810959772,
+          "relativeError": -0.03857577787188993,
+          "pixelError": -2.0501928541841012,
+          "pixelTolerance": 3.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 435,
+          "yPixel": 270,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 2033.917501372293,
+          "allRuns": [
+            [
+              270
+            ]
+          ],
+          "predicted": 1953.095472674774,
+          "relativeError": -0.03973712239704308,
+          "pixelError": -2.113183202238363,
+          "pixelTolerance": 3.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 498,
+          "yPixel": 316.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 833.361309023956,
+          "allRuns": [
+            [
+              316,
+              317
+            ]
+          ],
+          "predicted": 787.905216000148,
+          "relativeError": -0.05454548049158503,
+          "pixelError": -2.9231229333357773,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 554,
+          "yPixel": 361.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 4.698744769874477,
+          "fieldV_m": 21282279.608192343,
+          "referenceCm": 351.4255501080684,
+          "allRuns": [
+            [
+              361,
+              362
+            ]
+          ],
+          "predicted": 330.42082312098194,
+          "relativeError": -0.059770062195612206,
+          "pixelError": -3.2119109500039853,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 5,
+        "passCount": 5,
+        "maxRelativeError": 0.059770062195612206,
+        "meanRelativeError": 0.044127616164692095
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "QW05_hole",
+      "paper": "mqw",
+      "figure": "6b",
+      "sample": "QW05",
+      "carrier": "hole",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 914,
+          "yPixel": 177,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 12115.276586285876,
+          "allRuns": [
+            [
+              175,
+              176,
+              177,
+              178,
+              179
+            ]
+          ],
+          "predicted": 12476.745030968816,
+          "relativeError": 0.029835756708362027,
+          "pixelError": 1.5321560159248537,
+          "pixelTolerance": 5.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 993,
+          "yPixel": 232,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 4216.965034285822,
+          "allRuns": [
+            [
+              230,
+              231,
+              232,
+              233,
+              234
+            ],
+            [
+              370
+            ],
+            [
+              395,
+              396,
+              397,
+              398,
+              399,
+              400,
+              401
+            ],
+            [
+              433,
+              434,
+              435,
+              436,
+              437,
+              438,
+              439
+            ],
+            [
+              475,
+              476,
+              477,
+              478,
+              479,
+              480
+            ],
+            [
+              504,
+              505
+            ],
+            [
+              521,
+              522
+            ]
+          ],
+          "predicted": 4289.659170717237,
+          "relativeError": 0.017238496368923828,
+          "pixelError": 0.8907344703627621,
+          "pixelTolerance": 5.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1057,
+          "yPixel": 283,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 1584.893192461114,
+          "allRuns": [
+            [
+              281,
+              282,
+              283,
+              284,
+              285
+            ]
+          ],
+          "predicted": 1602.6615744487963,
+          "relativeError": 0.011211091114657679,
+          "pixelError": 0.5810189245605626,
+          "pixelTolerance": 5.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1121,
+          "yPixel": 339.5,
+          "pixelHalfWidth": 3,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 536.002316539179,
+          "allRuns": [
+            [
+              337,
+              338,
+              339,
+              340,
+              341,
+              342
+            ]
+          ],
+          "predicted": 538.7298660831352,
+          "relativeError": 0.005088689842923211,
+          "pixelError": 0.26452631345844485,
+          "pixelTolerance": 6,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1184,
+          "yPixel": 400.5,
+          "pixelHalfWidth": 3,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 166.27744146486336,
+          "allRuns": [
+            [
+              398,
+              399,
+              400,
+              401,
+              402,
+              403
+            ]
+          ],
+          "predicted": 166.3240124633102,
+          "relativeError": 0.0002800800760256461,
+          "pixelError": 0.014594424072767263,
+          "pixelTolerance": 6,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1240,
+          "yPixel": 459.5,
+          "pixelHalfWidth": 3,
+          "inverseField": 4.698744769874477,
+          "fieldV_m": 21282279.608192343,
+          "referenceCm": 53.6002316539179,
+          "allRuns": [
+            [
+              457,
+              458,
+              459,
+              460,
+              461,
+              462
+            ]
+          ],
+          "predicted": 53.78478342765981,
+          "relativeError": 0.00344311522632057,
+          "pixelError": 0.17913090569037207,
+          "pixelTolerance": 6,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 6,
+        "passCount": 6,
+        "maxRelativeError": 0.029835756708362027,
+        "meanRelativeError": 0.01118287155620216
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "QW20_electron",
+      "paper": "mqw",
+      "figure": "6a",
+      "sample": "QW20",
+      "carrier": "electron",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 307,
+          "yPixel": 189,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 9623.506263980888,
+          "allRuns": [
+            [
+              189
+            ]
+          ],
+          "predicted": 9468.572908051463,
+          "relativeError": -0.01609947057542982,
+          "pixelError": -0.8458566889273531,
+          "pixelTolerance": 3.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 371,
+          "yPixel": 229.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 4424.185553847914,
+          "allRuns": [
+            [
+              229,
+              230
+            ]
+          ],
+          "predicted": 4386.401867222705,
+          "relativeError": -0.008540258125554145,
+          "pixelError": -0.44698987025967146,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 435,
+          "yPixel": 273.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 1901.8079856831396,
+          "allRuns": [
+            [
+              273,
+              274
+            ]
+          ],
+          "predicted": 1878.1851962709584,
+          "relativeError": -0.012421227374169286,
+          "pixelError": -0.6513904226332748,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 498,
+          "yPixel": 320.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 771.7915155850127,
+          "allRuns": [
+            [
+              320,
+              321
+            ]
+          ],
+          "predicted": 755.4811987648853,
+          "relativeError": -0.02113306053612707,
+          "pixelError": -1.113160707918294,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 554,
+          "yPixel": 365,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 4.698744769874477,
+          "fieldV_m": 21282279.608192343,
+          "referenceCm": 328.59932476006543,
+          "allRuns": [
+            [
+              365
+            ],
+            [
+              371,
+              372,
+              373,
+              374,
+              375,
+              376,
+              377,
+              378,
+              379
+            ]
+          ],
+          "predicted": 315.94093052726237,
+          "relativeError": -0.03852227706811595,
+          "pixelError": -2.047292849354782,
+          "pixelTolerance": 3.5,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 5,
+        "passCount": 5,
+        "maxRelativeError": 0.03852227706811595,
+        "meanRelativeError": 0.019343258735879255
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "QW20_hole",
+      "paper": "mqw",
+      "figure": "6b",
+      "sample": "QW20",
+      "carrier": "hole",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 914,
+          "yPixel": 183,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 10797.751623277094,
+          "allRuns": [
+            [
+              182,
+              183,
+              184
+            ]
+          ],
+          "predicted": 10967.517242774633,
+          "relativeError": 0.015722311960905788,
+          "pixelError": 0.8129991033449606,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 993,
+          "yPixel": 243.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 3381.945982787926,
+          "allRuns": [
+            [
+              242,
+              243,
+              244,
+              245
+            ]
+          ],
+          "predicted": 3437.3609865001144,
+          "relativeError": 0.016385537792211302,
+          "pixelError": 0.8470172185610962,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1057,
+          "yPixel": 300.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 1132.8350213326084,
+          "allRuns": [
+            [
+              299,
+              300,
+              301,
+              302
+            ]
+          ],
+          "predicted": 1150.261111453942,
+          "relativeError": 0.015382725457087743,
+          "pixelError": 0.7955724659162622,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1121,
+          "yPixel": 364.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 331.7671127842858,
+          "allRuns": [
+            [
+              363,
+              364,
+              365,
+              366
+            ]
+          ],
+          "predicted": 334.75371551638887,
+          "relativeError": 0.00900210604673446,
+          "pixelError": 0.4670487266477985,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1184,
+          "yPixel": 434.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 86.59643233600653,
+          "allRuns": [
+            [
+              433,
+              434,
+              435,
+              436
+            ]
+          ],
+          "predicted": 86.58069854933314,
+          "relativeError": -0.00018169093401387837,
+          "pixelError": -0.009469744715923496,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1240,
+          "yPixel": 503.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 4.698744769874477,
+          "fieldV_m": 21282279.608192343,
+          "referenceCm": 23.040929760558445,
+          "allRuns": [
+            [
+              502,
+              503,
+              504,
+              505
+            ]
+          ],
+          "predicted": 23.197830851055002,
+          "relativeError": 0.006809668365255872,
+          "pixelError": 0.3536852897023426,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 6,
+        "passCount": 6,
+        "maxRelativeError": 0.016385537792211302,
+        "meanRelativeError": 0.01058067342603484
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "QW40_electron",
+      "paper": "mqw",
+      "figure": "6a",
+      "sample": "QW40",
+      "carrier": "electron",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 228,
+          "yPixel": 147,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 21544.346900318822,
+          "allRuns": [
+            [
+              147
+            ]
+          ],
+          "predicted": 21366.362707107,
+          "relativeError": -0.008261294437715727,
+          "pixelError": -0.4323284157307721,
+          "pixelTolerance": 3.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 307,
+          "yPixel": 191.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 9172.759353897794,
+          "allRuns": [
+            [
+              191,
+              192
+            ]
+          ],
+          "predicted": 9076.965359088887,
+          "relativeError": -0.010443312760429313,
+          "pixelError": -0.5471186367387569,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 371,
+          "yPixel": 231.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 4257.617739046916,
+          "allRuns": [
+            [
+              231,
+              232
+            ]
+          ],
+          "predicted": 4163.813533740357,
+          "relativeError": -0.02203208720366634,
+          "pixelError": -1.1610473057453197,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 435,
+          "yPixel": 276.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 1795.4225134915903,
+          "allRuns": [
+            [
+              276,
+              277
+            ]
+          ],
+          "predicted": 1772.2134215435642,
+          "relativeError": -0.012926813479068433,
+          "pixelError": -0.6780774457432244,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 498,
+          "yPixel": 323.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 728.6181745132274,
+          "allRuns": [
+            [
+              323,
+              324
+            ]
+          ],
+          "predicted": 711.5551861637816,
+          "relativeError": -0.023418285387741156,
+          "pixelError": -1.2349693978318246,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 5,
+        "passCount": 5,
+        "maxRelativeError": 0.023418285387741156,
+        "meanRelativeError": 0.015416358653724194
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "QW40_hole",
+      "paper": "mqw",
+      "figure": "6b",
+      "sample": "QW40",
+      "carrier": "hole",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 914,
+          "yPixel": 193,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 8912.509381337459,
+          "allRuns": [
+            [
+              192,
+              193,
+              194
+            ]
+          ],
+          "predicted": 9083.457638882215,
+          "relativeError": 0.019180709969598198,
+          "pixelError": 0.9901434214365752,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 993,
+          "yPixel": 258.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 2536.101708767827,
+          "allRuns": [
+            [
+              257,
+              258,
+              259,
+              260
+            ]
+          ],
+          "predicted": 2577.8824125568754,
+          "relativeError": 0.01647438020510128,
+          "pixelError": 0.8515724290044795,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1057,
+          "yPixel": 320.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 771.7915155850127,
+          "allRuns": [
+            [
+              319,
+              320,
+              321,
+              322
+            ]
+          ],
+          "predicted": 785.5315610493111,
+          "relativeError": 0.017802794131370536,
+          "pixelError": 0.9196366547230878,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1121,
+          "yPixel": 390,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 203.39175013722908,
+          "allRuns": [
+            [
+              388,
+              389,
+              390,
+              391,
+              392
+            ]
+          ],
+          "predicted": 205.6999445709881,
+          "relativeError": 0.011348515523376346,
+          "pixelError": 0.5881009600899543,
+          "pixelTolerance": 5.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1184,
+          "yPixel": 466,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 47.315125896148025,
+          "allRuns": [
+            [
+              464,
+              465,
+              466,
+              467,
+              468
+            ]
+          ],
+          "predicted": 47.39021148007228,
+          "relativeError": 0.001586925586736454,
+          "pixelError": 0.08263761052067611,
+          "pixelTolerance": 5.5,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 5,
+        "passCount": 5,
+        "maxRelativeError": 0.019180709969598198,
+        "meanRelativeError": 0.013278665083236562
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "QW54_electron",
+      "paper": "mqw",
+      "figure": "6a",
+      "sample": "QW54",
+      "carrier": "electron",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 228,
+          "yPixel": 149.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 20535.25026457146,
+          "allRuns": [
+            [
+              149,
+              150
+            ]
+          ],
+          "predicted": 20598.934596235664,
+          "relativeError": 0.003101220138235883,
+          "pixelError": 0.16137104075661426,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 307,
+          "yPixel": 194,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 8743.124580220732,
+          "allRuns": [
+            [
+              193,
+              194,
+              195
+            ]
+          ],
+          "predicted": 8706.172507400639,
+          "relativeError": -0.004226414993981464,
+          "pixelError": -0.22072781815471895,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 371,
+          "yPixel": 235,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 3981.0717055349733,
+          "allRuns": [
+            [
+              234,
+              235,
+              236
+            ]
+          ],
+          "predicted": 3975.1182250440743,
+          "relativeError": -0.0014954466865345628,
+          "pixelError": -0.07799404178488724,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 435,
+          "yPixel": 279,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 1711.328304161781,
+          "allRuns": [
+            [
+              278,
+              279,
+              280
+            ]
+          ],
+          "predicted": 1683.2635050842425,
+          "relativeError": -0.01639942435901265,
+          "pixelError": -0.8617470920841142,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 498,
+          "yPixel": 327,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 681.2920690579615,
+          "allRuns": [
+            [
+              326,
+              327,
+              328
+            ]
+          ],
+          "predicted": 672.1561961374895,
+          "relativeError": -0.013409627581757122,
+          "pixelError": -0.7035752267179922,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 5,
+        "passCount": 5,
+        "maxRelativeError": 0.01639942435901265,
+        "meanRelativeError": 0.007726426751904336
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "QW54_hole",
+      "paper": "mqw",
+      "figure": "6b",
+      "sample": "QW54",
+      "carrier": "hole",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 914,
+          "yPixel": 207,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 6812.920690579608,
+          "allRuns": [
+            [
+              206,
+              207,
+              208
+            ]
+          ],
+          "predicted": 6947.345058099163,
+          "relativeError": 0.01973079881957629,
+          "pixelError": 1.018264374037252,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 993,
+          "yPixel": 282,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 1615.598098439873,
+          "allRuns": [
+            [
+              281,
+              282,
+              283
+            ]
+          ],
+          "predicted": 1652.2774384521058,
+          "relativeError": 0.02270325772706272,
+          "pixelError": 1.169956722701,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1057,
+          "yPixel": 352.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 417.6700490817186,
+          "allRuns": [
+            [
+              351,
+              352,
+              353,
+              354
+            ]
+          ],
+          "predicted": 427.8114102186592,
+          "relativeError": 0.024280795712398273,
+          "pixelError": 1.2502836223473501,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1121,
+          "yPixel": 431.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 91.72759353897794,
+          "allRuns": [
+            [
+              430,
+              431,
+              432,
+              433
+            ]
+          ],
+          "predicted": 93.55461060067941,
+          "relativeError": 0.01991785667989987,
+          "pixelError": 1.02782345528908,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1184,
+          "yPixel": 517,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 17.78279410038923,
+          "allRuns": [
+            [
+              515,
+              516,
+              517,
+              518,
+              519
+            ]
+          ],
+          "predicted": 17.751714892426108,
+          "relativeError": -0.0017477122991848004,
+          "pixelError": -0.09116230286270745,
+          "pixelTolerance": 5.5,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 5,
+        "passCount": 5,
+        "maxRelativeError": 0.024280795712398273,
+        "meanRelativeError": 0.01767608424762439
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "QW63_electron",
+      "paper": "mqw",
+      "figure": "6a",
+      "sample": "QW63",
+      "carrier": "electron",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 228,
+          "yPixel": 153,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 19201.41938638801,
+          "allRuns": [
+            [
+              152,
+              153,
+              154
+            ]
+          ],
+          "predicted": 19249.326354562716,
+          "relativeError": 0.0024949701483354403,
+          "pixelError": 0.1298642756885076,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 307,
+          "yPixel": 198,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 8097.171416105618,
+          "allRuns": [
+            [
+              197,
+              198,
+              199
+            ]
+          ],
+          "predicted": 8128.104429838137,
+          "relativeError": 0.0038202246368395087,
+          "pixelError": 0.19871297463806276,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 371,
+          "yPixel": 238,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 3758.374042884443,
+          "allRuns": [
+            [
+              237,
+              238,
+              239
+            ]
+          ],
+          "predicted": 3699.6500495916803,
+          "relativeError": -0.01562484005655107,
+          "pixelError": -0.8207224758208365,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 435,
+          "yPixel": 283,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 1584.893192461114,
+          "allRuns": [
+            [
+              282,
+              283,
+              284
+            ]
+          ],
+          "predicted": 1558.2326707935802,
+          "relativeError": -0.016821651953803807,
+          "pixelError": -0.8841233071391352,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 498,
+          "yPixel": 331,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 4.347280334728033,
+          "fieldV_m": 23002887.39172281,
+          "referenceCm": 630.957344480193,
+          "allRuns": [
+            [
+              330,
+              331,
+              332
+            ]
+          ],
+          "predicted": 617.5191360908477,
+          "relativeError": -0.02129812499514716,
+          "pixelError": -1.121949558662236,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 5,
+        "passCount": 5,
+        "maxRelativeError": 0.02129812499514716,
+        "meanRelativeError": 0.012011962358135397
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "QW63_hole",
+      "paper": "mqw",
+      "figure": "6b",
+      "sample": "QW63",
+      "carrier": "hole",
+      "axisHeight": 480,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 914,
+          "yPixel": 220.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 2.6527196652719667,
+          "fieldV_m": 37697160.883280754,
+          "referenceCm": 5258.1543853429275,
+          "allRuns": [
+            [
+              219,
+              220,
+              221,
+              222
+            ]
+          ],
+          "predicted": 5359.483476631896,
+          "relativeError": 0.01927084749953778,
+          "pixelError": 0.9947523588524949,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 993,
+          "yPixel": 303.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 3.1485355648535567,
+          "fieldV_m": 31760797.34219269,
+          "referenceCm": 1069.465222926645,
+          "allRuns": [
+            [
+              302,
+              303,
+              304,
+              305
+            ]
+          ],
+          "predicted": 1094.3452773666413,
+          "relativeError": 0.023264014487456297,
+          "pixelError": 1.1985241676803096,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1057,
+          "yPixel": 381.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 3.550209205020921,
+          "fieldV_m": 28167354.154390097,
+          "referenceCm": 239.42344015295828,
+          "allRuns": [
+            [
+              380,
+              381,
+              382,
+              383
+            ]
+          ],
+          "predicted": 242.33202223287424,
+          "relativeError": 0.012148276200766972,
+          "pixelError": 0.6292967753982248,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 1121,
+          "yPixel": 471,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 3.951882845188284,
+          "fieldV_m": 25304393.859184757,
+          "referenceCm": 42.986623470822764,
+          "allRuns": [
+            [
+              469,
+              470,
+              471,
+              472,
+              473
+            ]
+          ],
+          "predicted": 43.934402262422445,
+          "relativeError": 0.02204822605439083,
+          "pixelError": 1.1365666522224005,
+          "pixelTolerance": 5.5,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 4,
+        "passCount": 4,
+        "maxRelativeError": 0.023264014487456297,
+        "meanRelativeError": 0.01918284106053797
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "Al075_electron",
+      "paper": "low_noise",
+      "figure": "3a",
+      "carrier": "electron",
+      "axisHeight": 477,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 141,
+          "yPixel": 57,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 1.6515151515151516,
+          "fieldV_m": 60550458.715596326,
+          "referenceCm": 50874.35917339736,
+          "allRuns": [
+            [
+              56,
+              57,
+              58
+            ]
+          ],
+          "predicted": 50690.15972950883,
+          "relativeError": -0.003620673496067317,
+          "pixelError": -0.1878535773491625,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 166,
+          "yPixel": 77,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 1.797202797202797,
+          "fieldV_m": 55642023.34630351,
+          "referenceCm": 34576.74181682502,
+          "allRuns": [
+            [
+              76,
+              77,
+              78
+            ],
+            [
+              218,
+              219
+            ]
+          ],
+          "predicted": 34554.58326399481,
+          "relativeError": -0.0006408513834992302,
+          "pixelError": -0.033200086981621454,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 192,
+          "yPixel": 98,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 1.9487179487179487,
+          "fieldV_m": 51315789.473684214,
+          "referenceCm": 23050.663889281026,
+          "allRuns": [
+            [
+              97,
+              98,
+              99
+            ],
+            [
+              252,
+              253
+            ]
+          ],
+          "predicted": 22864.78411588821,
+          "relativeError": -0.008063966152369817,
+          "pixelError": -0.41932270180583886,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 235,
+          "yPixel": 132,
+          "pixelHalfWidth": 2.5,
+          "inverseField": 2.199300699300699,
+          "fieldV_m": 45468998.410174884,
+          "referenceCm": 11955.510746673739,
+          "allRuns": [
+            [
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            [
+              307,
+              308,
+              309
+            ]
+          ],
+          "predicted": 11925.137548511953,
+          "relativeError": -0.0025405186616753728,
+          "pixelError": -0.13173990317368187,
+          "pixelTolerance": 5.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 287,
+          "yPixel": 174.5,
+          "pixelHalfWidth": 2,
+          "inverseField": 2.5023310023310024,
+          "fieldV_m": 39962738.705170006,
+          "referenceCm": 5262.280624108283,
+          "allRuns": [
+            [
+              173,
+              174,
+              175,
+              176
+            ],
+            [
+              378,
+              379,
+              380
+            ]
+          ],
+          "predicted": 5242.86896611375,
+          "relativeError": -0.003688829878361388,
+          "pixelError": -0.19139631812121682,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 338,
+          "yPixel": 218,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.7995337995337994,
+          "fieldV_m": 35720233.13905079,
+          "referenceCm": 2271.9257296734636,
+          "allRuns": [
+            [
+              217,
+              218,
+              219
+            ]
+          ],
+          "predicted": 2243.6927318570956,
+          "relativeError": -0.012426901745782759,
+          "pixelError": -0.6476168030601598,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 407,
+          "yPixel": 280,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.201631701631702,
+          "fieldV_m": 31234073.534765195,
+          "referenceCm": 686.2430947254305,
+          "allRuns": [
+            [
+              279,
+              280,
+              281
+            ]
+          ],
+          "predicted": 668.3468769714667,
+          "relativeError": -0.026078539648000665,
+          "pixelError": -1.3685206779446917,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 475,
+          "yPixel": 345,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.597902097902098,
+          "fieldV_m": 27793974.732750244,
+          "referenceCm": 195.61610722294117,
+          "allRuns": [
+            [
+              344,
+              345,
+              346
+            ]
+          ],
+          "predicted": 189.68762614111606,
+          "relativeError": -0.030306712294752347,
+          "pixelError": -1.5938490641330016,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 527,
+          "yPixel": 397,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 3.900932400932401,
+          "fieldV_m": 25634896.922617268,
+          "referenceCm": 71.67140397149748,
+          "allRuns": [
+            [
+              396,
+              397,
+              398
+            ]
+          ],
+          "predicted": 69.463934456568,
+          "relativeError": -0.030799864277911482,
+          "pixelError": -1.6201941458754678,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 9,
+        "passCount": 9,
+        "maxRelativeError": 0.030799864277911482,
+        "meanRelativeError": 0.013129650837602265
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "Al075_hole",
+      "paper": "low_noise",
+      "figure": "3a",
+      "carrier": "hole",
+      "axisHeight": 477,
+      "logDecades": 4,
+      "points": [
+        {
+          "xPixel": 140,
+          "yPixel": 185,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 1.6456876456876457,
+          "fieldV_m": 60764872.521246456,
+          "referenceCm": 4296.5877879159125,
+          "allRuns": [
+            [
+              55,
+              56,
+              57,
+              58
+            ],
+            [
+              185
+            ]
+          ],
+          "predicted": 4217.231527331414,
+          "relativeError": -0.01846960064628178,
+          "pixelError": -0.9654772347378953,
+          "pixelTolerance": 3.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 166,
+          "yPixel": 218.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 1.797202797202797,
+          "fieldV_m": 55642023.34630351,
+          "referenceCm": 2250.097089301335,
+          "allRuns": [
+            [
+              76,
+              77,
+              78
+            ],
+            [
+              218,
+              219
+            ]
+          ],
+          "predicted": 2240.98761757075,
+          "relativeError": -0.004048479407354644,
+          "pixelError": -0.21009476751552264,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 192,
+          "yPixel": 252.5,
+          "pixelHalfWidth": 1,
+          "inverseField": 1.9487179487179487,
+          "fieldV_m": 51315789.473684214,
+          "referenceCm": 1167.0405703460406,
+          "allRuns": [
+            [
+              97,
+              98,
+              99
+            ],
+            [
+              252,
+              253
+            ]
+          ],
+          "predicted": 1166.5504360282957,
+          "relativeError": -0.00041998053041081285,
+          "pixelError": -0.02175519950351015,
+          "pixelTolerance": 4,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 235,
+          "yPixel": 308,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.199300699300699,
+          "fieldV_m": 45468998.410174884,
+          "referenceCm": 399.6475444165611,
+          "allRuns": [
+            [
+              130,
+              131,
+              132,
+              133,
+              134
+            ],
+            [
+              307,
+              308,
+              309
+            ]
+          ],
+          "predicted": 392.0448962980208,
+          "relativeError": -0.019023382539831046,
+          "pixelError": -0.9947053115454337,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 287,
+          "yPixel": 379,
+          "pixelHalfWidth": 1.5,
+          "inverseField": 2.5023310023310024,
+          "fieldV_m": 39962738.705170006,
+          "referenceCm": 101.45870346120005,
+          "allRuns": [
+            [
+              173,
+              174,
+              175,
+              176
+            ],
+            [
+              378,
+              379,
+              380
+            ]
+          ],
+          "predicted": 100.17595914711087,
+          "relativeError": -0.01264301898535225,
+          "pixelError": -0.6589515122930883,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "xPixel": 336,
+          "yPixel": 448,
+          "pixelHalfWidth": 0.5,
+          "inverseField": 2.787878787878788,
+          "fieldV_m": 35869565.217391305,
+          "referenceCm": 26.77151545420944,
+          "allRuns": [
+            [
+              215,
+              216,
+              217,
+              218
+            ],
+            [
+              448
+            ]
+          ],
+          "predicted": 25.858555777475836,
+          "relativeError": -0.0341019050003033,
+          "pixelError": -1.7969413388498898,
+          "pixelTolerance": 3.5,
+          "withinEnvelope": true
+        }
+      ],
+      "metrics": {
+        "count": 6,
+        "passCount": 6,
+        "maxRelativeError": 0.0341019050003033,
+        "meanRelativeError": 0.014784394518255639
+      },
+      "status": "within_graphical_envelope"
+    },
+    {
+      "id": "high_fig2e_k0",
+      "paper": "high_gain",
+      "figure": "2e",
+      "k": 0,
+      "axisHeight": 409,
+      "ySpan": 7,
+      "points": [
+        {
+          "M": 34.02906976744186,
+          "reference": 1.9926650366748166,
+          "xPixel": 1541,
+          "yPixel": 906,
+          "pixelHalfWidth": 1.5,
+          "allRuns": [
+            [
+              905,
+              906,
+              907
+            ],
+            [
+              886,
+              887,
+              888
+            ],
+            [
+              867,
+              868,
+              869,
+              870
+            ],
+            [
+              848,
+              849,
+              850,
+              851
+            ],
+            [
+              829,
+              830,
+              831,
+              832,
+              833
+            ],
+            [
+              811,
+              812,
+              813,
+              814,
+              815
+            ],
+            [
+              792,
+              793,
+              794,
+              795,
+              796
+            ]
+          ],
+          "predicted": 1.970613360669742,
+          "relativeError": -0.011066423909295131,
+          "pixelError": -1.2884479265822175,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "M": 35.99418604651163,
+          "reference": 1.966992665036675,
+          "xPixel": 1567,
+          "yPixel": 907.5,
+          "pixelHalfWidth": 4,
+          "allRuns": [
+            [
+              904,
+              905,
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            [
+              885,
+              886,
+              887
+            ],
+            [
+              865,
+              866,
+              867
+            ],
+            [
+              845,
+              846,
+              847,
+              848
+            ],
+            [
+              825,
+              826,
+              827,
+              828
+            ],
+            [
+              805,
+              806,
+              807,
+              808,
+              809
+            ]
+          ],
+          "predicted": 1.9722177354223873,
+          "relativeError": 0.002656375124619581,
+          "pixelError": 0.30529339825091056,
+          "pixelTolerance": 7,
+          "withinEnvelope": true
+        },
+        {
+          "M": 38.03488372093023,
+          "reference": 1.8557457212713935,
+          "xPixel": 1594,
+          "yPixel": 914,
+          "pixelHalfWidth": 1.5,
+          "allRuns": [
+            [
+              913,
+              915
+            ],
+            [
+              900,
+              901,
+              903,
+              905,
+              906,
+              907
+            ],
+            [
+              883,
+              884,
+              885,
+              886
+            ],
+            [
+              862,
+              863,
+              864,
+              865
+            ],
+            [
+              841,
+              842,
+              843,
+              844
+            ],
+            [
+              820,
+              821,
+              822,
+              823,
+              824
+            ],
+            [
+              799,
+              800,
+              801,
+              802,
+              803
+            ]
+          ],
+          "predicted": 1.9737083460715377,
+          "relativeError": 0.06356615750100003,
+          "pixelError": 6.892387649036996,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": false
+        }
+      ],
+      "metrics": {
+        "count": 3,
+        "passCount": 2,
+        "maxRelativeError": 0.06356615750100003,
+        "meanRelativeError": 0.025762985511638248
+      },
+      "status": "not_reproduced_or_insufficient_reference"
+    },
+    {
+      "id": "high_fig2e_k0.01",
+      "paper": "high_gain",
+      "figure": "2e",
+      "k": 0.01,
+      "axisHeight": 409,
+      "ySpan": 7,
+      "points": [
+        {
+          "M": 34.02906976744186,
+          "reference": 2.3178484107579465,
+          "xPixel": 1541,
+          "yPixel": 887,
+          "pixelHalfWidth": 1.5,
+          "allRuns": [
+            [
+              905,
+              906,
+              907
+            ],
+            [
+              886,
+              887,
+              888
+            ],
+            [
+              867,
+              868,
+              869,
+              870
+            ],
+            [
+              848,
+              849,
+              850,
+              851
+            ],
+            [
+              829,
+              830,
+              831,
+              832,
+              833
+            ],
+            [
+              811,
+              812,
+              813,
+              814,
+              815
+            ],
+            [
+              792,
+              793,
+              794,
+              795,
+              796
+            ]
+          ],
+          "predicted": 2.2911979247374634,
+          "relativeError": -0.01149794175356278,
+          "pixelError": -1.5571498260539371,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "M": 35.99418604651163,
+          "reference": 2.334963325183374,
+          "xPixel": 1567,
+          "yPixel": 886,
+          "pixelHalfWidth": 1.5,
+          "allRuns": [
+            [
+              904,
+              905,
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            [
+              885,
+              886,
+              887
+            ],
+            [
+              865,
+              866,
+              867
+            ],
+            [
+              845,
+              846,
+              847,
+              848
+            ],
+            [
+              825,
+              826,
+              827,
+              828
+            ],
+            [
+              805,
+              806,
+              807,
+              808,
+              809
+            ]
+          ],
+          "predicted": 2.3124374185332797,
+          "relativeError": -0.009647220753810082,
+          "pixelError": -1.3161565456983766,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "M": 38.03488372093023,
+          "reference": 2.0354523227383865,
+          "xPixel": 1594,
+          "yPixel": 903.5,
+          "pixelHalfWidth": 4,
+          "allRuns": [
+            [
+              913,
+              915
+            ],
+            [
+              900,
+              901,
+              903,
+              905,
+              906,
+              907
+            ],
+            [
+              883,
+              884,
+              885,
+              886
+            ],
+            [
+              862,
+              863,
+              864,
+              865
+            ],
+            [
+              841,
+              842,
+              843,
+              844
+            ],
+            [
+              820,
+              821,
+              822,
+              823,
+              824
+            ],
+            [
+              799,
+              800,
+              801,
+              802,
+              803
+            ]
+          ],
+          "predicted": 2.3343200998201246,
+          "relativeError": 0.14683113612784493,
+          "pixelError": 17.462417260918695,
+          "pixelTolerance": 7,
+          "withinEnvelope": false
+        }
+      ],
+      "metrics": {
+        "count": 3,
+        "passCount": 2,
+        "maxRelativeError": 0.14683113612784493,
+        "meanRelativeError": 0.055992099545072595
+      },
+      "status": "not_reproduced_or_insufficient_reference"
+    },
+    {
+      "id": "high_fig2e_k0.02",
+      "paper": "high_gain",
+      "figure": "2e",
+      "k": 0.02,
+      "axisHeight": 409,
+      "ySpan": 7,
+      "points": [
+        {
+          "M": 34.02906976744186,
+          "reference": 2.6344743276283618,
+          "xPixel": 1541,
+          "yPixel": 868.5,
+          "pixelHalfWidth": 2,
+          "allRuns": [
+            [
+              905,
+              906,
+              907
+            ],
+            [
+              886,
+              887,
+              888
+            ],
+            [
+              867,
+              868,
+              869,
+              870
+            ],
+            [
+              848,
+              849,
+              850,
+              851
+            ],
+            [
+              829,
+              830,
+              831,
+              832,
+              833
+            ],
+            [
+              811,
+              812,
+              813,
+              814,
+              815
+            ],
+            [
+              792,
+              793,
+              794,
+              795,
+              796
+            ]
+          ],
+          "predicted": 2.6117824888051846,
+          "relativeError": -0.008613421882765149,
+          "pixelError": -1.3258517255256368,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "M": 35.99418604651163,
+          "reference": 2.6772616136919316,
+          "xPixel": 1567,
+          "yPixel": 866,
+          "pixelHalfWidth": 1.5,
+          "allRuns": [
+            [
+              904,
+              905,
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            [
+              885,
+              886,
+              887
+            ],
+            [
+              865,
+              866,
+              867
+            ],
+            [
+              845,
+              846,
+              847,
+              848
+            ],
+            [
+              825,
+              826,
+              827,
+              828
+            ],
+            [
+              805,
+              806,
+              807,
+              808,
+              809
+            ]
+          ],
+          "predicted": 2.6526571016441722,
+          "relativeError": -0.00919017847263337,
+          "pixelError": -1.4376064896476548,
+          "pixelTolerance": 4.5,
+          "withinEnvelope": true
+        },
+        {
+          "M": 38.03488372093023,
+          "reference": 2.360635696821516,
+          "xPixel": 1594,
+          "yPixel": 884.5,
+          "pixelHalfWidth": 2,
+          "allRuns": [
+            [
+              913,
+              915
+            ],
+            [
+              900,
+              901,
+              903,
+              905,
+              906,
+              907
+            ],
+            [
+              883,
+              884,
+              885,
+              886
+            ],
+            [
+              862,
+              863,
+              864,
+              865
+            ],
+            [
+              841,
+              842,
+              843,
+              844
+            ],
+            [
+              820,
+              821,
+              822,
+              823,
+              824
+            ],
+            [
+              799,
+              800,
+              801,
+              802,
+              803
+            ]
+          ],
+          "predicted": 2.6949318535687117,
+          "relativeError": 0.14161276862724304,
+          "pixelError": 19.532446872800442,
+          "pixelTolerance": 5,
+          "withinEnvelope": false
+        }
+      ],
+      "metrics": {
+        "count": 3,
+        "passCount": 2,
+        "maxRelativeError": 0.14161276862724304,
+        "meanRelativeError": 0.053138789660880516
+      },
+      "status": "not_reproduced_or_insufficient_reference"
+    },
+    {
+      "id": "high_fig2e_k0.03",
+      "paper": "high_gain",
+      "figure": "2e",
+      "k": 0.03,
+      "axisHeight": 409,
+      "ySpan": 7,
+      "points": [
+        {
+          "M": 34.02906976744186,
+          "reference": 2.9596577017114916,
+          "xPixel": 1541,
+          "yPixel": 849.5,
+          "pixelHalfWidth": 2,
+          "allRuns": [
+            [
+              905,
+              906,
+              907
+            ],
+            [
+              886,
+              887,
+              888
+            ],
+            [
+              867,
+              868,
+              869,
+              870
+            ],
+            [
+              848,
+              849,
+              850,
+              851
+            ],
+            [
+              829,
+              830,
+              831,
+              832,
+              833
+            ],
+            [
+              811,
+              812,
+              813,
+              814,
+              815
+            ],
+            [
+              792,
+              793,
+              794,
+              795,
+              796
+            ]
+          ],
+          "predicted": 2.9323670528729053,
+          "relativeError": -0.009220880111509122,
+          "pixelError": -1.5945536249973955,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "M": 35.99418604651163,
+          "reference": 3.011002444987775,
+          "xPixel": 1567,
+          "yPixel": 846.5,
+          "pixelHalfWidth": 2,
+          "allRuns": [
+            [
+              904,
+              905,
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            [
+              885,
+              886,
+              887
+            ],
+            [
+              865,
+              866,
+              867
+            ],
+            [
+              845,
+              846,
+              847,
+              848
+            ],
+            [
+              825,
+              826,
+              827,
+              828
+            ],
+            [
+              805,
+              806,
+              807,
+              808,
+              809
+            ]
+          ],
+          "predicted": 2.9928767847550644,
+          "relativeError": -0.006019809204367621,
+          "pixelError": -1.0590564335969521,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "M": 38.03488372093023,
+          "reference": 2.7200488997555015,
+          "xPixel": 1594,
+          "yPixel": 863.5,
+          "pixelHalfWidth": 2,
+          "allRuns": [
+            [
+              913,
+              915
+            ],
+            [
+              900,
+              901,
+              903,
+              905,
+              906,
+              907
+            ],
+            [
+              883,
+              884,
+              885,
+              886
+            ],
+            [
+              862,
+              863,
+              864,
+              865
+            ],
+            [
+              841,
+              842,
+              843,
+              844
+            ],
+            [
+              820,
+              821,
+              822,
+              823,
+              824
+            ],
+            [
+              799,
+              800,
+              801,
+              802,
+              803
+            ]
+          ],
+          "predicted": 3.055543607317299,
+          "relativeError": 0.1233414250721574,
+          "pixelError": 19.60247648468216,
+          "pixelTolerance": 5,
+          "withinEnvelope": false
+        }
+      ],
+      "metrics": {
+        "count": 3,
+        "passCount": 2,
+        "maxRelativeError": 0.1233414250721574,
+        "meanRelativeError": 0.046194038129344715
+      },
+      "status": "not_reproduced_or_insufficient_reference"
+    },
+    {
+      "id": "high_fig2e_k0.04",
+      "paper": "high_gain",
+      "figure": "2e",
+      "k": 0.04,
+      "axisHeight": 409,
+      "ySpan": 7,
+      "points": [
+        {
+          "M": 34.02906976744186,
+          "reference": 3.276283618581907,
+          "xPixel": 1541,
+          "yPixel": 831,
+          "pixelHalfWidth": 2.5,
+          "allRuns": [
+            [
+              905,
+              906,
+              907
+            ],
+            [
+              886,
+              887,
+              888
+            ],
+            [
+              867,
+              868,
+              869,
+              870
+            ],
+            [
+              848,
+              849,
+              850,
+              851
+            ],
+            [
+              829,
+              830,
+              831,
+              832,
+              833
+            ],
+            [
+              811,
+              812,
+              813,
+              814,
+              815
+            ],
+            [
+              792,
+              793,
+              794,
+              795,
+              796
+            ]
+          ],
+          "predicted": 3.252951616940627,
+          "relativeError": -0.007121484083047358,
+          "pixelError": -1.363255524469069,
+          "pixelTolerance": 5.5,
+          "withinEnvelope": true
+        },
+        {
+          "M": 35.99418604651163,
+          "reference": 3.3533007334963325,
+          "xPixel": 1567,
+          "yPixel": 826.5,
+          "pixelHalfWidth": 2,
+          "allRuns": [
+            [
+              904,
+              905,
+              906,
+              907,
+              908,
+              909,
+              910,
+              911
+            ],
+            [
+              885,
+              886,
+              887
+            ],
+            [
+              865,
+              866,
+              867
+            ],
+            [
+              845,
+              846,
+              847,
+              848
+            ],
+            [
+              825,
+              826,
+              827,
+              828
+            ],
+            [
+              805,
+              806,
+              807,
+              808,
+              809
+            ]
+          ],
+          "predicted": 3.333096467865957,
+          "relativeError": -0.006025187490210415,
+          "pixelError": -1.1805063775462306,
+          "pixelTolerance": 5,
+          "withinEnvelope": true
+        },
+        {
+          "M": 38.03488372093023,
+          "reference": 3.0794621026894866,
+          "xPixel": 1594,
+          "yPixel": 842.5,
+          "pixelHalfWidth": 2,
+          "allRuns": [
+            [
+              913,
+              915
+            ],
+            [
+              900,
+              901,
+              903,
+              905,
+              906,
+              907
+            ],
+            [
+              883,
+              884,
+              885,
+              886
+            ],
+            [
+              862,
+              863,
+              864,
+              865
+            ],
+            [
+              841,
+              842,
+              843,
+              844
+            ],
+            [
+              820,
+              821,
+              822,
+              823,
+              824
+            ],
+            [
+              799,
+              800,
+              801,
+              802,
+              803
+            ]
+          ],
+          "predicted": 3.4161553610658855,
+          "relativeError": 0.10933508747594045,
+          "pixelError": 19.672506096563875,
+          "pixelTolerance": 5,
+          "withinEnvelope": false
+        }
+      ],
+      "metrics": {
+        "count": 3,
+        "passCount": 2,
+        "maxRelativeError": 0.10933508747594045,
+        "meanRelativeError": 0.04082725301639941
+      },
+      "status": "not_reproduced_or_insufficient_reference"
+    }
+  ],
+  "mqw40Rpl": [
+    {
+      "fieldV_m": 28000000,
+      "alpha": 398750.4873348121,
+      "beta": 73463.68489912951,
+      "deadElectron": 8.928571428571429e-8,
+      "deadHole": 1.0714285714285714e-7,
+      "local": {
+        "Me": 1.2803922404213948,
+        "Mh": 1.0516579862664408,
+        "Fe": 1.230301879078283,
+        "Fh": 1.062893531580702,
+        "status": "ok"
+      },
+      "branches": [
+        {
+          "interpretation": "bulk_to_enabled",
+          "rateElectron": 413471.1870986042,
+          "rateHole": 74046.51308179957,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2080000000000006,
+              "standardError": 0.015328762864985914,
+              "F": 1.1608591728432962,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2239999999999989,
+              "standardError": 0.015494000905642935,
+              "F": 1.1600773206886243,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2400000000000009,
+              "standardError": 0.01620687084734936,
+              "F": 1.1706555671175856,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2499999999999984,
+              "standardError": 0.016179053178779094,
+              "F": 1.1673600000000004,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2179999999999995,
+              "standardError": 0.01627085556265376,
+              "F": 1.178275511552223,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2239999999999986,
+              "standardError": 0.01587690385673719,
+              "F": 1.1680870605322744,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.238,
+              "standardError": 0.017077694447660306,
+              "F": 1.190100245066695,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2059999999999982,
+              "standardError": 0.014274724787811782,
+              "F": 1.1399607820488498,
+              "status": "ok"
+            }
+          ],
+          "M": 1.2259999999999993,
+          "F": 1.1669219574811935
+        },
+        {
+          "interpretation": "direct_enabled_sensitivity",
+          "rateElectron": 398750.4873348121,
+          "rateHole": 73463.68489912951,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2020000000000004,
+              "standardError": 0.015146795879836285,
+              "F": 1.1586346660169822,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2139999999999993,
+              "standardError": 0.014779121165428703,
+              "F": 1.1480557689123871,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2309999999999988,
+              "standardError": 0.01612138017971473,
+              "F": 1.1713380508010967,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2449999999999986,
+              "standardError": 0.015913146396241966,
+              "F": 1.163207045047661,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2089999999999994,
+              "standardError": 0.015860976343547405,
+              "F": 1.1719383367506317,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2160000000000002,
+              "standardError": 0.015478487767982491,
+              "F": 1.16186591066482,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.2330000000000003,
+              "standardError": 0.01664295610725415,
+              "F": 1.182012104277542,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.201000000000001,
+              "standardError": 0.014028392487943724,
+              "F": 1.136299822310162,
+              "status": "ok"
+            }
+          ],
+          "M": 1.2188749999999997,
+          "F": 1.1616689630976604
+        }
+      ]
+    },
+    {
+      "fieldV_m": 30000000,
+      "alpha": 640200.0802436661,
+      "beta": 152043.84090119653,
+      "deadElectron": 8.333333333333334e-8,
+      "deadHole": 1e-7,
+      "local": {
+        "Me": 1.504584320581364,
+        "Mh": 1.1198358771378338,
+        "Fe": 1.3755533122995036,
+        "Fh": 1.16100857765473,
+        "status": "ok"
+      },
+      "branches": [
+        {
+          "interpretation": "bulk_to_enabled",
+          "rateElectron": 676279.6015062896,
+          "rateHole": 154391.26499432977,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.366999999999999,
+              "standardError": 0.02174359178663414,
+              "F": 1.2527499225392777,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.3880000000000006,
+              "standardError": 0.021305161579061295,
+              "F": 1.2353727711383697,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.4150000000000007,
+              "standardError": 0.023006614359881473,
+              "F": 1.264093695763463,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.4469999999999992,
+              "standardError": 0.02407842957442968,
+              "F": 1.2766207423886322,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.4069999999999983,
+              "standardError": 0.025059508753744145,
+              "F": 1.3169001171419792,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.4079999999999981,
+              "standardError": 0.022316676142159556,
+              "F": 1.2509684917355375,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.3920000000000003,
+              "standardError": 0.022822288598141446,
+              "F": 1.2685377857048485,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.4099999999999997,
+              "standardError": 0.021126910478021763,
+              "F": 1.2242844927317538,
+              "status": "ok"
+            }
+          ],
+          "M": 1.4042499999999998,
+          "F": 1.2611910023929827
+        },
+        {
+          "interpretation": "direct_enabled_sensitivity",
+          "rateElectron": 640200.0802436661,
+          "rateHole": 152043.84090119653,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.335,
+              "standardError": 0.020813654369384746,
+              "F": 1.2428284868633312,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.3590000000000002,
+              "standardError": 0.019811903278370603,
+              "F": 1.2123141664243664,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.393999999999998,
+              "standardError": 0.022119069900275033,
+              "F": 1.2515206593537795,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.4159999999999993,
+              "standardError": 0.02270373228038642,
+              "F": 1.2568227520827355,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.3780000000000008,
+              "standardError": 0.024325042809987145,
+              "F": 1.3112965299618085,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.389999999999999,
+              "standardError": 0.02168802366215905,
+              "F": 1.2432068733502413,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.3830000000000007,
+              "standardError": 0.022423510291963943,
+              "F": 1.262620321442743,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.3669999999999993,
+              "standardError": 0.019613660945771848,
+              "F": 1.2056580843575364,
+              "status": "ok"
+            }
+          ],
+          "M": 1.3777499999999996,
+          "F": 1.2482834842295676
+        }
+      ]
+    },
+    {
+      "fieldV_m": 32000000,
+      "alpha": 947867.1999373245,
+      "beta": 275087.90273940866,
+      "deadElectron": 7.8125e-8,
+      "deadHole": 9.375e-8,
+      "local": {
+        "Me": 1.8907082749536779,
+        "Mh": 1.258499367132701,
+        "Fe": 1.592876127522384,
+        "Fh": 1.3883568838191964,
+        "status": "ok"
+      },
+      "branches": [
+        {
+          "interpretation": "bulk_to_enabled",
+          "rateElectron": 1023672.3097747938,
+          "rateHole": 282370.08343136037,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.67,
+              "standardError": 0.03206443712476688,
+              "F": 1.3682814012693179,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.6300000000000014,
+              "standardError": 0.030199536619160444,
+              "F": 1.3429184387820388,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.6539999999999992,
+              "standardError": 0.03170629731282557,
+              "F": 1.367100971007225,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.7029999999999996,
+              "standardError": 0.033134406421254765,
+              "F": 1.3781765383115494,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.6529999999999978,
+              "standardError": 0.03252151055299629,
+              "F": 1.386688449642789,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.6549999999999991,
+              "standardError": 0.031031241321254587,
+              "F": 1.3512107410483662,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.6799999999999988,
+              "standardError": 0.03409930736485366,
+              "F": 1.4115646258503407,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.6870000000000007,
+              "standardError": 0.03088664735747446,
+              "F": 1.3348704782097058,
+              "status": "ok"
+            }
+          ],
+          "M": 1.6664999999999996,
+          "F": 1.3676014555151665
+        },
+        {
+          "interpretation": "direct_enabled_sensitivity",
+          "rateElectron": 947867.1999373245,
+          "rateHole": 275087.90273940866,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.6010000000000006,
+              "standardError": 0.02899378622463164,
+              "F": 1.327636810378897,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.572999999999999,
+              "standardError": 0.02948797281164882,
+              "F": 1.351073361707356,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.624000000000001,
+              "standardError": 0.030750114952135855,
+              "F": 1.358168118614865,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.6270000000000002,
+              "standardError": 0.031126192183430355,
+              "F": 1.3656304622857447,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.626999999999999,
+              "standardError": 0.0327863682945511,
+              "F": 1.4056738451356172,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.618,
+              "standardError": 0.031225807452347033,
+              "F": 1.3720795561674062,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.6339999999999981,
+              "standardError": 0.032758466342567356,
+              "F": 1.401521223570727,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.610999999999999,
+              "standardError": 0.028186405827516817,
+              "F": 1.3058114969208052,
+              "status": "ok"
+            }
+          ],
+          "M": 1.6143749999999997,
+          "F": 1.3609493593476774
+        }
+      ]
+    },
+    {
+      "fieldV_m": 34000000,
+      "alpha": 1317312.588593863,
+      "beta": 448830.64685066283,
+      "deadElectron": 7.352941176470588e-8,
+      "deadHole": 8.823529411764706e-8,
+      "local": {
+        "Me": 2.630994542413775,
+        "Mh": 1.5557073862498165,
+        "Fe": 1.9644072671615607,
+        "Fh": 1.939805977219621,
+        "status": "ok"
+      },
+      "branches": [
+        {
+          "interpretation": "bulk_to_enabled",
+          "rateElectron": 1458593.7592321706,
+          "rateHole": 467338.5158231756,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.0910000000000006,
+              "standardError": 0.049650621186287186,
+              "F": 1.5632572563382832,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.0800000000000005,
+              "standardError": 0.043583247922791356,
+              "F": 1.4386094674556205,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.1560000000000015,
+              "standardError": 0.05284369836088744,
+              "F": 1.600142502607384,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.1859999999999995,
+              "standardError": 0.04835019898347616,
+              "F": 1.4887217919238198,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.130999999999997,
+              "standardError": 0.050580602975818664,
+              "F": 1.5628162049308547,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.0910000000000006,
+              "standardError": 0.04809399164170126,
+              "F": 1.5284927935784542,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.1650000000000036,
+              "standardError": 0.04937826660802519,
+              "F": 1.5196624868658948,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.1630000000000016,
+              "standardError": 0.048049346923134534,
+              "F": 1.4929778742175213,
+              "status": "ok"
+            }
+          ],
+          "M": 2.1328750000000003,
+          "F": 1.5243350472397292
+        },
+        {
+          "interpretation": "direct_enabled_sensitivity",
+          "rateElectron": 1317312.588593863,
+          "rateHole": 448830.64685066283,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.947000000000001,
+              "standardError": 0.04481293562353618,
+              "F": 1.5292250282195692,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.9279999999999995,
+              "standardError": 0.041719977906951915,
+              "F": 1.4677777586474061,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.9889999999999988,
+              "standardError": 0.047171009148672054,
+              "F": 1.5618834712082874,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.0190000000000023,
+              "standardError": 0.04261989506621827,
+              "F": 1.4451615055683236,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.9460000000000015,
+              "standardError": 0.04594774417961339,
+              "F": 1.5569397367145186,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.9970000000000034,
+              "standardError": 0.044575531157553,
+              "F": 1.4977398496342393,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 1.9919999999999987,
+              "standardError": 0.045254657041944125,
+              "F": 1.5156005548297613,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.032999999999998,
+              "standardError": 0.04569462768202624,
+              "F": 1.5046857205349324,
+              "status": "ok"
+            }
+          ],
+          "M": 1.9813750000000003,
+          "F": 1.5098767031696299
+        }
+      ]
+    },
+    {
+      "fieldV_m": 36000000,
+      "alpha": 1741102.879508603,
+      "beta": 675496.9807806872,
+      "deadElectron": 6.944444444444444e-8,
+      "deadHole": 8.333333333333334e-8,
+      "local": {
+        "Me": 4.472144360380873,
+        "Mh": 2.347090433239606,
+        "Fe": 2.822266043840934,
+        "Fh": 3.566745106459442,
+        "status": "ok"
+      },
+      "branches": [
+        {
+          "interpretation": "bulk_to_enabled",
+          "rateElectron": 1980573.9177972428,
+          "rateHole": 715789.8016020004,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.9219999999999984,
+              "standardError": 0.08234498586250834,
+              "F": 1.793376593624519,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.7920000000000034,
+              "standardError": 0.0750224257430027,
+              "F": 1.7213015492483614,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.058999999999999,
+              "standardError": 0.09107037285974412,
+              "F": 1.8854433153537808,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.929999999999999,
+              "standardError": 0.07850645364085214,
+              "F": 1.7172011322205276,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.861999999999999,
+              "standardError": 0.08355799146663319,
+              "F": 1.8515344319967038,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.0129999999999972,
+              "standardError": 0.08490017101890336,
+              "F": 1.7932030126339367,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.979999999999996,
+              "standardError": 0.08613372753468304,
+              "F": 1.8346020449529319,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.0119999999999982,
+              "standardError": 0.08590247514033127,
+              "F": 1.8125814581426403,
+              "status": "ok"
+            }
+          ],
+          "M": 2.9462499999999987,
+          "F": 1.8011554422716753
+        },
+        {
+          "interpretation": "direct_enabled_sensitivity",
+          "rateElectron": 1741102.879508603,
+          "rateHole": 675496.9807806872,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.5639999999999965,
+              "standardError": 0.07227120538033885,
+              "F": 1.7937066936655635,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.5220000000000007,
+              "standardError": 0.06060684110881536,
+              "F": 1.5769240202475159,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.7040000000000033,
+              "standardError": 0.0800799400399176,
+              "F": 1.8761926228073227,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.715000000000001,
+              "standardError": 0.06775223513187854,
+              "F": 1.6221184402863824,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.6180000000000017,
+              "standardError": 0.07118386855982996,
+              "F": 1.7385661119090314,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.5939999999999963,
+              "standardError": 0.06730299914337913,
+              "F": 1.6725032383015443,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.581999999999998,
+              "standardError": 0.0695133663989028,
+              "F": 1.7240851728675146,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 2.6710000000000034,
+              "standardError": 0.06979706749305897,
+              "F": 1.6821691333387792,
+              "status": "ok"
+            }
+          ],
+          "M": 2.62125,
+          "F": 1.7107831791779566
+        }
+      ]
+    },
+    {
+      "fieldV_m": 37500000,
+      "alpha": 2089199.5673894186,
+      "beta": 879462.0314510168,
+      "deadElectron": 6.666666666666667e-8,
+      "deadHole": 8e-8,
+      "local": {
+        "Me": 9.64397322143158,
+        "Mh": 4.638736273829323,
+        "Fe": 5.157737813203078,
+        "Fh": 8.564964488850544,
+        "status": "ok"
+      },
+      "branches": [
+        {
+          "interpretation": "bulk_to_enabled",
+          "rateElectron": 2427269.608450194,
+          "rateHole": 946021.2102822639,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.250000000000001,
+              "standardError": 0.15473022148708196,
+              "F": 2.324152249134948,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.9850000000000003,
+              "standardError": 0.12981381523792693,
+              "F": 2.060109349836038,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.313000000000003,
+              "standardError": 0.14831395088806718,
+              "F": 2.181328223910057,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.431000000000003,
+              "standardError": 0.15469702702434263,
+              "F": 2.217659673049906,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.041999999999996,
+              "standardError": 0.14031366264168263,
+              "F": 2.203851151234651,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.559000000000004,
+              "standardError": 0.16438838931792757,
+              "F": 2.2988786681755453,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.800000000000001,
+              "standardError": 0.17255658717005207,
+              "F": 2.291059027777777,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.418999999999992,
+              "standardError": 0.1675873638569583,
+              "F": 2.436812257301366,
+              "status": "ok"
+            }
+          ],
+          "M": 4.349875,
+          "F": 2.2517313250525364
+        },
+        {
+          "interpretation": "direct_enabled_sensitivity",
+          "rateElectron": 2089199.5673894186,
+          "rateHole": 879462.0314510168,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.3209999999999944,
+              "standardError": 0.1071421412817498,
+              "F": 2.0397965698014935,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.296000000000001,
+              "standardError": 0.10543956326494103,
+              "F": 2.0223468870770094,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.5029999999999957,
+              "standardError": 0.12147735487632147,
+              "F": 2.2013674670110692,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.409000000000003,
+              "standardError": 0.10424291623695861,
+              "F": 1.9341241296893146,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.2180000000000013,
+              "standardError": 0.1071725802710841,
+              "F": 2.108053633983176,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.5220000000000016,
+              "standardError": 0.11313848291503781,
+              "F": 2.030878511351216,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.6300000000000043,
+              "standardError": 0.1163212389490011,
+              "F": 2.0258179086127956,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 3.4999999999999987,
+              "standardError": 0.12118038077463154,
+              "F": 2.1975510204081647,
+              "status": "ok"
+            }
+          ],
+          "M": 3.424875,
+          "F": 2.06999201599178
+        }
+      ]
+    },
+    {
+      "fieldV_m": 38500000,
+      "alpha": 2333434.044409817,
+      "beta": 1030732.1160049461,
+      "deadElectron": 6.493506493506494e-8,
+      "deadHole": 7.792207792207792e-8,
+      "local": {
+        "Me": 43.047388380627076,
+        "Mh": 19.57330988286287,
+        "Fe": 20.118617725703537,
+        "Fh": 41.848098192189575,
+        "status": "ok"
+      },
+      "branches": [
+        {
+          "interpretation": "bulk_to_enabled",
+          "rateElectron": 2750139.8918464417,
+          "rateHole": 1120746.9081174019,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 5.890000000000002,
+              "standardError": 0.25737548861953047,
+              "F": 2.9075207323857564,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 6.366999999999999,
+              "standardError": 0.2744661047245044,
+              "F": 2.856407122588497,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 6.175999999999999,
+              "standardError": 0.2665221530343362,
+              "F": 2.860448015382965,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 6.405000000000006,
+              "standardError": 0.2655022908874169,
+              "F": 2.716578882740051,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 5.826000000000002,
+              "standardError": 0.24044029515772847,
+              "F": 2.701527734910882,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 6.617,
+              "standardError": 0.27924592976315554,
+              "F": 2.7791678502044386,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 6.948000000000003,
+              "standardError": 0.3363724757503834,
+              "F": 3.3414601568556432,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 6.251000000000004,
+              "standardError": 0.2844660259502352,
+              "F": 3.0688418920321934,
+              "status": "ok"
+            }
+          ],
+          "M": 6.310000000000001,
+          "F": 2.9039940483875535
+        },
+        {
+          "interpretation": "direct_enabled_sensitivity",
+          "rateElectron": 2333434.044409817,
+          "rateHole": 1030732.1160049461,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.221,
+              "standardError": 0.1495008679222615,
+              "F": 2.2532052679821284,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.1770000000000085,
+              "standardError": 0.14753792203511076,
+              "F": 2.246361033256145,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.4459999999999935,
+              "standardError": 0.16260234784136274,
+              "F": 2.336226855013704,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.4309999999999885,
+              "standardError": 0.16150951775150685,
+              "F": 2.327266793152882,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.237000000000002,
+              "standardError": 0.16439542833320164,
+              "F": 2.503931419094816,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.567,
+              "standardError": 0.17067700970441702,
+              "F": 2.3952547691622907,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.719999999999998,
+              "standardError": 0.17504925661722262,
+              "F": 2.374048405630568,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 4.602000000000006,
+              "standardError": 0.2019613437873307,
+              "F": 2.9240163706386886,
+              "status": "ok"
+            }
+          ],
+          "M": 4.4251249999999995,
+          "F": 2.420038864241403
+        }
+      ]
+    },
+    {
+      "fieldV_m": 39500000,
+      "alpha": 2586012.2168277786,
+      "beta": 1193456.662087443,
+      "deadElectron": 6.329113924050633e-8,
+      "deadHole": 7.59493670886076e-8,
+      "local": {
+        "Me": null,
+        "Mh": null,
+        "Fe": null,
+        "Fh": null,
+        "status": "breakdown"
+      },
+      "branches": [
+        {
+          "interpretation": "bulk_to_enabled",
+          "rateElectron": 3092101.6196119166,
+          "rateHole": 1312417.1416694561,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 11.02799999999999,
+              "standardError": 0.6553370756203882,
+              "F": 4.527779652519019,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 12.097,
+              "standardError": 0.762224755290444,
+              "F": 4.966214756474195,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 12.045999999999996,
+              "standardError": 0.7443775802521069,
+              "F": 4.814752260338911,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 11.674999999999988,
+              "standardError": 0.6372514923203116,
+              "F": 3.9762775747515957,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 10.317999999999998,
+              "standardError": 0.549833786878538,
+              "F": 3.8368559775867155,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 11.347999999999999,
+              "standardError": 0.643488129628646,
+              "F": 4.212239467661893,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 12.656999999999991,
+              "standardError": 0.841227088255017,
+              "F": 5.412964419166744,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 11.225999999999992,
+              "standardError": 0.7959462635470151,
+              "F": 6.022071703756866,
+              "status": "ok"
+            }
+          ],
+          "M": 11.549374999999994,
+          "F": 4.721144476531992
+        },
+        {
+          "interpretation": "direct_enabled_sensitivity",
+          "rateElectron": 2586012.2168277786,
+          "rateHole": 1193456.662087443,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 5.759999999999996,
+              "standardError": 0.24583904660740288,
+              "F": 2.8197940779321002,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 5.941000000000001,
+              "standardError": 0.2628356931651437,
+              "F": 2.9553075080631412,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 6.221000000000008,
+              "standardError": 0.3188099728659672,
+              "F": 3.6236680231315814,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 6.0009999999999994,
+              "standardError": 0.2697216134253033,
+              "F": 3.0181327607982693,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 5.613999999999994,
+              "standardError": 0.2416514005740487,
+              "F": 2.850969679978386,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 6.351,
+              "standardError": 0.2844445599896538,
+              "F": 3.0039022242631206,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 7.003999999999993,
+              "standardError": 0.3480533366096709,
+              "F": 3.466975385852777,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 6.184000000000006,
+              "standardError": 0.2651121053977513,
+              "F": 2.8360548190966424,
+              "status": "ok"
+            }
+          ],
+          "M": 6.134499999999999,
+          "F": 3.0718505598895023
+        }
+      ]
+    },
+    {
+      "fieldV_m": 40000000,
+      "alpha": 2715065.0176879843,
+      "beta": 1278871.8735615385,
+      "deadElectron": 6.25e-8,
+      "deadHole": 7.5e-8,
+      "local": {
+        "Me": null,
+        "Mh": null,
+        "Fe": null,
+        "Fh": null,
+        "status": "breakdown"
+      },
+      "branches": [
+        {
+          "interpretation": "bulk_to_enabled",
+          "rateElectron": 3269947.5263406653,
+          "rateHole": 1414548.8819824324,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 21.18599999999999,
+              "standardError": 1.6793104202283407,
+              "F": 7.2766732088573125,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 20.731000000000023,
+              "standardError": 1.6576738284480212,
+              "F": 7.387385772879996,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 20.05000000000001,
+              "standardError": 1.639356272745186,
+              "F": 7.678569163127087,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 20.074999999999996,
+              "standardError": 1.5749393032141936,
+              "F": 7.148681857728416,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 19.791999999999977,
+              "standardError": 1.472821761089895,
+              "F": 6.532055241937342,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 20.485000000000003,
+              "standardError": 1.495526788585004,
+              "F": 6.324538174792165,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 19.19999999999997,
+              "standardError": 1.4408414291739482,
+              "F": 6.625944010416689,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 18.56699999999999,
+              "standardError": 1.4215063106406494,
+              "F": 6.8557104993069045,
+              "status": "ok"
+            }
+          ],
+          "M": 20.010749999999994,
+          "F": 6.978694741130739
+        },
+        {
+          "interpretation": "direct_enabled_sensitivity",
+          "rateElectron": 2715065.0176879843,
+          "rateHole": 1278871.8735615385,
+          "seeds": [
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 7.133000000000007,
+              "standardError": 0.37031668264533446,
+              "F": 3.692573671195192,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 7.573,
+              "standardError": 0.40626311759833766,
+              "F": 3.875043157991299,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 7.81,
+              "standardError": 0.38611006329928915,
+              "F": 3.4416626636784993,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 7.825999999999999,
+              "standardError": 0.3979196703658467,
+              "F": 3.582715788303603,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 7.088000000000007,
+              "standardError": 0.30865761860923757,
+              "F": 2.894401691218806,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 8.23700000000001,
+              "standardError": 0.39508597029497794,
+              "F": 3.298320401247672,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 8.533,
+              "standardError": 0.4710507401541788,
+              "F": 4.044369610106914,
+              "status": "ok"
+            },
+            {
+              "trials": 1000,
+              "completed": 1000,
+              "censored": 0,
+              "mean": 7.4899999999999975,
+              "standardError": 0.4242049620759403,
+              "F": 4.204448833424543,
+              "status": "ok"
+            }
+          ],
+          "M": 7.711250000000002,
+          "F": 3.6291919771458163
+        }
+      ]
+    }
+  ],
+  "lowNoiseLocalBound": {
+    "M": 20,
+    "minimumForNonnegativeK": 1.95,
+    "reportedMeasuredUpperBound": 1.3,
+    "verdict": "local_model_cannot_reproduce_measurement_for_any_nonnegative_k"
+  }
+}

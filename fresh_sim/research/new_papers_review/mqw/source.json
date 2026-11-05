@@ -1,0 +1,1755 @@
+{
+  "id": "mqw",
+  "file": "새논문\\Engineering of Impact Ionization Characteristics in GaAs_GaAsBi Multiple Quantum Well Avalanche Photodiodes.pdf",
+  "sha256": "aa53cfecfa6a647a71f0996812c5ea3af46f80afaa249416617c74abcb436f14",
+  "pageCount": 8,
+  "pages": [
+    {
+      "pdfPage": 1,
+      "width": 607.4080200195312,
+      "height": 800.9010009765625,
+      "text": "Engineering of Impact Ionization Characteristics in GaAs/GaAsBi\nMultiple Quantum Well Avalanche Photodiodes\nXiaofeng Tao, Xiao Jin,* Shiyuan Gao, Xin Yi, Yuchen Liu, Thomas B. O. Rockett, Nicholas. J. Bailey,\nFaezah Harun, Nada A. Adham, Chee H Tan, Robert D. Richards, and John P. R. David*\nCite This: ACS Photonics 2024, 11, 4846−4853\nRead Online\nACCESS\nMetrics & More\nArticle Recommendations\n*\nsı\nSupporting Information\nABSTRACT: The presence of large bismuth (Bi) atoms has been shown to increase the spin−\norbit splitting energy in bulk GaAsBi, reducing the hole ionization coefficient (β) and thereby\nreducing the excess noise seen in avalanche photodiodes. In this study, we show that even very\nthin layers of GaAsBi introduced as quantum wells (QWs) in a GaAs matrix exhibit a significant\nreduction of β while leaving the electron ionization coefficient, α, largely unchanged. The optical\nand avalanche multiplication properties of a series of GaAsBi/GaAs multiple quantum well\n(MQW) p-i-n structures with nominally 5 nm thick, 4.4% Bi GaAsBi QWs, varying from 5 to 63\nperiods and corresponding barrier widths of 101 to 4 nm were investigated. From\nphotoluminescence, ω-2θ X-ray diffraction, and cross section transmission electron microscopy\nmeasurements, the material was found to be of high quality despite the strain introduced by the Bi\nin all except the samples with 54 and 63 QW periods. Photomultiplication measurements\nundertaken with different wavelengths showed that α in these MQW structures did not change\nappreciably with the number of QWs; however, β decreased significantly, especially at lower\nvalues, the noise factor, F, is reduced by 58% to 3.5 at a multiplication of 10, compared to a similar thickness bulk GaAs structure\nwithout any Bi. This result suggests that Bi-containing QWs could be introduced into the avalanching regions of APDs as a way of\nreducing their excess noise.\nKEYWORDS: impact ionization, avalanche multiplication, avalanche photodiodes, multiple quantum wells, GaAsBi\n■INTRODUCTION\nSemiconductor-based avalanche photodiodes (APDs) are often\nemployed instead of normal photodiodes when there is a\nlimited photon availability, as a means of enhancing the\nsensitivity of an optical system.1 APDs boost the signal-to-\nnoise ratio (SNR) through a process of internal multiplication\n(M) arising from the impact ionization of optically generated\ncarriers when the semiconductor material is subject to a high\nelectric field. The multiplication (or gain) of the signal,\nhowever, is usually accompanied by some extra “excess” noise\nthat arises due to the stochastic nature of the impact ionization\nprocess in semiconductors. In 1966, McIntyre defined this\nexcess noise factor (F) as a function of the multiplication (M)\nas2\n=\n+\ni\nk\njjj\ny\n{\nzzz\nF M\nkM\nk\nM\n(\n)\n(1\n) 2\n1\n(1)\nHere, “k” represents the ratio of the impact ionization\ncoefficients for holes (β) and electrons (α), denoted as k =\nβ/α for the case when electrons initiate the avalanche\nmultiplication process. This excess noise sets a limit on the\nmaximum useful multiplication for a given device before the\nSNR degrades. High-sensitivity APDs require a substantial\nSNR, necessitating the use of avalanche materials with a very\nlow “k” value for electron-initiated multiplication. Semi-\nconductor materials like HgCdTe3 and InAs4 have effectively\nno hole ionization and therefore provide near-ideal multi-\nplication with little or no excess noise; however, their narrow\nbandgaps mean that the devices have to be operated at\ncryogenic temperatures to reduce their thermally generated\ndark currents. The best example of a wider-bandgap semi-\nconductor capable of low dark currents at room temperature\nand possessing a small k is silicon5 and AlGaAsSb.6,7 In an\nattempt to overcome the limitations of materials that have\nbroadly similar α and β, considerable effort has gone into\nmodifying material properties for example by using multiple\nquantum wells (MQWs)8 or “staircase” structures where band\ndiscontinuities are used to give carriers extra energy,9 the use\nof quantum dot avalanching regions,10 or by using nano-\nstructuring to make one carrier type ionize more readily.11\nThese have only demonstrated limited success to date and\nrequire careful design of the material combination and/or\ncomplicated growth and fabrication for this to work. Recently,\nReceived:\nJuly 23, 2024\nRevised:\nOctober 27, 2024\nAccepted:\nOctober 28, 2024\nPublished: November 8, 2024\nArticle\npubs.acs.org/journal/apchd5\n© 2024 The Authors. Published by\nAmerican Chemical Society\n4846\nhttps://doi.org/10.1021/acsphotonics.4c01343\nACS Photonics 2024, 11, 4846−4853\nThis article is licensed under CC-BY 4.0\nDownloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n",
+      "blocks": [
+        {
+          "bbox": [
+            51.47706985473633,
+            111.18110656738281,
+            532.9176635742188,
+            146.20770263671875
+          ],
+          "text": "Engineering of Impact Ionization Characteristics in GaAs/GaAsBi\nMultiple Quantum Well Avalanche Photodiodes\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            152.22206115722656,
+            555.453369140625,
+            180.09515380859375
+          ],
+          "text": "Xiaofeng Tao, Xiao Jin,* Shiyuan Gao, Xin Yi, Yuchen Liu, Thomas B. O. Rockett, Nicholas. J. Bailey,\nFaezah Harun, Nada A. Adham, Chee H Tan, Robert D. Richards, and John P. R. David*\n"
+        },
+        {
+          "bbox": [
+            75.17479705810547,
+            193.65997314453125,
+            385.89202880859375,
+            202.65997314453125
+          ],
+          "text": "Cite This: ACS Photonics 2024, 11, 4846−4853\nRead Online\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            225.10302734375,
+            529.8231811523438,
+            240.10302734375
+          ],
+          "text": "ACCESS\nMetrics & More\nArticle Recommendations\n*\nsı\nSupporting Information\n"
+        },
+        {
+          "bbox": [
+            51.4770622253418,
+            252.323974609375,
+            555.485107421875,
+            623.43896484375
+          ],
+          "text": "ABSTRACT: The presence of large bismuth (Bi) atoms has been shown to increase the spin−\norbit splitting energy in bulk GaAsBi, reducing the hole ionization coefficient (β) and thereby\nreducing the excess noise seen in avalanche photodiodes. In this study, we show that even very\nthin layers of GaAsBi introduced as quantum wells (QWs) in a GaAs matrix exhibit a significant\nreduction of β while leaving the electron ionization coefficient, α, largely unchanged. The optical\nand avalanche multiplication properties of a series of GaAsBi/GaAs multiple quantum well\n(MQW) p-i-n structures with nominally 5 nm thick, 4.4% Bi GaAsBi QWs, varying from 5 to 63\nperiods and corresponding barrier widths of 101 to 4 nm were investigated. From\nphotoluminescence, ω-2θ X-ray diffraction, and cross section transmission electron microscopy\nmeasurements, the material was found to be of high quality despite the strain introduced by the Bi\nin all except the samples with 54 and 63 QW periods. Photomultiplication measurements\nundertaken with different wavelengths showed that α in these MQW structures did not change\nappreciably with the number of QWs; however, β decreased significantly, especially at lower\nvalues, the noise factor, F, is reduced by 58% to 3.5 at a multiplication of 10, compared to a similar thickness bulk GaAs structure\nwithout any Bi. This result suggests that Bi-containing QWs could be introduced into the avalanching regions of APDs as a way of\nreducing their excess noise.\nKEYWORDS: impact ionization, avalanche multiplication, avalanche photodiodes, multiple quantum wells, GaAsBi\n■INTRODUCTION\nSemiconductor-based avalanche photodiodes (APDs) are often\nemployed instead of normal photodiodes when there is a\nlimited photon availability, as a means of enhancing the\nsensitivity of an optical system.1 APDs boost the signal-to-\nnoise ratio (SNR) through a process of internal multiplication\n(M) arising from the impact ionization of optically generated\ncarriers when the semiconductor material is subject to a high\nelectric field. The multiplication (or gain) of the signal,\nhowever, is usually accompanied by some extra “excess” noise\nthat arises due to the stochastic nature of the impact ionization\nprocess in semiconductors. In 1966, McIntyre defined this\nexcess noise factor (F) as a function of the multiplication (M)\nas2\n"
+        },
+        {
+          "bbox": [
+            88.76405334472656,
+            628.7449340820312,
+            159.59315490722656,
+            657.4761352539062
+          ],
+          "text": "=\n+\ni\nk\njjj\n"
+        },
+        {
+          "bbox": [
+            63.55928039550781,
+            628.7449340820312,
+            291.46697998046875,
+            657.4761352539062
+          ],
+          "text": "y\n{\nzzz\nF M\nkM\nk\nM\n(\n)\n(1\n) 2\n1\n(1)\n"
+        },
+        {
+          "bbox": [
+            51.477081298828125,
+            662.366943359375,
+            291.4710998535156,
+            749.3549194335938
+          ],
+          "text": "Here, “k” represents the ratio of the impact ionization\ncoefficients for holes (β) and electrons (α), denoted as k =\nβ/α for the case when electrons initiate the avalanche\nmultiplication process. This excess noise sets a limit on the\nmaximum useful multiplication for a given device before the\nSNR degrades. High-sensitivity APDs require a substantial\nSNR, necessitating the use of avalanche materials with a very\nlow “k” value for electron-initiated multiplication. Semi-\n"
+        },
+        {
+          "bbox": [
+            315.4371032714844,
+            462.12701416015625,
+            555.4779663085938,
+            631.8309936523438
+          ],
+          "text": "conductor materials like HgCdTe3 and InAs4 have effectively\nno hole ionization and therefore provide near-ideal multi-\nplication with little or no excess noise; however, their narrow\nbandgaps mean that the devices have to be operated at\ncryogenic temperatures to reduce their thermally generated\ndark currents. The best example of a wider-bandgap semi-\nconductor capable of low dark currents at room temperature\nand possessing a small k is silicon5 and AlGaAsSb.6,7 In an\nattempt to overcome the limitations of materials that have\nbroadly similar α and β, considerable effort has gone into\nmodifying material properties for example by using multiple\nquantum wells (MQWs)8 or “staircase” structures where band\ndiscontinuities are used to give carriers extra energy,9 the use\nof quantum dot avalanching regions,10 or by using nano-\nstructuring to make one carrier type ionize more readily.11\n"
+        },
+        {
+          "bbox": [
+            315.43896484375,
+            632.885986328125,
+            555.4559326171875,
+            665.052001953125
+          ],
+          "text": "These have only demonstrated limited success to date and\nrequire careful design of the material combination and/or\ncomplicated growth and fabrication for this to work. Recently,\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            681.2429809570312,
+            424.7008056640625,
+            723.2378540039062
+          ],
+          "text": "Received:\nJuly 23, 2024\nRevised:\nOctober 27, 2024\nAccepted:\nOctober 28, 2024\nPublished: November 8, 2024\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            85.2519760131836,
+            548.4727172851562,
+            93.44596099853516
+          ],
+          "text": "Article\npubs.acs.org/journal/apchd5\n"
+        },
+        {
+          "bbox": [
+            188.61700439453125,
+            757.9650268554688,
+            280.94476318359375,
+            764.2650146484375
+          ],
+          "text": "© 2024 The Authors. Published by\n"
+        },
+        {
+          "bbox": [
+            208.1759796142578,
+            763.7471923828125,
+            280.9340515136719,
+            770.0471801757812
+          ],
+          "text": "American Chemical Society\n"
+        },
+        {
+          "bbox": [
+            295.427001953125,
+            762.555419921875,
+            555.447021484375,
+            776.5272216796875
+          ],
+          "text": "4846\nhttps://doi.org/10.1021/acsphotonics.4c01343\n"
+        },
+        {
+          "bbox": [
+            464.4845886230469,
+            769.0744018554688,
+            555.4661865234375,
+            775.0744018554688
+          ],
+          "text": "ACS Photonics 2024, 11, 4846−4853\n"
+        },
+        {
+          "bbox": [
+            405.70001220703125,
+            68.4759750366211,
+            529.4039916992188,
+            78.09397888183594
+          ],
+          "text": "This article is licensed under CC-BY 4.0\n"
+        },
+        {
+          "bbox": [
+            583.0567626953125,
+            178.49102783203125,
+            589.0567626953125,
+            622.4064331054688
+          ],
+          "text": "Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "width": 607.4080200195312,
+      "height": 800.9010009765625,
+      "text": "we have shown that the addition of the large Group V atom,\nbismuth (Bi), to GaAs had a significant effect on reducing the\nhole ionization coefficients while leaving the electron\nionization coefficients almost unaffected.12 This was attributed\nto the effect of the band anticrossing interaction of the large Bi\natom on the GaAs valence band increasing the spin−orbit\nsplitting energy (Δso).13 Hole ionization in GaAs relies on\nholes from the heavy and light hole bands scattering into the\nsplit-off band from where they can easily gain sufficient energy\nto impact ionize.14 Any increase in Δso reduces the population\nof holes in the split-off band and consequently reduces β.\nThere are a couple of problems with growing thick layers of\nGaAsBi. One problem with adding Bi to GaAs is that the\ncompressive strain also increases such that the critical layer\nthickness15 can be exceeded leading to the formation of misfit\ndislocations and higher dark currents. Relaxed GaAsBi shows\nimproved surface roughness compared with relaxed InGaAs;16\nhowever, relaxation still negatively affects the performance of\nGaAsBi devices.17 Finding alternative ways to incorporate Bi\ninto structures is therefore important if we are to use this idea\nto reduce k by reducing β.\nIn this work, we demonstrate that thick, bulk GaAsBi\nstructures are not necessary to reduce β and even introducing\nthin layers of GaAsBi as quantum wells (QWs) in a GaAs\nmatrix can help improve the performance of avalanching\nstructures. A systematic study of the avalanche multiplication\nof a series of GaAsBi/GaAs MQW structures grown in a p-i-n\nconfiguration is undertaken for the first time and their\nionization behaviors are investigated from photomultiplication\nmeasurements.\nIn this paper, we decreased the β/α ratio in GaAs by\nsuppressing its hole impact ionization through a modification\nof the valence band structure. Bismuth (Bi) is one of the\nlargest atoms that can be incorporated into GaAs. The strong\ndifference in electronegativity between it and the arsenic (As)\natoms it replaces causes Bi to act as an isovalent impurity in\nGaAs, strongly perturbing the valence band structure. This\nleads to not only a significant narrowing of the bandgap via a\nband anticrossing interaction18 but more importantly for our\ninterests, an increase in the valence band spin−orbit splitting\nenergy.\n■EXPERIMENTAL RESULTS\nA series of GaAsBi/GaAs multiple quantum well (MQW) p-i-n\nstructures were grown on GaAs substrates with the layer\nstructure shown in Figure 1a. The growth was paused at each\nwell-barrier interface in an attempt to prevent the accumu-\nlation of excess bismuth on the growing surface before growing\nthe GaAs barrier.19 The use of a multilayer QW structure may\nallow a bismuth surfactant-like layer to be present on the\nsurface to improve the material quality,20 while preventing the\ndeleterious accumulation of excess Bi on the surface that can\ncause roughness.21 The nominal GaAsBi QW thickness (Lw)\nand Bi % (4.4%) were determined from high-resolution X-ray\nω−2θ measurements (XRD), transmission electron micros-\ncopy (TEM), and photoluminescence (PL) measurements as 5\nnm and 4.4% Bi, respectively.17 The 5 nm QW thickness and\n4.4% Bi were chosen to avoid exceeding the Matthews and\nBlakeslee critical layer thickness15 while still incorporating an\nappreciable amount of Bi into the structures. Details of the\nnumbers of MQW periods, which vary from 5 to 63 with\ncorresponding barrier widths (LB), are shown in Table 1.17,22\nFor the purposes of this study, the QWs in each MQW are\nassumed to be identical. The calculation of the average Bi%\ncontent in the i-region (MQWBi%) is shown below:\n=\n×\n×\nN\nw\nMQW\n4.4\n5 nm/\nBi%\n(2)\nwhere N is the number of QW’s and w is the total width of the\ni-region. On the top and bottom of the MQW region are 600\nnm of p+ Al0.3Ga0.7As and 200 nm of n+ Al0.3Ga0.7As,\nrespectively. These ensure that long-wavelength light illumi-\nnation is absorbed only in the MQW region. A thin 10 nm p+\nGaAs contacting layer was grown to top the structure. As\nFigure 1. (a) Schematic cross section of the MQW p-i-n device structures used in this investigation. (b) Dark-field (002) TEM image of QW40.\nTable 1. Details of the MQW Structures Investigated\nlayer\nnumber of\nperiods, N\nBarrier thickness\n(nm), LB\ni-region\nthickness\n(nm), w\n⟨MQWBi%⟩\nQW05\n5\n101\n630\n0.15%\nQW20\n20\n24\n605\n0.70%\nQW40\n40\n10\n605\n1.43%\nQW54\n54\n6\n620\n2.15%\nQW63\n63\n4\n582\n2.38%\nACS Photonics\npubs.acs.org/journal/apchd5\nArticle\nhttps://doi.org/10.1021/acsphotonics.4c01343\nACS Photonics 2024, 11, 4846−4853\n4847\nDownloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n",
+      "blocks": [
+        {
+          "bbox": [
+            51.47710037231445,
+            278.1590270996094,
+            291.4749755859375,
+            475.2449951171875
+          ],
+          "text": "we have shown that the addition of the large Group V atom,\nbismuth (Bi), to GaAs had a significant effect on reducing the\nhole ionization coefficients while leaving the electron\nionization coefficients almost unaffected.12 This was attributed\nto the effect of the band anticrossing interaction of the large Bi\natom on the GaAs valence band increasing the spin−orbit\nsplitting energy (Δso).13 Hole ionization in GaAs relies on\nholes from the heavy and light hole bands scattering into the\nsplit-off band from where they can easily gain sufficient energy\nto impact ionize.14 Any increase in Δso reduces the population\nof holes in the split-off band and consequently reduces β.\nThere are a couple of problems with growing thick layers of\nGaAsBi. One problem with adding Bi to GaAs is that the\ncompressive strain also increases such that the critical layer\nthickness15 can be exceeded leading to the formation of misfit\ndislocations and higher dark currents. Relaxed GaAsBi shows\nimproved surface roughness compared with relaxed InGaAs;16\n"
+        },
+        {
+          "bbox": [
+            51.477081298828125,
+            476.92401123046875,
+            291.4759826660156,
+            522.0169677734375
+          ],
+          "text": "however, relaxation still negatively affects the performance of\nGaAsBi devices.17 Finding alternative ways to incorporate Bi\ninto structures is therefore important if we are to use this idea\nto reduce k by reducing β.\n"
+        },
+        {
+          "bbox": [
+            51.477943420410156,
+            523.35498046875,
+            291.4849548339844,
+            626.89794921875
+          ],
+          "text": "In this work, we demonstrate that thick, bulk GaAsBi\nstructures are not necessary to reduce β and even introducing\nthin layers of GaAsBi as quantum wells (QWs) in a GaAs\nmatrix can help improve the performance of avalanching\nstructures. A systematic study of the avalanche multiplication\nof a series of GaAsBi/GaAs MQW structures grown in a p-i-n\nconfiguration is undertaken for the first time and their\nionization behaviors are investigated from photomultiplication\nmeasurements.\n"
+        },
+        {
+          "bbox": [
+            51.477943420410156,
+            627.5159912109375,
+            291.47296142578125,
+            755.1948852539062
+          ],
+          "text": "In this paper, we decreased the β/α ratio in GaAs by\nsuppressing its hole impact ionization through a modification\nof the valence band structure. Bismuth (Bi) is one of the\nlargest atoms that can be incorporated into GaAs. The strong\ndifference in electronegativity between it and the arsenic (As)\natoms it replaces causes Bi to act as an isovalent impurity in\nGaAs, strongly perturbing the valence band structure. This\nleads to not only a significant narrowing of the bandgap via a\nband anticrossing interaction18 but more importantly for our\ninterests, an increase in the valence band spin−orbit splitting\nenergy.\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            267.72198486328125,
+            555.4749755859375,
+            501.56536865234375
+          ],
+          "text": "■EXPERIMENTAL RESULTS\nA series of GaAsBi/GaAs multiple quantum well (MQW) p-i-n\nstructures were grown on GaAs substrates with the layer\nstructure shown in Figure 1a. The growth was paused at each\nwell-barrier interface in an attempt to prevent the accumu-\nlation of excess bismuth on the growing surface before growing\nthe GaAs barrier.19 The use of a multilayer QW structure may\nallow a bismuth surfactant-like layer to be present on the\nsurface to improve the material quality,20 while preventing the\ndeleterious accumulation of excess Bi on the surface that can\ncause roughness.21 The nominal GaAsBi QW thickness (Lw)\nand Bi % (4.4%) were determined from high-resolution X-ray\nω−2θ measurements (XRD), transmission electron micros-\ncopy (TEM), and photoluminescence (PL) measurements as 5\nnm and 4.4% Bi, respectively.17 The 5 nm QW thickness and\n4.4% Bi were chosen to avoid exceeding the Matthews and\nBlakeslee critical layer thickness15 while still incorporating an\nappreciable amount of Bi into the structures. Details of the\nnumbers of MQW periods, which vary from 5 to 63 with\ncorresponding barrier widths (LB), are shown in Table 1.17,22\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            633.9639892578125,
+            555.4660034179688,
+            666.88232421875
+          ],
+          "text": "For the purposes of this study, the QWs in each MQW are\nassumed to be identical. The calculation of the average Bi%\ncontent in the i-region (MQWBi%) is shown below:\n"
+        },
+        {
+          "bbox": [
+            327.32806396484375,
+            669.666015625,
+            555.4860229492188,
+            683.3829956054688
+          ],
+          "text": "=\n×\n×\nN\nw\nMQW\n4.4\n5 nm/\nBi%\n(2)\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            690.2030029296875,
+            555.4749755859375,
+            755.1947631835938
+          ],
+          "text": "where N is the number of QW’s and w is the total width of the\ni-region. On the top and bottom of the MQW region are 600\nnm of p+ Al0.3Ga0.7As and 200 nm of n+ Al0.3Ga0.7As,\nrespectively. These ensure that long-wavelength light illumi-\nnation is absorbed only in the MQW region. A thin 10 nm p+\nGaAs contacting layer was grown to top the structure. As\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            257.29400634765625,
+            555.4771728515625,
+            266.29400634765625
+          ],
+          "text": "Figure 1. (a) Schematic cross section of the MQW p-i-n device structures used in this investigation. (b) Dark-field (002) TEM image of QW40.\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            513.60400390625,
+            531.697998046875,
+            523.60400390625
+          ],
+          "text": "Table 1. Details of the MQW Structures Investigated\n"
+        },
+        {
+          "bbox": [
+            323.32000732421875,
+            547.8990478515625,
+            337.8158264160156,
+            555.8989868164062
+          ],
+          "text": "layer\n"
+        },
+        {
+          "bbox": [
+            356.5979919433594,
+            539.905517578125,
+            389.1055908203125,
+            555.8989868164062
+          ],
+          "text": "number of\nperiods, N\n"
+        },
+        {
+          "bbox": [
+            402.00860595703125,
+            539.905517578125,
+            453.45599365234375,
+            547.9054565429688
+          ],
+          "text": "Barrier thickness\n"
+        },
+        {
+          "bbox": [
+            413.630859375,
+            547.8990478515625,
+            441.8171081542969,
+            556.6928100585938
+          ],
+          "text": "(nm), LB\n"
+        },
+        {
+          "bbox": [
+            473.3866271972656,
+            531.9120483398438,
+            501.3062744140625,
+            547.9054565429688
+          ],
+          "text": "i-region\nthickness\n"
+        },
+        {
+          "bbox": [
+            474.34979248046875,
+            547.3230590820312,
+            555.4459228515625,
+            556.6928100585938
+          ],
+          "text": "(nm), w\n⟨MQWBi%⟩\n"
+        },
+        {
+          "bbox": [
+            320.31683349609375,
+            560.8812866210938,
+            547.6420288085938,
+            612.6478881835938
+          ],
+          "text": "QW05\n5\n101\n630\n0.15%\nQW20\n20\n24\n605\n0.70%\nQW40\n40\n10\n605\n1.43%\nQW54\n54\n6\n620\n2.15%\nQW63\n63\n4\n582\n2.38%\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            39.4420166015625,
+            548.470703125,
+            49.4420166015625
+          ],
+          "text": "ACS Photonics\npubs.acs.org/journal/apchd5\nArticle\n"
+        },
+        {
+          "bbox": [
+            439.7669982910156,
+            765.8436279296875,
+            555.447021484375,
+            771.8436279296875
+          ],
+          "text": "https://doi.org/10.1021/acsphotonics.4c01343\n"
+        },
+        {
+          "bbox": [
+            295.427001953125,
+            764.7186889648438,
+            555.4661865234375,
+            778.3626098632812
+          ],
+          "text": "ACS Photonics 2024, 11, 4846−4853\n4847\n"
+        },
+        {
+          "bbox": [
+            583.0567626953125,
+            178.49102783203125,
+            589.0567626953125,
+            622.4064331054688
+          ],
+          "text": "Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "width": 607.4080200195312,
+      "height": 800.9010009765625,
+      "text": "demonstrated in Figure 1b, the growth resulted in uniform,\nevenly spaced QWs, with no obvious imperfections up to 40\nperiods. TEM results for other samples are shown in the\nSupporting Information.1\nCircular mesa diodes of several radii up to 200 μm were\nfabricated using standard photolithography techniques and wet\netching, as shown in Figure 1a. Current−voltage (I−V) and\ncapacitance−voltage (C−V) measurements were undertaken\non the diodes and are shown in Figure 2. The dark current\ndensity in Figure 2a increases as the number of QWs increases,\napproaching the value we might expect in a bulk GaAsBi diode.\nAll of the devices show the onset of avalanche breakdown at\nhigh voltages, which appears to increase as the number of QWs\nincreases. C−V measurements in Figure 2b show that the\nbackground doping in the MQW region is low, and the\ndecreasing capacitance with increasing reverse voltage is due to\nthe depletion of the doped AlGaAs cladding regions. The\nslightly lower capacitance of QW54 is partly attributed to its\nslightly thicker MQW region, as shown in Table 1.\nAvalanche multiplication measurements were undertaken by\nfocusing light onto the optical windows of the different MQW\np-i-n devices as a function of reverse bias. To extract the α and\nFigure 2. (a) Reverse dark current densities of the MQW p-i-n diodes compared with GaAs-GaAs0.96Bi0.04-GaAs p-i-n 400 and 800 nm samples. (b)\nCapacitance vs reverse bias of QW40 and QW54 p-i-n diodes with 200 μm radius devices. The black lines are a fit to the data.\nFigure 3. (a) Absorption coefficient (dashed lines) of QW40 and QW54, EL intensity (solid lines) of QW40 and QW54. (b) Photo spectrum of\nQW40 at different biases.\nFigure 4. (a) Me (blue dots) and Mmix (purple dots) of QW40 with RPL fitting (solid lines); (b) Me −1 (blue dots) and Mmix −1 (purple dots) of\nQW40 in a log plot with RPL fitting (solid lines).\nACS Photonics\npubs.acs.org/journal/apchd5\nArticle\nhttps://doi.org/10.1021/acsphotonics.4c01343\nACS Photonics 2024, 11, 4846−4853\n4848\nDownloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n",
+      "blocks": [
+        {
+          "bbox": [
+            51.477081298828125,
+            627.3299560546875,
+            291.47113037109375,
+            672.8189697265625
+          ],
+          "text": "demonstrated in Figure 1b, the growth resulted in uniform,\nevenly spaced QWs, with no obvious imperfections up to 40\nperiods. TEM results for other samples are shown in the\nSupporting Information.1\n"
+        },
+        {
+          "bbox": [
+            51.47711944580078,
+            673.4940185546875,
+            291.47015380859375,
+            755.1929931640625
+          ],
+          "text": "Circular mesa diodes of several radii up to 200 μm were\nfabricated using standard photolithography techniques and wet\netching, as shown in Figure 1a. Current−voltage (I−V) and\ncapacitance−voltage (C−V) measurements were undertaken\non the diodes and are shown in Figure 2. The dark current\ndensity in Figure 2a increases as the number of QWs increases,\napproaching the value we might expect in a bulk GaAsBi diode.\n"
+        },
+        {
+          "bbox": [
+            315.4371337890625,
+            627.3299560546875,
+            555.4711303710938,
+            720.1009521484375
+          ],
+          "text": "All of the devices show the onset of avalanche breakdown at\nhigh voltages, which appears to increase as the number of QWs\nincreases. C−V measurements in Figure 2b show that the\nbackground doping in the MQW region is low, and the\ndecreasing capacitance with increasing reverse voltage is due to\nthe depletion of the doped AlGaAs cladding regions. The\nslightly lower capacitance of QW54 is partly attributed to its\nslightly thicker MQW region, as shown in Table 1.\n"
+        },
+        {
+          "bbox": [
+            315.4371337890625,
+            721.4959716796875,
+            555.4491577148438,
+            755.1929931640625
+          ],
+          "text": "Avalanche multiplication measurements were undertaken by\nfocusing light onto the optical windows of the different MQW\np-i-n devices as a function of reverse bias. To extract the α and\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            215.05699157714844,
+            555.4318237304688,
+            234.09109497070312
+          ],
+          "text": "Figure 2. (a) Reverse dark current densities of the MQW p-i-n diodes compared with GaAs-GaAs0.96Bi0.04-GaAs p-i-n 400 and 800 nm samples. (b)\nCapacitance vs reverse bias of QW40 and QW54 p-i-n diodes with 200 μm radius devices. The black lines are a fit to the data.\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            402.76800537109375,
+            555.4590454101562,
+            421.7453918457031
+          ],
+          "text": "Figure 3. (a) Absorption coefficient (dashed lines) of QW40 and QW54, EL intensity (solid lines) of QW40 and QW54. (b) Photo spectrum of\nQW40 at different biases.\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            595.8389892578125,
+            555.4600830078125,
+            615.5211181640625
+          ],
+          "text": "Figure 4. (a) Me (blue dots) and Mmix (purple dots) of QW40 with RPL fitting (solid lines); (b) Me −1 (blue dots) and Mmix −1 (purple dots) of\nQW40 in a log plot with RPL fitting (solid lines).\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            39.4420166015625,
+            548.470703125,
+            49.4420166015625
+          ],
+          "text": "ACS Photonics\npubs.acs.org/journal/apchd5\nArticle\n"
+        },
+        {
+          "bbox": [
+            439.7669982910156,
+            765.8436279296875,
+            555.447021484375,
+            771.8436279296875
+          ],
+          "text": "https://doi.org/10.1021/acsphotonics.4c01343\n"
+        },
+        {
+          "bbox": [
+            295.427001953125,
+            764.7186889648438,
+            555.4661865234375,
+            778.3626098632812
+          ],
+          "text": "ACS Photonics 2024, 11, 4846−4853\n4848\n"
+        },
+        {
+          "bbox": [
+            583.0567626953125,
+            178.49102783203125,
+            589.0567626953125,
+            622.4064331054688
+          ],
+          "text": "Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "width": 607.4080200195312,
+      "height": 800.9010009765625,
+      "text": "β, we ideally need to have these multiplication characteristics\ninitiated by electrons and holes on the same device. Using 450\nnm illumination, where the light is strongly absorbed in the\n600 nm thick p+ Al0.3Ga0.7As layer,23 gave us pure electron-\ninitiated multiplication (Me). Obtaining hole-initiated multi-\nplication (Mh) requires the complicated removal of the\nsubstrate, so we instead chose to use “mixed” carrier-initiated\nmultiplication (Mmix) where both electrons and holes are\ncreated within the MQW region using longer-wavelength light.\nIn this situation, the absorption profile of light in the MQW\nregion needs to be known accurately. Photocurrent measure-\nments as a function of wavelength were obtained in these\nsamples, and these were converted into quantum efficiency\nusing a calibrated InGaAs photodiode. The derived absorption\ncoefficients are shown in Figure 3a for the QW40 and QW54\nsamples, together with their electroluminescence (EL) spectra.\nThe wavelength of light used must be sufficiently short that the\nincreasing electric field in the MQW region does not affect the\nabsorption properties due to the Franz−Keldysh24 or\nquantum-confined Stark effect25 but also be long enough not\nto be affected by absorption in the GaAs barriers. Figure 3b\nshows the bias dependence of the photo spectrum for QW40\nand 980 nm, which was chosen as the optimum wavelength to\nobtain Mmix in these samples. Bias-dependent photocurrent\nspectra for the other samples are shown in the Supporting\nInformation.\nThe Me and Mmix measurements undertaken on a 200 μm\ndiameter device of QW40 are shown in Figure 4a on a linear\nscale, and in Figure 4b plotted as log(M −1) to accentuate the\nlow field multiplication values. Similar measurements on the\nother samples are shown in the Supporting Information.\nSimilar measurements were undertaken on the other\nsamples, and Figure 5a,b shows how Me and Mmix vary with\nincreasing number of wells (N) as a function of the reverse\nelectric field. The data plotted as log(Me −1) shows that the\nmeasurable onset of the ionization process (defined here as\nwhen Me = 1.01) occurs at a threshold electric field of around\n204 kV/cm and is almost independent of the number of QWs.\nThe threshold electric field necessary for Mmix to occur,\nhowever, varies from 209 kV/cm for QW05 and increases to\n217 kV/cm for QW63.\nThe impact ionization coefficients were determined from\nthese multiplication measurements using a “local” model that\nassumes carrier ionization at a given position within a device is\na function solely of the electric field at that point (following the\nChynoweth expression26), with no consideration of any “dead\nspace”27 or history dependence of carrier energy.28 This dead\nspace was found to reduce the multiplication only when the\navalanching width was ≤0.1 μm29 and so can be ignored in\nthese structures.\nFor the p-i-n devices in this study, the carriers are generated\nby photon absorption (Ga) with an exponential decay profile\ndependent on the absorption coefficient (γλ),30\nG x\n( )\ne\nx\na\n(3)\nFor pure electron multiplication, all photogenerated carriers\nare generated prior to entering the multiplication region. In\nmixed multiplication, carriers are also photogenerated in the\nmultiplier region. The observed, average multiplication is then\ndependent on the carrier generation function, G(x), as\n=\nM\nM x G x\nx\nG x\nx\n( ) ( )d\n( )d\nw\n0\n(4)\n=\nÄ\nÇ\nÅÅÅÅÅÅ\nÉ\nÖ\nÑÑÑÑÑÑ\nM x\nx\nx\nx\n(\n)\nexp\n(\n)d\n1\nexp\n(\n)d\nd\nx\nw\nw\nx\n0\n0\n0\n0\n(5)\nwhere M(x0) is the multiplication due to the injection of an\nelectron−hole pair at position x0, between the high field region\n0 to w. In the case of p-i-n or n-i-p structures where a constant\nelectric field can be assumed to exist between 0 and w, and\nonly pure electrons or holes initiate the multiplication, this can\nbe simplified to\n=\n{\n[\n]\n}\nM\nw\n1\n1\nexp (\n)\n1\ne\n(6)\n=\n{\n[\n]\n}\nM\nw\n1\n1\nexp (\n)\n1\nh\n(7)\nThe α and β can be expressed as:26\n= A e\nB\nE\nn\n(\n/ )C\nn\nn\n(8)\n= A e\nB\nE\np\n(\n/ )C\np\np\n(9)\nThe six coefficients, An, Bn, Cn, Ap, Bp, and Cp, are empirical\ncoefficients that are determined from the best fit to the Me and\nMmix multiplication data. An absorption coefficient of 8000\ncm−1 at 980 nm was assumed in this analysis. These are shown\nFigure 5. (a) Me −1 (dots) versus electric field of MQWs with RPL fitting (solid lines). (b) Mmix −1 (980 nm) (dots) versus electric field of\nMQWs with RPL fitting (solid lines).\nACS Photonics\npubs.acs.org/journal/apchd5\nArticle\nhttps://doi.org/10.1021/acsphotonics.4c01343\nACS Photonics 2024, 11, 4846−4853\n4849\nDownloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n",
+      "blocks": [
+        {
+          "bbox": [
+            51.477081298828125,
+            250.4530029296875,
+            291.4800720214844,
+            542.0289916992188
+          ],
+          "text": "β, we ideally need to have these multiplication characteristics\ninitiated by electrons and holes on the same device. Using 450\nnm illumination, where the light is strongly absorbed in the\n600 nm thick p+ Al0.3Ga0.7As layer,23 gave us pure electron-\ninitiated multiplication (Me). Obtaining hole-initiated multi-\nplication (Mh) requires the complicated removal of the\nsubstrate, so we instead chose to use “mixed” carrier-initiated\nmultiplication (Mmix) where both electrons and holes are\ncreated within the MQW region using longer-wavelength light.\nIn this situation, the absorption profile of light in the MQW\nregion needs to be known accurately. Photocurrent measure-\nments as a function of wavelength were obtained in these\nsamples, and these were converted into quantum efficiency\nusing a calibrated InGaAs photodiode. The derived absorption\ncoefficients are shown in Figure 3a for the QW40 and QW54\nsamples, together with their electroluminescence (EL) spectra.\nThe wavelength of light used must be sufficiently short that the\nincreasing electric field in the MQW region does not affect the\nabsorption properties due to the Franz−Keldysh24 or\nquantum-confined Stark effect25 but also be long enough not\nto be affected by absorption in the GaAs barriers. Figure 3b\nshows the bias dependence of the photo spectrum for QW40\nand 980 nm, which was chosen as the optimum wavelength to\nobtain Mmix in these samples. Bias-dependent photocurrent\nspectra for the other samples are shown in the Supporting\nInformation.\n"
+        },
+        {
+          "bbox": [
+            51.47798156738281,
+            542.47802734375,
+            291.47100830078125,
+            598.0980224609375
+          ],
+          "text": "The Me and Mmix measurements undertaken on a 200 μm\ndiameter device of QW40 are shown in Figure 4a on a linear\nscale, and in Figure 4b plotted as log(M −1) to accentuate the\nlow field multiplication values. Similar measurements on the\nother samples are shown in the Supporting Information.\n"
+        },
+        {
+          "bbox": [
+            51.4774284362793,
+            599.2100219726562,
+            291.47442626953125,
+            755.1950073242188
+          ],
+          "text": "Similar measurements were undertaken on the other\nsamples, and Figure 5a,b shows how Me and Mmix vary with\nincreasing number of wells (N) as a function of the reverse\nelectric field. The data plotted as log(Me −1) shows that the\nmeasurable onset of the ionization process (defined here as\nwhen Me = 1.01) occurs at a threshold electric field of around\n204 kV/cm and is almost independent of the number of QWs.\nThe threshold electric field necessary for Mmix to occur,\nhowever, varies from 209 kV/cm for QW05 and increases to\n217 kV/cm for QW63.\nThe impact ionization coefficients were determined from\nthese multiplication measurements using a “local” model that\nassumes carrier ionization at a given position within a device is\na function solely of the electric field at that point (following the\n"
+        },
+        {
+          "bbox": [
+            315.43798828125,
+            249.0115203857422,
+            555.4779663085938,
+            305.1659851074219
+          ],
+          "text": "Chynoweth expression26), with no consideration of any “dead\nspace”27 or history dependence of carrier energy.28 This dead\nspace was found to reduce the multiplication only when the\navalanching width was ≤0.1 μm29 and so can be ignored in\nthese structures.\n"
+        },
+        {
+          "bbox": [
+            315.44097900390625,
+            306.16400146484375,
+            555.4759521484375,
+            338.6579895019531
+          ],
+          "text": "For the p-i-n devices in this study, the carriers are generated\nby photon absorption (Ga) with an exponential decay profile\ndependent on the absorption coefficient (γλ),30\n"
+        },
+        {
+          "bbox": [
+            326.7378845214844,
+            340.8750305175781,
+            555.4860229492188,
+            355.301025390625
+          ],
+          "text": "G x\n( )\ne\nx\na\n(3)\n"
+        },
+        {
+          "bbox": [
+            315.43896484375,
+            362.1780090332031,
+            555.4739990234375,
+            416.1710205078125
+          ],
+          "text": "For pure electron multiplication, all photogenerated carriers\nare generated prior to entering the multiplication region. In\nmixed multiplication, carriers are also photogenerated in the\nmultiplier region. The observed, average multiplication is then\ndependent on the carrier generation function, G(x), as\n"
+        },
+        {
+          "bbox": [
+            330.57489013671875,
+            432.8537902832031,
+            353.2621765136719,
+            443.8076171875
+          ],
+          "text": "=\nM\n"
+        },
+        {
+          "bbox": [
+            372.09332275390625,
+            423.0136413574219,
+            422.07330322265625,
+            433.0036315917969
+          ],
+          "text": "M x G x\nx\n"
+        },
+        {
+          "bbox": [
+            375.4599609375,
+            440.656005859375,
+            404.3210754394531,
+            450.64599609375
+          ],
+          "text": "G x\nx\n"
+        },
+        {
+          "bbox": [
+            380.3750305175781,
+            422.85552978515625,
+            417.49786376953125,
+            432.8455505371094
+          ],
+          "text": "( ) ( )d\n"
+        },
+        {
+          "bbox": [
+            382.0533447265625,
+            440.4978942871094,
+            399.73565673828125,
+            450.4879150390625
+          ],
+          "text": "( )d\n"
+        },
+        {
+          "bbox": [
+            366.3363952636719,
+            418.7378845214844,
+            370.558349609375,
+            425.7278747558594
+          ],
+          "text": "w\n"
+        },
+        {
+          "bbox": [
+            362.7365417480469,
+            430.8667297363281,
+            555.4860229492188,
+            452.5299987792969
+          ],
+          "text": "0\n(4)\n"
+        },
+        {
+          "bbox": [
+            355.4200134277344,
+            473.70574951171875,
+            422.8824768066406,
+            487.7916564941406
+          ],
+          "text": "=\nÄ\n"
+        },
+        {
+          "bbox": [
+            419.256103515625,
+            476.4729919433594,
+            422.8824768066406,
+            504.2351989746094
+          ],
+          "text": "Ç\nÅÅÅÅÅÅ\n"
+        },
+        {
+          "bbox": [
+            488.01727294921875,
+            473.70574951171875,
+            491.6436462402344,
+            487.7916564941406
+          ],
+          "text": "É\n"
+        },
+        {
+          "bbox": [
+            488.01727294921875,
+            476.4729919433594,
+            491.6436462402344,
+            504.2351989746094
+          ],
+          "text": "Ö\nÑÑÑÑÑÑ\n"
+        },
+        {
+          "bbox": [
+            327.69775390625,
+            473.770263671875,
+            344.5608825683594,
+            483.76025390625
+          ],
+          "text": "M x\n"
+        },
+        {
+          "bbox": [
+            464.26104736328125,
+            462.2518005371094,
+            468.76654052734375,
+            472.2417907714844
+          ],
+          "text": "x\n"
+        },
+        {
+          "bbox": [
+            335.9794921875,
+            473.6121520996094,
+            501.04425048828125,
+            494.5594482421875
+          ],
+          "text": "x\nx\n(\n)\n"
+        },
+        {
+          "bbox": [
+            399.6956787109375,
+            462.09368896484375,
+            464.171142578125,
+            472.0837097167969
+          ],
+          "text": "exp\n(\n)d\n"
+        },
+        {
+          "bbox": [
+            366.69873046875,
+            484.4113464355469,
+            496.5787353515625,
+            494.4013671875
+          ],
+          "text": "1\nexp\n(\n)d\nd\n"
+        },
+        {
+          "bbox": [
+            417.580078125,
+            470.0956115722656,
+            420.7325744628906,
+            477.0856018066406
+          ],
+          "text": "x\n"
+        },
+        {
+          "bbox": [
+            421.06109619140625,
+            457.8561096191406,
+            425.2830505371094,
+            464.8460998535156
+          ],
+          "text": "w\n"
+        },
+        {
+          "bbox": [
+            344.7372741699219,
+            478.7434387207031,
+            441.849365234375,
+            487.28399658203125
+          ],
+          "text": "w\nx\n0\n"
+        },
+        {
+          "bbox": [
+            389.6200866699219,
+            492.4228820800781,
+            438.42425537109375,
+            499.4128723144531
+          ],
+          "text": "0\n0\n"
+        },
+        {
+          "bbox": [
+            420.9396057128906,
+            473.5084228515625,
+            423.3243713378906,
+            478.5184326171875
+          ],
+          "text": "0\n"
+        },
+        {
+          "bbox": [
+            543.9119873046875,
+            491.9460144042969,
+            555.4860229492188,
+            500.9460144042969
+          ],
+          "text": "(5)\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            507.7650451660156,
+            555.4650268554688,
+            572.81396484375
+          ],
+          "text": "where M(x0) is the multiplication due to the injection of an\nelectron−hole pair at position x0, between the high field region\n0 to w. In the case of p-i-n or n-i-p structures where a constant\nelectric field can be assumed to exist between 0 and w, and\nonly pure electrons or holes initiate the multiplication, this can\nbe simplified to\n"
+        },
+        {
+          "bbox": [
+            327.69781494140625,
+            575.84423828125,
+            475.5594177246094,
+            600.9970092773438
+          ],
+          "text": "=\n{\n[\n]\n}\nM\nw\n1\n1\nexp (\n)\n1\ne\n"
+        },
+        {
+          "bbox": [
+            543.9119873046875,
+            596.884033203125,
+            555.4860229492188,
+            605.884033203125
+          ],
+          "text": "(6)\n"
+        },
+        {
+          "bbox": [
+            342.8226318359375,
+            619.234130859375,
+            349.665771484375,
+            629.22412109375
+          ],
+          "text": "=\n"
+        },
+        {
+          "bbox": [
+            327.69775390625,
+            618.270263671875,
+            476.2490539550781,
+            638.5847778320312
+          ],
+          "text": "{\n[\n]\n}\nM\n"
+        },
+        {
+          "bbox": [
+            443.7416076660156,
+            627.6309204101562,
+            449.77557373046875,
+            637.6209106445312
+          ],
+          "text": "w\n"
+        },
+        {
+          "bbox": [
+            412.9024658203125,
+            611.758544921875,
+            417.65771484375,
+            621.74853515625
+          ],
+          "text": "1\n"
+        },
+        {
+          "bbox": [
+            335.8599853515625,
+            623.2476806640625,
+            471.5337829589844,
+            637.4628295898438
+          ],
+          "text": "1\nexp (\n)\n1\nh\n"
+        },
+        {
+          "bbox": [
+            543.9119873046875,
+            634.4149780273438,
+            555.4860229492188,
+            643.4149780273438
+          ],
+          "text": "(7)\n"
+        },
+        {
+          "bbox": [
+            324.4540100097656,
+            648.072509765625,
+            464.08489990234375,
+            660.2909545898438
+          ],
+          "text": "The α and β can be expressed as:26\n"
+        },
+        {
+          "bbox": [
+            335.9794921875,
+            666.3139038085938,
+            384.0630187988281,
+            680.1553344726562
+          ],
+          "text": "= A e\nB\nE\nn\n"
+        },
+        {
+          "bbox": [
+            366.9375305175781,
+            664.8849487304688,
+            392.362548828125,
+            674.615234375
+          ],
+          "text": "(\n/ )C\nn\nn\n"
+        },
+        {
+          "bbox": [
+            543.9119873046875,
+            671.4920043945312,
+            555.4860229492188,
+            680.4920043945312
+          ],
+          "text": "(8)\n"
+        },
+        {
+          "bbox": [
+            336.21923828125,
+            689.2926635742188,
+            384.3006591796875,
+            703.2459716796875
+          ],
+          "text": "= A e\nB\nE\np\n"
+        },
+        {
+          "bbox": [
+            367.0563659667969,
+            687.861572265625,
+            392.5529479980469,
+            697.7120361328125
+          ],
+          "text": "(\n/ )C\np\np\n"
+        },
+        {
+          "bbox": [
+            543.9119873046875,
+            696.323486328125,
+            555.4860229492188,
+            705.323486328125
+          ],
+          "text": "(9)\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            712.1997680664062,
+            555.467041015625,
+            755.195068359375
+          ],
+          "text": "The six coefficients, An, Bn, Cn, Ap, Bp, and Cp, are empirical\ncoefficients that are determined from the best fit to the Me and\nMmix multiplication data. An absorption coefficient of 8000\ncm−1 at 980 nm was assumed in this analysis. These are shown\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            219.6820068359375,
+            555.4597778320312,
+            239.36410522460938
+          ],
+          "text": "Figure 5. (a) Me −1 (dots) versus electric field of MQWs with RPL fitting (solid lines). (b) Mmix −1 (980 nm) (dots) versus electric field of\nMQWs with RPL fitting (solid lines).\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            39.4420166015625,
+            548.470703125,
+            49.4420166015625
+          ],
+          "text": "ACS Photonics\npubs.acs.org/journal/apchd5\nArticle\n"
+        },
+        {
+          "bbox": [
+            439.7669982910156,
+            765.8436279296875,
+            555.447021484375,
+            771.8436279296875
+          ],
+          "text": "https://doi.org/10.1021/acsphotonics.4c01343\n"
+        },
+        {
+          "bbox": [
+            295.427001953125,
+            764.7186889648438,
+            555.4661865234375,
+            778.3626098632812
+          ],
+          "text": "ACS Photonics 2024, 11, 4846−4853\n4849\n"
+        },
+        {
+          "bbox": [
+            583.0567626953125,
+            178.49102783203125,
+            589.0567626953125,
+            622.4064331054688
+          ],
+          "text": "Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "width": 607.4080200195312,
+      "height": 800.9010009765625,
+      "text": "for the different structures in Table 2 and are valid for an\nelectric field range of ∼200 to 400 kV/cm.\nFigure 6a,b shows these ionization coefficients for these\nMQW GaAsBi devices over a wide electric field range. The\neffect of the increasing N (effectively an increasing MQWBi%)\nis seen more clearly in Figure 6c, where the β/α ratio (k) is\nplotted as a function of the electric field. Compared with GaAs,\na significant decrease in k is observed (especially at lower\nelectric fields) as N increases. The accuracy of these ionization\ncoefficients is demonstrated by the random path length (RPL)\nsimulated Me and Mmix values for the structures, replicating the\nmeasured data almost exactly over 2 orders of magnitude as\nshown by the lines in Figures 4 and 5. Details of this RPL\nmodel are given in the Methods section. While the α value\nonly decreases by about 16% between QW05 and QW63, the β\nvalue decreases by over 2 orders of magnitude at lower electric\nfields. Such highly dissimilar changes in ionization coefficients\nwith increasing N appear to be uniquely related to the presence\nof GaAsBi.\nIn order to confirm the decrease seen in k with an increasing\nnumber of QWs, we undertook excess noise measurements as a\nfunction of multiplication on QW40. According to eq 1, this\nlayer should have lower excess noise than a GaAs p-i-n\nstructure. Measurements were undertaken using the excess\nnoise setup of Lau et al.31 detailed in the Methods section with\n455 and 780 nm wavelength illumination, which would\ncorrespond to Me and Mmix, respectively. The results obtained\nare listed in Figure 7. For comparison, a GaAs p-i-n sample\nwith an equivalent 620 nm avalanche width would have an\nexcess noise F vs M characteristic that follows an equivalent k\nof ∼0.532 as shown. The Fe measured with 455 nm on QW40\nhowever is significantly lower, corresponding to a k ∼0.2.\nUsing 780 nm illumination gives rise to Mmix and therefore a\nhigher Fmix and correspondingly larger k as expected. Figure 7\nalso shows the excess noise for a 450 nm thick bulk GaAsBi\n2.3% p-i-n and 400 nm thick bulk GaAsBi 4.0% p-i-n.12\nModeling the excess noise in structures with avalanching width\n<1 μm requires the ionization probability density function\n(PDF) to be taken into consideration32 as the McIntyre eq 1 is\nnot capable of dealing with the “dead space” of the ionizing\ncarriers. We have done this using a random path length model\nas described in the Methods section with the ionization\ncoefficients for GaAs29 and GaAsBi from Table 2. The electron\nand hole threshold energies (Ethe and Ethh, respectively) used\nwere Ethe = 2.3 eV and Ethh = 2.1 eV for GaAs and Ethe = 2.5 eV\nand Ethh = 3 eV for the QW40 to get the good agreement\nshown by the black lines in Figure 7. While these values for\nGaAs are broadly in keeping with previously published data,33\nTable 2. Details of MQW Impact Ionization Coefficients\nlayer\nA (105 cm−1)\nB (105 V cm−1)\nC\nQW05\nα\n2.10\n5.80\n1.86\nβ\n2.00\n6.45\n1.9\nQW20\nα\n2.05\n5.81\n1.86\nβ\n1.70\n6.15\n2.06\nQW40\nα\n2.25\n6.05\n1.81\nβ\n1.78\n6.40\n2.06\nQW54\nα\n2.20\n6.07\n1.81\nβ\n2.15\n6.90\n2.04\nQW63\nα\n2.00\n6.00\n1.83\nβ\n2.10\n7.00\n2.1\nFigure 6. (a) α vs Inverse electric field at a range of MQWs (solid lines) and bulk GaAsBi samples,12 (b) β of GaAsBi vs inverse electric field for a\nrange of MQWs and bulk GaAsBi samples,12 and (c) β/α ratio of MQW samples and GaAs.\nFigure 7. Fe results of QW40 (red, green, and blue circles) compared\nto that of a similar thickness GaAs bulk sample from Li et al.32 (cyan\nstar). Fmix of QW40 (purple circle), Fe of bulk 450 nm GaAsBi 2.3%\nsample (gray triangle), and bulk 400 nm GaAsBi 4.0% bulk sample\n(black triangle) from Liu et al.12 are also shown. The higher and lower\nblack lines are RPL simulations for the bulk GaAs and QW40,\nrespectively, with model details as described in the text.\nACS Photonics\npubs.acs.org/journal/apchd5\nArticle\nhttps://doi.org/10.1021/acsphotonics.4c01343\nACS Photonics 2024, 11, 4846−4853\n4850\nDownloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n",
+      "blocks": [
+        {
+          "bbox": [
+            51.47710037231445,
+            60.175018310546875,
+            291.44512939453125,
+            83.15702056884766
+          ],
+          "text": "for the different structures in Table 2 and are valid for an\nelectric field range of ∼200 to 400 kV/cm.\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            255.08401489257812,
+            291.4840087890625,
+            441.0579833984375
+          ],
+          "text": "Figure 6a,b shows these ionization coefficients for these\nMQW GaAsBi devices over a wide electric field range. The\neffect of the increasing N (effectively an increasing MQWBi%)\nis seen more clearly in Figure 6c, where the β/α ratio (k) is\nplotted as a function of the electric field. Compared with GaAs,\na significant decrease in k is observed (especially at lower\nelectric fields) as N increases. The accuracy of these ionization\ncoefficients is demonstrated by the random path length (RPL)\nsimulated Me and Mmix values for the structures, replicating the\nmeasured data almost exactly over 2 orders of magnitude as\nshown by the lines in Figures 4 and 5. Details of this RPL\nmodel are given in the Methods section. While the α value\nonly decreases by about 16% between QW05 and QW63, the β\nvalue decreases by over 2 orders of magnitude at lower electric\nfields. Such highly dissimilar changes in ionization coefficients\nwith increasing N appear to be uniquely related to the presence\nof GaAsBi.\n"
+        },
+        {
+          "bbox": [
+            51.477996826171875,
+            442.0569763183594,
+            291.48199462890625,
+            540.1019897460938
+          ],
+          "text": "In order to confirm the decrease seen in k with an increasing\nnumber of QWs, we undertook excess noise measurements as a\nfunction of multiplication on QW40. According to eq 1, this\nlayer should have lower excess noise than a GaAs p-i-n\nstructure. Measurements were undertaken using the excess\nnoise setup of Lau et al.31 detailed in the Methods section with\n455 and 780 nm wavelength illumination, which would\ncorrespond to Me and Mmix, respectively. The results obtained\nare listed in Figure 7. For comparison, a GaAs p-i-n sample\n"
+        },
+        {
+          "bbox": [
+            315.43798828125,
+            321.0770263671875,
+            555.47705078125,
+            408.0639953613281
+          ],
+          "text": "with an equivalent 620 nm avalanche width would have an\nexcess noise F vs M characteristic that follows an equivalent k\nof ∼0.532 as shown. The Fe measured with 455 nm on QW40\nhowever is significantly lower, corresponding to a k ∼0.2.\nUsing 780 nm illumination gives rise to Mmix and therefore a\nhigher Fmix and correspondingly larger k as expected. Figure 7\nalso shows the excess noise for a 450 nm thick bulk GaAsBi\n2.3% p-i-n and 400 nm thick bulk GaAsBi 4.0% p-i-n.12\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            409.06298828125,
+            555.4840087890625,
+            540.1009521484375
+          ],
+          "text": "Modeling the excess noise in structures with avalanching width\n<1 μm requires the ionization probability density function\n(PDF) to be taken into consideration32 as the McIntyre eq 1 is\nnot capable of dealing with the “dead space” of the ionizing\ncarriers. We have done this using a random path length model\nas described in the Methods section with the ionization\ncoefficients for GaAs29 and GaAsBi from Table 2. The electron\nand hole threshold energies (Ethe and Ethh, respectively) used\nwere Ethe = 2.3 eV and Ethh = 2.1 eV for GaAs and Ethe = 2.5 eV\nand Ethh = 3 eV for the QW40 to get the good agreement\nshown by the black lines in Figure 7. While these values for\nGaAs are broadly in keeping with previously published data,33\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            96.17501831054688,
+            281.9070739746094,
+            106.17501831054688
+          ],
+          "text": "Table 2. Details of MQW Impact Ionization Coefficients\n"
+        },
+        {
+          "bbox": [
+            79.5968017578125,
+            112.76824951171875,
+            279.0693664550781,
+            122.48197174072266
+          ],
+          "text": "layer\nA (105 cm−1)\nB (105 V cm−1)\nC\n"
+        },
+        {
+          "bbox": [
+            61.79609680175781,
+            126.83152770996094,
+            283.083740234375,
+            233.8829803466797
+          ],
+          "text": "QW05\nα\n2.10\n5.80\n1.86\nβ\n2.00\n6.45\n1.9\nQW20\nα\n2.05\n5.81\n1.86\nβ\n1.70\n6.15\n2.06\nQW40\nα\n2.25\n6.05\n1.81\nβ\n1.78\n6.40\n2.06\nQW54\nα\n2.20\n6.07\n1.81\nβ\n2.15\n6.90\n2.04\nQW63\nα\n2.00\n6.00\n1.83\nβ\n2.10\n7.00\n2.1\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            731.8699340820312,
+            555.4459838867188,
+            754.8731079101562
+          ],
+          "text": "Figure 6. (a) α vs Inverse electric field at a range of MQWs (solid lines) and bulk GaAsBi samples,12 (b) β of GaAsBi vs inverse electric field for a\nrange of MQWs and bulk GaAsBi samples,12 and (c) β/α ratio of MQW samples and GaAs.\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            219.4230194091797,
+            555.4873046875,
+            288.40338134765625
+          ],
+          "text": "Figure 7. Fe results of QW40 (red, green, and blue circles) compared\nto that of a similar thickness GaAs bulk sample from Li et al.32 (cyan\nstar). Fmix of QW40 (purple circle), Fe of bulk 450 nm GaAsBi 2.3%\nsample (gray triangle), and bulk 400 nm GaAsBi 4.0% bulk sample\n(black triangle) from Liu et al.12 are also shown. The higher and lower\nblack lines are RPL simulations for the bulk GaAs and QW40,\nrespectively, with model details as described in the text.\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            39.4420166015625,
+            548.470703125,
+            49.4420166015625
+          ],
+          "text": "ACS Photonics\npubs.acs.org/journal/apchd5\nArticle\n"
+        },
+        {
+          "bbox": [
+            439.7669982910156,
+            765.8436279296875,
+            555.447021484375,
+            771.8436279296875
+          ],
+          "text": "https://doi.org/10.1021/acsphotonics.4c01343\n"
+        },
+        {
+          "bbox": [
+            295.427001953125,
+            764.7186889648438,
+            555.4661865234375,
+            778.3626098632812
+          ],
+          "text": "ACS Photonics 2024, 11, 4846−4853\n4850\n"
+        },
+        {
+          "bbox": [
+            583.0567626953125,
+            178.49102783203125,
+            589.0567626953125,
+            622.4064331054688
+          ],
+          "text": "Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "width": 607.4080200195312,
+      "height": 800.9010009765625,
+      "text": "the values for QW40 are higher, suggesting that the hole\nionization behavior has been disproportionally affected.\n■DISCUSSION\nThe MQWBi% varies from 0.15 to 2.38% for the QW5 to\nQW63 structures respectively as shown in Table 1. The\nmultiplication behavior of these MQW p-i-n’s is qualitatively\nsimilar to the bulk p-i-n/n-i-p structures studied by Liu et al.12\nwith the breakdown fields increasing as MQWBi% increases due\nto the reduction in β. The onset of Me occurs at almost the\nsame electric field for all of the devices (Figure 5a), but the\nonset of Mmix (Figure 5b) requires a slightly increasing electric\nfield as the holes are also initiating the multiplication process.\nAs in bulk GaAsBi structures, the α hardly reduces as N\nincreases in Figure 6a compared to the β (Figure 6b), which\nshows a significant reduction. A comparison with the α and β\nof bulk GaAsBi in Figure 6a,b however shows that the MQW\nstructure has reduced ionization coefficients, especially for β.\nThe Fe for QW40 with MQWBi% of 1.43% in Figure 7 is also\nequivalent to that of a bulk GaAsBi of 4.0%, albeit with a\nthinner 400 nm avalanche width. To explain the mechanism,\nwe look at the band edge energies in GaAsBi as a function of Bi\n%, taken from Usman et al.,13 as shown in Figure 8a. At low Bi\n%, the band gap (Eg) of GaAsBi reduces because the\nconduction (EC) band edge reduces and valence (EV) band\nedges increase in energy. The split-off band energy level (ESO),\nhowever, also reduces slightly, resulting in an increase in the\nspin−orbit splitting energy, ΔSO. A consequence of this is to\ngive rise to the band structure for the QW40 as shown in\nFigure 8b. The band offsets at a GaAs to GaAsBi interface are\ntypically 40:60 for ΔEC:ΔEV.13 A simplistic analysis of the hole\ntransport considering the valence band energies (shown by the\nblack lines in Figure 8b) might expect holes to ionize more\nreadily in the GaAsBi quantum “well”, gaining energy from\nΔEV. However, the holes that initiate ionization will most likely\nhave to do so from the spin split-off band14 as in GaAs.\nLooking at the energy of holes in the blue split-off band in\nFigure 8b, we can see that instead of gaining energy by falling\ninto a GaAsBi “well”, the holes actually see a small barrier due\nto the large increase in ΔSO for the GaAsBi layer. This is similar\nto the observation by Czajkowski et al.34 that ionization by\nelectrons in a AlGaAs/GaAs quantum well was determined by\nthe band offsets in the satellite valleys rather than ΔEC. This\nmay cause β to be reduced below that which may be expected\nfrom the MQWBi% only and explain the lower measured Fe for\nQW40. Introducing even a few bismuth-containing QWs\nappears to have a beneficial advantage in reducing β, and this\nmay be applied to other alloys as a way to reduce excess noise\nin APD structures.\n■CONCLUSIONS\nA series of GaAsBi/GaAs MQW devices with a common i-\nregion thickness and different numbers of QWs were\ninterrogated to investigate the effect of thin layers of GaAsBi\non the impact ionization properties of GaAs. Throughout the\nseries, the electron ionization properties α remained\ncomparable to those of GaAs, while the hole ionization rate\nβ was significantly reduced. This led to a reduction in overall\nexcess noise of 3 for a device with an average Bi content of\n1.43%, which is lower than what would be expected for a bulk\nGaAsBi layer of that Bi content. Consideration of the interfaces\nbetween the GaAsBi and GaAs band structures at energies\naway from the conduction and valence band edges indicates\nthat this may be due to potential barriers experienced by highly\nenergetic holes as they traverse the GaAsBi QWs.\n■METHODS\nEpitaxial Growth. The samples were grown on n+ GaAs\n(001) substrates by an Omicron STM-MBE system with\nstandard Ga and Bi effusion cells and a valved cracking cell\ncapable of producing As2 and As4. Upon loading, the samples\nunderwent standard thermal outgas (∼350 °C) and oxide\nremoval (∼600 °C) processes. A 200 nm n+ GaAs buffer was\ndeposited, followed by a 200 nm n+ Al0.3Ga0.7As cladding\nlayer. The GaAsBi/GaAs i-region was always ∼620 nm thick\nand contained varying numbers of GaAsBi QWs throughout\nthe series. The QWs were evenly spaced with the GaAs barriers\ndesigned to accommodate the QWs. A p+ Al0.3Ga0.7As\ncladding layer was grown on top of the i-region, and this\nwas capped with a thin p++ GaAs layer for electrical\ncontacting.\nThe GaAs and GaAsBi layers were grown at ∼0.55 μm h−1,\nand the AlGaAs layers were grown at 0.79 μm h−1. Growth was\nhalted for 60 s at each QW/barrier interface with the intention\nof preventing excess Bi buildup on the growing surface. For\nmost of the layer, As2 was used at an atomic As:III ratio of\n∼1.6; however, for the i-region, As4 was used at a\nFigure 8. (a) Conduction band edge EC, bandgap energy Eg, valence band edge EV, spin split-off band energy ESO, and spin−orbit splitting energy\nΔSO plotted as a function of Bi content in GaAs1−xBix.13 Colored circles represent the five MQW structures in Table 1. (b) Diagram of the\nconduction, valence, and split-off band energy levels of QW40.\nACS Photonics\npubs.acs.org/journal/apchd5\nArticle\nhttps://doi.org/10.1021/acsphotonics.4c01343\nACS Photonics 2024, 11, 4846−4853\n4851\nDownloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n",
+      "blocks": [
+        {
+          "bbox": [
+            51.477081298828125,
+            263.8149719238281,
+            291.4521179199219,
+            320.92498779296875
+          ],
+          "text": "the values for QW40 are higher, suggesting that the hole\nionization behavior has been disproportionally affected.\n■DISCUSSION\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            315.3489990234375,
+            291.4830322265625,
+            358.3999938964844
+          ],
+          "text": "The MQWBi% varies from 0.15 to 2.38% for the QW5 to\nQW63 structures respectively as shown in Table 1. The\nmultiplication behavior of these MQW p-i-n’s is qualitatively\nsimilar to the bulk p-i-n/n-i-p structures studied by Liu et al.12\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            359.4570007324219,
+            291.48199462890625,
+            755.1948852539062
+          ],
+          "text": "with the breakdown fields increasing as MQWBi% increases due\nto the reduction in β. The onset of Me occurs at almost the\nsame electric field for all of the devices (Figure 5a), but the\nonset of Mmix (Figure 5b) requires a slightly increasing electric\nfield as the holes are also initiating the multiplication process.\nAs in bulk GaAsBi structures, the α hardly reduces as N\nincreases in Figure 6a compared to the β (Figure 6b), which\nshows a significant reduction. A comparison with the α and β\nof bulk GaAsBi in Figure 6a,b however shows that the MQW\nstructure has reduced ionization coefficients, especially for β.\nThe Fe for QW40 with MQWBi% of 1.43% in Figure 7 is also\nequivalent to that of a bulk GaAsBi of 4.0%, albeit with a\nthinner 400 nm avalanche width. To explain the mechanism,\nwe look at the band edge energies in GaAsBi as a function of Bi\n%, taken from Usman et al.,13 as shown in Figure 8a. At low Bi\n%, the band gap (Eg) of GaAsBi reduces because the\nconduction (EC) band edge reduces and valence (EV) band\nedges increase in energy. The split-off band energy level (ESO),\nhowever, also reduces slightly, resulting in an increase in the\nspin−orbit splitting energy, ΔSO. A consequence of this is to\ngive rise to the band structure for the QW40 as shown in\nFigure 8b. The band offsets at a GaAs to GaAsBi interface are\ntypically 40:60 for ΔEC:ΔEV.13 A simplistic analysis of the hole\ntransport considering the valence band energies (shown by the\nblack lines in Figure 8b) might expect holes to ionize more\nreadily in the GaAsBi quantum “well”, gaining energy from\nΔEV. However, the holes that initiate ionization will most likely\nhave to do so from the spin split-off band14 as in GaAs.\nLooking at the energy of holes in the blue split-off band in\nFigure 8b, we can see that instead of gaining energy by falling\ninto a GaAsBi “well”, the holes actually see a small barrier due\nto the large increase in ΔSO for the GaAsBi layer. This is similar\nto the observation by Czajkowski et al.34 that ionization by\nelectrons in a AlGaAs/GaAs quantum well was determined by\nthe band offsets in the satellite valleys rather than ΔEC. This\nmay cause β to be reduced below that which may be expected\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            263.8149719238281,
+            555.4859619140625,
+            354.3739929199219
+          ],
+          "text": "from the MQWBi% only and explain the lower measured Fe for\nQW40. Introducing even a few bismuth-containing QWs\nappears to have a beneficial advantage in reducing β, and this\nmay be applied to other alloys as a way to reduce excess noise\nin APD structures.\n■CONCLUSIONS\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            348.8550109863281,
+            555.4750366210938,
+            539.4760131835938
+          ],
+          "text": "A series of GaAsBi/GaAs MQW devices with a common i-\nregion thickness and different numbers of QWs were\ninterrogated to investigate the effect of thin layers of GaAsBi\non the impact ionization properties of GaAs. Throughout the\nseries, the electron ionization properties α remained\ncomparable to those of GaAs, while the hole ionization rate\nβ was significantly reduced. This led to a reduction in overall\nexcess noise of 3 for a device with an average Bi content of\n1.43%, which is lower than what would be expected for a bulk\nGaAsBi layer of that Bi content. Consideration of the interfaces\nbetween the GaAsBi and GaAs band structures at energies\naway from the conduction and valence band edges indicates\nthat this may be due to potential barriers experienced by highly\nenergetic holes as they traverse the GaAsBi QWs.\n■METHODS\n"
+        },
+        {
+          "bbox": [
+            315.44000244140625,
+            533.2369995117188,
+            555.4860229492188,
+            688.52294921875
+          ],
+          "text": "Epitaxial Growth. The samples were grown on n+ GaAs\n(001) substrates by an Omicron STM-MBE system with\nstandard Ga and Bi effusion cells and a valved cracking cell\ncapable of producing As2 and As4. Upon loading, the samples\nunderwent standard thermal outgas (∼350 °C) and oxide\nremoval (∼600 °C) processes. A 200 nm n+ GaAs buffer was\ndeposited, followed by a 200 nm n+ Al0.3Ga0.7As cladding\nlayer. The GaAsBi/GaAs i-region was always ∼620 nm thick\nand contained varying numbers of GaAsBi QWs throughout\nthe series. The QWs were evenly spaced with the GaAs barriers\ndesigned to accommodate the QWs. A p+ Al0.3Ga0.7As\ncladding layer was grown on top of the i-region, and this\nwas capped with a thin p++ GaAs layer for electrical\ncontacting.\n"
+        },
+        {
+          "bbox": [
+            315.44097900390625,
+            687.422119140625,
+            555.4840087890625,
+            755.1940307617188
+          ],
+          "text": "The GaAs and GaAsBi layers were grown at ∼0.55 μm h−1,\nand the AlGaAs layers were grown at 0.79 μm h−1. Growth was\nhalted for 60 s at each QW/barrier interface with the intention\nof preventing excess Bi buildup on the growing surface. For\nmost of the layer, As2 was used at an atomic As:III ratio of\n∼1.6; however, for the i-region, As4 was used at a\n"
+        },
+        {
+          "bbox": [
+            51.47700500488281,
+            222.34600830078125,
+            555.4832153320312,
+            252.00607299804688
+          ],
+          "text": "Figure 8. (a) Conduction band edge EC, bandgap energy Eg, valence band edge EV, spin split-off band energy ESO, and spin−orbit splitting energy\nΔSO plotted as a function of Bi content in GaAs1−xBix.13 Colored circles represent the five MQW structures in Table 1. (b) Diagram of the\nconduction, valence, and split-off band energy levels of QW40.\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            39.4420166015625,
+            548.470703125,
+            49.4420166015625
+          ],
+          "text": "ACS Photonics\npubs.acs.org/journal/apchd5\nArticle\n"
+        },
+        {
+          "bbox": [
+            439.7669982910156,
+            765.8436279296875,
+            555.447021484375,
+            771.8436279296875
+          ],
+          "text": "https://doi.org/10.1021/acsphotonics.4c01343\n"
+        },
+        {
+          "bbox": [
+            295.427001953125,
+            764.7186889648438,
+            555.4661865234375,
+            778.3626098632812
+          ],
+          "text": "ACS Photonics 2024, 11, 4846−4853\n4851\n"
+        },
+        {
+          "bbox": [
+            583.0567626953125,
+            178.49102783203125,
+            589.0567626953125,
+            622.4064331054688
+          ],
+          "text": "Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "width": 607.4080200195312,
+      "height": 800.9010009765625,
+      "text": "stoichiometric As:III atomic ratio of 2 to enable Bi\nincorporation.35\nDevice Fabrication. Circular mesa diodes with diameters\nranging from 400 to 100 μm were made by conventional\nphotolithography and wet chemical etching using equal parts\nof hydrobromic acid (HBr), acetic acid (CH3COOH), and\npotassium dichromate (K2Cr2O7). The back n-type contact\nwas made using InGe/Au and the top p-type annular contacts\nwith optical windows were made using Au/Zn/Au.\nMultiplication and Excess Noise Measurements. The\nmultiplication is obtained by focusing laser light onto the\noptical window of a device and increasing the reverse bias\nvoltage. Using a lock-in amplifier and modulated laser light\nenables any dark currents to be ignored, increasing the\nsensitivity of the measurement. The excess noise measure-\nments were performed at a center frequency of 10 MHz using\nthe measurement system described by Lau et al.31 A phase-\nsensitive technique was used to remove any contributions from\ndark currents, enabling excess noise to be measured at high\nvalues of multiplication. A baseline correction to the increasing\nphotocurrent has to be applied to account for changes to the\ncarrier collection efficiency. This baseline correction is essential\nbecause the accurate calculation of F is highly sensitive to small\nchanges in the calculated multiplication.\nRPL Modeling of Excess Noise. This model employs a\nrandomly generated ionization path length to determine where\nan ionization event will occur. Secondary carriers generated at\nthis point undergo a similar process until all carriers exit the\ndevice. The ionization probability distribution functions\n(PDFs) of the electron and hole ionization path lengths are\nused in this simulation. This model can include “nonlocal”\nionization by displacing the PDF by the “dead space” distance.\nThis dead space is the minimum distance that an electron or a\nhole must travel to attain sufficient energy for impact\nionization, calculated from the threshold energy of carriers\ntraveling in an electric field. Further details of this model are\ngiven in Ong et al.33\n■ASSOCIATED CONTENT\nData Availability Statement\nThe data that support the findings of this study are available\nfrom the corresponding authors upon reasonable request.\n*\nsı Supporting Information\nThe Supporting Information is available free of charge at\nhttps://pubs.acs.org/doi/10.1021/acsphotonics.4c01343.\nTransmission electron microscope (TEM) results on\nQW20 and QW54; bias-dependent photocurrent spectra\nfor QW5, QW20, QW54, and QW63; and avalanche\nmultiplication (M) and M −1 results on QW5, QW20,\nQW54, and QW63 at different wavelengths (PDF)\n■AUTHOR INFORMATION\nCorresponding Authors\nXiao Jin −Department of Electronic and Electrical\nEngineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom; Email: xjin4@outlook.com\nJohn P. R. David −Department of Electronic and Electrical\nEngineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom;\norcid.org/0000-0002-1105-208X;\nEmail: j.p.david@sheffield.ac.uk\nAuthors\nXiaofeng Tao −Department of Electronic and Electrical\nEngineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom;\norcid.org/0009-0007-0794-7319\nShiyuan Gao −Department of Electronic and Electrical\nEngineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom\nXin Yi −Department of Electronic and Electrical Engineering,\nUniversity of Sheffield, Sheffield S1 3JD, United Kingdom;\nSchool of Engineering & Physical Sciences, Heriot-Watt’s\nUniversity, Edinburgh EH14 4AS, United Kingdom\nYuchen Liu −Department of Electronic and Electrical\nEngineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom\nThomas B. O. Rockett −Department of Electronic and\nElectrical Engineering, University of Sheffield, Sheffield S1\n3JD, United Kingdom\nNicholas. J. Bailey −Department of Electronic and Electrical\nEngineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom;\norcid.org/0000-0001-8131-8544\nFaezah Harun −Department of Electronic and Electrical\nEngineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom; British Malaysian Institute, Universiti Kuala\nLumpur, 53100 Kuala Lumpur, Malaysia\nNada A. Adham −Department of Electronic and Electrical\nEngineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom\nChee H Tan −Department of Electronic and Electrical\nEngineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom\nRobert D. Richards −Department of Electronic and Electrical\nEngineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom;\norcid.org/0000-0001-7043-8372\nComplete contact information is available at:\nhttps://pubs.acs.org/10.1021/acsphotonics.4c01343\nFunding\nThe work of R.D.R. was supported by the Royal Academy of\nEngineering under the Research Fellowships scheme. The\nwork of T.B.O.R. and R.D.R. was part-funded by an EPSRC\nNew Investigator Award (EP/S036792/1). The work of N.J.B.\nwas part-funded by an EPSRC Doctoral Training Programme.\nNotes\nThe authors declare no competing financial interest.\n■REFERENCES\n(1) Agrawal, G. P.Fiber-Optic Communication Systems; John Wiley &\nSons, 2021.\n(2) McIntyre, R. J. Multiplication noise in uniform avalanche diodes.\nIEEE Trans. Electron Devices 1966, ED-13 (1), 164−168.\n(3) Beck, J. D.; Wan, C. F.; Kinch, M. A.; Robinson, J. E.; Ma, F.;\nCampbell, J. C.; et al. The HgCdTe electron avalanche photodiode. J.\nElectron. Mater. 2006, 35 (6), 1166−1173.\n(4) Marshall, A. R. J.; David, J. P. R.; Tan, C. H. Impact ionization in\nInAs electron avalanche photodiodes. IEEE Trans. Electron Devices\n2010, 57 (10), 2631−2638.\n(5) Si APD S16453−10K. Hamamatsu Photonics, 2024. https://\nwww.hamamatsu.com/content/dam/hamamatsu-photonics/sites/\ndocuments/99_SALES_LIBRARY/ssd/s16453_series_kapd1086e.\npdf. (accessed April 21, 2024).\n(6) Jin, X.; Lewis, H.; Yi, X.; Xie, S.; Liang, B.; Tian, Q.; Huffaker,\nD.;\nTan,\nC.\nH.;\nDavid,\nJ.\nVery\nLow\nExcess\nNoise\nAl0.75Ga0.25As0.56Sb0.44 Avalanche Photodiode. Opt. Express 2023, 31,\n33143−33149.\nACS Photonics\npubs.acs.org/journal/apchd5\nArticle\nhttps://doi.org/10.1021/acsphotonics.4c01343\nACS Photonics 2024, 11, 4846−4853\n4852\nDownloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n",
+      "blocks": [
+        {
+          "bbox": [
+            51.47710037231445,
+            60.175018310546875,
+            291.4521179199219,
+            81.17301940917969
+          ],
+          "text": "stoichiometric As:III atomic ratio of 2 to enable Bi\nincorporation.35\n"
+        },
+        {
+          "bbox": [
+            51.477996826171875,
+            81.45098876953125,
+            291.46697998046875,
+            158.1610107421875
+          ],
+          "text": "Device Fabrication. Circular mesa diodes with diameters\nranging from 400 to 100 μm were made by conventional\nphotolithography and wet chemical etching using equal parts\nof hydrobromic acid (HBr), acetic acid (CH3COOH), and\npotassium dichromate (K2Cr2O7). The back n-type contact\nwas made using InGe/Au and the top p-type annular contacts\nwith optical windows were made using Au/Zn/Au.\n"
+        },
+        {
+          "bbox": [
+            51.47798156738281,
+            158.44000244140625,
+            291.4830017089844,
+            323.19403076171875
+          ],
+          "text": "Multiplication and Excess Noise Measurements. The\nmultiplication is obtained by focusing laser light onto the\noptical window of a device and increasing the reverse bias\nvoltage. Using a lock-in amplifier and modulated laser light\nenables any dark currents to be ignored, increasing the\nsensitivity of the measurement. The excess noise measure-\nments were performed at a center frequency of 10 MHz using\nthe measurement system described by Lau et al.31 A phase-\nsensitive technique was used to remove any contributions from\ndark currents, enabling excess noise to be measured at high\nvalues of multiplication. A baseline correction to the increasing\nphotocurrent has to be applied to account for changes to the\ncarrier collection efficiency. This baseline correction is essential\nbecause the accurate calculation of F is highly sensitive to small\nchanges in the calculated multiplication.\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            323.4720153808594,
+            291.48406982421875,
+            501.88800048828125
+          ],
+          "text": "RPL Modeling of Excess Noise. This model employs a\nrandomly generated ionization path length to determine where\nan ionization event will occur. Secondary carriers generated at\nthis point undergo a similar process until all carriers exit the\ndevice. The ionization probability distribution functions\n(PDFs) of the electron and hole ionization path lengths are\nused in this simulation. This model can include “nonlocal”\nionization by displacing the PDF by the “dead space” distance.\nThis dead space is the minimum distance that an electron or a\nhole must travel to attain sufficient energy for impact\nionization, calculated from the threshold energy of carriers\ntraveling in an electric field. Further details of this model are\ngiven in Ong et al.33\n■ASSOCIATED CONTENT\n"
+        },
+        {
+          "bbox": [
+            51.477081298828125,
+            496.364990234375,
+            291.451171875,
+            567.9949340820312
+          ],
+          "text": "Data Availability Statement\nThe data that support the findings of this study are available\nfrom the corresponding authors upon reasonable request.\n*\nsı Supporting Information\nThe Supporting Information is available free of charge at\nhttps://pubs.acs.org/doi/10.1021/acsphotonics.4c01343.\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            575.6259765625,
+            291.4810485839844,
+            671.9669799804688
+          ],
+          "text": "Transmission electron microscope (TEM) results on\nQW20 and QW54; bias-dependent photocurrent spectra\nfor QW5, QW20, QW54, and QW63; and avalanche\nmultiplication (M) and M −1 results on QW5, QW20,\nQW54, and QW63 at different wavelengths (PDF)\n■AUTHOR INFORMATION\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            666.4439697265625,
+            149.30714416503906,
+            675.9439697265625
+          ],
+          "text": "Corresponding Authors\n"
+        },
+        {
+          "bbox": [
+            61.455101013183594,
+            678.427978515625,
+            252.34312438964844,
+            689.14794921875
+          ],
+          "text": "Xiao Jin −Department of Electronic and Electrical\n"
+        },
+        {
+          "bbox": [
+            61.455116271972656,
+            690.2029418945312,
+            291.4781494140625,
+            722.198974609375
+          ],
+          "text": "Engineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom; Email: xjin4@outlook.com\nJohn P. R. David −Department of Electronic and Electrical\n"
+        },
+        {
+          "bbox": [
+            69.44811248779297,
+            723.1979370117188,
+            291.4781494140625,
+            755.194580078125
+          ],
+          "text": "Engineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom;\norcid.org/0000-0002-1105-208X;\nEmail: j.p.david@sheffield.ac.uk\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            59.31903076171875,
+            348.3564758300781,
+            68.81903076171875
+          ],
+          "text": "Authors\n"
+        },
+        {
+          "bbox": [
+            325.4739990234375,
+            70.34002685546875,
+            537.3380126953125,
+            81.06002807617188
+          ],
+          "text": "Xiaofeng Tao −Department of Electronic and Electrical\n"
+        },
+        {
+          "bbox": [
+            325.4750061035156,
+            82.05802917480469,
+            555.4409790039062,
+            114.05497741699219
+          ],
+          "text": "Engineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom;\norcid.org/0009-0007-0794-7319\nShiyuan Gao −Department of Electronic and Electrical\n"
+        },
+        {
+          "bbox": [
+            325.4750061035156,
+            115.052978515625,
+            555.4409790039062,
+            147.0499725341797
+          ],
+          "text": "Engineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom\nXin Yi −Department of Electronic and Electrical Engineering,\n"
+        },
+        {
+          "bbox": [
+            325.4750061035156,
+            148.10498046875,
+            548.64306640625,
+            191.0999755859375
+          ],
+          "text": "University of Sheffield, Sheffield S1 3JD, United Kingdom;\nSchool of Engineering & Physical Sciences, Heriot-Watt’s\nUniversity, Edinburgh EH14 4AS, United Kingdom\nYuchen Liu −Department of Electronic and Electrical\n"
+        },
+        {
+          "bbox": [
+            325.4750061035156,
+            192.0979766845703,
+            555.4409790039062,
+            224.09498596191406
+          ],
+          "text": "Engineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom\nThomas B. O. Rockett −Department of Electronic and\n"
+        },
+        {
+          "bbox": [
+            325.4749755859375,
+            225.09298706054688,
+            555.48095703125,
+            257.0899963378906
+          ],
+          "text": "Electrical Engineering, University of Sheffield, Sheffield S1\n3JD, United Kingdom\nNicholas. J. Bailey −Department of Electronic and Electrical\n"
+        },
+        {
+          "bbox": [
+            325.4750061035156,
+            258.0889892578125,
+            555.4409790039062,
+            290.0859680175781
+          ],
+          "text": "Engineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom;\norcid.org/0000-0001-8131-8544\nFaezah Harun −Department of Electronic and Electrical\n"
+        },
+        {
+          "bbox": [
+            325.4750061035156,
+            291.083984375,
+            555.4409790039062,
+            334.0789794921875
+          ],
+          "text": "Engineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom; British Malaysian Institute, Universiti Kuala\nLumpur, 53100 Kuala Lumpur, Malaysia\nNada A. Adham −Department of Electronic and Electrical\n"
+        },
+        {
+          "bbox": [
+            325.4750061035156,
+            335.0779724121094,
+            555.4409790039062,
+            367.073974609375
+          ],
+          "text": "Engineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom\nChee H Tan −Department of Electronic and Electrical\n"
+        },
+        {
+          "bbox": [
+            325.4750061035156,
+            368.0729675292969,
+            555.4810180664062,
+            400.0690002441406
+          ],
+          "text": "Engineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom\nRobert D. Richards −Department of Electronic and Electrical\n"
+        },
+        {
+          "bbox": [
+            333.4690246582031,
+            401.0679931640625,
+            555.4409790039062,
+            422.0679931640625
+          ],
+          "text": "Engineering, University of Sheffield, Sheffield S1 3JD, United\nKingdom;\norcid.org/0000-0001-7043-8372\n"
+        },
+        {
+          "bbox": [
+            315.44097900390625,
+            427.09100341796875,
+            516.1209716796875,
+            448.0889892578125
+          ],
+          "text": "Complete contact information is available at:\nhttps://pubs.acs.org/10.1021/acsphotonics.4c01343\n"
+        },
+        {
+          "bbox": [
+            315.4389953613281,
+            459.3450012207031,
+            555.4749755859375,
+            582.8460083007812
+          ],
+          "text": "Funding\nThe work of R.D.R. was supported by the Royal Academy of\nEngineering under the Research Fellowships scheme. The\nwork of T.B.O.R. and R.D.R. was part-funded by an EPSRC\nNew Investigator Award (EP/S036792/1). The work of N.J.B.\nwas part-funded by an EPSRC Doctoral Training Programme.\nNotes\nThe authors declare no competing financial interest.\n■REFERENCES\n"
+        },
+        {
+          "bbox": [
+            315.439208984375,
+            575.8510131835938,
+            555.4691772460938,
+            594.8284301757812
+          ],
+          "text": "(1) Agrawal, G. P.Fiber-Optic Communication Systems; John Wiley &\nSons, 2021.\n"
+        },
+        {
+          "bbox": [
+            315.439208984375,
+            595.8634033203125,
+            555.4485473632812,
+            614.8408203125
+          ],
+          "text": "(2) McIntyre, R. J. Multiplication noise in uniform avalanche diodes.\nIEEE Trans. Electron Devices 1966, ED-13 (1), 164−168.\n"
+        },
+        {
+          "bbox": [
+            315.4391784667969,
+            615.8757934570312,
+            555.4790649414062,
+            644.8314819335938
+          ],
+          "text": "(3) Beck, J. D.; Wan, C. F.; Kinch, M. A.; Robinson, J. E.; Ma, F.;\nCampbell, J. C.; et al. The HgCdTe electron avalanche photodiode. J.\nElectron. Mater. 2006, 35 (6), 1166−1173.\n"
+        },
+        {
+          "bbox": [
+            315.4391784667969,
+            645.8665161132812,
+            555.4853515625,
+            714.8469848632812
+          ],
+          "text": "(4) Marshall, A. R. J.; David, J. P. R.; Tan, C. H. Impact ionization in\nInAs electron avalanche photodiodes. IEEE Trans. Electron Devices\n2010, 57 (10), 2631−2638.\n(5) Si APD S16453−10K. Hamamatsu Photonics, 2024. https://\nwww.hamamatsu.com/content/dam/hamamatsu-photonics/sites/\ndocuments/99_SALES_LIBRARY/ssd/s16453_series_kapd1086e.\npdf. (accessed April 21, 2024).\n"
+        },
+        {
+          "bbox": [
+            315.4391784667969,
+            715.8820190429688,
+            555.4486083984375,
+            754.87255859375
+          ],
+          "text": "(6) Jin, X.; Lewis, H.; Yi, X.; Xie, S.; Liang, B.; Tian, Q.; Huffaker,\nD.;\nTan,\nC.\nH.;\nDavid,\nJ.\nVery\nLow\nExcess\nNoise\nAl0.75Ga0.25As0.56Sb0.44 Avalanche Photodiode. Opt. Express 2023, 31,\n33143−33149.\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            39.4420166015625,
+            548.470703125,
+            49.4420166015625
+          ],
+          "text": "ACS Photonics\npubs.acs.org/journal/apchd5\nArticle\n"
+        },
+        {
+          "bbox": [
+            439.7669982910156,
+            765.8436279296875,
+            555.447021484375,
+            771.8436279296875
+          ],
+          "text": "https://doi.org/10.1021/acsphotonics.4c01343\n"
+        },
+        {
+          "bbox": [
+            295.427001953125,
+            764.7186889648438,
+            555.4661865234375,
+            778.3626098632812
+          ],
+          "text": "ACS Photonics 2024, 11, 4846−4853\n4852\n"
+        },
+        {
+          "bbox": [
+            583.0567626953125,
+            178.49102783203125,
+            589.0567626953125,
+            622.4064331054688
+          ],
+          "text": "Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "width": 607.4080200195312,
+      "height": 800.9010009765625,
+      "text": "(7) Lee, S.; Jin, X.; Jung, H.; Lewis, H.; Liu, Y.; Guo, B.; Kodati, S.\nH.; Schwartz, M.; Grein, C.; Ronningen, T.; et al. High Gain, Low\nNoise, Room Temperature 1550 nm GaAsSb/AlGaAsSb Avalanche\nPhotodiodes. Optica 2023, 10, 147−154.\n(8) Capasso, F.; Tsang, W. T.; Williams, G. F. Staircase solid-state\nphotomultipliers and avalanche photodiodes with enhanced ionization\nrates ratio. IEEE Trans. Electron Devices 1983, 30 (4), 381−390.\n(9) Ren, M.; Maddox, S.; Chen, Y. J.; Woodson, M.; Campbell, J. C.;\nBank, S. AlInAsSb/GaSb staircase avalanche photodiode. Appl. Phys.\nLett. 2016, 108 (8), No. 081101.\n(10) Ma, Y. J.; Zhang, Y. G.; Gu, Y.; Chen, X. Y.; Wang, P.; Juang, B.\nC.; Farrell, A.; Liang, B.; Huffaker, D. L.; Shi, Y.; Ji, W.; Du, B.; Xi, S.;\nTang, H.; Fang, J. Enhanced carrier multiplication in InAs quantum\ndots for bulk avalanche photodetector applications. Adv. Opt. Mater.\n2017, 5 (9), No. 1601023.\n(11) Farrell, A. C.; Senanayake, P.; Hung, C. H.; El-Howayek, G.;\nRajagopal, A.; Currie, M.; Hayat, M. M.; Huffaker, D. L. Plasmonic\nfield confinement for separate absorption-multiplication in InGaAs\nnanopillar avalanche photodiodes. Sci. Rep. 2015, 5 (1), No. 17580.\n(12) Liu, Y.; Yi, X.; Bailey, N. J.; Zhou, Z.; Rockett, T. B. O.; Lim, L.\nW.; Tan, C. H.; Richards, R. D.; David, J. P. R. Valence band\nengineering of GaAsBi for low noise avalanche photodiodes. Nat.\nCommun. 2021, 12 (1), No. 4784, DOI: 10.1038/s41467-021-24966-\n0.\n(13) Usman, M.; Broderick, C. A.; Lindsay, A.; O’Reilly, E. P. Tight-\nbinding analysis of the electronic structure of dilute bismide alloys of\nGaP and GaAs. Phys. Rev. B 2011, 84 (24), No. 245202,\nDOI: 10.1103/PhysRevB.84.245202.\n(14) Oğuzman, İ. H.; Wang, Y.; Kolník, J.; Brennan, K. F.\nTheoretical study of hole initiated impact ionization in bulk silicon\nand GaAs using a wave-vector-dependent numerical transition rate\nformulation within an ensemble Monte Carlo calculation. J. Appl.\nPhys. 1995, 77 (1), 225−232.\n(15) Matthews, J. W.; Blakeslee, A. E. Defects in epitaxial\nmultilayers: III. Preparation of almost perfect multilayers. J. Cryst.\nGrowth 1976, 32 (2), 265−273.\n(16) France, R.; Jiang, C. S.; Ptak, A. J. In situ strain relaxation\ncomparison between GaAsBi and GaInAs grown by molecular-beam\nepitaxy. Appl. Phys. Lett. 2011, 98 (10), No. 101908.\n(17) Richards, R. D.; Mellor, A.; Harun, F.; Cheong, J. S.; Hylton, N.\nP.; Wilson, T.; Thomas, T.; Roberts, J. S.; Ekins-Daukes, N. J.; David,\nJ. P. R. Photovoltaic characterisation of GaAsBi/GaAs multiple\nquantum well devices. Sol. Energy Mater. Sol. Cells 2017, 172, 238−\n243.\n(18) Alberi, K.; Dubon, O. D.; Walukiewicz, W.; Yu, K. M.; Bertulis,\nK.; Krotkus, A. Valence band anticrossing in GaBixAs1−x. Appl. Phys.\nLett. 2007, 91 (5), No. 045203.\n(19) Richards, R. D.; Bastiman, F.; Walker, D.; Beanland, R.; David,\nJ. P. R. Growth and Structural Characterization of GaAsBi/GaAs\nMultiple Quantum Wells. Semicond. Sci. Technol. 2015, 30 (9),\nNo. 094013.\n(20) Fan, D.; Grant, P. C.; Yu, S.-Q.; Dorogan, V. G.; Hu, X.; Zeng,\nZ.; Li, C.; Hawkridge, M. E.; Benamara, M.; Mazur, Y. I.; et al. MBE\ngrown GaAsBi/GaAs double quantum well separate confinement\nheterostructures. J. Vac. Sci. Technol., B: Nanotechnol. Microelectron.:\nMater., Process., Meas., Phenom. 2013, 31 (3), No. 03C105.\n(21) Ptak, A. J.; France, R.; Beaton, D. A.; Alberi, K.; Simon, J.;\nMascarenhas, A.; Jiang, C. S. Kinetically limited growth of GaAsBi by\nmolecular-beam epitaxy. J. Cryst. Growth 2012, 338 (1), 107−110.\n(22) Richards, R. D.; Bastiman, F.; Roberts, J. S.; Beanland, R.;\nWalker, D.; David, J. P. R. MBE grown GaAsBi/GaAs multiple\nquantum well structures: Structural and optical characterization. J.\nCryst. Growth 2015, 425, 237−240.\n(23) Monemar, B.; Shih, K. K.; Pettit, G. D. Some Optical Properties\nof the AlxGa1−xAs Alloys System. J. Appl. Phys. 1976, 47 (6), 2604−\n2613.\n(24) Stillman, G. E.; Wolfe, C. M.; Bozler, C. O.; Rossi, J. A.\nElectroabsorption in GaAs and its application to waveguide detectors\nand modulators. Appl. Phys. Lett. 1976, 28 (9), 544−546.\n(25) Miller, D. A. B.; Chemla, D. S.; Damen, T. C.; Gossard, A. C.;\nWiegmann, W.; Wood, T. H.; Burrus, C. A. Band-Edge Electro-\nabsorption in Quantum Well Structures: The Quantum-Confined\nStark Effect. Phys. Rev. Lett. 1984, 53 (22), No. 2173.\n(26) Chynoweth, A. G. Ionization Rates for Electrons and Holes in\nSilicon. Phys. Rev. 1958, 109 (5), No. 1537.\n(27) Hayat, M. M.; Saleh, B. A.; Teich, M. C. Effect of Dead Space\non Gain and Noise of Double-Carrier-Multiplication Avalanche\nPhotodiodes. IEEE Trans. Electron Devices 1992, 39 (3), 546−552.\n(28) McIntyre, R. J. A new look at impact ionization-PART I: A\ntheory of gain, noise, breakdown probability, and frequency response.\nIEEE Trans. Electron Devices 1999, 46 (8), 1623−1631.\n(29) Plimmer, S. A.; David, J.; Herbert, D.; et al. Investigation of\nimpact ionization in thin GaAs diodes. IEEE Trans. Electron Devices\n1996, 43 (7), 1066−1072.\n(30) Stillman, G. E.; Wolfe, C. M. Avalanche Photodiodes. In\nSemiconductors and Semimetals; Academic press, 1977; Vol. 12, pp\n291−393.\n(31) Lau, K. S.; Tan, C. H.; Ng, B. K.; Li, K. F.; Tozer, R. C.; David,\nJ. P. R.; Rees, G. J. Excess noise measurement in avalanche\nphotodiodes using a transimpedance amplifier front-end. Meas. Sci.\nTechnol. 2006, 17 (7), 1941−1946.\n(32) Li, K. F.; Ong, D. S.; David, J. P. R.; Rees, G. J.; Tozer, R. C.;\nRobson, P. N.; Grey, R. Avalanche multiplication noise characteristics\nin thin GaAs p+-i-n+ diodes. IEEE Trans. Electron Devices 1998, 45\n(10), 2102−2107.\n(33) Ong, D. S.; Li, K. F.; Rees, G. J.; David, J. P. R.; Robson, P. N.\nA simple model to determine multiplication and noise in avalanche\nphotodiodes. J. Appl. Phys. 1998, 83 (6), 3426−3428.\n(34) Czajkowski, I. K.; Allam, J.; Adams, A. R. Role of satellite\nvalleys in ionisation rate enhancement in multiple quantum well\navalanche photodiodes. Electron. Lett. 1990, 26 (16), 1311−1313.\n(35) Richards, R. D.; Bastiman, F.; Hunter, C. J.; Mendes, D. F.;\nMohmad, A. R.; Roberts, J. S.; David, J. P. R. Molecular beam epitaxy\ngrowth of GaAsBi using As2 and As4. J. Cryst. Growth 2014, 390,\n120−124.\nACS Photonics\npubs.acs.org/journal/apchd5\nArticle\nhttps://doi.org/10.1021/acsphotonics.4c01343\nACS Photonics 2024, 11, 4846−4853\n4853\nDownloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n",
+      "blocks": [
+        {
+          "bbox": [
+            51.47749328613281,
+            59.8320198059082,
+            291.4615783691406,
+            99.2187271118164
+          ],
+          "text": "(7) Lee, S.; Jin, X.; Jung, H.; Lewis, H.; Liu, Y.; Guo, B.; Kodati, S.\nH.; Schwartz, M.; Grein, C.; Ronningen, T.; et al. High Gain, Low\nNoise, Room Temperature 1550 nm GaAsSb/AlGaAsSb Avalanche\nPhotodiodes. Optica 2023, 10, 147−154.\n"
+        },
+        {
+          "bbox": [
+            51.47749328613281,
+            100.19702911376953,
+            291.4508056640625,
+            129.43621826171875
+          ],
+          "text": "(8) Capasso, F.; Tsang, W. T.; Williams, G. F. Staircase solid-state\nphotomultipliers and avalanche photodiodes with enhanced ionization\nrates ratio. IEEE Trans. Electron Devices 1983, 30 (4), 381−390.\n"
+        },
+        {
+          "bbox": [
+            51.477508544921875,
+            130.47120666503906,
+            291.4652099609375,
+            159.65370178222656
+          ],
+          "text": "(9) Ren, M.; Maddox, S.; Chen, Y. J.; Woodson, M.; Campbell, J. C.;\nBank, S. AlInAsSb/GaSb staircase avalanche photodiode. Appl. Phys.\nLett. 2016, 108 (8), No. 081101.\n"
+        },
+        {
+          "bbox": [
+            51.47752380371094,
+            160.68780517578125,
+            291.4832458496094,
+            250.47540283203125
+          ],
+          "text": "(10) Ma, Y. J.; Zhang, Y. G.; Gu, Y.; Chen, X. Y.; Wang, P.; Juang, B.\nC.; Farrell, A.; Liang, B.; Huffaker, D. L.; Shi, Y.; Ji, W.; Du, B.; Xi, S.;\nTang, H.; Fang, J. Enhanced carrier multiplication in InAs quantum\ndots for bulk avalanche photodetector applications. Adv. Opt. Mater.\n2017, 5 (9), No. 1601023.\n(11) Farrell, A. C.; Senanayake, P.; Hung, C. H.; El-Howayek, G.;\nRajagopal, A.; Currie, M.; Hayat, M. M.; Huffaker, D. L. Plasmonic\nfield confinement for separate absorption-multiplication in InGaAs\nnanopillar avalanche photodiodes. Sci. Rep. 2015, 5 (1), No. 17580.\n"
+        },
+        {
+          "bbox": [
+            51.477542877197266,
+            251.51039123535156,
+            291.4778747558594,
+            341.2980041503906
+          ],
+          "text": "(12) Liu, Y.; Yi, X.; Bailey, N. J.; Zhou, Z.; Rockett, T. B. O.; Lim, L.\nW.; Tan, C. H.; Richards, R. D.; David, J. P. R. Valence band\nengineering of GaAsBi for low noise avalanche photodiodes. Nat.\nCommun. 2021, 12 (1), No. 4784, DOI: 10.1038/s41467-021-24966-\n0.\n(13) Usman, M.; Broderick, C. A.; Lindsay, A.; O’Reilly, E. P. Tight-\nbinding analysis of the electronic structure of dilute bismide alloys of\nGaP and GaAs. Phys. Rev. B 2011, 84 (24), No. 245202,\nDOI: 10.1103/PhysRevB.84.245202.\n"
+        },
+        {
+          "bbox": [
+            51.477561950683594,
+            341.6841125488281,
+            291.4715881347656,
+            391.8114318847656
+          ],
+          "text": "(14) Oğuzman, İ. H.; Wang, Y.; Kolník, J.; Brennan, K. F.\nTheoretical study of hole initiated impact ionization in bulk silicon\nand GaAs using a wave-vector-dependent numerical transition rate\nformulation within an ensemble Monte Carlo calculation. J. Appl.\nPhys. 1995, 77 (1), 225−232.\n"
+        },
+        {
+          "bbox": [
+            51.477577209472656,
+            392.7888488769531,
+            291.4419250488281,
+            422.028076171875
+          ],
+          "text": "(15) Matthews, J. W.; Blakeslee, A. E. Defects in epitaxial\nmultilayers: III. Preparation of almost perfect multilayers. J. Cryst.\nGrowth 1976, 32 (2), 265−273.\n"
+        },
+        {
+          "bbox": [
+            51.477561950683594,
+            423.00634765625,
+            291.45538330078125,
+            452.2455749511719
+          ],
+          "text": "(16) France, R.; Jiang, C. S.; Ptak, A. J. In situ strain relaxation\ncomparison between GaAsBi and GaInAs grown by molecular-beam\nepitaxy. Appl. Phys. Lett. 2011, 98 (10), No. 101908.\n"
+        },
+        {
+          "bbox": [
+            51.477561950683594,
+            453.28057861328125,
+            291.48236083984375,
+            532.9765014648438
+          ],
+          "text": "(17) Richards, R. D.; Mellor, A.; Harun, F.; Cheong, J. S.; Hylton, N.\nP.; Wilson, T.; Thomas, T.; Roberts, J. S.; Ekins-Daukes, N. J.; David,\nJ. P. R. Photovoltaic characterisation of GaAsBi/GaAs multiple\nquantum well devices. Sol. Energy Mater. Sol. Cells 2017, 172, 238−\n243.\n(18) Alberi, K.; Dubon, O. D.; Walukiewicz, W.; Yu, K. M.; Bertulis,\nK.; Krotkus, A. Valence band anticrossing in GaBixAs1−x. Appl. Phys.\nLett. 2007, 91 (5), No. 045203.\n"
+        },
+        {
+          "bbox": [
+            51.477577209472656,
+            533.9547729492188,
+            291.45269775390625,
+            573.3414916992188
+          ],
+          "text": "(19) Richards, R. D.; Bastiman, F.; Walker, D.; Beanland, R.; David,\nJ. P. R. Growth and Structural Characterization of GaAsBi/GaAs\nMultiple Quantum Wells. Semicond. Sci. Technol. 2015, 30 (9),\nNo. 094013.\n"
+        },
+        {
+          "bbox": [
+            51.47759246826172,
+            574.3197631835938,
+            291.4842224121094,
+            623.7981567382812
+          ],
+          "text": "(20) Fan, D.; Grant, P. C.; Yu, S.-Q.; Dorogan, V. G.; Hu, X.; Zeng,\nZ.; Li, C.; Hawkridge, M. E.; Benamara, M.; Mazur, Y. I.; et al. MBE\ngrown GaAsBi/GaAs double quantum well separate confinement\nheterostructures. J. Vac. Sci. Technol., B: Nanotechnol. Microelectron.:\nMater., Process., Meas., Phenom. 2013, 31 (3), No. 03C105.\n"
+        },
+        {
+          "bbox": [
+            51.47764587402344,
+            624.7764282226562,
+            291.4608459472656,
+            654.015625
+          ],
+          "text": "(21) Ptak, A. J.; France, R.; Beaton, D. A.; Alberi, K.; Simon, J.;\nMascarenhas, A.; Jiang, C. S. Kinetically limited growth of GaAsBi by\nmolecular-beam epitaxy. J. Cryst. Growth 2012, 338 (1), 107−110.\n"
+        },
+        {
+          "bbox": [
+            51.477630615234375,
+            655.0505981445312,
+            291.47161865234375,
+            694.3815307617188
+          ],
+          "text": "(22) Richards, R. D.; Bastiman, F.; Roberts, J. S.; Beanland, R.;\nWalker, D.; David, J. P. R. MBE grown GaAsBi/GaAs multiple\nquantum well structures: Structural and optical characterization. J.\nCryst. Growth 2015, 425, 237−240.\n"
+        },
+        {
+          "bbox": [
+            51.47759246826172,
+            695.35888671875,
+            291.4689025878906,
+            754.872314453125
+          ],
+          "text": "(23) Monemar, B.; Shih, K. K.; Pettit, G. D. Some Optical Properties\nof the AlxGa1−xAs Alloys System. J. Appl. Phys. 1976, 47 (6), 2604−\n2613.\n(24) Stillman, G. E.; Wolfe, C. M.; Bozler, C. O.; Rossi, J. A.\nElectroabsorption in GaAs and its application to waveguide detectors\nand modulators. Appl. Phys. Lett. 1976, 28 (9), 544−546.\n"
+        },
+        {
+          "bbox": [
+            315.4385986328125,
+            59.8320198059082,
+            555.4722290039062,
+            98.87852478027344
+          ],
+          "text": "(25) Miller, D. A. B.; Chemla, D. S.; Damen, T. C.; Gossard, A. C.;\nWiegmann, W.; Wood, T. H.; Burrus, C. A. Band-Edge Electro-\nabsorption in Quantum Well Structures: The Quantum-Confined\nStark Effect. Phys. Rev. Lett. 1984, 53 (22), No. 2173.\n"
+        },
+        {
+          "bbox": [
+            315.438720703125,
+            99.85681915283203,
+            555.48583984375,
+            118.83512115478516
+          ],
+          "text": "(26) Chynoweth, A. G. Ionization Rates for Electrons and Holes in\nSilicon. Phys. Rev. 1958, 109 (5), No. 1537.\n"
+        },
+        {
+          "bbox": [
+            315.43865966796875,
+            119.86922454833984,
+            555.4705810546875,
+            148.88160705566406
+          ],
+          "text": "(27) Hayat, M. M.; Saleh, B. A.; Teich, M. C. Effect of Dead Space\non Gain and Noise of Double-Carrier-Multiplication Avalanche\nPhotodiodes. IEEE Trans. Electron Devices 1992, 39 (3), 546−552.\n"
+        },
+        {
+          "bbox": [
+            315.4386291503906,
+            149.8599090576172,
+            555.4749755859375,
+            178.87229919433594
+          ],
+          "text": "(28) McIntyre, R. J. A new look at impact ionization-PART I: A\ntheory of gain, noise, breakdown probability, and frequency response.\nIEEE Trans. Electron Devices 1999, 46 (8), 1623−1631.\n"
+        },
+        {
+          "bbox": [
+            315.4384765625,
+            179.85060119628906,
+            555.47119140625,
+            278.8785400390625
+          ],
+          "text": "(29) Plimmer, S. A.; David, J.; Herbert, D.; et al. Investigation of\nimpact ionization in thin GaAs diodes. IEEE Trans. Electron Devices\n1996, 43 (7), 1066−1072.\n(30) Stillman, G. E.; Wolfe, C. M. Avalanche Photodiodes. In\nSemiconductors and Semimetals; Academic press, 1977; Vol. 12, pp\n291−393.\n(31) Lau, K. S.; Tan, C. H.; Ng, B. K.; Li, K. F.; Tozer, R. C.; David,\nJ. P. R.; Rees, G. J. Excess noise measurement in avalanche\nphotodiodes using a transimpedance amplifier front-end. Meas. Sci.\nTechnol. 2006, 17 (7), 1941−1946.\n"
+        },
+        {
+          "bbox": [
+            315.4384460449219,
+            279.8568115234375,
+            555.4837646484375,
+            318.8475341796875
+          ],
+          "text": "(32) Li, K. F.; Ong, D. S.; David, J. P. R.; Rees, G. J.; Tozer, R. C.;\nRobson, P. N.; Grey, R. Avalanche multiplication noise characteristics\nin thin GaAs p+-i-n+ diodes. IEEE Trans. Electron Devices 1998, 45\n(10), 2102−2107.\n"
+        },
+        {
+          "bbox": [
+            315.4384765625,
+            319.8816223144531,
+            555.47119140625,
+            348.8382263183594
+          ],
+          "text": "(33) Ong, D. S.; Li, K. F.; Rees, G. J.; David, J. P. R.; Robson, P. N.\nA simple model to determine multiplication and noise in avalanche\nphotodiodes. J. Appl. Phys. 1998, 83 (6), 3426−3428.\n"
+        },
+        {
+          "bbox": [
+            315.4384765625,
+            349.872314453125,
+            555.479248046875,
+            378.88470458984375
+          ],
+          "text": "(34) Czajkowski, I. K.; Allam, J.; Adams, A. R. Role of satellite\nvalleys in ionisation rate enhancement in multiple quantum well\navalanche photodiodes. Electron. Lett. 1990, 26 (16), 1311−1313.\n"
+        },
+        {
+          "bbox": [
+            315.4384460449219,
+            379.8630065917969,
+            555.4838256835938,
+            418.85369873046875
+          ],
+          "text": "(35) Richards, R. D.; Bastiman, F.; Hunter, C. J.; Mendes, D. F.;\nMohmad, A. R.; Roberts, J. S.; David, J. P. R. Molecular beam epitaxy\ngrowth of GaAsBi using As2 and As4. J. Cryst. Growth 2014, 390,\n120−124.\n"
+        },
+        {
+          "bbox": [
+            51.47710037231445,
+            39.4420166015625,
+            548.470703125,
+            49.4420166015625
+          ],
+          "text": "ACS Photonics\npubs.acs.org/journal/apchd5\nArticle\n"
+        },
+        {
+          "bbox": [
+            439.7669982910156,
+            765.8436279296875,
+            555.447021484375,
+            771.8436279296875
+          ],
+          "text": "https://doi.org/10.1021/acsphotonics.4c01343\n"
+        },
+        {
+          "bbox": [
+            295.427001953125,
+            764.7186889648438,
+            555.4661865234375,
+            778.3626098632812
+          ],
+          "text": "ACS Photonics 2024, 11, 4846−4853\n4853\n"
+        },
+        {
+          "bbox": [
+            583.0567626953125,
+            178.49102783203125,
+            589.0567626953125,
+            622.4064331054688
+          ],
+          "text": "Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026\n"
+        }
+      ]
+    }
+  ]
+}

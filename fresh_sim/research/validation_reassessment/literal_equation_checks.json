@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-04",
+  "sourcePages": {
+    "Mformula": 33,
+    "jfFormula": 35,
+    "table3": [
+      35,
+      36
+    ]
+  },
+  "policy": "No equation repair, no fitted constants, no current-density matching; numeric exp(-Eth[eV]) read exactly as printed is not an assertion of dimensional correctness.",
+  "rows": [
+    {
+      "name": "EthaneDT",
+      "dNm": 3.86,
+      "n": 152,
+      "VBR": 12.7,
+      "EthEv": 0.437,
+      "ai": 0.13,
+      "anPerNm": 0.25,
+      "ae": 0.5,
+      "m": 3.7,
+      "Mtable": 1.364,
+      "pbar": 0.792,
+      "Mliteral": 1.066586719806489,
+      "relativeMdifference": -0.2180449268280874,
+      "P": 0.30173869419355515,
+      "log10Jf_mA_cm2": -58.90533271092,
+      "jf_mA_cm2": 1.2435615602058974e-59
+    },
+    {
+      "name": "PropaneDT",
+      "dNm": 4.06,
+      "n": 144,
+      "VBR": 21.3,
+      "EthEv": 0.224,
+      "ai": 0.13,
+      "anPerNm": 0.18,
+      "ae": 0.5,
+      "m": 3.7,
+      "Mtable": 2.366,
+      "pbar": 0.452,
+      "Mliteral": 2.2133305250038218,
+      "relativeMdifference": -0.06452640532382858,
+      "P": 0.2176486749146874,
+      "log10Jf_mA_cm2": -41.80603944277476,
+      "jf_mA_cm2": 1.5630056834789525e-42
+    },
+    {
+      "name": "PentaneDT",
+      "dNm": 4.3,
+      "n": 136,
+      "VBR": 25.2,
+      "EthEv": 0.189,
+      "ai": 0.13,
+      "anPerNm": 0.17,
+      "ae": 0.5,
+      "m": 3.7,
+      "Mtable": 3.629,
+      "pbar": 0.285,
+      "Mliteral": 2.711846300407662,
+      "relativeMdifference": -0.25272904370138827,
+      "P": 0.1372067867626781,
+      "log10Jf_mA_cm2": -41.4869215721246,
+      "jf_mA_cm2": 3.258955481410129e-42
+    }
+  ],
+  "coefficientConstantAttempt": {
+    "source": "SI Table1 PDFp9–10, interpreting labelled cm^-1 as actual constant rates for diagnostic only",
+    "alphaPerM": 623000000,
+    "betaPerM": 27100000,
+    "widthM": 5.85e-7,
+    "result": {
+      "Me": null,
+      "Mh": null,
+      "Fe": null,
+      "Fh": null,
+      "status": "breakdown"
+    }
+  },
+  "conclusions": [
+    "Printed M law contains VBR but no applied V; it cannot itself generate a JV sweep without an unstated relation.",
+    "Literal M values do not equal the Table3 M row.",
+    "Literal product with table M/pbar and j0=1mA/cm² is far below Fig3e-scale currents.",
+    "Table1 alpha/beta as constant local rates predict breakdown, not voltage-dependent gain; A/B/exponent/field definitions must be clarified."
+  ]
+}

@@ -1,0 +1,25 @@
+﻿node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.tsbuildinfo
+.env
+.env.*
+tmp/
+external/
+tools/dft/
+tools/portable-runtime/
+output/portable/
+frontend/dist-structure/
+frontend/test-results/
+frontend/playwright-report/
+
+# Regenerable fresh_sim packages and local runtimes (keep research evidence).
+/fresh_sim.zip
+/fresh_sim (*).zip
+/fresh_sim/distribution/
+/fresh_sim/.pdf_runtime/
+/fresh_sim/artifacts/runs/
+/fresh_sim/research/*.zip

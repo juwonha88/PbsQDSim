@@ -1,0 +1,153 @@
+{
+  "source_directory": "검증용 논문과 데이터",
+  "generated_utc": "2026-11-03T05:44:29.8085798Z",
+  "sources": [
+    {
+      "name": "41565_2024_1831_MOESM2_ESM (1) (1).xlsx",
+      "sha256": "95cb8a143e6ced84f2d2914dbd16f0de5d5ee95be9a9c0d6fb5dcb3d3acccff9",
+      "bytes": 15711,
+      "kind": "xlsx",
+      "sheets": [
+        {
+          "name": "Fig1b",
+          "dimension": "A1:D14",
+          "populated_cells": 43
+        },
+        {
+          "name": "Fig1c",
+          "dimension": "A1:E6",
+          "populated_cells": 22
+        },
+        {
+          "name": "Fig1d",
+          "dimension": "A1:H121",
+          "populated_cells": 397
+        }
+      ],
+      "fixture": "fixtures/41565_2024_1831_MOESM2_ESM (1) (1).json"
+    },
+    {
+      "name": "41565_2024_1831_MOESM3_ESM (1).xlsx",
+      "sha256": "7f18cde9099a6110e4e2944d41f66dcdbcec3b553c63422a1a38404a0efb4974",
+      "bytes": 641088,
+      "kind": "xlsx",
+      "sheets": [
+        {
+          "name": "Fig2b",
+          "dimension": "A1:AB562",
+          "populated_cells": 13416
+        },
+        {
+          "name": "Fig2c",
+          "dimension": "A2:F460",
+          "populated_cells": 2289
+        },
+        {
+          "name": "Fig2d-1",
+          "dimension": "A1:I385",
+          "populated_cells": 3070
+        },
+        {
+          "name": "Fig2d-2",
+          "dimension": "A1:AU272",
+          "populated_cells": 10813
+        },
+        {
+          "name": "Fig2f",
+          "dimension": "A1:F3325",
+          "populated_cells": 16620
+        },
+        {
+          "name": "Fig2f inset",
+          "dimension": "A1:H3352",
+          "populated_cells": 15329
+        },
+        {
+          "name": "Fig2g",
+          "dimension": "A1:F13",
+          "populated_cells": 47
+        }
+      ],
+      "fixture": "fixtures/41565_2024_1831_MOESM3_ESM (1).json"
+    },
+    {
+      "name": "41565_2024_1831_MOESM4_ESM (1).xlsx",
+      "sha256": "aeea73c376a252237409681a8f3ad332477b4f7135d7b7f94338b4cfe5d5be62",
+      "bytes": 12527,
+      "kind": "xlsx",
+      "sheets": [
+        {
+          "name": "Fig.3.c",
+          "dimension": "A4:C7",
+          "populated_cells": 9
+        },
+        {
+          "name": "Fig.3d",
+          "dimension": "A4:D7",
+          "populated_cells": 13
+        },
+        {
+          "name": "Fig.3e",
+          "dimension": "A4:D7",
+          "populated_cells": 13
+        }
+      ],
+      "fixture": "fixtures/41565_2024_1831_MOESM4_ESM (1).json"
+    },
+    {
+      "name": "41565_2024_1831_MOESM5_ESM (1) (1).xlsx",
+      "sha256": "89f47fae389df84165d90af6c54d3b1defed7c779f2e96fd2cda24dbfb01799e",
+      "bytes": 177186,
+      "kind": "xlsx",
+      "sheets": [
+        {
+          "name": "Fig4a",
+          "dimension": "A1:I3127",
+          "populated_cells": 25013
+        },
+        {
+          "name": "Fig4b",
+          "dimension": "A1:E5",
+          "populated_cells": 21
+        },
+        {
+          "name": "Fig4c",
+          "dimension": "A1:E5",
+          "populated_cells": 21
+        },
+        {
+          "name": "Fig4d",
+          "dimension": "A1:C50",
+          "populated_cells": 101
+        },
+        {
+          "name": "Fig4e",
+          "dimension": "A1:C18",
+          "populated_cells": 37
+        },
+        {
+          "name": "Fig4f",
+          "dimension": "A1:F401",
+          "populated_cells": 1955
+        }
+      ],
+      "fixture": "fixtures/41565_2024_1831_MOESM5_ESM (1) (1).json"
+    },
+    {
+      "name": "avalanch effect, pbs qd, nature elec (2).pdf",
+      "sha256": "1e763da450af0dd95464c4c4a03c568a3eec74b76217938ed9355b0612d42d10",
+      "bytes": 3243674,
+      "kind": "pdf",
+      "pdf_pages": 50,
+      "text_extraction": "avalanch effect, pbs qd, nature elec (2).pdf.unicode.txt"
+    },
+    {
+      "name": "어발란치 (2).pdf",
+      "sha256": "96c45eb31e6530190d192e55d848a16f0cd0f92492a3b3f63f4bbbda5d2558c2",
+      "bytes": 2215171,
+      "kind": "pdf",
+      "pdf_pages": 11,
+      "text_extraction": "어발란치 (2).pdf.unicode.txt"
+    }
+  ]
+}

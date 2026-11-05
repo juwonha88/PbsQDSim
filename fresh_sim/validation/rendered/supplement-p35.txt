@@ -1,0 +1,60 @@
+                                         𝑛
+                   𝑗𝑓= 𝑗0 ∙𝑎𝑒∙𝑀𝑛∙∏𝑃𝑖 = 𝑗0 ∙𝑎𝑒∙𝑀𝑛∙𝑃𝑛
+                                              𝑖=1
+
+here, 𝑗0  is the initial electron flux [e/m2s] in the absence of avalanche events, 𝑎𝑒  is an effective
+
+interface coefficient, which accounts for contact resistances at each interface, including ZnO/CQD
+
+and CQD/Au interface. The 𝑎𝑒  is a unitless coefficient that scales with experimental ranges; this
+
+coefficient is taken as a constant value to align with experimental results since the device architecture
+
+remains identical regardless of the ligands used. 𝑛  is the one-directional number density of CQDs in
+
+the out-of-plane direction and 𝑃𝑖  is the one-directional probability of electron hopping at ith QD,
+
+which is approximated from the computed effective hopping Probability for single electron,  𝑝̅ as
+
+described in Supplementary Fig. 16.
+
+
+
+                                  𝑛
+                  ∏𝑃𝑖 = 𝑃𝑛≅[exp(−𝑎𝑛𝑑𝐷𝑡𝑜𝐷) ∙𝑝̅]𝑛
+
+                                      𝑖=1
+
+  The resistive characteristics during electron hopping are incorporated in the term exp(−𝑎𝑛𝑑𝐷𝑡𝑜𝐷).
+
+It should be noted that in a real system, the carrier density and sequential leakage current under
+
+reverse bias depend strongly on the impurities and defects in the material, making these coefficients
+
+highly inaccessible experimentally: the 𝑗0  is set as 1 mA/cm2 to scale experimentally observed 𝑗𝑓.
+
+The values of parameters used in the model are summarized in Supplementary Table 3. The
+
+parameters such as 𝑎0 and 𝑚 are optimized to fit the experimentally measured current density.
+
+
+
+
+Supplementary Table 3. Parametrizations used in the theoretical model.
+
+
+                            EthaneDT    PropaneDT   PentaneDT      Source
+
+  Dot-to-dot distance (dDtoD) [nm]        3.86           4.06           4.30           Exp.
+
+  Thickness of CQD layer [nm]        585          585          585           Exp.
+
+    1D number density, 𝒏           152          144          136        Exp. & DFT.
+
+  Breakdown Voltage, 𝑽𝑩𝑹 [V]        12.7           21.3           25.2           Exp.
+      Work Function [eV]             3.46           3.40           3.40        DFT
+
+   Threshold Energy, 𝑬𝒕𝒉 [eV]        0.437          0.224         0.189        DFT
+
+
+                                            34

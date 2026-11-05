@@ -1,0 +1,252 @@
+{
+  "schema": "cp2k-electronic-v1",
+  "channels": [
+    {
+      "spin": "alpha",
+      "fermi_ev": -7.301794539703436,
+      "homo_ev": -7.301794539703436,
+      "lumo_ev": 4.008427673737754,
+      "ks_gap_ev": 11.31022221344119
+    }
+  ],
+  "states": [
+    {
+      "mo": 1,
+      "energy_ev": -25.84330659108471,
+      "occupation": 2.0,
+      "weight": 0.6012771100000001,
+      "total_projection": 1.0,
+      "local_weights": {
+        "ligand_or_imported": 1.0
+      },
+      "spin": "alpha",
+      "energy_relative_fermi_ev": -18.54151205138127,
+      "local_fractions": {
+        "ligand_or_imported": 1.0
+      }
+    },
+    {
+      "mo": 2,
+      "energy_ev": -14.110192223994616,
+      "occupation": 2.0,
+      "weight": 0.70196058,
+      "total_projection": 1.0,
+      "local_weights": {
+        "ligand_or_imported": 1.0
+      },
+      "spin": "alpha",
+      "energy_relative_fermi_ev": -6.80839768429118,
+      "local_fractions": {
+        "ligand_or_imported": 1.0
+      }
+    },
+    {
+      "mo": 3,
+      "energy_ev": -8.977281225027655,
+      "occupation": 2.0,
+      "weight": 0.86430223,
+      "total_projection": 1.00000001,
+      "local_weights": {
+        "ligand_or_imported": 1.0
+      },
+      "spin": "alpha",
+      "energy_relative_fermi_ev": -1.675486685324219,
+      "local_fractions": {
+        "ligand_or_imported": 0.9999999900000002
+      }
+    },
+    {
+      "mo": 4,
+      "energy_ev": -7.301794539703436,
+      "occupation": 2.0,
+      "weight": 0.88007269,
+      "total_projection": 1.0,
+      "local_weights": {
+        "ligand_or_imported": 1.0
+      },
+      "spin": "alpha",
+      "energy_relative_fermi_ev": 0.0,
+      "local_fractions": {
+        "ligand_or_imported": 1.0
+      }
+    },
+    {
+      "mo": 5,
+      "energy_ev": 4.008427673737754,
+      "occupation": 0.0,
+      "weight": 0.37714358000000003,
+      "total_projection": 0.9999999900000001,
+      "local_weights": {
+        "ligand_or_imported": 1.0
+      },
+      "spin": "alpha",
+      "energy_relative_fermi_ev": 11.31022221344119,
+      "local_fractions": {
+        "ligand_or_imported": 1.00000001
+      }
+    },
+    {
+      "mo": 6,
+      "energy_ev": 4.627078540040292,
+      "occupation": 0.0,
+      "weight": 0.29389035999999996,
+      "total_projection": 1.00000001,
+      "local_weights": {
+        "ligand_or_imported": 1.0
+      },
+      "spin": "alpha",
+      "energy_relative_fermi_ev": 11.928873079743727,
+      "local_fractions": {
+        "ligand_or_imported": 0.9999999900000002
+      }
+    }
+  ],
+  "projections": [
+    {
+      "file": "whole_qd-k1-1.pdos",
+      "type": "kind",
+      "label": "O",
+      "group_index": null,
+      "spin": "alpha",
+      "fermi_ev": -7.301794539703436,
+      "states": [
+        {
+          "mo": 1,
+          "energy_ev": -25.84330659108471,
+          "occupation": 2.0,
+          "weight": 0.6012771100000001
+        },
+        {
+          "mo": 2,
+          "energy_ev": -14.110192223994616,
+          "occupation": 2.0,
+          "weight": 0.70196058
+        },
+        {
+          "mo": 3,
+          "energy_ev": -8.977281225027655,
+          "occupation": 2.0,
+          "weight": 0.86430223
+        },
+        {
+          "mo": 4,
+          "energy_ev": -7.301794539703436,
+          "occupation": 2.0,
+          "weight": 0.88007269
+        },
+        {
+          "mo": 5,
+          "energy_ev": 4.008427673737754,
+          "occupation": 0.0,
+          "weight": 0.37714358000000003
+        },
+        {
+          "mo": 6,
+          "energy_ev": 4.627078540040292,
+          "occupation": 0.0,
+          "weight": 0.29389035999999996
+        }
+      ]
+    },
+    {
+      "file": "whole_qd-k2-1.pdos",
+      "type": "kind",
+      "label": "H",
+      "group_index": null,
+      "spin": "alpha",
+      "fermi_ev": -7.301794539703436,
+      "states": [
+        {
+          "mo": 1,
+          "energy_ev": -25.84330659108471,
+          "occupation": 2.0,
+          "weight": 0.39872289000000005
+        },
+        {
+          "mo": 2,
+          "energy_ev": -14.110192223994616,
+          "occupation": 2.0,
+          "weight": 0.29803942
+        },
+        {
+          "mo": 3,
+          "energy_ev": -8.977281225027655,
+          "occupation": 2.0,
+          "weight": 0.13569778
+        },
+        {
+          "mo": 4,
+          "energy_ev": -7.301794539703436,
+          "occupation": 2.0,
+          "weight": 0.11992731
+        },
+        {
+          "mo": 5,
+          "energy_ev": 4.008427673737754,
+          "occupation": 0.0,
+          "weight": 0.62285641
+        },
+        {
+          "mo": 6,
+          "energy_ev": 4.627078540040292,
+          "occupation": 0.0,
+          "weight": 0.70610965
+        }
+      ]
+    },
+    {
+      "file": "whole_qd-list1-1.pdos",
+      "type": "local",
+      "label": "ligand_or_imported",
+      "group_index": 0,
+      "spin": "alpha",
+      "fermi_ev": -7.301794539703436,
+      "states": [
+        {
+          "mo": 1,
+          "energy_ev": -25.84330659108471,
+          "occupation": 2.0,
+          "weight": 1.0
+        },
+        {
+          "mo": 2,
+          "energy_ev": -14.110192223994616,
+          "occupation": 2.0,
+          "weight": 1.0
+        },
+        {
+          "mo": 3,
+          "energy_ev": -8.977281225027655,
+          "occupation": 2.0,
+          "weight": 1.0
+        },
+        {
+          "mo": 4,
+          "energy_ev": -7.301794539703436,
+          "occupation": 2.0,
+          "weight": 1.0
+        },
+        {
+          "mo": 5,
+          "energy_ev": 4.008427673737754,
+          "occupation": 0.0,
+          "weight": 1.0
+        },
+        {
+          "mo": 6,
+          "energy_ev": 4.627078540040292,
+          "occupation": 0.0,
+          "weight": 1.0
+        }
+      ]
+    }
+  ],
+  "energy_unit": "eV",
+  "alignment": "each_calculation_fermi_reference_not_vacuum_aligned",
+  "trap_verdict": "not_determined",
+  "notes": [
+    "Kohn-Sham orbital gaps are not optical exciton energies.",
+    "Local projection fractions are not carrier capture rates or proof of traps.",
+    "No avalanche gain or impact-ionization mechanism is inferred from this report."
+  ]
+}

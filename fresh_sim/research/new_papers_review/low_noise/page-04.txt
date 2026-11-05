@@ -1,0 +1,51 @@
+Research Article
+Vol. 31, No. 20 / 25 Sep 2023 / Optics Express 33144
+diameter with annular optical windows were fabricated using standard wet etching in a solution
+composed of [1 ml HCl]: [8 ml H2O2]: [80 ml H2O]. Ti/Au was used for the top and bottom
+metal contacts. The mesa sidewalls were passivated with SU-8 and coated with gold to prevent
+light from falling on them.
+3.
+Experimental methods and results
+In Fig. 1(b), forward current-voltage (I-V) measurements show negligible series resistance and
+scaled with area with an ideality factor of ∼1.8 at high bias. However, the reverse dark currents
+for both P1 and N1 scaled with device perimeter, indicating that surface leakage effects dominate,
+and that the bulk dark currents are significantly lower. The breakdown voltages for P1 (69 V) and
+N1 (68 V) were similar.
+Capacitance-voltage (C-V) measurements were performed at a frequency of 1 MHz using an
+HP4275 LCR meter. Device region widths and dopings were extracted from these and using a
+dielectric constant of 11.7, interpolated from those of AlAsSb [24] and GaAsSb [34], giving
+intrinsic region (i-region) thicknesses of 1500 nm (P1) and 1440 nm (N1) with a background
+doping of 1.5×1016 cm−3 for both structures. This small difference in thickness accounts for the
+difference in breakdown voltage between P1 and N1. As shown in Fig. 1(c), the capacitance
+decreases significantly with reverse bias up to approximately 30 V, indicating that the i-regions of
+the structures are not fully depleted before this point. The capacitance changes very little once
+the depletion reaches the heavily doped cladding layers. The wavelength dependent photocurrent
+spectra for P1 and N1 were measured using a tungsten halogen bulb and a monochromator
+(Fig. 1(d)) at a reverse bias voltage at which the i-regions were just fully depleted. This data
+confirms the expected decrease of the band gap with decreasing Al content from the change in the
+absorption cut-off compared to reports in the literature [35] and with measurements undertaken
+on a 1550 nm thick homojunction AlAsSb p-i-n from Yi et al. [25]. P1 and N1 have a similar
+cutoff at ∼870 nm suggesting that the alloy compositions are identical, however P1 has a higher
+short wavelength response. This is presumably due to the longer electron diffusion lengths (Le)
+in the top p+ doped cladding layer, relative to the minority hole diffusion length in the top n+
+layer in N1.
+Figure 2(a) shows photocurrent versus reverse bias voltage for P1 and N1 undertaken with
+light from a fibre-coupled 455 nm LED. These measurements were performed using a phase
+sensitive technique to remove the contribution of any DC dark currents. This wavelength ensures
+‘pure’ injection conditions, where more than 99% of photogenerated carriers are generated in
+the top p+ (n+) cladding layers and only electrons (holes) diffuse into the high electric field
+avalanching region in the p-i-n and n-i-p structures respectively. The photocurrent in the p-i-n
+increases rapidly initially with reverse bias unlike that in the n-i-p, leading us to conclude that the
+background doping in the intrinsic region is p-type, similar to that seen in higher Al compositions
+[24]. The movement of the depletion edge with bias towards the source of optically generated
+carriers can lead to an increasing photocurrent [36]. The challenge in the p-i-n structure is to
+separate the increase in photocurrent due to electron-initiated multiplication (Me) from this other
+mechanism. The movement of the depletion edge with bias is much less significant in the n-i-p
+structure and this can be easily corrected for using a simple linear fit [36], allowing hole-initiated
+multiplication (Mh) to be accurately determined.
+In order to simulate the bias dependent photocurrent, we require information about the minority
+carrier diffusion lengths for electrons (Le) and holes (Lh), the rate of movement of the depletion
+edge and the ionization coefficients α and β. The photocurrent of the structure shown in Fig. 1(a)
+was simulated using a Silvaco TCAD model with the absorption coefficient of the 455 nm light
+(γ), Le, Lh, α and β used as fitting parameters until good agreement with the experimentally
+measured photocurrent shown in Fig. 2(a) could be obtained. The red line in Fig. 2(a) shows

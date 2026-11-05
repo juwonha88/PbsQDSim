@@ -1,0 +1,277 @@
+{
+  "provenance": {
+    "generatedUtc": "2026-11-03T13:34:10.405Z",
+    "node": "v26.13.0",
+    "implementationSHA256": "4115f6e7e051d4dd47c9ae74472879a47767992b23b15ec92ea5506b1517e42b",
+    "fittingPerformed": false,
+    "sourcePaperCount": 5,
+    "sourceFigureCount": 55,
+    "overall": "partial_graph_validation; full_simulator_equivalence_not_established"
+  },
+  "ganPartI": [
+    {
+      "figure": "fig11",
+      "curves": [
+        {
+          "name": "GammaA_electron",
+          "maxAxisErrorPt": 1.5119631448711226,
+          "p95AxisErrorPt": 1.284717741167854,
+          "maxRelativeError": 0.06457152632073226,
+          "passed": false
+        },
+        {
+          "name": "GammaA_hole",
+          "maxAxisErrorPt": 0.4838211171886629,
+          "p95AxisErrorPt": 0.28761399057482995,
+          "maxRelativeError": 0.02022467553948437,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "figure": "fig12",
+      "curves": [
+        {
+          "name": "GammaA_electron",
+          "maxAxisErrorPt": 1.3236683790369241,
+          "p95AxisErrorPt": 1.1666443226009091,
+          "maxRelativeError": 0.059469946553804665,
+          "passed": false
+        },
+        {
+          "name": "GammaA_hole",
+          "maxAxisErrorPt": 0.42531664550358345,
+          "p95AxisErrorPt": 0.2754096937140765,
+          "maxRelativeError": 0.018735399545336096,
+          "passed": true
+        },
+        {
+          "name": "GammaM_electron",
+          "maxAxisErrorPt": 0.40388614108642523,
+          "p95AxisErrorPt": 0.3478166863692104,
+          "maxRelativeError": 0.017472321641478494,
+          "passed": true
+        },
+        {
+          "name": "GammaM_hole",
+          "maxAxisErrorPt": 0.348155729463979,
+          "p95AxisErrorPt": 0.2895313278720166,
+          "maxRelativeError": 0.015310550973090642,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "review": [
+    {
+      "k": 0.1,
+      "maxAxisErrorPt": 0.05885914679427848,
+      "p95AxisErrorPt": 0.05885914679427848,
+      "passed": true
+    },
+    {
+      "k": 0.2,
+      "maxAxisErrorPt": 0.08480520198852269,
+      "p95AxisErrorPt": 0.08480520198852269,
+      "passed": true
+    },
+    {
+      "k": 0.3,
+      "maxAxisErrorPt": 0.11601995604734548,
+      "p95AxisErrorPt": 0.11601995604734548,
+      "passed": true
+    },
+    {
+      "k": 0.4,
+      "maxAxisErrorPt": 0.15525838524900024,
+      "p95AxisErrorPt": 0.15525838524900024,
+      "passed": true
+    },
+    {
+      "k": 0.5,
+      "maxAxisErrorPt": 0.169011228397883,
+      "p95AxisErrorPt": 0.169011228397883,
+      "passed": true
+    },
+    {
+      "k": 0.6,
+      "maxAxisErrorPt": 0.18254694229674456,
+      "p95AxisErrorPt": 0.18254694229674456,
+      "passed": true
+    },
+    {
+      "k": 0.7,
+      "maxAxisErrorPt": 0.20751643499096362,
+      "p95AxisErrorPt": 0.20751643499096362,
+      "passed": true
+    },
+    {
+      "k": 0.8,
+      "maxAxisErrorPt": 0.1940582357644622,
+      "p95AxisErrorPt": 0.1940582357644622,
+      "passed": true
+    },
+    {
+      "k": 0.9,
+      "maxAxisErrorPt": 0.19537768466562702,
+      "p95AxisErrorPt": 0.19537768466562702,
+      "passed": true
+    },
+    {
+      "k": 1,
+      "maxAxisErrorPt": 0.17772528895533282,
+      "p95AxisErrorPt": 0.17772528895533282,
+      "passed": true
+    },
+    {
+      "k": 0,
+      "maxAxisErrorPt": 0.057281432616602526,
+      "p95AxisErrorPt": 0.057281432616602526,
+      "passed": true
+    }
+  ],
+  "inas": [
+    {
+      "id": "fig9_alpha_parameterization",
+      "status": "pixel_consistent",
+      "metrics": {
+        "count": 9,
+        "passCount": 9,
+        "withinPixelEnvelope": true,
+        "maxAbsRelativeError": 0.005752929922833808,
+        "meanAbsRelativeError": 0.0028719489682441524,
+        "maxAbsPixelError": 0.8657124925451853
+      }
+    },
+    {
+      "id": "fig10_P1_nominal_width",
+      "status": "nominal_width_does_not_reproduce_published_curve",
+      "metrics": {
+        "count": 6,
+        "passCount": 1,
+        "withinPixelEnvelope": false,
+        "maxAbsRelativeError": 0.7660370446360161,
+        "meanAbsRelativeError": 0.31868107675881135,
+        "maxAbsPixelError": 69.40694637336912
+      }
+    },
+    {
+      "id": "fig10_P2_nominal_width",
+      "status": "pixel_consistent_nominal_width_approximation",
+      "metrics": {
+        "count": 5,
+        "passCount": 5,
+        "withinPixelEnvelope": true,
+        "maxAbsRelativeError": 0.05996310524348224,
+        "meanAbsRelativeError": 0.019326885374277212,
+        "maxAbsPixelError": 7.106700408725146
+      }
+    },
+    {
+      "id": "fig10_P3_nominal_width",
+      "status": "nominal_width_does_not_reproduce_published_curve",
+      "metrics": {
+        "count": 8,
+        "passCount": 4,
+        "withinPixelEnvelope": false,
+        "maxAbsRelativeError": 0.4054842521137642,
+        "meanAbsRelativeError": 0.11922212269550206,
+        "maxAbsPixelError": 41.539101469037064
+      }
+    },
+    {
+      "id": "fig7_local_k0_reference",
+      "status": "pixel_consistent",
+      "metrics": {
+        "count": 8,
+        "passCount": 8,
+        "withinPixelEnvelope": true,
+        "maxAbsRelativeError": 0.0034224760204782756,
+        "meanAbsRelativeError": 0.0013530805384576372,
+        "maxAbsPixelError": 2.4925892857143026
+      }
+    }
+  ],
+  "ganPath": {
+    "electron": {
+      "sourcePeak": {
+        "xUm": -0.020830261190215343,
+        "densityPerUm": 7.412407456190108
+      },
+      "printedTablePeakPerUm": 6.697527573519898,
+      "printedEquationDeadSpaceUm": 0.00875,
+      "points": 14,
+      "withinStroke": 5,
+      "rmsePerUm": 3.0228369301917883,
+      "tailMeanAbsoluteRelativeDifference": 0.08300017680360275,
+      "tailMaxAbsoluteRelativeDifference": 0.15984159480823848,
+      "status": "does_not_reproduce_source_dashed_curve"
+    },
+    "hole": {
+      "sourcePeak": {
+        "xUm": 0.02094093373247823,
+        "densityPerUm": 9.860178809606673
+      },
+      "printedTablePeakPerUm": 8.940079280717585,
+      "printedEquationDeadSpaceUm": 0.00875,
+      "points": 14,
+      "withinStroke": 5,
+      "rmsePerUm": 3.987144771932695,
+      "tailMeanAbsoluteRelativeDifference": 0.09513992103788703,
+      "tailMaxAbsoluteRelativeDifference": 0.17713478831017904,
+      "status": "does_not_reproduce_source_dashed_curve"
+    }
+  },
+  "ganGain": [
+    {
+      "biasV": 80,
+      "status": "converged",
+      "modelGain": 1.7257107177861644,
+      "sourceGain": 1.7229392639548755,
+      "relativeDifference": 0.001608561537408626,
+      "sourceLog10StrokeTolerance": 0.014868785689441576,
+      "withinOutputStrokeTolerance": true,
+      "verdict": "within_source_output_stroke",
+      "numericalGridChange": 0.001251260292662945,
+      "precisionNote": "graphical tolerance is not proof of exact gain; report relative offset separately"
+    },
+    {
+      "biasV": 88,
+      "status": "converged",
+      "modelGain": 2.8640169642003626,
+      "sourceGain": 2.8164134175166167,
+      "relativeDifference": 0.016902187153234216,
+      "sourceLog10StrokeTolerance": 0.019867987922100573,
+      "withinOutputStrokeTolerance": true,
+      "verdict": "within_source_output_stroke",
+      "numericalGridChange": 0.002516833808571675,
+      "precisionNote": "graphical tolerance is not proof of exact gain; report relative offset separately"
+    },
+    {
+      "biasV": 96,
+      "status": "converged",
+      "modelGain": 18.13065490660879,
+      "sourceGain": 15.937243514221697,
+      "relativeDifference": 0.13762802773451943,
+      "sourceLog10StrokeTolerance": 0.14897773924079413,
+      "withinOutputStrokeTolerance": true,
+      "verdict": "within_source_output_stroke",
+      "numericalGridChange": 0.0004441463649674453,
+      "precisionNote": "graphical tolerance is not proof of exact gain; report relative offset separately"
+    }
+  ],
+  "fullBandRateAndVelocity": "not_reproduced",
+  "inventorySummary": {
+    "papers": 5,
+    "figures": 55,
+    "visuallyReviewedFigurePages": 34,
+    "statusCounts": {
+      "approximation_only": 19,
+      "not_implemented": 7,
+      "insufficient_inputs": 15,
+      "not_numeric_target": 1,
+      "excluded_by_user": 12,
+      "reproducible_component": 1
+    }
+  }
+}

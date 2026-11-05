@@ -1,0 +1,55 @@
+2636                                                               IEEE TRANSACTIONS ON ELECTRON DEVICES, VOL. 57, NO. 10, OCTOBER 2010
+
+
+
+
+
+Fig. 8.  Comparison of e-APD-type excess noise characteristics, including
+those measured on a P3 diode with a 100-μm radius (■), modeled by Ma et al.    Fig. 9.  Comparison of modeled and experimentally derived ionization co-
+[25] for HgCdTe diodes (dot-dash line) and modeled by the local model [2] for    efﬁcients, including α for InAs from this paper as calculated (◦) and as
+k = 0 (dotted line). Also shown are the excess noise factor (solid line) and αd   parameterized (solid line), α (dashed line) and β (dot-dashed line) for InAs
+(dashed line) modeled for an arbitrary k = 0 case.                          from Mikhailova et al. [13], α for InAs from Bude and Hess [8] (■), α
+                                                                                     for InAs from Brennan and Mansour [14] (▲), α for In0.53Ga0.47As from
+                                                      Ng et al. [27] (crossed line), and α for InSb from Baertsch [28] (♦).
+multiplication factors. As shown later, α is higher in InAs at
+low electric ﬁelds than in most materials characterized. This
+                                                         can be calculated from Me alone. Despite having the widestcontributes to αd being signiﬁcant in InAs even at low electric
+                                                                         intrinsic region, in practice, P3 diodes yielded Me results up toﬁelds, as present in P3 diodes in particular. Indeed, if the new α
+                                                                   similar internal electric ﬁelds to the other p-i-n samples. Hence,for InAs given later is considered, in order to obtain αd = 0.1
+                                                                 the Me measured on P3 diodes alone is used to calculate α,at M ∼7 as seen in Fig. 7 for a P3 diode, a deadspace of
+                                                           while the Me characteristics measured on P1 and P2 diodes∼170 nm or ≤0.35 eV is needed. Given that the true Fe
+                                                                 are used to cross check its validity. The calculation of α isis considered to be less than or equal to the result shown
+                                                           simpliﬁed by two approximations. First, the electric ﬁeld isin Fig. 7 for a 100-μm radius diode, this calculation should
+                                                             taken to be constant. The electric ﬁeld ξ is calculated from idealbe considered to indicate the minimum ionization threshold
+                                                                    p-i-n structure approximations, where the intrinsic width W isenergy. If there is a perfectly pure injection to yield a lower F,
+                                                             taken to be equal to the total depletion width modeled at eachmatching a higher αd, the calculated threshold energy would
+                                                             given bias voltage using the doping proﬁle measured by SIMS.also be higher. However, 0.35 eV is approximately equal to
+                                                   The ideal p-i-n approximation is considered reasonable for P3the bandgap energy for InAs and plausible considering that the
+                                                             diodes due to their very low background doping concentration,electron ionization threshold energy is expected to approach
+                                                    conﬁrmed by C–V measurements. Second, β is taken to be zero
+the bandgap energy when me ≪mh, as is the case for InAs.
+                                                          such that α can be calculated fromIndeed, this magnitude of threshold energy is also supported by
+the onset of measurable multiplication at low reverse biases, as                                                                           1
+discussed earlier.                                                         α(ξ) =    ln (Me(V )) .                 (1)                                        W
+   It is observed that the excess noise characteristic shown in
+Fig. 7 for a 100-μm radius P3 diode rises to a peak before    The α calculated in this way is shown in Fig. 9. By compar-
+decreasing slightly with increasing multiplication. This is con-   ison, the α calculated by Mikhailova et al. [13] shows much
+sidered to be caused by αd increasing as the bias voltage and   stronger dependence on the electric ﬁeld, falling much more
+the electric ﬁeld increase. Modeling of the excess noise in   rapidly with reducing electric ﬁeld. Brennan and Mansour [14]
+HgCdTe APDs by Ma et al. [25] showed a more pronounced   calculated α for a number of different scattering conditions.
+peaking, as shown in Fig. 8. Also shown in Fig. 8 is the excess  Even their lowest α, shown in Fig. 9, is higher than the new
+noise characteristic modeled using the published nonlocal α   calculated α; however, the electric ﬁeld dependence is very
+and threshold energy for GaAs [26], with β set to zero. This   similar. Bude and Hess [8] calculated α for InAs in a higher
+arbitrary case was modeled using a random path length model,   electric ﬁeld range than it was possible to exercise in the prac-
+from which the commensurate values of αd could also be   tical diodes. However, their α does align with the magnitude of
+calculated. As can be seen from Fig. 8, for this modeled case,  α calculated here at the highest electric ﬁelds. In0.53Ga0.47As
+αd rises as the multiplication and the electric ﬁeld increase,   has the lowest bandgap energy among the more established
+while, again, the excess noise factor peaks and then falls.        III–V materials for which ionization coefﬁcients have been
+                                                                published. Amongst such materials, it has an unusually high
+                                         α at lower electric ﬁelds [27]; however, compared with the new
+C. Electron Ionization Coefﬁcient
+                                         α for InAs, it is lower and much more strongly dependent on
+  The new measurements of multiplication and excess noise on   the electric ﬁeld. Baertsch [28] calculated an experimentally
+a range of InAs diodes have conﬁrmed that β ∼0 at room tem-   derived α for InSb at 77 K. This α exhibits almost no electric
+perature; hence, a simple local electron ionization coefﬁcient   ﬁeld dependence, but a similar magnitude to the new α for InAs.
+        Authorized licensed use limited to: POSTECH Library. Downloaded on November 03,2026 at 05:13:04 UTC from IEEE Xplore. Restrictions apply.

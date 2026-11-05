@@ -1,0 +1,973 @@
+{
+  "id": "gaas",
+  "source": "Full band Monte Carlo modeling of impact ionization,.pdf",
+  "sha256": "6a5803bf011bc34f9ff9b62fc367d716e1b2fa252c8590d4a2063ae7dbac9ba8",
+  "page_count": 8,
+  "pages": [
+    {
+      "pdf_page": 1,
+      "captions": [],
+      "text": "\nView\nOnline \nExport\nCitation\nRESEARCH ARTICLE |  JUNE 01 2000\nFull band Monte Carlo modeling of impact ionization,\navalanche multiplication, and noise in submicron GaAs \n diodes\nD. S. Ong; K. F. Li; S. A. Plimmer; G. J. Rees; J. P. R. David; P. N. Robson\nJ. Appl. Phys. 87, 7885–7891 (2000)\nhttps://doi.org/10.1063/1.373472\nArticles You May Be Interested In\nTheoretical analysis of breakdown probabilities and jitter in single-photon avalanche diodes\nJ. Appl. Phys. (August 2007)\nAvalanche noise measurement in thin Si p + -i-n + diodes\nAppl. Phys. Lett. (June 2000)\nTreatment of soft threshold in impact ionization\nJ. Appl. Phys. (September 2001)\np+-i-n+\n 02 November 2026 15:23:58\n",
+      "blocks": [
+        [
+          458.44073486328125,
+          205.56939697265625,
+          488.36505126953125,
+          232.89700317382812,
+          "\n",
+          0,
+          0
+        ],
+        [
+          459.5628967285156,
+          205.56939697265625,
+          530.2591552734375,
+          250.53184509277344,
+          "View\nOnline \n",
+          1,
+          0
+        ],
+        [
+          500.3348083496094,
+          232.0174102783203,
+          532.7967529296875,
+          250.53184509277344,
+          "Export\nCitation\n",
+          2,
+          0
+        ],
+        [
+          123.28823852539062,
+          70.13448333740234,
+          287.4564514160156,
+          78.68289184570312,
+          "RESEARCH ARTICLE |  JUNE 01 2000\n",
+          3,
+          0
+        ],
+        [
+          124.48521423339844,
+          82.12979888916016,
+          506.0419006347656,
+          113.1807861328125,
+          "Full band Monte Carlo modeling of impact ionization,\navalanche multiplication, and noise in submicron GaAs \n",
+          4,
+          0
+        ],
+        [
+          176.51614379882812,
+          114.92291259765625,
+          226.80337524414062,
+          129.57733154296875,
+          " diodes\n",
+          5,
+          0
+        ],
+        [
+          124.48521423339844,
+          135.1741485595703,
+          399.81719970703125,
+          143.72256469726562,
+          "D. S. Ong; K. F. Li; S. A. Plimmer; G. J. Rees; J. P. R. David; P. N. Robson\n",
+          6,
+          0
+        ],
+        [
+          124.48521423339844,
+          169.50338745117188,
+          241.05563354492188,
+          176.83059692382812,
+          "J. Appl. Phys. 87, 7885–7891 (2000)\n",
+          7,
+          0
+        ],
+        [
+          124.48521423339844,
+          179.88787841796875,
+          227.896484375,
+          187.215087890625,
+          "https://doi.org/10.1063/1.373472\n",
+          8,
+          0
+        ],
+        [
+          133.46250915527344,
+          274.2054443359375,
+          303.2848815917969,
+          285.1962585449219,
+          "Articles You May Be Interested In\n",
+          9,
+          0
+        ],
+        [
+          134.65948486328125,
+          296.9535217285156,
+          471.82281494140625,
+          305.501953125,
+          "Theoretical analysis of breakdown probabilities and jitter in single-photon avalanche diodes\n",
+          10,
+          0
+        ],
+        [
+          134.65948486328125,
+          312.1534423828125,
+          225.66505432128906,
+          319.48065185546875,
+          "J. Appl. Phys. (August 2007)\n",
+          11,
+          0
+        ],
+        [
+          134.65948486328125,
+          326.46734619140625,
+          346.8754577636719,
+          335.0157775878906,
+          "Avalanche noise measurement in thin Si p + -i-n + diodes\n",
+          12,
+          0
+        ],
+        [
+          134.65948486328125,
+          341.667236328125,
+          227.26637268066406,
+          348.99444580078125,
+          "Appl. Phys. Lett. (June 2000)\n",
+          13,
+          0
+        ],
+        [
+          134.65948486328125,
+          355.98114013671875,
+          308.04833984375,
+          364.5295715332031,
+          "Treatment of soft threshold in impact ionization\n",
+          14,
+          0
+        ],
+        [
+          134.65948486328125,
+          371.1810607910156,
+          238.43435668945312,
+          378.5082702636719,
+          "J. Appl. Phys. (September 2001)\n",
+          15,
+          0
+        ],
+        [
+          124.48521423339844,
+          110.45033264160156,
+          176.52392578125,
+          131.09689331054688,
+          "p+-i-n+\n",
+          16,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 02 November 2026 15:23:58\n",
+          17,
+          0
+        ]
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "captions": [],
+      "text": "Full band Monte Carlo modeling of impact ionization, avalanche\nmultiplication, and noise in submicron GaAs p¿-i-n¿ diodes\nD. S. Onga)\nFaculty of Engineering, Multimedia University, Cyberjaya 63100, Selangor Darul Ehsan, Malaysia\nK. F. Li, S. A. Plimmer, G. J. Rees, J. P. R. David, and P. N. Robson\nDepartment of Electronic and Electrical Engineering, University of Shefﬁeld, Mappin Street, Sheffield S1 3JD,\nUnited Kingdom\n~Received 13 December 1999; accepted for publication 3 March 2000!\nA full-band Monte Carlo model is used to investigate the probability distribution functions of impact\nionization path length and impact ionization energy for electrons and holes in GaAs. The\nsimulations show that the soft ionization threshold energy in GaAs allows impact ionization to occur\nat energies much higher than the band gap. As a result, secondary carriers have a shorter dead space\nthan newly injected carriers. The ionization path length distributions narrow at higher ﬁelds,\nproducing a more deterministic impact ionization process in thin devices. The model is also used to\nsimulate avalanche multiplication and noise in submicron homojunction GaAs p1-i-n1 diodes. The\npredicted mean multiplication, ^M& and excess noise factor, F are in quantitative agreement with the\nexperimental results, in which F decreases as the length of multiplication region is reduced.\n© 2000 American Institute of Physics. @S0021-8979~00!08211-6#\nI. INTRODUCTION\nAvalanche multiplication by the process of impact ion-\nization is the fundamental mechanism responsible for the\noperation of avalanche photodetectors ~APDs!, key compo-\nnents in long-haul, high-bit-rate optical communication sys-\ntems. This gain mechanism provides the APD with an advan-\ntage over other semiconductor photodetectors, where the\nlowest detectable power is limited by the thermal noise of\nthe following ampliﬁer. However, in an APD an additional\nﬂuctuation is introduced into the measured current by the\ninherently random nature of the avalanche multiplication\nprocess.\nThis excess noise has been well modelled by McIntyre1\nfor long devices, in which the electron and hole ionization\nprobabilities can be assumed to depend only on the local\nelectric ﬁeld, E. According to this local, continuous noise\ntheory, the excess noise factor, F is determined by the ratio\nof the electron ~a! and hole ~b! ionization coefﬁcients and\nthe mean multiplication, ^M& and is independent of the\nlength, w of the multiplication region. For a particular value\nof ^M&, F is lower if b and a are unequal and if the carrier\ninitiating ionization has the larger coefﬁcient. It is well\nknown that as E increases a and b approach one another in\nmost III–V semiconductors,2 which should therefore in-\ncrease F in thin devices.1\nHowever, Hu et al.3 have shown that, for electron initi-\nated multiplication, F decreases as w is reduced below one\nmicron. A study by Li et al.4 on both pure electron and pure\nhole initiated multiplication in GaAs p1-i-n1 APDs has fur-\nther shown that the reduction in F with decreasing w is in-\ndependent of the type of injected carrier. This phenomenon\nhas also been reported in other III–V semiconductors, such\nas AlxGa12xAs (0,x,0.45)5,6 and InP.7\nIt is apparent that the conventional noise model,1 which\nassumes that impact ionization is a continuous, local process\nand depends only on the local electric ﬁeld, is not applicable\nin thin structures. This is because nonlocal effects, such as\ndead space and drift velocity overshoot, become signiﬁcant\nin these devices. A newly generated carrier must traverse the\ndead space in order to gain sufﬁcient energy from the electric\nﬁeld to enable it to initiate an ionization event. If this dis-\ntance becomes comparable with the length of multiplication\nregion, or with the mean distance between ionization events,\nthen the impact ionization probability of a carrier is no\nlonger independent of its history. Thus it is important to use\nphysical device models based on realistic carrier transport\nphysics, such as Monte Carlo ~MC! models, to investigate\nthe avalanche multiplication and noise in thin APDs. Such a\nsimulation naturally includes the random variations in carrier\nmultiplication and thus takes into account the mechanisms\nresponsible for the low multiplication noise in thin devices.\nIn a previous study,8 we used an analytical-band MC\n~AMC! model to perform fast but qualitative studies of the\ndependence of F on w in thin GaAs APDs. This relatively\nsimple model was only able to treat electron transport in\nGaAs realistically up to 2 eV and the impact ionization pro-\ncess was treated as a ‘‘black box.’’ 9 Nevertheless, the simu-\nlated results are consistent with the measurements,3,4 in\nwhich F decreases as w is reduced from 1.0 to 0.05 mm, for\nboth electron and hole initiated multiplication. This low\nnoise behavior is attributed to the higher operating electric\nﬁeld needed in thin devices, which causes the probability\ndistribution functions ~PDFs! for both electron and hole ion-\nization path lengths to change from the conventionally as-\nsumed local exponential shape and to exhibit a strong dead\na!Electronic mail: dsong@mmu.edu.my\nJOURNAL OF APPLIED PHYSICS\nVOLUME 87, NUMBER 11\n1 JUNE 2000\n7885\n0021-8979/2000/87(11)/7885/7/$17.00\n© 2000 American Institute of Physics\n 02 November 2026 15:23:58\n",
+      "blocks": [
+        [
+          51.5620002746582,
+          46.79218292236328,
+          480.7455749511719,
+          81.99264526367188,
+          "Full band Monte Carlo modeling of impact ionization, avalanche\nmultiplication, and noise in submicron GaAs p¿-i-n¿ diodes\n",
+          0,
+          0
+        ],
+        [
+          87.48300170898438,
+          85.0141372680664,
+          138.6013641357422,
+          99.74642181396484,
+          "D. S. Onga)\n",
+          1,
+          0
+        ],
+        [
+          87.48300170898438,
+          98.2010498046875,
+          452.8457946777344,
+          109.1656265258789,
+          "Faculty of Engineering, Multimedia University, Cyberjaya 63100, Selangor Darul Ehsan, Malaysia\n",
+          2,
+          0
+        ],
+        [
+          87.48300170898438,
+          112.97763061523438,
+          487.6756286621094,
+          146.0842742919922,
+          "K. F. Li, S. A. Plimmer, G. J. Rees, J. P. R. David, and P. N. Robson\nDepartment of Electronic and Electrical Engineering, University of Shefﬁeld, Mappin Street, Sheffield S1 3JD,\nUnited Kingdom\n",
+          3,
+          0
+        ],
+        [
+          87.48300170898438,
+          150.11517333984375,
+          377.2760314941406,
+          163.4258270263672,
+          "~Received 13 December 1999; accepted for publication 3 March 2000!\n",
+          4,
+          0
+        ],
+        [
+          87.48080444335938,
+          168.0755615234375,
+          487.6531066894531,
+          289.1485595703125,
+          "A full-band Monte Carlo model is used to investigate the probability distribution functions of impact\nionization path length and impact ionization energy for electrons and holes in GaAs. The\nsimulations show that the soft ionization threshold energy in GaAs allows impact ionization to occur\nat energies much higher than the band gap. As a result, secondary carriers have a shorter dead space\nthan newly injected carriers. The ionization path length distributions narrow at higher ﬁelds,\nproducing a more deterministic impact ionization process in thin devices. The model is also used to\nsimulate avalanche multiplication and noise in submicron homojunction GaAs p1-i-n1 diodes. The\npredicted mean multiplication, ^M& and excess noise factor, F are in quantitative agreement with the\nexperimental results, in which F decreases as the length of multiplication region is reduced.\n© 2000 American Institute of Physics. @S0021-8979~00!08211-6#\n",
+          5,
+          0
+        ],
+        [
+          51.5620002746582,
+          317.6104736328125,
+          132.65296936035156,
+          330.6630554199219,
+          "I. INTRODUCTION\n",
+          6,
+          0
+        ],
+        [
+          51.562400817871094,
+          340.9581604003906,
+          297.0531311035156,
+          489.24908447265625,
+          "Avalanche multiplication by the process of impact ion-\nization is the fundamental mechanism responsible for the\noperation of avalanche photodetectors ~APDs!, key compo-\nnents in long-haul, high-bit-rate optical communication sys-\ntems. This gain mechanism provides the APD with an advan-\ntage over other semiconductor photodetectors, where the\nlowest detectable power is limited by the thermal noise of\nthe following ampliﬁer. However, in an APD an additional\nﬂuctuation is introduced into the measured current by the\ninherently random nature of the avalanche multiplication\nprocess.\nThis excess noise has been well modelled by McIntyre1\n",
+          7,
+          0
+        ],
+        [
+          51.561370849609375,
+          488.212158203125,
+          297.03839111328125,
+          636.010009765625,
+          "for long devices, in which the electron and hole ionization\nprobabilities can be assumed to depend only on the local\nelectric ﬁeld, E. According to this local, continuous noise\ntheory, the excess noise factor, F is determined by the ratio\nof the electron ~a! and hole ~b! ionization coefﬁcients and\nthe mean multiplication, ^M& and is independent of the\nlength, w of the multiplication region. For a particular value\nof ^M&, F is lower if b and a are unequal and if the carrier\ninitiating ionization has the larger coefﬁcient. It is well\nknown that as E increases a and b approach one another in\nmost III–V semiconductors,2 which should therefore in-\ncrease F in thin devices.1\n",
+          8,
+          0
+        ],
+        [
+          51.56101989746094,
+          630.630126953125,
+          297.0467224121094,
+          709.0421752929688,
+          "However, Hu et al.3 have shown that, for electron initi-\nated multiplication, F decreases as w is reduced below one\nmicron. A study by Li et al.4 on both pure electron and pure\nhole initiated multiplication in GaAs p1-i-n1 APDs has fur-\nther shown that the reduction in F with decreasing w is in-\ndependent of the type of injected carrier. This phenomenon\n",
+          9,
+          0
+        ],
+        [
+          314.980224609375,
+          317.743896484375,
+          560.4421997070312,
+          344.6687927246094,
+          "has also been reported in other III–V semiconductors, such\nas AlxGa12xAs (0,x,0.45)5,6 and InP.7\n",
+          10,
+          0
+        ],
+        [
+          51.5620002746582,
+          338.24517822265625,
+          560.46923828125,
+          736.9954833984375,
+          "It is apparent that the conventional noise model,1 which\nassumes that impact ionization is a continuous, local process\nand depends only on the local electric ﬁeld, is not applicable\nin thin structures. This is because nonlocal effects, such as\ndead space and drift velocity overshoot, become signiﬁcant\nin these devices. A newly generated carrier must traverse the\ndead space in order to gain sufﬁcient energy from the electric\nﬁeld to enable it to initiate an ionization event. If this dis-\ntance becomes comparable with the length of multiplication\nregion, or with the mean distance between ionization events,\nthen the impact ionization probability of a carrier is no\nlonger independent of its history. Thus it is important to use\nphysical device models based on realistic carrier transport\nphysics, such as Monte Carlo ~MC! models, to investigate\nthe avalanche multiplication and noise in thin APDs. Such a\nsimulation naturally includes the random variations in carrier\nmultiplication and thus takes into account the mechanisms\nresponsible for the low multiplication noise in thin devices.\nIn a previous study,8 we used an analytical-band MC\n~AMC! model to perform fast but qualitative studies of the\ndependence of F on w in thin GaAs APDs. This relatively\nsimple model was only able to treat electron transport in\nGaAs realistically up to 2 eV and the impact ionization pro-\ncess was treated as a ‘‘black box.’’ 9 Nevertheless, the simu-\nlated results are consistent with the measurements,3,4 in\nwhich F decreases as w is reduced from 1.0 to 0.05 mm, for\nboth electron and hole initiated multiplication. This low\nnoise behavior is attributed to the higher operating electric\nﬁeld needed in thin devices, which causes the probability\ndistribution functions ~PDFs! for both electron and hole ion-\nization path lengths to change from the conventionally as-\nsumed local exponential shape and to exhibit a strong dead\na!Electronic mail: dsong@mmu.edu.my\n",
+          11,
+          0
+        ],
+        [
+          51.562015533447266,
+          24.429733276367188,
+          560.4695434570312,
+          35.077720642089844,
+          "JOURNAL OF APPLIED PHYSICS\nVOLUME 87, NUMBER 11\n1 JUNE 2000\n",
+          12,
+          0
+        ],
+        [
+          51.56201171875,
+          749.618408203125,
+          560.4591674804688,
+          760.5856323242188,
+          "7885\n0021-8979/2000/87(11)/7885/7/$17.00\n© 2000 American Institute of Physics\n",
+          13,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 02 November 2026 15:23:58\n",
+          14,
+          0
+        ]
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "captions": [
+        {
+          "number": 1,
+          "text_excerpt": "FIG. 1. Mean drift velocity as a function of electric ﬁeld. The symbols are\nthe FMC results and lines are the measurements.\nTABLE I. Parameters for electron and hole phonon scattering processes.\nOther physical parameters are as reported in Ref. 9.\nConduction bands\nValence bands\nOptical phonon coupling\n1.7531010 eV m21\n6.031010 eV m21\nOptical phonon energy\n33 meV\n33 meV\nAcoustic phonon coupling\n5.0 eV\n5.0 eV\nTABLE II. Parameters for electron and hole impact ionization rates.\nParameters\nConduction bands\nValence bands\n«th\n1\n1.51 eV\n1.6 eV\nP1\n5.03109 eV2g s21\n7.031010 eV2g s21\ng1\n4.0\n4.0\n«th\n2\n2.0 eV\n1.424 eV\nP2\n2.031011 eV2g s21\n1.531012 eV2g s21\ng2\n6.0\n4.0\n7886\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n"
+        }
+      ],
+      "text": "space effect. The even simpler PDF model of a hard thresh-\nold dead space followed by exponential decay, as described\nin the semianalytical model of Hayat et al.,10 has been used\nsuccessfully by Li et al.4 in a ﬁtting procedure to describe F\nand ^M& in thin GaAs p1-i-n1 and n1-i-p1 diodes.\nIn this work a detailed study of the low avalanche noise\nbehavior in thin GaAs devices is performed using a more\nadvanced MC model. This model employs a realistic band\nstructure and is therefore able to treat high ﬁeld carrier trans-\nport more accurately than the AMC model used in the pre-\nvious work. We use the model to generate the PDFs of elec-\ntron and hole ionization path lengths in order to examine the\narguments put forward in the previous study8 to explain the\nlow noise behavior observed in thin devices. The effect on\nthe ionization path length PDFs of excess energy distributed\namong the secondary carriers is also be studied. This full-\nband model is very computationally intensive and for this\nreason the simulation of avalanche multiplication and noise\nis only carried out in a limited number of cases for compari-\nson with the experimental results.\nII. THE FULL-BAND MONTE CARLO MODEL\nSeveral sophisticated full band MC models are described\nin the literature11–14 which treat the impact ionization pro-\ncess in GaAs accurately. However, none of them have been\nused to investigate the PDF of ionization path lengths as a\nfunction of applied electric ﬁeld. The full-band MC model\n~FMC! used in the present study is an extension of previous\nwork9 and so only a brief description of the model is offered\nhere. In this model the realistic full band structure of GaAs is\ncalculated from the empirical pseudopotential method as de-\nscribed by Cohen and Bergstresser.15 The form factors used\nin the calculation are taken from Fischetti.11 In the FMC\nsimulation only the ﬁrst two conduction and valence bands\nare included. The scattering processes considered for both\nelectrons and holes include acoustic, optical, and polar opti-\ncal phonon scattering. In the earlier full band model9 the\nKeldysh formula16 was used to represent the ionization rate\nabove threshold. Since this formula is only strictly applicable\nto parabolic bands it does not provide an accurate description\nof the softness of the threshold. Thus, ionization rates gen-\nerated from ﬁrst principles calculations12,13 are employed in\nthe present version of this model and the acoustic and non-\npolar optical deformation potentials are obtained from ﬁts to\nmeasured velocity-ﬁeld characteristics and to ionization co-\nefﬁcient data.\nThe acoustic and optical deformation potentials and the\noptical phonon energy used in the calculation are given in\nTable I. Figure 1 shows the FMC calculations of drift veloc-\nity as a function electric ﬁeld in GaAs. At high ﬁelds the\nelectron drift velocity is accurately represented, although the\nFMC model predicts a slightly lower drift velocity at low\nﬁelds ~,40 kV/cm! than the measurements of Houston and\nEvans.17 This small discrepancy is likely to have little effect\non the simulation of impact ionization which occurs at much\nhigher electric ﬁeld strengths. The predicted hole drift ve-\nlocities show good agreement with the available experimen-\ntal results.18\nIn the FMC model the impact ionization rates for both\nelectrons and holes in each band are obtained by performing\nempirical, isotropic power law ﬁts to the ﬁrst principles cal-\nculations by Jung et al.12 for electrons and by Oguzman\net al.13 for holes. The ﬁrst valence band ionization rate is\nobtained by ﬁts to those of heavy and light hole bands. The\nsecond valence band ionization rate is ﬁtted from the spin\nsplit-off band. The expression for ionization rate depends\nonly on carrier energy and is given by\n1/tii\nj ~«!5P j~«2«th\nj !g j,\n~1!\nwhere j is a band index. The values of the ionization thresh-\nold energies, «th\nj , the prefactors, P j , and the exponents, g j ,\nfor both electrons and holes in each band are listed in Table\nII. The integrated electron ionization and total phonon scat-\ntering rates are shown in Fig. 2. As can be seen the electron\nimpact ionization rate used in the present FMC model\nchanges less abruptly with energy, corresponding to a\n‘‘softer’’ threshold than the Keldysh model16 used in the\nprevious version. The hole ionization rate calculated from\nﬁrst principles ~not presented here! also shows similar char-\nacteristics.\nFIG. 1. Mean drift velocity as a function of electric ﬁeld. The symbols are\nthe FMC results and lines are the measurements.\nTABLE I. Parameters for electron and hole phonon scattering processes.\nOther physical parameters are as reported in Ref. 9.\nConduction bands\nValence bands\nOptical phonon coupling\n1.7531010 eV m21\n6.031010 eV m21\nOptical phonon energy\n33 meV\n33 meV\nAcoustic phonon coupling\n5.0 eV\n5.0 eV\nTABLE II. Parameters for electron and hole impact ionization rates.\nParameters\nConduction bands\nValence bands\n«th\n1\n1.51 eV\n1.6 eV\nP1\n5.03109 eV2g s21\n7.031010 eV2g s21\ng1\n4.0\n4.0\n«th\n2\n2.0 eV\n1.424 eV\nP2\n2.031011 eV2g s21\n1.531012 eV2g s21\ng2\n6.0\n4.0\n7886\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n",
+      "blocks": [
+        [
+          51.56037902832031,
+          49.236148834228516,
+          297.0506286621094,
+          290.04486083984375,
+          "space effect. The even simpler PDF model of a hard thresh-\nold dead space followed by exponential decay, as described\nin the semianalytical model of Hayat et al.,10 has been used\nsuccessfully by Li et al.4 in a ﬁtting procedure to describe F\nand ^M& in thin GaAs p1-i-n1 and n1-i-p1 diodes.\nIn this work a detailed study of the low avalanche noise\nbehavior in thin GaAs devices is performed using a more\nadvanced MC model. This model employs a realistic band\nstructure and is therefore able to treat high ﬁeld carrier trans-\nport more accurately than the AMC model used in the pre-\nvious work. We use the model to generate the PDFs of elec-\ntron and hole ionization path lengths in order to examine the\narguments put forward in the previous study8 to explain the\nlow noise behavior observed in thin devices. The effect on\nthe ionization path length PDFs of excess energy distributed\namong the secondary carriers is also be studied. This full-\nband model is very computationally intensive and for this\nreason the simulation of avalanche multiplication and noise\nis only carried out in a limited number of cases for compari-\nson with the experimental results.\n",
+          0,
+          0
+        ],
+        [
+          51.5620002746582,
+          302.13348388671875,
+          251.10830688476562,
+          315.1860656738281,
+          "II. THE FULL-BAND MONTE CARLO MODEL\n",
+          1,
+          0
+        ],
+        [
+          51.56044006347656,
+          319.5281677246094,
+          297.0561218261719,
+          656.1246337890625,
+          "Several sophisticated full band MC models are described\nin the literature11–14 which treat the impact ionization pro-\ncess in GaAs accurately. However, none of them have been\nused to investigate the PDF of ionization path lengths as a\nfunction of applied electric ﬁeld. The full-band MC model\n~FMC! used in the present study is an extension of previous\nwork9 and so only a brief description of the model is offered\nhere. In this model the realistic full band structure of GaAs is\ncalculated from the empirical pseudopotential method as de-\nscribed by Cohen and Bergstresser.15 The form factors used\nin the calculation are taken from Fischetti.11 In the FMC\nsimulation only the ﬁrst two conduction and valence bands\nare included. The scattering processes considered for both\nelectrons and holes include acoustic, optical, and polar opti-\ncal phonon scattering. In the earlier full band model9 the\nKeldysh formula16 was used to represent the ionization rate\nabove threshold. Since this formula is only strictly applicable\nto parabolic bands it does not provide an accurate description\nof the softness of the threshold. Thus, ionization rates gen-\nerated from ﬁrst principles calculations12,13 are employed in\nthe present version of this model and the acoustic and non-\npolar optical deformation potentials are obtained from ﬁts to\nmeasured velocity-ﬁeld characteristics and to ionization co-\nefﬁcient data.\nThe acoustic and optical deformation potentials and the\noptical phonon energy used in the calculation are given in\nTable I. Figure 1 shows the FMC calculations of drift veloc-\nity as a function electric ﬁeld in GaAs. At high ﬁelds the\n",
+          2,
+          0
+        ],
+        [
+          314.98040771484375,
+          273.52923583984375,
+          560.4744262695312,
+          370.65625,
+          "electron drift velocity is accurately represented, although the\nFMC model predicts a slightly lower drift velocity at low\nﬁelds ~,40 kV/cm! than the measurements of Houston and\nEvans.17 This small discrepancy is likely to have little effect\non the simulation of impact ionization which occurs at much\nhigher electric ﬁeld strengths. The predicted hole drift ve-\nlocities show good agreement with the available experimen-\ntal results.18\n",
+          3,
+          0
+        ],
+        [
+          314.98016357421875,
+          369.31915283203125,
+          560.4822998046875,
+          478.418212890625,
+          "In the FMC model the impact ionization rates for both\nelectrons and holes in each band are obtained by performing\nempirical, isotropic power law ﬁts to the ﬁrst principles cal-\nculations by Jung et al.12 for electrons and by Oguzman\net al.13 for holes. The ﬁrst valence band ionization rate is\nobtained by ﬁts to those of heavy and light hole bands. The\nsecond valence band ionization rate is ﬁtted from the spin\nsplit-off band. The expression for ionization rate depends\nonly on carrier energy and is given by\n",
+          4,
+          0
+        ],
+        [
+          331.9429931640625,
+          481.4491882324219,
+          560.4425048828125,
+          498.2157897949219,
+          "1/tii\nj ~«!5P j~«2«th\nj !g j,\n~1!\n",
+          5,
+          0
+        ],
+        [
+          314.9791564941406,
+          501.02484130859375,
+          560.4659423828125,
+          634.20166015625,
+          "where j is a band index. The values of the ionization thresh-\nold energies, «th\nj , the prefactors, P j , and the exponents, g j ,\nfor both electrons and holes in each band are listed in Table\nII. The integrated electron ionization and total phonon scat-\ntering rates are shown in Fig. 2. As can be seen the electron\nimpact ionization rate used in the present FMC model\nchanges less abruptly with energy, corresponding to a\n‘‘softer’’ threshold than the Keldysh model16 used in the\nprevious version. The hole ionization rate calculated from\nﬁrst principles ~not presented here! also shows similar char-\nacteristics.\n",
+          6,
+          0
+        ],
+        [
+          314.9800109863281,
+          233.6339569091797,
+          560.431396484375,
+          253.7605743408203,
+          "FIG. 1. Mean drift velocity as a function of electric ﬁeld. The symbols are\nthe FMC results and lines are the measurements.\n",
+          7,
+          0
+        ],
+        [
+          51.5620002746582,
+          675.0929565429688,
+          297.03558349609375,
+          695.7184448242188,
+          "TABLE I. Parameters for electron and hole phonon scattering processes.\nOther physical parameters are as reported in Ref. 9.\n",
+          8,
+          0
+        ],
+        [
+          159.231201171875,
+          704.0277099609375,
+          287.2193298339844,
+          714.6756591796875,
+          "Conduction bands\nValence bands\n",
+          9,
+          0
+        ],
+        [
+          51.56200408935547,
+          717.3179931640625,
+          292.0854797363281,
+          731.5068969726562,
+          "Optical phonon coupling\n1.7531010 eV m21\n6.031010 eV m21\n",
+          10,
+          0
+        ],
+        [
+          51.5620002746582,
+          730.8369750976562,
+          276.5841064453125,
+          751.46240234375,
+          "Optical phonon energy\n33 meV\n33 meV\nAcoustic phonon coupling\n5.0 eV\n5.0 eV\n",
+          11,
+          0
+        ],
+        [
+          314.9800109863281,
+          653.6829833984375,
+          539.3804931640625,
+          664.3309326171875,
+          "TABLE II. Parameters for electron and hole impact ionization rates.\n",
+          12,
+          0
+        ],
+        [
+          323.9142761230469,
+          672.6401977539062,
+          544.3820190429688,
+          683.2881469726562,
+          "Parameters\nConduction bands\nValence bands\n",
+          13,
+          0
+        ],
+        [
+          337.1939392089844,
+          688.4228515625,
+          551.5055541992188,
+          710.8951416015625,
+          "«th\n1\n1.51 eV\n1.6 eV\nP1\n5.03109 eV2g s21\n7.031010 eV2g s21\n",
+          14,
+          0
+        ],
+        [
+          337.0726013183594,
+          709.60498046875,
+          551.5055541992188,
+          741.7391357421875,
+          "g1\n4.0\n4.0\n«th\n2\n2.0 eV\n1.424 eV\nP2\n2.031011 eV2g s21\n1.531012 eV2g s21\n",
+          15,
+          0
+        ],
+        [
+          337.0726013183594,
+          740.448974609375,
+          525.6519165039062,
+          752.4481201171875,
+          "g2\n6.0\n4.0\n",
+          16,
+          0
+        ],
+        [
+          51.57855224609375,
+          25.219337463378906,
+          562.2960815429688,
+          36.219444274902344,
+          "7886\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n",
+          17,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 02 November 2026 15:23:58\n",
+          18,
+          0
+        ]
+      ],
+      "rendered": "rendered/gaas-p03.png"
+    },
+    {
+      "pdf_page": 4,
+      "captions": [
+        {
+          "number": 2,
+          "text_excerpt": "FIG. 2. The FMC integrated electron impact ionization ~bold line! and pho-\nnon scattering ~solid line! rates as a function of energy. The dashed line\nrepresents the electron ionization rate used in the previous model, which is\ncalculated from the Keldysh formula.\nFIG. 3. Electron and hole ionization coefﬁcients as a function of inverse\nelectric ﬁeld. The symbols are generated from the FMC model. The solid\n~a! and dotted ~b! lines represent the experimental measurements ~Refs. 2\nand 19!.\nFIG. 4. Variation of the electric ﬁeld across a device with intrinsic region\nlength of 0.1 mm with cladding doping of p15n15131018 cm23. The\nreverse bias is 6.8 V and the built in voltage is assumed to be 1.2 V.\n7887\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n"
+        },
+        {
+          "number": 3,
+          "text_excerpt": "FIG. 3. Electron and hole ionization coefﬁcients as a function of inverse\nelectric ﬁeld. The symbols are generated from the FMC model. The solid\n~a! and dotted ~b! lines represent the experimental measurements ~Refs. 2\nand 19!.\nFIG. 4. Variation of the electric ﬁeld across a device with intrinsic region\nlength of 0.1 mm with cladding doping of p15n15131018 cm23. The\nreverse bias is 6.8 V and the built in voltage is assumed to be 1.2 V.\n7887\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n"
+        },
+        {
+          "number": 4,
+          "text_excerpt": "FIG. 4. Variation of the electric ﬁeld across a device with intrinsic region\nlength of 0.1 mm with cladding doping of p15n15131018 cm23. The\nreverse bias is 6.8 V and the built in voltage is assumed to be 1.2 V.\n7887\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n"
+        }
+      ],
+      "text": "In performing the single carrier Monte Carlo simulations\nof electron and hole ionization coefﬁcients the carrier is\nplaced, for simplicity, at the bottom of conduction or valence\nband after each impact ionization event. The results are plot-\nted in Fig. 3 as a function of inverse electric ﬁeld. Because\nthe simulation is so time consuming at very low ﬁelds only\nthe ionization coefﬁcients at electric ﬁelds higher than 300\nkV/cm are calculated. At the lower ﬁelds the simulated re-\nsults are in good agreement with the measurements of Bul-\nman et al.2 for both electron and hole initiated ionization.\nThe predicted hole ionization coefﬁcient is always smaller\nthan the electron coefﬁcient, even up to 1 MV/cm, in agree-\nment with the current multiplication measurements of Plim-\nmer et al.20 in thin GaAs devices.\nIII. SIMULATION RESULTS & DISCUSSION\nA. Avalanche multiplication and noise\nThe FMC simulation of avalanche multiplication and\nnoise in a p1-i-n1 diode is performed following the ap-\nproach described in Ref. 8. In the simulation a carrier is\ninjected ‘‘cool’’ into the high ﬁeld region and after an ion-\nizing collision the excess energy is distributed randomly\namong the two newly generated carriers and the impacting\ncarrier. The momenta of these carriers are chosen randomly\naccording to the density of states in the ﬁrst conduction or\nvalence band. The motions of both the primary carrier and of\nthe carriers generated subsequently are considered simulta-\nneously within the MC framework and the numerical experi-\nment proceeds until all carriers have left the multiplication\nregion. The multiplication, M, for such a trial is given by the\ntotal number of carriers, of the type injected, which exit on\nthe far side. By repeating the procedure for many trials, ^M&,\n^M 2&, and F5^M 2&/^M&2 can be calculated.\nThe potential across the p1-i-n1 structure is not treated\nself-consistently, since carrier densities are assumed low, but\nthe electric ﬁeld proﬁle is obtained by solving Poisson’s\nequation\nwithin\nthe\ndepletion\napproximation\nfor\na\n1\n31018 cm23 doping density in the p1 and n1 regions, falling\nabruptly to zero in the undoped i region. A typical electric\nﬁeld proﬁle in a device with an i region 0.1 mm long is\nshown in Fig. 4. The simulations of ^M& and F are only\nperformed in very thin devices at 300 K owing to the con-\nsiderable computation time required in this FMC model. The\nsimulated electron and hole initiated multiplication results\nare shown as a function of applied bias for i-region lengths\nof 0.1 and 0.2 mm in Fig. 5. The experimental results of Li\net al.4 for electron and hole initiated ionization and of Hu\net al.3 for electron initiated ionization only are also shown in\nthe ﬁgure for comparison. The discrepancies between the\nmeasured results are due to different doping densities in the\ncladding layers (1–531018 cm23) of these devices. For the\n0.1 mm device, the FMC model results are in good agree-\nment with the measurements of Hu et al.3 for ^M& larger than\n3 but are slightly higher near the onset of the multiplication.\nIn the measured device the cladding doping levels are close\nto those used in our model. Our simulated results require a\nlarger applied bias in order to obtain the same value of ^M& in\nFIG. 2. The FMC integrated electron impact ionization ~bold line! and pho-\nnon scattering ~solid line! rates as a function of energy. The dashed line\nrepresents the electron ionization rate used in the previous model, which is\ncalculated from the Keldysh formula.\nFIG. 3. Electron and hole ionization coefﬁcients as a function of inverse\nelectric ﬁeld. The symbols are generated from the FMC model. The solid\n~a! and dotted ~b! lines represent the experimental measurements ~Refs. 2\nand 19!.\nFIG. 4. Variation of the electric ﬁeld across a device with intrinsic region\nlength of 0.1 mm with cladding doping of p15n15131018 cm23. The\nreverse bias is 6.8 V and the built in voltage is assumed to be 1.2 V.\n7887\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n",
+      "blocks": [
+        [
+          51.56159591674805,
+          323.1511535644531,
+          297.0513000488281,
+          492.11822509765625,
+          "In performing the single carrier Monte Carlo simulations\nof electron and hole ionization coefﬁcients the carrier is\nplaced, for simplicity, at the bottom of conduction or valence\nband after each impact ionization event. The results are plot-\nted in Fig. 3 as a function of inverse electric ﬁeld. Because\nthe simulation is so time consuming at very low ﬁelds only\nthe ionization coefﬁcients at electric ﬁelds higher than 300\nkV/cm are calculated. At the lower ﬁelds the simulated re-\nsults are in good agreement with the measurements of Bul-\nman et al.2 for both electron and hole initiated ionization.\nThe predicted hole ionization coefﬁcient is always smaller\nthan the electron coefﬁcient, even up to 1 MV/cm, in agree-\nment with the current multiplication measurements of Plim-\nmer et al.20 in thin GaAs devices.\n",
+          0,
+          0
+        ],
+        [
+          314.9800109863281,
+          246.6534881591797,
+          507.1902770996094,
+          259.7060852050781,
+          "III. SIMULATION RESULTS & DISCUSSION\n",
+          1,
+          0
+        ],
+        [
+          314.9800109863281,
+          263.61614990234375,
+          487.7298583984375,
+          276.6687316894531,
+          "A. Avalanche multiplication and noise\n",
+          2,
+          0
+        ],
+        [
+          314.94000244140625,
+          280.7131652832031,
+          560.4834594726562,
+          760.9922485351562,
+          "The FMC simulation of avalanche multiplication and\nnoise in a p1-i-n1 diode is performed following the ap-\nproach described in Ref. 8. In the simulation a carrier is\ninjected ‘‘cool’’ into the high ﬁeld region and after an ion-\nizing collision the excess energy is distributed randomly\namong the two newly generated carriers and the impacting\ncarrier. The momenta of these carriers are chosen randomly\naccording to the density of states in the ﬁrst conduction or\nvalence band. The motions of both the primary carrier and of\nthe carriers generated subsequently are considered simulta-\nneously within the MC framework and the numerical experi-\nment proceeds until all carriers have left the multiplication\nregion. The multiplication, M, for such a trial is given by the\ntotal number of carriers, of the type injected, which exit on\nthe far side. By repeating the procedure for many trials, ^M&,\n^M 2&, and F5^M 2&/^M&2 can be calculated.\nThe potential across the p1-i-n1 structure is not treated\nself-consistently, since carrier densities are assumed low, but\nthe electric ﬁeld proﬁle is obtained by solving Poisson’s\nequation\nwithin\nthe\ndepletion\napproximation\nfor\na\n1\n31018 cm23 doping density in the p1 and n1 regions, falling\nabruptly to zero in the undoped i region. A typical electric\nﬁeld proﬁle in a device with an i region 0.1 mm long is\nshown in Fig. 4. The simulations of ^M& and F are only\nperformed in very thin devices at 300 K owing to the con-\nsiderable computation time required in this FMC model. The\nsimulated electron and hole initiated multiplication results\nare shown as a function of applied bias for i-region lengths\nof 0.1 and 0.2 mm in Fig. 5. The experimental results of Li\net al.4 for electron and hole initiated ionization and of Hu\net al.3 for electron initiated ionization only are also shown in\nthe ﬁgure for comparison. The discrepancies between the\nmeasured results are due to different doping densities in the\ncladding layers (1–531018 cm23) of these devices. For the\n0.1 mm device, the FMC model results are in good agree-\nment with the measurements of Hu et al.3 for ^M& larger than\n3 but are slightly higher near the onset of the multiplication.\nIn the measured device the cladding doping levels are close\nto those used in our model. Our simulated results require a\nlarger applied bias in order to obtain the same value of ^M& in\n",
+          3,
+          0
+        ],
+        [
+          51.5620002746582,
+          254.27598571777344,
+          297.0164794921875,
+          293.3598937988281,
+          "FIG. 2. The FMC integrated electron impact ionization ~bold line! and pho-\nnon scattering ~solid line! rates as a function of energy. The dashed line\nrepresents the electron ionization rate used in the previous model, which is\ncalculated from the Keldysh formula.\n",
+          4,
+          0
+        ],
+        [
+          51.5620002746582,
+          721.3579711914062,
+          297.0323791503906,
+          760.4425659179688,
+          "FIG. 3. Electron and hole ionization coefﬁcients as a function of inverse\nelectric ﬁeld. The symbols are generated from the FMC model. The solid\n~a! and dotted ~b! lines represent the experimental measurements ~Refs. 2\nand 19!.\n",
+          5,
+          0
+        ],
+        [
+          314.9800109863281,
+          181.07395935058594,
+          560.4466552734375,
+          211.04554748535156,
+          "FIG. 4. Variation of the electric ﬁeld across a device with intrinsic region\nlength of 0.1 mm with cladding doping of p15n15131018 cm23. The\nreverse bias is 6.8 V and the built in voltage is assumed to be 1.2 V.\n",
+          6,
+          0
+        ],
+        [
+          51.58453369140625,
+          25.219337463378906,
+          560.442626953125,
+          36.194236755371094,
+          "7887\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n",
+          7,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 02 November 2026 15:23:58\n",
+          8,
+          0
+        ]
+      ],
+      "rendered": "rendered/gaas-p04.png"
+    },
+    {
+      "pdf_page": 5,
+      "captions": [
+        {
+          "number": 5,
+          "text_excerpt": "FIG. 5. Electron and hole mean multiplication as a function of applied bias\nfor a p1-i-n1 diode. The circle and square symbols represent the FMC\nsimulated results for electron ~open symbols! and hole ~ﬁlled symbols! ini-\ntiated multiplication, respectively. The dashed ~electron! and dotted ~hole!\nlines are the experimental results of Li et al. ~Ref. 4! and the bold solid lines\nare the electron multiplication curve measured by Hu et al. ~Ref. 3!.\nFIG. 6. Excess noise factor as a function of mean electron initiated multi-\nplication for the p1-i-n1 diode. The circle and square symbols are the FMC\nsimulated results for 0.1 and 0.2 mm devices, respectively. The bold and\nnormal lines are measurements of Li et al. ~Ref. 4! ~dashed lines! and Hu\net al. ~Ref. 3! ~solid lines! for the 0.1 and 0.2 mm devices, respectively.\nFIG. 7. Excess noise factor as a function of mean hole initiated multiplica-\ntion. The circle and square symbols represent the FMC simulated results for\n0.1 and 0.2 mm devices, respectively. Solid and dashed lines represent cor-\nresponding measurements of Li et al. ~Ref. 4!.\n7888\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n"
+        },
+        {
+          "number": 6,
+          "text_excerpt": "FIG. 6. Excess noise factor as a function of mean electron initiated multi-\nplication for the p1-i-n1 diode. The circle and square symbols are the FMC\nsimulated results for 0.1 and 0.2 mm devices, respectively. The bold and\nnormal lines are measurements of Li et al. ~Ref. 4! ~dashed lines! and Hu\net al. ~Ref. 3! ~solid lines! for the 0.1 and 0.2 mm devices, respectively.\nFIG. 7. Excess noise factor as a function of mean hole initiated multiplica-\ntion. The circle and square symbols represent the FMC simulated results for\n0.1 and 0.2 mm devices, respectively. Solid and dashed lines represent cor-\nresponding measurements of Li et al. ~Ref. 4!.\n7888\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n"
+        },
+        {
+          "number": 7,
+          "text_excerpt": "FIG. 7. Excess noise factor as a function of mean hole initiated multiplica-\ntion. The circle and square symbols represent the FMC simulated results for\n0.1 and 0.2 mm devices, respectively. Solid and dashed lines represent cor-\nresponding measurements of Li et al. ~Ref. 4!.\n7888\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n"
+        }
+      ],
+      "text": "the measured 0.2 mm devices, consistent with the higher\ndoping densities used in these devices.\nThe excess noise factor, F, for each device is given in\nFig. 6 as a function of mean electron initiated multiplication.\nAlso shown in these ﬁgures are the measured results of Li\net al.4 and of Hu et al.3 Over the whole range of mean mul-\ntiplication, F decreases as the i-region length reduces. The\nFMC simulations also show a reduction in F for hole initi-\nated multiplication as the avalanche length decreases. This is\nshown in Fig. 7, together with the measurements of Li et al.4\non the n1-i-p1 diodes.\nThe success of this model in predicting ^M& in thin de-\nvices is mainly due to the accurate electron and hole ioniza-\ntion rate values used in the model and its ability to account\nrigorously for nonlocal effects. Moreover the model is able\nto reproduce measured avalanche noise for both pure elec-\ntron and pure hole injection. This suggests that the present\nMC model includes the important physics for describing the\nionization path length PDF, governed by the softness of ion-\nization threshold and the details of carrier-phonon scattering.\nB. Impact ionization characteristics\nIn the FMC simulation ionization path length PDFs are\ndetermined by following many ionization events for a given\ntype of carrier and logging the path lengths, l , required to\nachieve ionization into ﬁnely divided space bins to construct\na histogram. This is then scaled to obtain the probability\ndistribution function, P(l ) for the impact ionization path\nlength. P(l ) is normalized to unity since P(l )dl\nis the\nprobability that the carrier will ionize for the ﬁrst time in\ntraveling a distance between l\nand l 1dl , following the\nprevious ionization. In these calculations the excess energy\navailable after each ionization event is not taken into account\nand the resulting carriers are always placed at the bottom of\nthe lowest available band.\nFigure 8 shows the PDFs for electron and hole ionization\npath length at 300 K for electric ﬁelds, E5600 and 900\nkV/cm. Also shown in these ﬁgures are the corresponding\nmean values of ionization path length, ^l &, and the applied\nelectric ﬁelds. In general the PDF shapes are similar to those\ngenerated by the AMC model. After a dead space the curves\nrise rapidly from zero and reach a peak before decaying\nroughly exponentially. The mean ionization path length in-\ncreases with decreasing electric ﬁeld for both electron and\nhole initiated ionization. It is also clear that the increase in\n^l & is associated with a wider spread in the distribution func-\ntion. This results partly from the increased dead space and\npartly from the increase in the number of phonon scattering\nevents before ionizing. For electrons at 900 kV/cm, the FMC\nFIG. 5. Electron and hole mean multiplication as a function of applied bias\nfor a p1-i-n1 diode. The circle and square symbols represent the FMC\nsimulated results for electron ~open symbols! and hole ~ﬁlled symbols! ini-\ntiated multiplication, respectively. The dashed ~electron! and dotted ~hole!\nlines are the experimental results of Li et al. ~Ref. 4! and the bold solid lines\nare the electron multiplication curve measured by Hu et al. ~Ref. 3!.\nFIG. 6. Excess noise factor as a function of mean electron initiated multi-\nplication for the p1-i-n1 diode. The circle and square symbols are the FMC\nsimulated results for 0.1 and 0.2 mm devices, respectively. The bold and\nnormal lines are measurements of Li et al. ~Ref. 4! ~dashed lines! and Hu\net al. ~Ref. 3! ~solid lines! for the 0.1 and 0.2 mm devices, respectively.\nFIG. 7. Excess noise factor as a function of mean hole initiated multiplica-\ntion. The circle and square symbols represent the FMC simulated results for\n0.1 and 0.2 mm devices, respectively. Solid and dashed lines represent cor-\nresponding measurements of Li et al. ~Ref. 4!.\n7888\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n",
+      "blocks": [
+        [
+          51.56175994873047,
+          320.7551574707031,
+          297.0506286621094,
+          441.8282470703125,
+          "the measured 0.2 mm devices, consistent with the higher\ndoping densities used in these devices.\nThe excess noise factor, F, for each device is given in\nFig. 6 as a function of mean electron initiated multiplication.\nAlso shown in these ﬁgures are the measured results of Li\net al.4 and of Hu et al.3 Over the whole range of mean mul-\ntiplication, F decreases as the i-region length reduces. The\nFMC simulations also show a reduction in F for hole initi-\nated multiplication as the avalanche length decreases. This is\nshown in Fig. 7, together with the measurements of Li et al.4\n",
+          0,
+          0
+        ],
+        [
+          51.5620002746582,
+          436.52215576171875,
+          297.0418395996094,
+          477.7490234375,
+          "on the n1-i-p1 diodes.\nThe success of this model in predicting ^M& in thin de-\nvices is mainly due to the accurate electron and hole ioniza-\n",
+          1,
+          0
+        ],
+        [
+          314.982177734375,
+          312.219970703125,
+          560.4772338867188,
+          397.37225341796875,
+          "tion rate values used in the model and its ability to account\nrigorously for nonlocal effects. Moreover the model is able\nto reproduce measured avalanche noise for both pure elec-\ntron and pure hole injection. This suggests that the present\nMC model includes the important physics for describing the\nionization path length PDF, governed by the softness of ion-\nization threshold and the details of carrier-phonon scattering.\n",
+          2,
+          0
+        ],
+        [
+          314.9800109863281,
+          419.2834777832031,
+          475.62518310546875,
+          432.3360595703125,
+          "B. Impact ionization characteristics\n",
+          3,
+          0
+        ],
+        [
+          314.97857666015625,
+          436.38116455078125,
+          560.4784545898438,
+          761.003662109375,
+          "In the FMC simulation ionization path length PDFs are\ndetermined by following many ionization events for a given\ntype of carrier and logging the path lengths, l , required to\nachieve ionization into ﬁnely divided space bins to construct\na histogram. This is then scaled to obtain the probability\ndistribution function, P(l ) for the impact ionization path\nlength. P(l ) is normalized to unity since P(l )dl\nis the\nprobability that the carrier will ionize for the ﬁrst time in\ntraveling a distance between l\nand l 1dl , following the\nprevious ionization. In these calculations the excess energy\navailable after each ionization event is not taken into account\nand the resulting carriers are always placed at the bottom of\nthe lowest available band.\nFigure 8 shows the PDFs for electron and hole ionization\npath length at 300 K for electric ﬁelds, E5600 and 900\nkV/cm. Also shown in these ﬁgures are the corresponding\nmean values of ionization path length, ^l &, and the applied\nelectric ﬁelds. In general the PDF shapes are similar to those\ngenerated by the AMC model. After a dead space the curves\nrise rapidly from zero and reach a peak before decaying\nroughly exponentially. The mean ionization path length in-\ncreases with decreasing electric ﬁeld for both electron and\nhole initiated ionization. It is also clear that the increase in\n^l & is associated with a wider spread in the distribution func-\ntion. This results partly from the increased dead space and\npartly from the increase in the number of phonon scattering\nevents before ionizing. For electrons at 900 kV/cm, the FMC\n",
+          4,
+          0
+        ],
+        [
+          51.5620002746582,
+          240.2959442138672,
+          297.04388427734375,
+          298.7024841308594,
+          "FIG. 5. Electron and hole mean multiplication as a function of applied bias\nfor a p1-i-n1 diode. The circle and square symbols represent the FMC\nsimulated results for electron ~open symbols! and hole ~ﬁlled symbols! ini-\ntiated multiplication, respectively. The dashed ~electron! and dotted ~hole!\nlines are the experimental results of Li et al. ~Ref. 4! and the bold solid lines\nare the electron multiplication curve measured by Hu et al. ~Ref. 3!.\n",
+          5,
+          0
+        ],
+        [
+          51.5620002746582,
+          711.512939453125,
+          297.0307312011719,
+          760.4429321289062,
+          "FIG. 6. Excess noise factor as a function of mean electron initiated multi-\nplication for the p1-i-n1 diode. The circle and square symbols are the FMC\nsimulated results for 0.1 and 0.2 mm devices, respectively. The bold and\nnormal lines are measurements of Li et al. ~Ref. 4! ~dashed lines! and Hu\net al. ~Ref. 3! ~solid lines! for the 0.1 and 0.2 mm devices, respectively.\n",
+          6,
+          0
+        ],
+        [
+          314.9800109863281,
+          247.31394958496094,
+          560.4387817382812,
+          286.3985900878906,
+          "FIG. 7. Excess noise factor as a function of mean hole initiated multiplica-\ntion. The circle and square symbols represent the FMC simulated results for\n0.1 and 0.2 mm devices, respectively. Solid and dashed lines represent cor-\nresponding measurements of Li et al. ~Ref. 4!.\n",
+          7,
+          0
+        ],
+        [
+          51.57659912109375,
+          25.219337463378906,
+          562.2960815429688,
+          36.198020935058594,
+          "7888\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n",
+          8,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 02 November 2026 15:23:58\n",
+          9,
+          0
+        ]
+      ],
+      "rendered": "rendered/gaas-p05.png"
+    },
+    {
+      "pdf_page": 6,
+      "captions": [
+        {
+          "number": 8,
+          "text_excerpt": "FIG. 8. Probability distribution functions, P(l ) of ~a! electron and ~b! hole\nionization path lengths for E5600 and 900 kV/cm.\nFIG. 9. The mean electron and hole initiated ionization energy as a function\nof applied electric ﬁeld calculated using the FMC model.\nFIG. 10. Probability distribution functions, P(«) of ~a! electron and ~b! hole\nionization energy for E5600 and 900 kV/cm.\n7889\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n"
+        },
+        {
+          "number": 9,
+          "text_excerpt": "FIG. 9. The mean electron and hole initiated ionization energy as a function\nof applied electric ﬁeld calculated using the FMC model.\nFIG. 10. Probability distribution functions, P(«) of ~a! electron and ~b! hole\nionization energy for E5600 and 900 kV/cm.\n7889\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n"
+        },
+        {
+          "number": 10,
+          "text_excerpt": "FIG. 10. Probability distribution functions, P(«) of ~a! electron and ~b! hole\nionization energy for E5600 and 900 kV/cm.\n7889\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n"
+        }
+      ],
+      "text": "model predicts more than a hundred phonon scattering\nevents per average ionization path length and this doubles at\n600 kV/cm.\nOwing to the soft threshold used in the FMC model, in\nwhich the ionization rate only becomes effective at high en-\nergies, the average carrier impact ionization energy is found\nto be much larger than the band gap. Figure 9 shows that the\nelectron and hole mean ionization energies are about 4.0 eV\nin the range of electric ﬁelds E5335 kV/cm to 1 MV/cm.\nElectrons ionize at a rather higher mean energy than holes\nover the investigated ﬁeld range. A small increase in the\nmean ionization energy ~; 0.5 eV! is observed for both elec-\ntrons and holes as the electric ﬁeld increases from 335 to 1\nMV/cm. Thus, in this FMC model a particularly important\nfeature is that after an ionization event the ﬁnal state energies\nof both the impacting and daughter carriers can be signiﬁcant\nand must be taken into account.\nThe PDFs of electron and hole ionization energy for\nelectric ﬁelds of E5600 and 900 kV/cm are shown in Fig.\n10. Also shown in this ﬁgure are the corresponding mean\nionization energies. The ionization probability starts to rise at\nabout the same energy, around 3.0 eV for electron initiated\nionization and 2.0 eV for hole initiated ionization, indepen-\ndent of electric ﬁeld. This shows that the number of carriers\nreaching these energies at 600 and 900 kV/cm is very similar\nand the ionization probability depends strongly on the ratios\nof impact ionization to phonon scattering rates, which are\nﬁeld independent. This also indicates that the electron and\nhole ionization rates become effective at energies above 3.0\nand 2.0 eV, respectively. The electron phonon scattering rate\nFIG. 8. Probability distribution functions, P(l ) of ~a! electron and ~b! hole\nionization path lengths for E5600 and 900 kV/cm.\nFIG. 9. The mean electron and hole initiated ionization energy as a function\nof applied electric ﬁeld calculated using the FMC model.\nFIG. 10. Probability distribution functions, P(«) of ~a! electron and ~b! hole\nionization energy for E5600 and 900 kV/cm.\n7889\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n",
+      "blocks": [
+        [
+          51.56199645996094,
+          460.2371520996094,
+          297.05474853515625,
+          760.914306640625,
+          "model predicts more than a hundred phonon scattering\nevents per average ionization path length and this doubles at\n600 kV/cm.\nOwing to the soft threshold used in the FMC model, in\nwhich the ionization rate only becomes effective at high en-\nergies, the average carrier impact ionization energy is found\nto be much larger than the band gap. Figure 9 shows that the\nelectron and hole mean ionization energies are about 4.0 eV\nin the range of electric ﬁelds E5335 kV/cm to 1 MV/cm.\nElectrons ionize at a rather higher mean energy than holes\nover the investigated ﬁeld range. A small increase in the\nmean ionization energy ~; 0.5 eV! is observed for both elec-\ntrons and holes as the electric ﬁeld increases from 335 to 1\nMV/cm. Thus, in this FMC model a particularly important\nfeature is that after an ionization event the ﬁnal state energies\nof both the impacting and daughter carriers can be signiﬁcant\nand must be taken into account.\nThe PDFs of electron and hole ionization energy for\nelectric ﬁelds of E5600 and 900 kV/cm are shown in Fig.\n10. Also shown in this ﬁgure are the corresponding mean\nionization energies. The ionization probability starts to rise at\nabout the same energy, around 3.0 eV for electron initiated\nionization and 2.0 eV for hole initiated ionization, indepen-\ndent of electric ﬁeld. This shows that the number of carriers\nreaching these energies at 600 and 900 kV/cm is very similar\n",
+          0,
+          0
+        ],
+        [
+          314.981201171875,
+          285.557373046875,
+          560.454345703125,
+          346.762451171875,
+          "and the ionization probability depends strongly on the ratios\nof impact ionization to phonon scattering rates, which are\nﬁeld independent. This also indicates that the electron and\nhole ionization rates become effective at energies above 3.0\nand 2.0 eV, respectively. The electron phonon scattering rate\n",
+          1,
+          0
+        ],
+        [
+          51.5620002746582,
+          416.700927734375,
+          297.0030212402344,
+          437.1931457519531,
+          "FIG. 8. Probability distribution functions, P(l ) of ~a! electron and ~b! hole\nionization path lengths for E5600 and 900 kV/cm.\n",
+          2,
+          0
+        ],
+        [
+          314.9800109863281,
+          244.07395935058594,
+          560.4306640625,
+          264.2005920410156,
+          "FIG. 9. The mean electron and hole initiated ionization energy as a function\nof applied electric ﬁeld calculated using the FMC model.\n",
+          3,
+          0
+        ],
+        [
+          314.9800109863281,
+          739.949951171875,
+          560.4354248046875,
+          760.442138671875,
+          "FIG. 10. Probability distribution functions, P(«) of ~a! electron and ~b! hole\nionization energy for E5600 and 900 kV/cm.\n",
+          4,
+          0
+        ],
+        [
+          51.5740966796875,
+          25.219337463378906,
+          560.4321899414062,
+          36.219322204589844,
+          "7889\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n",
+          5,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 02 November 2026 15:23:58\n",
+          6,
+          0
+        ]
+      ],
+      "rendered": "rendered/gaas-p06.png"
+    },
+    {
+      "pdf_page": 7,
+      "captions": [
+        {
+          "number": 11,
+          "text_excerpt": "FIG. 11. Probability distribution, P(l ) of electron ionization path length for\n~a! E5600 and ~b! 900 kV/cm. The solid and dotted lines represent the\nprimary and secondary ionization path length PDFs, respectively.\n7890\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n"
+        }
+      ],
+      "text": "peaks at around 2 eV ~Fig. 2! as a result of the large density\nof states in the ﬁrst conduction band. In reality, there is only\na small region of k space in the ﬁrst conduction band that\nallows impact ionization while satisfying the conditions of\nenergy and momentum conservation.12 Thus in most ioniza-\ntion events an electron needs to overcome the frequent pho-\nnon scattering in the ﬁrst conduction band before being scat-\ntered to the higher band, where it most probably impact\nionizes. Although electrons have a higher effective ioniza-\ntion energy than holes, the electron ionization probability\nincreases faster with energy than for holes because of the\nlarge density of ﬁnal states available in the second conduc-\ntion band. At higher ﬁelds more ionization events occur at\nenergies greater than 4.0 eV for both electron and hole initi-\nated ionization because more carriers are able to reach higher\nenergies before impact ionizing. This increases the mean ion-\nization energy slightly, but the effect on the mean ionization\npath length is more signiﬁcant. For example, the electron\nmean ionization path length at 600 kV/cm is equal to 0.131\nmm but this decreases to 0.069 mm at 900 kV/cm.\nA wide spread of impact ionization energies, from about\n3 eV to more than 5 eV, is found for electron initiated ion-\nization in the range E5600 and 900 kV/cm. The PDF of\nhole impact ionization energy at these electric ﬁelds shows\nan even broader distribution, from about 2.0 eV to more than\n5.0 eV. It follows that the secondary carriers resulting from\neither electron or hole initiated ionization may have energies\nof up to 1 eV or more, since energy conservation requires\nthat\n«sf\n1 1«sf\n2 1«si5«i2«g ,\n~2!\nwhere «g is the band gap energy, «i is the impacting carrier’s\nenergy and the ﬁnal state energies of the two newly gener-\nated carriers and the impacting carrier are represented by «sf\nand «si , respectively. In principle, «sf\n1 , «sf\n2 , and «si are usu-\nally not equal but the excess energy after an ionization, D«\n5«i2«g is distributed among the ﬁnal states according to\nthe conservation of crystal momentum. In the present study\nthe carrier energy after the impact ionization process is as-\nsumed to be equal to 1/3 of the excess energy and its ﬁnal\nstate is selected randomly according to the density of states\nin the ﬁrst conduction or valence band. This simple treatment\nof secondary carriers is considered to be reasonable since\nmost impact ionization events occur at high energies and are\nalmost independent of the ionizing carrier’s wave vector.12\nThe secondary electron ionization path length PDFs at\nelectric ﬁelds E5600 and 900 kV/cm are shown in Fig. 11.\nFor comparison the primary electron ionization path length\nPDF simulated using a cold initial electron from Fig. 8 is\nalso shown for the same electric ﬁelds. Although the general\nshapes of primary and secondary electron PDFs are similar\nthe dead space of the secondary electron is reduced. It is\nreasonable that an energetic electron should reach threshold\nenergy after traveling a shorter distance along the ﬁeld than a\ncold electron. In order to investigate the strength of this ef-\nfect we deﬁne an effective dead space, d* as the distance\nafter which the probability reaches half of its peak value. At\n600 kV/cm the secondary electron’s excess energy reduces\nd* by about 17.5% from its primary value. This reduction\nincreases to about 23% as the electric ﬁeld increases to 900\nkV/cm, so that the effects of secondary carrier energy be-\ncome more signiﬁcant at higher ﬁelds. Thus in thin devices\nprimary carriers which are injected cool into the high ﬁeld\nregion have a longer mean ionization path length than the\nsubsequently generated carriers. Nevertheless, the dead space\nof the secondary carriers predicted by the FMC model is still\nlonger than that previously used in the the random path\nlength ~RPL! model21 and the Hayat et al. model10 or even\nthat generated from the AMC model.8 This is because the\nmean ionization energies for electrons and holes in the FMC\nmodel are almost twice those used in these simpler models\n(Eth;2 eV). As has been mentioned, these simpler models\ncan also reproduce the experimental results for both ^M& and\nF in thin devices, even with their shorter dead spaces. One\nreason for this may be that the effect of the cladding layer\ndepletion was ignored in these simpler models, leading to an\nerroneously high assumption for the electric ﬁeld. Another\nmay be that for higher multiplication values the secondary\ncarriers, whose dead space is shorter, dominate the ionization\nprocess. However, a more detailed investigation into these\nsimpler models is required to answer this fully.\nIV. CONCLUSION\nA full-band Monte Carlo model has been used to study\nmultiplication noise in thin GaAs p1-i-n1 diodes. The\nmodel successfully predicts ^M& and F for both electron and\nhole initiated multiplication in 0.1 and 0.2 mm devices. We\nhave used the model to generate ionization path length PDFs\nfor both electrons and holes. It is found that the majority of\ncarriers impact ionize at energies much higher than the band\nFIG. 11. Probability distribution, P(l ) of electron ionization path length for\n~a! E5600 and ~b! 900 kV/cm. The solid and dotted lines represent the\nprimary and secondary ionization path length PDFs, respectively.\n7890\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n",
+      "blocks": [
+        [
+          51.008201599121094,
+          49.236148834228516,
+          297.05279541015625,
+          397.80621337890625,
+          "peaks at around 2 eV ~Fig. 2! as a result of the large density\nof states in the ﬁrst conduction band. In reality, there is only\na small region of k space in the ﬁrst conduction band that\nallows impact ionization while satisfying the conditions of\nenergy and momentum conservation.12 Thus in most ioniza-\ntion events an electron needs to overcome the frequent pho-\nnon scattering in the ﬁrst conduction band before being scat-\ntered to the higher band, where it most probably impact\nionizes. Although electrons have a higher effective ioniza-\ntion energy than holes, the electron ionization probability\nincreases faster with energy than for holes because of the\nlarge density of ﬁnal states available in the second conduc-\ntion band. At higher ﬁelds more ionization events occur at\nenergies greater than 4.0 eV for both electron and hole initi-\nated ionization because more carriers are able to reach higher\nenergies before impact ionizing. This increases the mean ion-\nization energy slightly, but the effect on the mean ionization\npath length is more signiﬁcant. For example, the electron\nmean ionization path length at 600 kV/cm is equal to 0.131\nmm but this decreases to 0.069 mm at 900 kV/cm.\nA wide spread of impact ionization energies, from about\n3 eV to more than 5 eV, is found for electron initiated ion-\nization in the range E5600 and 900 kV/cm. The PDF of\nhole impact ionization energy at these electric ﬁelds shows\nan even broader distribution, from about 2.0 eV to more than\n5.0 eV. It follows that the secondary carriers resulting from\neither electron or hole initiated ionization may have energies\nof up to 1 eV or more, since energy conservation requires\nthat\n",
+          0,
+          0
+        ],
+        [
+          68.52381134033203,
+          402.5614013671875,
+          297.02197265625,
+          419.86480712890625,
+          "«sf\n1 1«sf\n2 1«si5«i2«g ,\n~2!\n",
+          1,
+          0
+        ],
+        [
+          51.56059265136719,
+          424.18316650390625,
+          297.0560607910156,
+          593.2806396484375,
+          "where «g is the band gap energy, «i is the impacting carrier’s\nenergy and the ﬁnal state energies of the two newly gener-\nated carriers and the impacting carrier are represented by «sf\nand «si , respectively. In principle, «sf\n1 , «sf\n2 , and «si are usu-\nally not equal but the excess energy after an ionization, D«\n5«i2«g is distributed among the ﬁnal states according to\nthe conservation of crystal momentum. In the present study\nthe carrier energy after the impact ionization process is as-\nsumed to be equal to 1/3 of the excess energy and its ﬁnal\nstate is selected randomly according to the density of states\nin the ﬁrst conduction or valence band. This simple treatment\nof secondary carriers is considered to be reasonable since\nmost impact ionization events occur at high energies and are\nalmost independent of the ionizing carrier’s wave vector.12\n",
+          2,
+          0
+        ],
+        [
+          51.56144714355469,
+          591.9431762695312,
+          297.0611267089844,
+          760.9098510742188,
+          "The secondary electron ionization path length PDFs at\nelectric ﬁelds E5600 and 900 kV/cm are shown in Fig. 11.\nFor comparison the primary electron ionization path length\nPDF simulated using a cold initial electron from Fig. 8 is\nalso shown for the same electric ﬁelds. Although the general\nshapes of primary and secondary electron PDFs are similar\nthe dead space of the secondary electron is reduced. It is\nreasonable that an energetic electron should reach threshold\nenergy after traveling a shorter distance along the ﬁeld than a\ncold electron. In order to investigate the strength of this ef-\nfect we deﬁne an effective dead space, d* as the distance\nafter which the probability reaches half of its peak value. At\n600 kV/cm the secondary electron’s excess energy reduces\nd* by about 17.5% from its primary value. This reduction\n",
+          3,
+          0
+        ],
+        [
+          314.97906494140625,
+          381.50335693359375,
+          560.4743041992188,
+          646.26025390625,
+          "increases to about 23% as the electric ﬁeld increases to 900\nkV/cm, so that the effects of secondary carrier energy be-\ncome more signiﬁcant at higher ﬁelds. Thus in thin devices\nprimary carriers which are injected cool into the high ﬁeld\nregion have a longer mean ionization path length than the\nsubsequently generated carriers. Nevertheless, the dead space\nof the secondary carriers predicted by the FMC model is still\nlonger than that previously used in the the random path\nlength ~RPL! model21 and the Hayat et al. model10 or even\nthat generated from the AMC model.8 This is because the\nmean ionization energies for electrons and holes in the FMC\nmodel are almost twice those used in these simpler models\n(Eth;2 eV). As has been mentioned, these simpler models\ncan also reproduce the experimental results for both ^M& and\nF in thin devices, even with their shorter dead spaces. One\nreason for this may be that the effect of the cladding layer\ndepletion was ignored in these simpler models, leading to an\nerroneously high assumption for the electric ﬁeld. Another\nmay be that for higher multiplication values the secondary\ncarriers, whose dead space is shorter, dominate the ionization\nprocess. However, a more detailed investigation into these\nsimpler models is required to answer this fully.\n",
+          4,
+          0
+        ],
+        [
+          314.9800109863281,
+          658.448486328125,
+          393.44525146484375,
+          671.5010375976562,
+          "IV. CONCLUSION\n",
+          5,
+          0
+        ],
+        [
+          314.9788818359375,
+          675.8431396484375,
+          560.4567260742188,
+          760.9956665039062,
+          "A full-band Monte Carlo model has been used to study\nmultiplication noise in thin GaAs p1-i-n1 diodes. The\nmodel successfully predicts ^M& and F for both electron and\nhole initiated multiplication in 0.1 and 0.2 mm devices. We\nhave used the model to generate ionization path length PDFs\nfor both electrons and holes. It is found that the majority of\ncarriers impact ionize at energies much higher than the band\n",
+          6,
+          0
+        ],
+        [
+          314.9800109863281,
+          332.16094970703125,
+          560.4492797851562,
+          362.1318054199219,
+          "FIG. 11. Probability distribution, P(l ) of electron ionization path length for\n~a! E5600 and ~b! 900 kV/cm. The solid and dotted lines represent the\nprimary and secondary ionization path length PDFs, respectively.\n",
+          7,
+          0
+        ],
+        [
+          51.580810546875,
+          25.219337463378906,
+          562.2960815429688,
+          36.201194763183594,
+          "7890\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n",
+          8,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 02 November 2026 15:23:58\n",
+          9,
+          0
+        ]
+      ],
+      "rendered": "rendered/gaas-p07.png"
+    },
+    {
+      "pdf_page": 8,
+      "captions": [],
+      "text": "gap. As a result secondary carriers have signiﬁcant excess\nenergy and thus their ionization path length PDF has a\nshorter dead space than that of the injected carriers. It is\ntherefore important to use a different ionization path length\nPDF for the primary and secondary carriers in any phenom-\nenological model to calculate multiplication and noise in thin\ndevices. Our simulation work also shows that the soft ion-\nization threshold in GaAs results in a longer dead space than\npreviously used in the literature.\nACKNOWLEDGMENTS\nThis work was supported by the Engineering and Physi-\ncal Science Research Council ~U.K.! under Grant GR/L\n71674. The authors are grateful to Dr. G. M. Dunn for pro-\nviding the full band Monte Carlo code.\n1R. J. McIntyre, IEEE Trans. Electron Devices ED-13, 164 ~1966!.\n2G. E. Bulman, V. M. Robbins, and G. E. Stillman, IEEE Trans. Electron\nDevices ED-32, 2454 ~1985!.\n3C. Hu, K. A. Anselm, B. G. Streetman, and J. C. Campbell, Appl. Phys.\nLett. 69, 3734 ~1996!.\n4K. F. Li, D. S. Ong, J. P. R. David, P. N. Robson, R. C. Tozer, G. J. Rees,\nand R. Grey, IEEE Trans. Electron Devices 45, 2102 ~1998!.\n5K. A. Anselm, P. Yuan, C. Hu, C. Lenox, H. Nile, G. Kinsey, J. C.\nCampbell, and B. G. Streetman, Appl. Phys. Lett. 71, 3883 ~1997!.\n6K. F. Li, D. S. Ong, J. P. R. David, R. C. Tozer, G. J. Rees, P. N. Robson,\nand R. Grey, IEE Proc.: Optoelectron. 146, 21 ~1999!.\n7K. F. Li, D. S. Ong, J. P. R. David, R. C. Tozer, G. J. Rees, C. C. Button,\nand P. N. Robson, Conference on Lasers and Electro-optics, Glasgow,\nUK, Sept. 1998 ~unpublished!.\n8D. S. Ong, K. F. Li, G. J. Rees, G. M. Dunn, J. P. R. David, and P. N.\nRobson, IEEE Trans. Electron Devices 45, 1804 ~1998!.\n9G. M. Dunn, G. J. Rees, J. P. R. David, S. A. Plimmer, and D. C. Herbert,\nSemicond. Sci. Technol. 12, 111 ~1997!.\n10M. M. Hayat, B. E. A. Saleh, and M. C. Tiech, IEEE Trans. Electron\nDevices ED-39, 546 ~1992!.\n11M. V. Fischetti, IEEE Trans. Electron Devices 38, 634 ~1991!.\n12H. K. Jung, K. Taniguchi, and C. Hamaguchi, J. Appl. Phys. 79, 2473\n~1996!.\n13I. H. Oguzman, Y. Wang, J. Kolnik, and K. F. Brennan, J. Appl. Phys. 77,\n225 ~1995!.\n14J. Kolnik, Y. Wang, I. H. Oguzman, and K. Brennan, J. Appl. Phys. 76,\n3542 ~1994!.\n15M. L. Cohen and T. K. Bergstresser, Phys. Rev. 141, 789 ~1966!.\n16L. V. Keldysh, Sov. Phys. JETP 10, 509 ~1960!.\n17P. A. Houston and A. G. Evans, Solid-State Electron. 20, 197 ~1977!.\n18L. H. Holway, S. R. Steele, and M. G. Alderstein, Proceedings of the 7th\nBiennial Cornell Electrical Engineering Conference, New York, 1979 ~un-\npublished!, p. 199.\n19S. Millidge, D. C. Herbert, M. Kane, G. W. Smith, and D. R. Wight,\nSemicond. Sci. Technol. 10, 344 ~1995!.\n20S. A. Plimmer, J. P. R. David, D. C. Herbert, T. W. Lee, G. J. Rees, P. A.\nHouston, R. Grey, P. N. Robson, A. W. Higgs, and D. R. Wight, IEEE\nTrans. Electron Devices 43, 1066 ~1996!.\n21D. S. Ong, K. F. Li, G. J. Rees, J. P. R. David, and P. N. Robson, J. Appl.\nPhys. 83, 3426 ~1998!.\n7891\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n 02 November 2026 15:23:58\n",
+      "blocks": [
+        [
+          51.5620002746582,
+          49.236148834228516,
+          297.0467529296875,
+          158.3353729248047,
+          "gap. As a result secondary carriers have signiﬁcant excess\nenergy and thus their ionization path length PDF has a\nshorter dead space than that of the injected carriers. It is\ntherefore important to use a different ionization path length\nPDF for the primary and secondary carriers in any phenom-\nenological model to calculate multiplication and noise in thin\ndevices. Our simulation work also shows that the soft ion-\nization threshold in GaAs results in a longer dead space than\npreviously used in the literature.\n",
+          0,
+          0
+        ],
+        [
+          51.5620002746582,
+          168.8374481201172,
+          154.76937866210938,
+          181.89002990722656,
+          "ACKNOWLEDGMENTS\n",
+          1,
+          0
+        ],
+        [
+          51.562400817871094,
+          185.93414306640625,
+          297.0331726074219,
+          235.16551208496094,
+          "This work was supported by the Engineering and Physi-\ncal Science Research Council ~U.K.! under Grant GR/L\n71674. The authors are grateful to Dr. G. M. Dunn for pro-\nviding the full band Monte Carlo code.\n",
+          2,
+          0
+        ],
+        [
+          54.305999755859375,
+          247.287109375,
+          297.02740478515625,
+          353.82049560546875,
+          "1R. J. McIntyre, IEEE Trans. Electron Devices ED-13, 164 ~1966!.\n2G. E. Bulman, V. M. Robbins, and G. E. Stillman, IEEE Trans. Electron\nDevices ED-32, 2454 ~1985!.\n3C. Hu, K. A. Anselm, B. G. Streetman, and J. C. Campbell, Appl. Phys.\nLett. 69, 3734 ~1996!.\n4K. F. Li, D. S. Ong, J. P. R. David, P. N. Robson, R. C. Tozer, G. J. Rees,\nand R. Grey, IEEE Trans. Electron Devices 45, 2102 ~1998!.\n5K. A. Anselm, P. Yuan, C. Hu, C. Lenox, H. Nile, G. Kinsey, J. C.\nCampbell, and B. G. Streetman, Appl. Phys. Lett. 71, 3883 ~1997!.\n6K. F. Li, D. S. Ong, J. P. R. David, R. C. Tozer, G. J. Rees, P. N. Robson,\nand R. Grey, IEE Proc.: Optoelectron. 146, 21 ~1999!.\n",
+          3,
+          0
+        ],
+        [
+          314.9800109863281,
+          50.72113800048828,
+          560.4658203125,
+          353.77264404296875,
+          "7K. F. Li, D. S. Ong, J. P. R. David, R. C. Tozer, G. J. Rees, C. C. Button,\nand P. N. Robson, Conference on Lasers and Electro-optics, Glasgow,\nUK, Sept. 1998 ~unpublished!.\n8D. S. Ong, K. F. Li, G. J. Rees, G. M. Dunn, J. P. R. David, and P. N.\nRobson, IEEE Trans. Electron Devices 45, 1804 ~1998!.\n9G. M. Dunn, G. J. Rees, J. P. R. David, S. A. Plimmer, and D. C. Herbert,\nSemicond. Sci. Technol. 12, 111 ~1997!.\n10M. M. Hayat, B. E. A. Saleh, and M. C. Tiech, IEEE Trans. Electron\nDevices ED-39, 546 ~1992!.\n11M. V. Fischetti, IEEE Trans. Electron Devices 38, 634 ~1991!.\n12H. K. Jung, K. Taniguchi, and C. Hamaguchi, J. Appl. Phys. 79, 2473\n~1996!.\n13I. H. Oguzman, Y. Wang, J. Kolnik, and K. F. Brennan, J. Appl. Phys. 77,\n225 ~1995!.\n14J. Kolnik, Y. Wang, I. H. Oguzman, and K. Brennan, J. Appl. Phys. 76,\n3542 ~1994!.\n15M. L. Cohen and T. K. Bergstresser, Phys. Rev. 141, 789 ~1966!.\n16L. V. Keldysh, Sov. Phys. JETP 10, 509 ~1960!.\n17P. A. Houston and A. G. Evans, Solid-State Electron. 20, 197 ~1977!.\n18L. H. Holway, S. R. Steele, and M. G. Alderstein, Proceedings of the 7th\nBiennial Cornell Electrical Engineering Conference, New York, 1979 ~un-\npublished!, p. 199.\n19S. Millidge, D. C. Herbert, M. Kane, G. W. Smith, and D. R. Wight,\nSemicond. Sci. Technol. 10, 344 ~1995!.\n20S. A. Plimmer, J. P. R. David, D. C. Herbert, T. W. Lee, G. J. Rees, P. A.\nHouston, R. Grey, P. N. Robson, A. W. Higgs, and D. R. Wight, IEEE\nTrans. Electron Devices 43, 1066 ~1996!.\n21D. S. Ong, K. F. Li, G. J. Rees, J. P. R. David, and P. N. Robson, J. Appl.\nPhys. 83, 3426 ~1998!.\n",
+          4,
+          0
+        ],
+        [
+          51.575439453125,
+          25.219337463378906,
+          560.4335327148438,
+          36.200828552246094,
+          "7891\nJ. Appl. Phys., Vol. 87, No. 11, 1 June 2000\nOng et al.\n",
+          5,
+          0
+        ],
+        [
+          596.15673828125,
+          357.1600036621094,
+          602.15673828125,
+          434.83587646484375,
+          " 02 November 2026 15:23:58\n",
+          6,
+          0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+Research Article
+Vol. 10, No. 2 / February 2023 / Optica
+149
+Fig. 2.
+(a) Capacitance–voltage results, (b) external spectral quantum efﬁciency (without anti-reﬂection coatings), and (c) absorption coefﬁcients of
+two GaAsSb PINs (PIN1 and PIN2) compared with literature [8,13]. (d) M −1 versus reverse bias and (e) F as a function of M for AlGaAsSb p+−i−n+
+structures with three different multiplier thicknesses. Green dots indicate F of InGaAs/InP Hamamatsu APD [4,5]. Gray dashed lines are the calculated
+McIntyre’s noise curves with different k increasing from 0 to 0.1 in steps of 0.01 and k = 0.5.
+Interestingly, as the thickness of the multiplier increases, the
+experimental gain curve approaches that of the theoretical curve,
+indicating that the thicker the multiplier region, the more closely
+the device approximates single carrier impact ionization behavior.
+Figure 2(e) shows F as a function of M for PIN3, PIN4, and PIN5.
+The lowest F was achieved with the thickest multiplier, PIN5.
+These results are in good qualitative agreement with the electric
+ﬁeld dependence of the ionization coefﬁcients in AlGaAsSb [16].
+The thicker multiplier regions operate at lower electric ﬁelds
+where k is smaller, giving lower F . However, the measured F for
+the thickest structure, PIN5, does not follow McIntyre’s curve,
+increasing more slowly with M at low M. Previous theoretical
+work by Ong et al. [17] explaining the very low F seen in AlAsSb
+suggested that the even in thick multiplication regions, non-local
+and dead space effects can act to reduce F . This behavior may
+therefore be responsible for the F versus M characteristics seen in
+PIN5. While F may well continue to decrease slightly as the multi-
+plication region width increases, the operating voltage would start
+to become very large in these structures. Therefore, the optimum
+avalanche multiplier thickness was chosen to be 1020 nm (PIN5),
+which provides high gain (M ∼30) at a voltage of ∼56 V and
+has a minimal excess noise factor (F ∼2.2 at M = 30). This F
+value is much lower than obtainable with an InP or even InAlAs
+multiplier and is similartoaSiAPD[18].
+3. CHARACTERIZATION RESULTS OF
+GaAsSb/AlGaAsSb SACM APDS
+Several iterations of the GaAsSb/AlGaAsSb SACM APDs were
+grown to optimize the thickness and doping of the grading and
+charge layers. This study found that a charge layer width of 35 nm
+witha p-typedopingof6 × 1017 cm−3 ensurestheelectricﬁeldsin
+theabsorberandthemultiplierdifferasshowninFig.1(c).
+A. Results of APD Characterizations
+Figure 3(a) shows the measured CV of the GaAsSb/AlGaAsSb
+SACM APD. Initially, C gradually decreases with reverse bias
+voltage and then drops again at around 42 V, which indicates the
+punch-through of the electric ﬁeld into the absorption layer. To
+precisely extract the device characteristics, modeling was carried
+out to ﬁt the experimental CV curve. The actual thicknesses and
+doping concentrations are slightly different from the designed
+structure described in Fig. 1(a). The absorber and multiplier thick-
+nesses were found to be 460 and 1100 nm, respectively. Details
+of the layer thicknesses and doping of the modeled structure can
+be found in Supplement 1. One interesting observation in the
+doping proﬁle of the SACM APD [inset of Fig. 3(a)] is that the
+peak doping concentration of the charge layer is slightly lower
+than designed, likely due to Be dopant diffusion during material
+growth. However, including the dopant diffusion, the calculated
+total doping concentration of the charge layer is almost identical to
+thedesignedvalueof2.1 × 1012 cm−2.
+The measured dark current for several SACM APDs with dif-
+fering sizes is shown in Fig. 3(b). The dark current scales with the
+area more than the perimeter of the devices after punch-through,
+indicating that the total dark current is mainly limited by carriers
+crossing the charge barrier, resulting in an increase in the dark
+current. A small deviation of the punch-through voltage between
+the simulation and experiment may originate from the variation
+of the doping concentration or thickness in the charge layer across
+the wafer. Beyond punch-through, the photocurrent (Iph) con-
+tinues to increase, driven by the avalanche process until it reaches

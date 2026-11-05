@@ -1,0 +1,277 @@
+[
+  {
+    "id": "low_noise_fig2a_attempt",
+    "title": "[조건부 시도·미재현] Al0.75 · Fig.2a",
+    "available": true,
+    "validationStatus": "conditional_attempt",
+    "sourceImage": "low-noise-attempt/fig2-source.png",
+    "note": "원문 계수·폭·도핑과 영상 추출 C(0)로 만든 축약 모델입니다. 전체 C–V 전계 검증이 미완료여서 원문 재현 성공 예제가 아닙니다. 이상 흡수 접촉 경계는 원문 미확인 가정이며, 0V 측정 광전류로 진폭을 보정했습니다. 두께 200/300nm의 원문 그림/본문 불일치도 기록했습니다. 필드를 바꿔 같은 코어로 재계산합니다.",
+    "input": {
+      "model": "depletion_apd",
+      "voltageMin": 0,
+      "voltageMax": 70,
+      "points": 281,
+      "gridCells": 301,
+      "gridTolerance": 0.01,
+      "coefficientRegions": [
+        {
+          "fieldMin": 0,
+          "fieldMax": 50000000,
+          "electron": {
+            "A": 68700000,
+            "Ecrit": 121000000,
+            "exponent": 1.43
+          },
+          "hole": {
+            "A": 31200000,
+            "Ecrit": 170000000,
+            "exponent": 1.44
+          }
+        },
+        {
+          "fieldMin": 50000000,
+          "fieldMax": 65000000,
+          "electron": {
+            "A": 100000000,
+            "Ecrit": 130000000,
+            "exponent": 1.43
+          },
+          "hole": {
+            "A": 56200000,
+            "Ecrit": 192000000,
+            "exponent": 1.38
+          }
+        }
+      ],
+      "observable": "photocurrent",
+      "branches": [
+        {
+          "name": "P1",
+          "widthM": 0.0000015,
+          "injection": "electron",
+          "pCladdingWidthM": 3e-7,
+          "nCladdingWidthM": 2e-7,
+          "epsilonRelative": 11.7,
+          "backgroundDopingM3": 1.5e+22,
+          "pCladdingDopingM3": 2e+24,
+          "nCladdingDopingM3": 2e+24,
+          "junctionAreaM2": 4.523893421169302e-8,
+          "boundaryMode": "zero_bias_capacitance",
+          "capacitanceAtZeroF": 1.3656319290465631e-11,
+          "absorptionMInv": 15000000,
+          "electronDiffusionLengthM": 2.64e-7,
+          "holeDiffusionLengthM": 1e-7,
+          "frontBoundary": "absorbing",
+          "backBoundary": "absorbing",
+          "measuredPhotocurrentAtZeroA": 5.905022164693312e-9
+        },
+        {
+          "name": "N1",
+          "widthM": 0.00000144,
+          "injection": "hole",
+          "pCladdingWidthM": 2e-7,
+          "nCladdingWidthM": 3e-7,
+          "epsilonRelative": 11.7,
+          "backgroundDopingM3": 1.5e+22,
+          "pCladdingDopingM3": 2e+24,
+          "nCladdingDopingM3": 2e+24,
+          "junctionAreaM2": 4.523893421169302e-8,
+          "boundaryMode": "zero_bias_capacitance",
+          "capacitanceAtZeroF": 1.3066518847006652e-11,
+          "absorptionMInv": 15000000,
+          "electronDiffusionLengthM": 2.64e-7,
+          "holeDiffusionLengthM": 1e-7,
+          "frontBoundary": "absorbing",
+          "backBoundary": "absorbing",
+          "measuredPhotocurrentAtZeroA": 3.2540360520077974e-9
+        }
+      ],
+      "collectionIntervals": 128,
+      "collectionTolerance": 0.001,
+      "plot": {
+        "title": "Al0.75 Fig.2a — conditional attempt",
+        "xLabel": "Reverse bias [V]",
+        "yLabel": "Current [A]",
+        "xMin": 0,
+        "xMax": 75,
+        "yMin": 1e-9,
+        "yMax": 0.0001,
+        "logY": true
+      }
+    }
+  },
+  {
+    "id": "low_noise_fig2b_attempt",
+    "title": "[조건부 시도·미재현] Al0.75 · Fig.2b",
+    "available": true,
+    "validationStatus": "conditional_attempt",
+    "sourceImage": "low-noise-attempt/fig2-source.png",
+    "note": "원문 계수·폭·도핑과 영상 추출 C(0)로 만든 축약 모델입니다. 전체 C–V 전계 검증이 미완료여서 원문 재현 성공 예제가 아닙니다. 광량·수집·확산 입력은 증배 계산에 요구하지 않습니다. 두께 200/300nm의 원문 그림/본문 불일치도 기록했습니다. 필드를 바꿔 같은 코어로 재계산합니다.",
+    "input": {
+      "model": "depletion_apd",
+      "voltageMin": 0,
+      "voltageMax": 70,
+      "points": 281,
+      "gridCells": 301,
+      "gridTolerance": 0.01,
+      "coefficientRegions": [
+        {
+          "fieldMin": 0,
+          "fieldMax": 50000000,
+          "electron": {
+            "A": 68700000,
+            "Ecrit": 121000000,
+            "exponent": 1.43
+          },
+          "hole": {
+            "A": 31200000,
+            "Ecrit": 170000000,
+            "exponent": 1.44
+          }
+        },
+        {
+          "fieldMin": 50000000,
+          "fieldMax": 65000000,
+          "electron": {
+            "A": 100000000,
+            "Ecrit": 130000000,
+            "exponent": 1.43
+          },
+          "hole": {
+            "A": 56200000,
+            "Ecrit": 192000000,
+            "exponent": 1.38
+          }
+        }
+      ],
+      "observable": "gain",
+      "branches": [
+        {
+          "name": "P1",
+          "widthM": 0.0000015,
+          "injection": "electron",
+          "pCladdingWidthM": 3e-7,
+          "nCladdingWidthM": 2e-7,
+          "epsilonRelative": 11.7,
+          "backgroundDopingM3": 1.5e+22,
+          "pCladdingDopingM3": 2e+24,
+          "nCladdingDopingM3": 2e+24,
+          "junctionAreaM2": 4.523893421169302e-8,
+          "boundaryMode": "zero_bias_capacitance",
+          "capacitanceAtZeroF": 1.3656319290465631e-11
+        },
+        {
+          "name": "N1",
+          "widthM": 0.00000144,
+          "injection": "hole",
+          "pCladdingWidthM": 2e-7,
+          "nCladdingWidthM": 3e-7,
+          "epsilonRelative": 11.7,
+          "backgroundDopingM3": 1.5e+22,
+          "pCladdingDopingM3": 2e+24,
+          "nCladdingDopingM3": 2e+24,
+          "junctionAreaM2": 4.523893421169302e-8,
+          "boundaryMode": "zero_bias_capacitance",
+          "capacitanceAtZeroF": 1.3066518847006652e-11
+        }
+      ],
+      "plot": {
+        "title": "Al0.75 Fig.2b — conditional attempt",
+        "xLabel": "Reverse bias [V]",
+        "yLabel": "M",
+        "xMin": 0,
+        "xMax": 75,
+        "yMin": 0,
+        "yMax": 50,
+        "logY": false
+      }
+    }
+  },
+  {
+    "id": "low_noise_fig3b_attempt",
+    "title": "[조건부 시도·미재현] Al0.75 · Fig.3b",
+    "available": true,
+    "validationStatus": "conditional_attempt",
+    "sourceImage": "low-noise-attempt/fig3b-source.png",
+    "note": "원문 계수·폭·도핑과 영상 추출 C(0)로 만든 축약 모델입니다. 전체 C–V 전계 검증이 미완료여서 원문 재현 성공 예제가 아닙니다. 광량·수집·확산 입력은 증배 계산에 요구하지 않습니다. 두께 200/300nm의 원문 그림/본문 불일치도 기록했습니다. 필드를 바꿔 같은 코어로 재계산합니다.",
+    "input": {
+      "model": "depletion_apd",
+      "voltageMin": 0,
+      "voltageMax": 70,
+      "points": 281,
+      "gridCells": 301,
+      "gridTolerance": 0.01,
+      "coefficientRegions": [
+        {
+          "fieldMin": 0,
+          "fieldMax": 50000000,
+          "electron": {
+            "A": 68700000,
+            "Ecrit": 121000000,
+            "exponent": 1.43
+          },
+          "hole": {
+            "A": 31200000,
+            "Ecrit": 170000000,
+            "exponent": 1.44
+          }
+        },
+        {
+          "fieldMin": 50000000,
+          "fieldMax": 65000000,
+          "electron": {
+            "A": 100000000,
+            "Ecrit": 130000000,
+            "exponent": 1.43
+          },
+          "hole": {
+            "A": 56200000,
+            "Ecrit": 192000000,
+            "exponent": 1.38
+          }
+        }
+      ],
+      "observable": "gain_minus_one",
+      "branches": [
+        {
+          "name": "P1",
+          "widthM": 0.0000015,
+          "injection": "electron",
+          "pCladdingWidthM": 3e-7,
+          "nCladdingWidthM": 2e-7,
+          "epsilonRelative": 11.7,
+          "backgroundDopingM3": 1.5e+22,
+          "pCladdingDopingM3": 2e+24,
+          "nCladdingDopingM3": 2e+24,
+          "junctionAreaM2": 4.523893421169302e-8,
+          "boundaryMode": "zero_bias_capacitance",
+          "capacitanceAtZeroF": 1.3656319290465631e-11
+        },
+        {
+          "name": "N1",
+          "widthM": 0.00000144,
+          "injection": "hole",
+          "pCladdingWidthM": 2e-7,
+          "nCladdingWidthM": 3e-7,
+          "epsilonRelative": 11.7,
+          "backgroundDopingM3": 1.5e+22,
+          "pCladdingDopingM3": 2e+24,
+          "nCladdingDopingM3": 2e+24,
+          "junctionAreaM2": 4.523893421169302e-8,
+          "boundaryMode": "zero_bias_capacitance",
+          "capacitanceAtZeroF": 1.3066518847006652e-11
+        }
+      ],
+      "plot": {
+        "title": "Al0.75 Fig.3b — conditional attempt",
+        "xLabel": "Reverse bias [V]",
+        "yLabel": "M - 1",
+        "xMin": 20,
+        "xMax": 70,
+        "yMin": 0.01,
+        "yMax": 100,
+        "logY": true
+      }
+    }
+  }
+]

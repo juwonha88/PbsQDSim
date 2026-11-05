@@ -1,0 +1,45 @@
+{
+  "xyz": "C:\\Users\\juwon\\Desktop\\dft\\output\\dft\\jobs\\30c64c2bf4784fefaccdb7b004de9acb\\structure.xyz",
+  "run_type": "ENERGY",
+  "charge": 0,
+  "multiplicity": 1,
+  "cutoff_ry": 150,
+  "rel_cutoff_ry": 30,
+  "eps_scf": 1e-05,
+  "max_scf": 100,
+  "vacuum_angstrom": 5,
+  "nlumo": 2,
+  "kinds": {
+    "O": {
+      "basis": "DZVP-MOLOPT-SR-GTH-q6",
+      "potential": "GTH-PBE-q6"
+    },
+    "H": {
+      "basis": "DZVP-MOLOPT-SR-GTH-q1",
+      "potential": "GTH-PBE-q1"
+    }
+  },
+  "geo_opt": {
+    "optimizer": "LBFGS",
+    "max_iter": 100,
+    "max_force": 0.00045,
+    "rms_force": 0.0003,
+    "max_dr": 0.003,
+    "rms_dr": 0.0015,
+    "fixed_atoms_1based": []
+  },
+  "ldos_groups": [
+    {
+      "label": "ligand_or_imported",
+      "atoms": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "model_description": "Whole QD candidate; no size reduction",
+  "oxidation_description": "none; water engine verification only",
+  "ligand_description": "none; water engine verification only",
+  "geometry_status": "unrelaxed_candidate"
+}

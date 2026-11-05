@@ -1,0 +1,53 @@
+MARSHALL et al.: IMPACT IONIZATION IN InAs ELECTRON AVALANCHE PHOTODIODES                                                          2633
+
+
+
+
+
+Fig. 1. Me measured on p-i-n diodes P1 (•), P2 (■), and P3 (▲).
+
+
+
+                                                                                   Fig. 3.  Excess noise measured on P3 and P2 (inset) diodes with radii of
+                                                            25-μm (♦), 50-μm (▲), and 100-μm (■). Reference lines from the local
+                                                                  model [2] for k = 0 and 1.
+
+
+
+
+
+Fig. 2.  Approximately (solid symbols) Mh and (open symbols) Mmixed,
+measured on n-i-p diodes N1 (•), N2 (■), and N3 (▲).
+
+measurement results from n-i-p diodes are considered to be
+approaching the true Mh, overestimating the multiplication to
+a degree. By using a laser with a wavelength of 3.39-μm,
+it was possible to photogenerate primary carriers in all three
+regions of the n-i-p diodes. The multiplication Mmixed of this    Fig. 4.  Excess noise characteristics measured with predominately hole pri-                                                                mary photocurrent on (open symbols) N2 and (solid symbols) N3 diodes
+mixed primary photocurrent is also shown in Fig. 2. All results   with radii of 25-μm (♦) and 50-μm (▲), together with those measured with
+reported are from 200-μm radii diodes. Higher multiplication    intentional mixed primary photocurrents (•) on diodes with 25-μm radii.
+could be measured on smaller diodes, as shown in Fig. 6.          Reference lines from the local model [2] for k = 0, 0.3, 1, 2, 10, 30, and 120.
+  The diodes’ excess noise characteristics were established by
+measuring the photocurrent noise power using a custom phase-   initiated multiplication Fe, while the excess noise expected for
+sensitive setup [18]. The speciﬁc experimental considerations   truly pure hole initiated multiplication Fh should be notably
+for this measurement on InAs diodes are described in [7]. The   higher than that measured on the n-i-p diodes with 50-μm radii.
+measurements were performed at an uncontrolled room tem-
+perature of approximately 295 K. Due to the magnitude of the
+leakage current in the diodes, it was not possible to accurately                          IV. DISCUSSION
+measure the photocurrent noise power on large diodes. Indeed,
+                                                             A. Photomultiplication Characteristics
+it was not possible to reliably determine the excess noise factor
+on N1 and P1 diodes at all. It was possible to characterize N2,    From Figs. 1–4,  it can be seen that all six InAs diodes
+N3, P2, and P3 diodes with 25- and 50-μm radii and P3 diodes   characterized support the ﬁnding that α ≫β in InAs at room
+with 100-μm radii. Restricting the characterization to smaller   temperature. Furthermore, it is concluded that, at room tem-
+diodes resulted in some discernable contamination being intro-   perature, it is reasonable to describe InAs APDs as e-APDs,
+duced to the targeted pure electron or hole injection primary   since hole impact ionization is negligible. Interestingly, the
+photocurrents, as described in [7], due to the limitations of   multiplication measured at a given bias is found to be greater
+the optical setup used.  It was found that n-i-p diodes were  when the depletion width is larger, and, hence, the electric
+particularly susceptible to contamination of the primary hole   ﬁeld is lower. This trend is counter to that observed in all
+photocurrent, while the contamination to the primary electron   established APDs, where the gain is always higher for a given
+photocurrent in p-i-n diodes was much less signiﬁcant, although   bias if the depletion width is narrower. It is considered that the
+still evident in the excess noise results. Hence, the excess noise   unique dependence in InAs diodes results from a combination
+measured on the largest area p-i-n diodes is considered to be   of the very large α/β ratio and α having weak electric ﬁeld
+approaching or equal to the excess noise for pure electron   dependence. Indeed, modeling has shown that atypical trends
+          Authorized licensed use limited to: POSTECH Library. Downloaded on November 03,2026 at 05:13:04 UTC from IEEE Xplore. Restrictions apply.

@@ -1,0 +1,49 @@
+2638                                                               IEEE TRANSACTIONS ON ELECTRON DEVICES, VOL. 57, NO. 10, OCTOBER 2010
+
+
+
+[21] G. Satyanadh, R. P. Joshi, N. Abedin, and U. Singh, “Monte Carlo calcu-   John P. R. David (SM’96) received the B.Eng. and Ph.D. degrees in electronic
+      lation of electron drift characteristics and avalanche noise in bulk InAs,”   engineering from The University of Shefﬁeld, Shefﬁeld, U.K.
+      J. Appl. Phys., vol. 91, no. 3, pp. 1331–1338, Feb. 2002.                      In 1985, he was with the Central  Facility  for III–V Semiconductors,
+[22] Y. L. Goh, A. R.  J. Marshall, D.  J. Massey,  J. S. Ng, C. H. Tan,    Shefﬁeld, where he was involved in the characterization activity. In 2001,
+    M. Hopkinson,  J.  P. R.  David,  S. K.  Jones, C. C.  Button, and   he was with Marconi Optical Components (now Bookham Technologies).
+     S. M. Pinches, “Excess avalanche noise in In0.52Al0.48As,” IEEE J.   He is currently a Professor with the Department of Electronic and Electrical
+    Quantum Electron., vol. 43, no. 6, pp. 503–507, Jun. 2007.                 Engineering, The University of Shefﬁeld. His current research interests include
+[23] S. A. Plimmer, J. P. R. David, and D. S. Ong, “The merits and limitations    piezoelectric III–V semiconductors and impact ionization in analog and single-
+     of local impact ionisation theory,” IEEE Trans. Electron Devices, vol. 47,   photon avalanche photodiodes.
+     no. 5, pp. 1080–1088, May 2000.                                            Dr. David was an IEEE Lasers and Electro Optics Society Distinguished
+[24] B. E. A Saleh, M. M. Hayat, and M. C. Teich, “Effect of dead space on the    Lecturer from 2002 to 2004.
+     excess noise factor and time response of avalanche photodiodes,” IEEE
+     Trans. Electron Device, vol. 37, no. 9, pp. 1976–1984, Sep. 1990.
+[25] F. Ma, X. Li, J. Campbell, J. Beck, C.-F. Wan, and M. A. Kinch, “Monte   Chee Hing Tan (M’95) received the B.Eng. and Ph.D. degrees in electronic
+     Carlo simulations of Hg0.7Cd0.3Te avalanche photodiodes and resonance   engineering from The University of Shefﬁeld, Shefﬁeld, U.K., in 1998 and
+    phenomenon in the multiplication noise,” Appl. Phys. Lett., vol. 83, no. 4,   2002, respectively.
+     pp. 785–787, Jul. 2003.                                                  Since 2003, he has been with the Department of Electronic and Electrical
+[26] S. A. Plimmer, J. P. R. David, G. J. Rees, and P. N. Robson, “Ionisation    Engineering, The University of Shefﬁeld, where he was a Lecturer and, cur-
+     coefﬁcients in AlxGa1−xAs (x = 0 −0.60),” Semicond. Sci. Technol.,    rently, a Senior Lecturer. He has extensive experience in characterization and
+      vol. 15, no. 7, pp. 692–699, Jul. 2000.                                 modeling of high-speed low-noise avalanche photodiodes and phototransistors.
+[27]  J. S. Ng, C. H. Tan, J. P. R. David, G. Hill, and G. J. Rees, “Field   His current research interests include single-photon avalanche diodes, mid-
+     dependence of impact ionisation coefﬁcients in In0.53Ga0.47As,” IEEE    infrared photodiodes, quantum dot infrared detectors, and ultrahigh speed
+     Trans. Electron Devices, vol. 50, no. 4, pp. 901–905, Apr. 2003.            avalanche photodiodes and phototransistors.
+[28] R. D.  Baertsch, “Noise and  multiplication measurements  in InSb
+     avalanche photodiodes,” J. Appl. Phys., vol. 38, no. 11, pp. 4267–4274,
+     Oct. 1967.
+
+
+
+Andrew R. J. Marshall received the M.Eng. (with honors) degree in electronic
+and electrical engineering in 1999 from The University of Shefﬁeld, Shefﬁeld,
+U.K., where he is currently working toward the Ph.D. degree.
+  In 1999, he joined the Ford Motor Company, and, in 2000, he joined Visteon,
+where he worked on the design and manufacturing of car instruments and
+displays until 2004. Since 2008, he has been a Researcher with the Department
+of Electronic and Electrical Engineering, The University of Shefﬁeld. His
+research interests include the theory, characterization, and fabrication of high-
+performance photodiodes and avalanche photodiodes.
+  Mr. Marshall became a Chartered Engineer in 2005.
+
+
+
+
+
+        Authorized licensed use limited to: POSTECH Library. Downloaded on November 03,2026 at 05:13:04 UTC from IEEE Xplore. Restrictions apply.

@@ -1,0 +1,44 @@
+Supplementary Fig. 16 | The plot of [1-(1/M)] vs. [V/VBR] in electron-initiated CQD device (a). The
+
+simulated hopping probability (𝒑(𝑬)) as a function of the kinetic energy of the electron (E) for each
+
+type of thiol ligand (b): EthaneDT (green), PropaneDT (blue) and PentaneDT (red). An inset shows
+
+schematic illustration of multi-potential well (CQD-ligand-CQD) architectures used in COMSOL
+
+simulations.
+
+
+
+   Supplementary Fig. 16a shows the plot of [V/VBR] vs. [1-(1/M)] in electron-initiated CQD devices.
+
+The empirical exponent (𝑚) reflects the electrostatic interactions between adjacent CQDs, thereby
+
+elucidating the resistive characteristics during charge multiplication38. Therefore, 𝑚 is determined
+
+from the slope of this graph, which represents the relationship between reverse bias and the
+
+multiplication factor of the carrier contributing to the initial current generation. An m value of 3.7 was
+
+extracted for electron-initiated CQD devices under various reverse bias conditions (Supplementary
+
+Fig. 6b). Electrons initially induce charge multiplication and predominantly contribute to the current
+
+generation in our CQD-based devices. Supplementary Fig. 16b shows the theoretical calculations of
+
+hopping probabilities of photogenerated electrons moving towards neighboring CQDs for different
+
+thiol-based ligands. Given that electron hopping in the experiment setup is unidirectional, i.e., from
+
+one electrode to the other, the one-directional hopping probability is estimated by introducing a line
+
+model with square potential barriers. We employed a multi-potential well model consisting of two
+
+regimes (inset in Supplementary Fig. 16b): a well of electrons (CQD) and a potential barrier (thiol
+
+ligand). The width of the CQD well is assumed to be 2.1 nm, correlating with the measured CQD
+
+diameter (Figure 2a). Likewise, the barrier width of the thiol ligand is determined by subtracting the
+
+
+                                            30

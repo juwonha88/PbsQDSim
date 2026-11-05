@@ -1,0 +1,16 @@
+[
+  {
+    "id": "paper1",
+    "file": "..\\검증용 논문과 데이터\\avalanch effect, pbs qd, nature elec (2).pdf",
+    "pages": 50,
+    "sha256": "1e763da450af0dd95464c4c4a03c568a3eec74b76217938ed9355b0612d42d10",
+    "firstPage": "=== PAGE 1 ===\nnature nanotechnology\nhttps://doi.org/10.1038/s41565-024-01831-x\nArticle\nUltrahigh-gain colloidal quantum dot \ninfrared avalanche photodetectors\nIn the format provided by the \nauthors and unedited\nSupplementary information\n"
+  },
+  {
+    "id": "paper2",
+    "file": "..\\검증용 논문과 데이터\\어발란치 (2).pdf",
+    "pages": 11,
+    "sha256": "96c45eb31e6530190d192e55d848a16f0cd0f92492a3b3f63f4bbbda5d2558c2",
+    "firstPage": "=== PAGE 1 ===\nNature Nanotechnology | Volume 20 | February 2025 | 237–245\n237\nnature nanotechnology\nhttps://doi.org/10.1038/s41565-024-01831-x\nArticle\nUltrahigh-gain colloidal quantum dot \ninfrared avalanche photodetectors\n \nByeongsu Kim \n  1,2, Sang Yeon Lee \n  2,3, Hyunseok Ko \n  4, Jihyung Lee1, \nHyejeong Song \n  4,5, Sungjun Cho1, Yun Hoo Kim1, Min-Ho Lee \n  1 & \nJung-Yong Lee \n  1 \nColloidal quantum dots (CQDs) are promising for infrared photodetectors \nwith high detectivity and low-cost production. Although CQDs enable \nphotoinduced charge multiplication, thermal noise in low-bandgap \nmaterials limits their performance in IR detectors. Here we present a \npioneering architecture of a CQD-based infrared photodetector that uses \nkinetically pumped avalanche multiplication. By applying "
+  }
+]

@@ -1,0 +1,310 @@
+[
+  {
+    "id": "mqw_fig6_QW05",
+    "title": "GaAs/GaAsBi · Fig.6(a,b) · QW05",
+    "available": true,
+    "sourceImage": "new-papers/mqw_coefficients-source.png",
+    "note": "Table 2의 유효 이온화 계수 피팅만 재현합니다. 전자 α와 정공 β를 한 그래프에 표시합니다. 벌크 비교 자료 및 MQW 미시적 메커니즘 예측은 포함하지 않습니다.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "coefficients",
+      "fieldMin": 20000000,
+      "fieldMax": 40000000,
+      "points": 401,
+      "inverseFieldScale": 100000000,
+      "coefficientScale": 0.01,
+      "branches": [
+        {
+          "name": "electron alpha",
+          "parameters": {
+            "A": 21000000,
+            "Ecrit": 58000000,
+            "exponent": 1.86
+          }
+        },
+        {
+          "name": "hole beta",
+          "parameters": {
+            "A": 20000000,
+            "Ecrit": 64500000,
+            "exponent": 1.9
+          }
+        }
+      ],
+      "plot": {
+        "title": "GaAs/GaAsBi · Fig.6(a,b) · QW05",
+        "xLabel": "Inverse field [1e-6 cm/V]",
+        "yLabel": "Ionization coefficient [1/cm]",
+        "xMin": 2.5,
+        "xMax": 5,
+        "yMin": 10,
+        "yMax": 100000,
+        "logY": true
+      }
+    }
+  },
+  {
+    "id": "mqw_fig6_QW20",
+    "title": "GaAs/GaAsBi · Fig.6(a,b) · QW20",
+    "available": true,
+    "sourceImage": "new-papers/mqw_coefficients-source.png",
+    "note": "Table 2의 유효 이온화 계수 피팅만 재현합니다. 전자 α와 정공 β를 한 그래프에 표시합니다. 벌크 비교 자료 및 MQW 미시적 메커니즘 예측은 포함하지 않습니다.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "coefficients",
+      "fieldMin": 20000000,
+      "fieldMax": 40000000,
+      "points": 401,
+      "inverseFieldScale": 100000000,
+      "coefficientScale": 0.01,
+      "branches": [
+        {
+          "name": "electron alpha",
+          "parameters": {
+            "A": 20500000,
+            "Ecrit": 58100000,
+            "exponent": 1.86
+          }
+        },
+        {
+          "name": "hole beta",
+          "parameters": {
+            "A": 17000000,
+            "Ecrit": 61500000,
+            "exponent": 2.06
+          }
+        }
+      ],
+      "plot": {
+        "title": "GaAs/GaAsBi · Fig.6(a,b) · QW20",
+        "xLabel": "Inverse field [1e-6 cm/V]",
+        "yLabel": "Ionization coefficient [1/cm]",
+        "xMin": 2.5,
+        "xMax": 5,
+        "yMin": 10,
+        "yMax": 100000,
+        "logY": true
+      }
+    }
+  },
+  {
+    "id": "mqw_fig6_QW40",
+    "title": "GaAs/GaAsBi · Fig.6(a,b) · QW40",
+    "available": true,
+    "sourceImage": "new-papers/mqw_coefficients-source.png",
+    "note": "Table 2의 유효 이온화 계수 피팅만 재현합니다. 전자 α와 정공 β를 한 그래프에 표시합니다. 벌크 비교 자료 및 MQW 미시적 메커니즘 예측은 포함하지 않습니다.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "coefficients",
+      "fieldMin": 20000000,
+      "fieldMax": 40000000,
+      "points": 401,
+      "inverseFieldScale": 100000000,
+      "coefficientScale": 0.01,
+      "branches": [
+        {
+          "name": "electron alpha",
+          "parameters": {
+            "A": 22500000,
+            "Ecrit": 60500000,
+            "exponent": 1.81
+          }
+        },
+        {
+          "name": "hole beta",
+          "parameters": {
+            "A": 17800000,
+            "Ecrit": 64000000,
+            "exponent": 2.06
+          }
+        }
+      ],
+      "plot": {
+        "title": "GaAs/GaAsBi · Fig.6(a,b) · QW40",
+        "xLabel": "Inverse field [1e-6 cm/V]",
+        "yLabel": "Ionization coefficient [1/cm]",
+        "xMin": 2.5,
+        "xMax": 5,
+        "yMin": 10,
+        "yMax": 100000,
+        "logY": true
+      }
+    }
+  },
+  {
+    "id": "mqw_fig6_QW54",
+    "title": "GaAs/GaAsBi · Fig.6(a,b) · QW54",
+    "available": true,
+    "sourceImage": "new-papers/mqw_coefficients-source.png",
+    "note": "Table 2의 유효 이온화 계수 피팅만 재현합니다. 전자 α와 정공 β를 한 그래프에 표시합니다. 벌크 비교 자료 및 MQW 미시적 메커니즘 예측은 포함하지 않습니다.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "coefficients",
+      "fieldMin": 20000000,
+      "fieldMax": 40000000,
+      "points": 401,
+      "inverseFieldScale": 100000000,
+      "coefficientScale": 0.01,
+      "branches": [
+        {
+          "name": "electron alpha",
+          "parameters": {
+            "A": 22000000,
+            "Ecrit": 60700000,
+            "exponent": 1.81
+          }
+        },
+        {
+          "name": "hole beta",
+          "parameters": {
+            "A": 21500000,
+            "Ecrit": 69000000,
+            "exponent": 2.04
+          }
+        }
+      ],
+      "plot": {
+        "title": "GaAs/GaAsBi · Fig.6(a,b) · QW54",
+        "xLabel": "Inverse field [1e-6 cm/V]",
+        "yLabel": "Ionization coefficient [1/cm]",
+        "xMin": 2.5,
+        "xMax": 5,
+        "yMin": 10,
+        "yMax": 100000,
+        "logY": true
+      }
+    }
+  },
+  {
+    "id": "mqw_fig6_QW63",
+    "title": "GaAs/GaAsBi · Fig.6(a,b) · QW63",
+    "available": true,
+    "sourceImage": "new-papers/mqw_coefficients-source.png",
+    "note": "Table 2의 유효 이온화 계수 피팅만 재현합니다. 전자 α와 정공 β를 한 그래프에 표시합니다. 벌크 비교 자료 및 MQW 미시적 메커니즘 예측은 포함하지 않습니다.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "coefficients",
+      "fieldMin": 20000000,
+      "fieldMax": 40000000,
+      "points": 401,
+      "inverseFieldScale": 100000000,
+      "coefficientScale": 0.01,
+      "branches": [
+        {
+          "name": "electron alpha",
+          "parameters": {
+            "A": 20000000,
+            "Ecrit": 60000000,
+            "exponent": 1.83
+          }
+        },
+        {
+          "name": "hole beta",
+          "parameters": {
+            "A": 21000000,
+            "Ecrit": 70000000,
+            "exponent": 2.1
+          }
+        }
+      ],
+      "plot": {
+        "title": "GaAs/GaAsBi · Fig.6(a,b) · QW63",
+        "xLabel": "Inverse field [1e-6 cm/V]",
+        "yLabel": "Ionization coefficient [1/cm]",
+        "xMin": 2.5,
+        "xMax": 5,
+        "yMin": 10,
+        "yMax": 100000,
+        "logY": true
+      }
+    }
+  },
+  {
+    "id": "al075_fig3_low",
+    "title": "Al0.75Ga0.25As0.56Sb0.44 · Fig.3(a) · E<500 kV/cm",
+    "available": true,
+    "sourceImage": "new-papers/low_coefficients-source.png",
+    "note": "저전계 구간 피팅만 사용합니다. 원문 B의 수치 단위는 V/cm로 해석해야 Fig.3(a)와 일치합니다. 흡수 계수가 아닌 충돌 이온화 계수입니다.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "coefficients",
+      "fieldMin": 25000000,
+      "fieldMax": 49900000,
+      "points": 401,
+      "inverseFieldScale": 100000000,
+      "coefficientScale": 0.01,
+      "branches": [
+        {
+          "name": "electron alpha",
+          "parameters": {
+            "A": 68700000,
+            "Ecrit": 121000000,
+            "exponent": 1.43
+          }
+        },
+        {
+          "name": "hole beta",
+          "parameters": {
+            "A": 31200000,
+            "Ecrit": 170000000,
+            "exponent": 1.44
+          }
+        }
+      ],
+      "plot": {
+        "title": "Al0.75Ga0.25As0.56Sb0.44 · Fig.3(a) · E<500 kV/cm",
+        "xLabel": "Inverse field [1e-6 cm/V]",
+        "yLabel": "Ionization coefficient [1/cm]",
+        "xMin": 2.004008016032064,
+        "xMax": 4,
+        "yMin": 10,
+        "yMax": 100000,
+        "logY": true
+      }
+    }
+  },
+  {
+    "id": "al075_fig3_high",
+    "title": "Al0.75Ga0.25As0.56Sb0.44 · Fig.3(a) · 500<E<650 kV/cm",
+    "available": true,
+    "sourceImage": "new-papers/low_coefficients-source.png",
+    "note": "고전계 구간 피팅만 사용합니다. 500 kV/cm 경계의 연속성을 임의로 강제하지 않습니다. 다른 조성의 비교 곡선은 제외합니다.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "coefficients",
+      "fieldMin": 50100000,
+      "fieldMax": 64900000,
+      "points": 401,
+      "inverseFieldScale": 100000000,
+      "coefficientScale": 0.01,
+      "branches": [
+        {
+          "name": "electron alpha",
+          "parameters": {
+            "A": 100000000,
+            "Ecrit": 130000000,
+            "exponent": 1.43
+          }
+        },
+        {
+          "name": "hole beta",
+          "parameters": {
+            "A": 56200000,
+            "Ecrit": 192000000,
+            "exponent": 1.38
+          }
+        }
+      ],
+      "plot": {
+        "title": "Al0.75Ga0.25As0.56Sb0.44 · Fig.3(a) · 500<E<650 kV/cm",
+        "xLabel": "Inverse field [1e-6 cm/V]",
+        "yLabel": "Ionization coefficient [1/cm]",
+        "xMin": 1.5408320493066257,
+        "xMax": 1.996007984031936,
+        "yMin": 10,
+        "yMax": 100000,
+        "logY": true
+      }
+    }
+  }
+]

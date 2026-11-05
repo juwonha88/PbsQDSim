@@ -1,0 +1,26 @@
+[
+  {
+    "id": "high_gain",
+    "file": "새논문\\High gain, low noise 1550 nm GaAsSb_AlGaAsSb avalanche photodiodes.pdf",
+    "sha256": "c0936e16150402ad0626e320336c206c33ba33e9776463c63c952889d6d44449",
+    "pageCount": 8
+  },
+  {
+    "id": "low_noise",
+    "file": "새논문\\Very low excess noise Al0.75Ga0.25As0.56Sb0.44 avalanche photodiode.pdf",
+    "sha256": "d2fe37d6cdd13df612bbadcafb9562d2dae5ac1d049405d2702d60e847888252",
+    "pageCount": 9
+  },
+  {
+    "id": "mqw",
+    "file": "새논문\\Engineering of Impact Ionization Characteristics in GaAs_GaAsBi Multiple Quantum Well Avalanche Photodiodes.pdf",
+    "sha256": "aa53cfecfa6a647a71f0996812c5ea3af46f80afaa249416617c74abcb436f14",
+    "pageCount": 8
+  },
+  {
+    "id": "mqw_supplement",
+    "file": "새논문\\Supply_Engineering of Impact Ionization Characteristics in GaAs_GaAsBi Multiple Quantum Well Avalanche Photodiodes.pdf",
+    "sha256": "811681939af896e17565dc0f5c251776225aa2f2ed110228504d587c0dfc2d98",
+    "pageCount": 5
+  }
+]

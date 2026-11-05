@@ -1,0 +1,998 @@
+{
+  "id": "low_noise",
+  "file": "새논문\\Very low excess noise Al0.75Ga0.25As0.56Sb0.44 avalanche photodiode.pdf",
+  "sha256": "d2fe37d6cdd13df612bbadcafb9562d2dae5ac1d049405d2702d60e847888252",
+  "pageCount": 9,
+  "pages": [
+    {
+      "pdfPage": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33141\nVery low excess noise Al0.75Ga0.25As0.56Sb0.44\navalanche photodiode\nXIAO JIN,1,†\nHARRY I. J. LEWIS,1,2,† XIN YI,3\nSHIYU XIE,4,5\nBAOLAI LIANG,6,8\nQINGYU TIAN,1\nDIANA L. HUFFAKER,3,4,7\nCHEE HING TAN,1\nAND JOHN P. R. DAVID1,9\n1Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield, S1 3JD, UK\n2Currently with: TRIUMF, 4004 Westbrook Mall, Vancouver, BC, V6T 2A3, Canada\n3Institute of Photonics and Quantum Sciences, School of Engineering and Physical Sciences, Heriot-Watt\nUniversity, David Brewster Building, Edinburgh, EH14 4AS, UK\n4School of Physics and Astronomy, Cardiff University, Queen’s Building, The Parade, Cardiff, CF24, UK\n5Microsemi Ltd., Shanghai, 200001, China\n6California NanoSystems Institute, University of California, Los Angeles, California, 90095, USA\n7Electrical Engineering Department, The University of Texas at Arlington, Texas, 76019, USA\n8bliang@cnsi.ucla.edu\n9j.p.david@sheffield.ac.uk\n†These authors contributed equally.\nAbstract: AlxGa1−xAsySb1−y grown lattice-matched to InP has attracted significant research\ninterest as a material for low noise, high sensitivity avalanche photodiodes (APDs) due to its very\ndissimilar electron and hole ionization coefficients, especially at low electric fields. All work\nreported to date has been on Al concentrations of x = 0.85 or higher. This work demonstrates that\nmuch lower excess noise (F = 2.4) at a very high multiplication of 90 can be obtained in thick\nAl0.75Ga0.25As0.56Sb0.44 grown on InP substrates. This is the lowest excess noise that has been\nreported in any III-V APD operating at room temperature. The impact ionization coefficients for\nboth electrons and holes are determined over a wide electric field range (up to 650 kV/cm) from\navalanche multiplication measurements undertaken on complementary p-i-n and n-i-p diode\nstructures. While these ionization coefficients can fit the experimental multiplication over three\norders of magnitude, the measured excess noise is significantly lower than that expected from the\nβ/α ratio and the conventional local McIntyre noise theory. These results are of importance not\njust for the design of APDs but other high field devices, such as transistors using this material.\nPublished by Optica Publishing Group under the terms of the Creative Commons Attribution 4.0 License.\nFurther distribution of this work must maintain attribution to the author(s) and the published article’s title,\njournal citation, and DOI.\n1.\nIntroduction\nThere is significant interest in LiDAR systems for applications ranging from space-borne\ninstruments for greenhouse gas emissions to accurate 3D sensing and mapping in urban\nenvironments for next-generation fully autonomous vehicles [1,2]. For these photon-starved\napplications, the detector requirements can be fulfilled by avalanche photodiodes (APDs). These\ncan provide higher sensitivity than conventional p-i-n diodes due to their internal multiplication,\nwhich is provided by the process of impact ionization [3]. However, the stochastic nature of this\nprocess results in an excess noise factor (F), which increases with multiplication as described by\nMcIntyre’s local field theory [4]:\nF = kM +\n(︃\n2 −1\nM\n)︃\n(1 −k)\n(1)\n#500169\nhttps://doi.org/10.1364/OE.500169\nJournal © 2023\nReceived 10 Jul 2023; revised 10 Sep 2023; accepted 10 Sep 2023; published 19 Sep 2023\n",
+      "blocks": [
+        {
+          "bbox": [
+            138.4029998779297,
+            34.732093811035156,
+            491.01519775390625,
+            41.76164627075195
+          ],
+          "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33141\n"
+        },
+        {
+          "bbox": [
+            116.4739990234375,
+            92.9725341796875,
+            468.71478271484375,
+            110.5321273803711
+          ],
+          "text": "Very low excess noise Al0.75Ga0.25As0.56Sb0.44\n"
+        },
+        {
+          "bbox": [
+            116.99996948242188,
+            111.40252685546875,
+            289.2338562011719,
+            127.34272766113281
+          ],
+          "text": "avalanche photodiode\n"
+        },
+        {
+          "bbox": [
+            116.86796569824219,
+            134.87457275390625,
+            469.5815734863281,
+            151.1697998046875
+          ],
+          "text": "XIAO JIN,1,†\nHARRY I. J. LEWIS,1,2,† XIN YI,3\nSHIYU XIE,4,5\n"
+        },
+        {
+          "bbox": [
+            117.29900360107422,
+            151.27395629882812,
+            474.0335998535156,
+            165.1168212890625
+          ],
+          "text": "BAOLAI LIANG,6,8\nQINGYU TIAN,1\nDIANA L. HUFFAKER,3,4,7\n"
+        },
+        {
+          "bbox": [
+            117.29898071289062,
+            165.22091674804688,
+            372.5315856933594,
+            179.0648193359375
+          ],
+          "text": "CHEE HING TAN,1\nAND JOHN P. R. DAVID1,9\n"
+        },
+        {
+          "bbox": [
+            116.45402526855469,
+            184.78421020507812,
+            494.49053955078125,
+            303.3098449707031
+          ],
+          "text": "1Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield, S1 3JD, UK\n2Currently with: TRIUMF, 4004 Westbrook Mall, Vancouver, BC, V6T 2A3, Canada\n3Institute of Photonics and Quantum Sciences, School of Engineering and Physical Sciences, Heriot-Watt\nUniversity, David Brewster Building, Edinburgh, EH14 4AS, UK\n4School of Physics and Astronomy, Cardiff University, Queen’s Building, The Parade, Cardiff, CF24, UK\n5Microsemi Ltd., Shanghai, 200001, China\n6California NanoSystems Institute, University of California, Los Angeles, California, 90095, USA\n7Electrical Engineering Department, The University of Texas at Arlington, Texas, 76019, USA\n8bliang@cnsi.ucla.edu\n9j.p.david@sheffield.ac.uk\n†These authors contributed equally.\n"
+        },
+        {
+          "bbox": [
+            116.64099884033203,
+            317.6557312011719,
+            495.3493957519531,
+            447.1705322265625
+          ],
+          "text": "Abstract: AlxGa1−xAsySb1−y grown lattice-matched to InP has attracted significant research\ninterest as a material for low noise, high sensitivity avalanche photodiodes (APDs) due to its very\ndissimilar electron and hole ionization coefficients, especially at low electric fields. All work\nreported to date has been on Al concentrations of x = 0.85 or higher. This work demonstrates that\nmuch lower excess noise (F = 2.4) at a very high multiplication of 90 can be obtained in thick\nAl0.75Ga0.25As0.56Sb0.44 grown on InP substrates. This is the lowest excess noise that has been\nreported in any III-V APD operating at room temperature. The impact ionization coefficients for\nboth electrons and holes are determined over a wide electric field range (up to 650 kV/cm) from\navalanche multiplication measurements undertaken on complementary p-i-n and n-i-p diode\nstructures. While these ionization coefficients can fit the experimental multiplication over three\norders of magnitude, the measured excess noise is significantly lower than that expected from the\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            449.16290283203125,
+            495.0022277832031,
+            471.0805358886719
+          ],
+          "text": "β/α ratio and the conventional local McIntyre noise theory. These results are of importance not\njust for the design of APDs but other high field devices, such as transistors using this material.\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            486.8021240234375,
+            496.5498962402344,
+            518.7442626953125
+          ],
+          "text": "Published by Optica Publishing Group under the terms of the Creative Commons Attribution 4.0 License.\nFurther distribution of this work must maintain attribution to the author(s) and the published article’s title,\njournal citation, and DOI.\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            533.15869140625,
+            193.18399047851562,
+            543.1212768554688
+          ],
+          "text": "1.\nIntroduction\n"
+        },
+        {
+          "bbox": [
+            116.64099884033203,
+            550.6318969726562,
+            496.2409973144531,
+            644.281494140625
+          ],
+          "text": "There is significant interest in LiDAR systems for applications ranging from space-borne\ninstruments for greenhouse gas emissions to accurate 3D sensing and mapping in urban\nenvironments for next-generation fully autonomous vehicles [1,2]. For these photon-starved\napplications, the detector requirements can be fulfilled by avalanche photodiodes (APDs). These\ncan provide higher sensitivity than conventional p-i-n diodes due to their internal multiplication,\nwhich is provided by the process of impact ionization [3]. However, the stochastic nature of this\nprocess results in an excess noise factor (F), which increases with multiplication as described by\nMcIntyre’s local field theory [4]:\n"
+        },
+        {
+          "bbox": [
+            252.5030059814453,
+            662.0518798828125,
+            292.4712219238281,
+            672.3383178710938
+          ],
+          "text": "F = kM +\n"
+        },
+        {
+          "bbox": [
+            295.48199462890625,
+            655.1268310546875,
+            299.158203125,
+            665.0894775390625
+          ],
+          "text": "(︃\n"
+        },
+        {
+          "bbox": [
+            299.35699462890625,
+            655.306884765625,
+            324.59686279296875,
+            679.17236328125
+          ],
+          "text": "2 −1\nM\n"
+        },
+        {
+          "bbox": [
+            326.3900146484375,
+            655.1268310546875,
+            330.06622314453125,
+            665.0894775390625
+          ],
+          "text": ")︃\n"
+        },
+        {
+          "bbox": [
+            332.5240173339844,
+            661.8305053710938,
+            495.0003967285156,
+            672.3383178710938
+          ],
+          "text": "(1 −k)\n(1)\n"
+        },
+        {
+          "bbox": [
+            117.00003051757812,
+            718.6235961914062,
+            495.0007629394531,
+            736.0575561523438
+          ],
+          "text": "#500169\nhttps://doi.org/10.1364/OE.500169\nJournal © 2023\nReceived 10 Jul 2023; revised 10 Sep 2023; accepted 10 Sep 2023; published 19 Sep 2023\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33142\nWhere M is the device multiplication factor and k =β/α, with β and α denoting the impact\nionization coefficients for holes and electrons respectively. The value of F limits the maximum\nmultiplication achievable while maintaining a large signal to noise ratio (SNR), necessitating the\nuse of avalanche materials with a small k. A small k reduces the effects of carrier feedback in\nimpact ionization. This results in lower noise and improved bandwidth [5]. Since the α and β in\nmost semiconductors tend to become similar as the electric field increases, low noise APDs have\ntended to have thick avalanching regions to allow operation at lower electric fields.\nWhile silicon has excellent excess noise properties due to its small k, it is not able to detect\nphotons beyond 1000 nm [6] and attempts to integrate it with a Ge absorber result in high dark\ncurrents and a poor quantum efficiency [7–9]. APDs capable of operating at telecommunications\nwavelengths of 1550 nm have therefore relied on a narrow band gap InGaAs absorber and a\nwider band gap multiplication layer, all grown lattice-matched on an InP substrate. These\nare incorporated into a separate absorption, charge and multiplication (SACM) heterojunction\nconfiguration with a low electric field in the absorber to reduce the tunnelling current and a high\nelectric field in the multiplication region to provide the gain. The InP or InAlAs commonly\nused as the multiplication region in these structures however has excess noise that is fairly high\n[10,11] due to the similar values of α and β. Low noise APDs capable of operating at 1550 nm\nhave been demonstrated by the use of narrow band gap materials such as HgCdTe [12–14] and\nInAs [15], but these tend to require cooling to reduce the dark currents. AlxIn1−xAsSb grown\nlattice-matched to GaSb has demonstrated excellent APD performance at room temperature\nwith absorption that extends beyond 1500 nm [16–18], but requires more complicated growth\ntechniques and is not compatible with a conventional InP based photonics platform. In the last few\nyears, AlxGa1−xAsySb1−y has established itself as a significantly better low noise multiplication\nmaterial than InP and InAlAs as it can also be grown lattice-matched to InP and combined with\nan InGaAs [19,20] or GaAsSb [21–23] absorption layer.\nResearch into the ionization properties of AlxGa1−xAsySb1−y has so far has been limited\nto high-Al alloys with x of 1.0 - 0.85. Initial work by Yi et al. on AlAsSb showed that β\nwas much lower than α [24], corresponding to extremely low excess noise equivalent to a k\nvalue of 0.005 in a 1550 nm p-i-n structure [25]. However, the high Al content of these alloys\nresulted in high surface leakage dark current and poor device reliability due to surface oxidation.\nAl0.85Ga0.15As0.56Sb0.44 does not oxidize as readily, and Lee et al. showed that nominally\n1000 nm avalanching region p-i-n structures grown as a digital alloy (DA) and random alloy (RA)\nshowed low excess noise behavior with k = 0.01 [26] and k = 0.02 [27] respectively. Even thinner\n600 nm avalanching region Al0.85Ga0.15As0.5 6Sb0.44 p-i-n diodes have shown relatively low noise\nin this alloy system [28,29]. Extraction of the ionization coefficients in this material over a wide\nelectric field range [30] showed that the α remained the same as that of AlAsSb at low electric\nfield but that β had increased slightly. There are a number of reasons why an even lower Al\ncomposition alloy multiplication region may be better. The grading scheme from the InGaAs or\nGaAsSb absorber to the Al0.85Ga0.15As0.56Sb0.44 multiplication region can be complicated due\nto the large conduction band discontinuity, so using AlxGa1−xAsySb1−y with lower Al content as\nthe multiplication region would be beneficial. Further decreasing Al content may also mitigate\nthe effects of oxidation and high surface leakage currents and reduce the operating voltage of\nthe APD. This study investigates the impact ionization characteristics of complementary p-i-n\nand n-i-p structures of Al0.75Ga0.25As0.56Sb0.44 (hereafter Al0.75Ga0.25AsSb). Multiplication\nhas been measured under pure electron (Me) and pure hole (Mh) injection conditions for the\np-i-n and n-i-p structures respectively. Impact ionization coefficients are determined from the\nmultiplication measurements using a ‘local’ model [31], where the carrier ionization probability\nfor a given position within a device is assumed to be only a function of the electric field at that\npoint, and no allowance is made for any ‘dead-space’ or history dependence of the carrier energy\n[32]. The dark currents and excess noise characteristics are reported for this alloy composition\n",
+      "blocks": [
+        {
+          "bbox": [
+            138.4029998779297,
+            34.732093811035156,
+            491.01519775390625,
+            41.76164627075195
+          ],
+          "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33142\n"
+        },
+        {
+          "bbox": [
+            116.53199768066406,
+            95.37152099609375,
+            495.0024108886719,
+            177.28652954101562
+          ],
+          "text": "Where M is the device multiplication factor and k =β/α, with β and α denoting the impact\nionization coefficients for holes and electrons respectively. The value of F limits the maximum\nmultiplication achievable while maintaining a large signal to noise ratio (SNR), necessitating the\nuse of avalanche materials with a small k. A small k reduces the effects of carrier feedback in\nimpact ionization. This results in lower noise and improved bandwidth [5]. Since the α and β in\nmost semiconductors tend to become similar as the electric field increases, low noise APDs have\ntended to have thick avalanching regions to allow operation at lower electric fields.\n"
+        },
+        {
+          "bbox": [
+            116.64099884033203,
+            179.27894592285156,
+            495.3591613769531,
+            392.4795227050781
+          ],
+          "text": "While silicon has excellent excess noise properties due to its small k, it is not able to detect\nphotons beyond 1000 nm [6] and attempts to integrate it with a Ge absorber result in high dark\ncurrents and a poor quantum efficiency [7–9]. APDs capable of operating at telecommunications\nwavelengths of 1550 nm have therefore relied on a narrow band gap InGaAs absorber and a\nwider band gap multiplication layer, all grown lattice-matched on an InP substrate. These\nare incorporated into a separate absorption, charge and multiplication (SACM) heterojunction\nconfiguration with a low electric field in the absorber to reduce the tunnelling current and a high\nelectric field in the multiplication region to provide the gain. The InP or InAlAs commonly\nused as the multiplication region in these structures however has excess noise that is fairly high\n[10,11] due to the similar values of α and β. Low noise APDs capable of operating at 1550 nm\nhave been demonstrated by the use of narrow band gap materials such as HgCdTe [12–14] and\nInAs [15], but these tend to require cooling to reduce the dark currents. AlxIn1−xAsSb grown\nlattice-matched to GaSb has demonstrated excellent APD performance at room temperature\nwith absorption that extends beyond 1500 nm [16–18], but requires more complicated growth\ntechniques and is not compatible with a conventional InP based photonics platform. In the last few\nyears, AlxGa1−xAsySb1−y has established itself as a significantly better low noise multiplication\nmaterial than InP and InAlAs as it can also be grown lattice-matched to InP and combined with\nan InGaAs [19,20] or GaAsSb [21–23] absorption layer.\n"
+        },
+        {
+          "bbox": [
+            116.25299835205078,
+            394.4718933105469,
+            496.7425537109375,
+            691.3584594726562
+          ],
+          "text": "Research into the ionization properties of AlxGa1−xAsySb1−y has so far has been limited\nto high-Al alloys with x of 1.0 - 0.85. Initial work by Yi et al. on AlAsSb showed that β\nwas much lower than α [24], corresponding to extremely low excess noise equivalent to a k\nvalue of 0.005 in a 1550 nm p-i-n structure [25]. However, the high Al content of these alloys\nresulted in high surface leakage dark current and poor device reliability due to surface oxidation.\nAl0.85Ga0.15As0.56Sb0.44 does not oxidize as readily, and Lee et al. showed that nominally\n1000 nm avalanching region p-i-n structures grown as a digital alloy (DA) and random alloy (RA)\nshowed low excess noise behavior with k = 0.01 [26] and k = 0.02 [27] respectively. Even thinner\n600 nm avalanching region Al0.85Ga0.15As0.5 6Sb0.44 p-i-n diodes have shown relatively low noise\nin this alloy system [28,29]. Extraction of the ionization coefficients in this material over a wide\nelectric field range [30] showed that the α remained the same as that of AlAsSb at low electric\nfield but that β had increased slightly. There are a number of reasons why an even lower Al\ncomposition alloy multiplication region may be better. The grading scheme from the InGaAs or\nGaAsSb absorber to the Al0.85Ga0.15As0.56Sb0.44 multiplication region can be complicated due\nto the large conduction band discontinuity, so using AlxGa1−xAsySb1−y with lower Al content as\nthe multiplication region would be beneficial. Further decreasing Al content may also mitigate\nthe effects of oxidation and high surface leakage currents and reduce the operating voltage of\nthe APD. This study investigates the impact ionization characteristics of complementary p-i-n\nand n-i-p structures of Al0.75Ga0.25As0.56Sb0.44 (hereafter Al0.75Ga0.25AsSb). Multiplication\nhas been measured under pure electron (Me) and pure hole (Mh) injection conditions for the\np-i-n and n-i-p structures respectively. Impact ionization coefficients are determined from the\nmultiplication measurements using a ‘local’ model [31], where the carrier ionization probability\nfor a given position within a device is assumed to be only a function of the electric field at that\npoint, and no allowance is made for any ‘dead-space’ or history dependence of the carrier energy\n[32]. The dark currents and excess noise characteristics are reported for this alloy composition\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33143\nfor the first time. This work provides important information on the AlxGa1−xAsySb1−y alloy\nsystem, which will inform the design of high-performance SWIR APDs. While APDs require\ninformation about the ionization behaviour at high multiplication values, other devices such\nas high frequency double heterojunction bipolar transistors (DHBTs) on InP are also likely to\nbenefit from an accurate understanding of this behaviour at low electric fields [33].\n2.\nWafer details\nThe Al0.75Ga0.25AsSb homojunction p-i-n and n-i-p structures (P1 and N1 respectively) are\nshown schematically in Fig. 1(a) with p+ and n+ cladding layer dopings of ∼2×1018cm−1 and\nthicknesses of 300 nm. The unintentionally doped intrinsic regions were nominally 1500 nm thick.\nGrowth was undertaken at a temperature of 500°C on epi-ready n−InP (001) (p-i-n structure)\nand p−InP (001) (n-i-p structure) substrates, in a Veeco GEN930 MBE reactor where both As2\nand Sb2 fluxes are supplied using valved cracker cells. The Al0.75Ga0.25AsSb was grown as a\nshort period superlattice (∼1.3 nm period) with rapidly alternating layers of AlGaAs (0.17 nm)\nand AlGaSb (1.13 nm) in order to meet the conditions of lattice-matching. Further details of\nthis digital growth technique can be found in Yi et al. [24]. The wafers also had highly doped\n20 nm top and 400 nm bottom InGaAs contact layers. Mesa diodes of 90, 140, 240, and 440 µm\nFig. 1. a) A schematic diagram of P1 and N1. b) Forward and reverse bias dark current\ndata for P1 and N1 for 240 µm diameter devices. c) Capacitance-voltage data for 240\nµm diameter devices.\nd) Photocurrent spectra for P1 and N1 compared to those for\nAl0.85Ga0.15As0.56Sb0.44 and AlAsSb.\n",
+      "blocks": [
+        {
+          "bbox": [
+            138.4029998779297,
+            34.732093811035156,
+            491.01519775390625,
+            41.76164627075195
+          ],
+          "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33143\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            95.59291076660156,
+            495.35040283203125,
+            153.37649536132812
+          ],
+          "text": "for the first time. This work provides important information on the AlxGa1−xAsySb1−y alloy\nsystem, which will inform the design of high-performance SWIR APDs. While APDs require\ninformation about the ionization behaviour at high multiplication values, other devices such\nas high frequency double heterojunction bipolar transistors (DHBTs) on InP are also likely to\nbenefit from an accurate understanding of this behaviour at low electric fields [33].\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            166.88671875,
+            196.78050231933594,
+            176.8493194580078
+          ],
+          "text": "2.\nWafer details\n"
+        },
+        {
+          "bbox": [
+            116.69100189208984,
+            184.3599395751953,
+            496.7453918457031,
+            301.91851806640625
+          ],
+          "text": "The Al0.75Ga0.25AsSb homojunction p-i-n and n-i-p structures (P1 and N1 respectively) are\nshown schematically in Fig. 1(a) with p+ and n+ cladding layer dopings of ∼2×1018cm−1 and\nthicknesses of 300 nm. The unintentionally doped intrinsic regions were nominally 1500 nm thick.\nGrowth was undertaken at a temperature of 500°C on epi-ready n−InP (001) (p-i-n structure)\nand p−InP (001) (n-i-p structure) substrates, in a Veeco GEN930 MBE reactor where both As2\nand Sb2 fluxes are supplied using valved cracker cells. The Al0.75Ga0.25AsSb was grown as a\nshort period superlattice (∼1.3 nm period) with rapidly alternating layers of AlGaAs (0.17 nm)\nand AlGaSb (1.13 nm) in order to meet the conditions of lattice-matching. Further details of\nthis digital growth technique can be found in Yi et al. [24]. The wafers also had highly doped\n20 nm top and 400 nm bottom InGaAs contact layers. Mesa diodes of 90, 140, 240, and 440 µm\n"
+        },
+        {
+          "bbox": [
+            143.5760040283203,
+            654.8118896484375,
+            468.0526428222656,
+            698.404296875
+          ],
+          "text": "Fig. 1. a) A schematic diagram of P1 and N1. b) Forward and reverse bias dark current\ndata for P1 and N1 for 240 µm diameter devices. c) Capacitance-voltage data for 240\nµm diameter devices.\nd) Photocurrent spectra for P1 and N1 compared to those for\nAl0.85Ga0.15As0.56Sb0.44 and AlAsSb.\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33144\ndiameter with annular optical windows were fabricated using standard wet etching in a solution\ncomposed of [1 ml HCl]: [8 ml H2O2]: [80 ml H2O]. Ti/Au was used for the top and bottom\nmetal contacts. The mesa sidewalls were passivated with SU-8 and coated with gold to prevent\nlight from falling on them.\n3.\nExperimental methods and results\nIn Fig. 1(b), forward current-voltage (I-V) measurements show negligible series resistance and\nscaled with area with an ideality factor of ∼1.8 at high bias. However, the reverse dark currents\nfor both P1 and N1 scaled with device perimeter, indicating that surface leakage effects dominate,\nand that the bulk dark currents are significantly lower. The breakdown voltages for P1 (69 V) and\nN1 (68 V) were similar.\nCapacitance-voltage (C-V) measurements were performed at a frequency of 1 MHz using an\nHP4275 LCR meter. Device region widths and dopings were extracted from these and using a\ndielectric constant of 11.7, interpolated from those of AlAsSb [24] and GaAsSb [34], giving\nintrinsic region (i-region) thicknesses of 1500 nm (P1) and 1440 nm (N1) with a background\ndoping of 1.5×1016 cm−3 for both structures. This small difference in thickness accounts for the\ndifference in breakdown voltage between P1 and N1. As shown in Fig. 1(c), the capacitance\ndecreases significantly with reverse bias up to approximately 30 V, indicating that the i-regions of\nthe structures are not fully depleted before this point. The capacitance changes very little once\nthe depletion reaches the heavily doped cladding layers. The wavelength dependent photocurrent\nspectra for P1 and N1 were measured using a tungsten halogen bulb and a monochromator\n(Fig. 1(d)) at a reverse bias voltage at which the i-regions were just fully depleted. This data\nconfirms the expected decrease of the band gap with decreasing Al content from the change in the\nabsorption cut-off compared to reports in the literature [35] and with measurements undertaken\non a 1550 nm thick homojunction AlAsSb p-i-n from Yi et al. [25]. P1 and N1 have a similar\ncutoff at ∼870 nm suggesting that the alloy compositions are identical, however P1 has a higher\nshort wavelength response. This is presumably due to the longer electron diffusion lengths (Le)\nin the top p+ doped cladding layer, relative to the minority hole diffusion length in the top n+\nlayer in N1.\nFigure 2(a) shows photocurrent versus reverse bias voltage for P1 and N1 undertaken with\nlight from a fibre-coupled 455 nm LED. These measurements were performed using a phase\nsensitive technique to remove the contribution of any DC dark currents. This wavelength ensures\n‘pure’ injection conditions, where more than 99% of photogenerated carriers are generated in\nthe top p+ (n+) cladding layers and only electrons (holes) diffuse into the high electric field\navalanching region in the p-i-n and n-i-p structures respectively. The photocurrent in the p-i-n\nincreases rapidly initially with reverse bias unlike that in the n-i-p, leading us to conclude that the\nbackground doping in the intrinsic region is p-type, similar to that seen in higher Al compositions\n[24]. The movement of the depletion edge with bias towards the source of optically generated\ncarriers can lead to an increasing photocurrent [36]. The challenge in the p-i-n structure is to\nseparate the increase in photocurrent due to electron-initiated multiplication (Me) from this other\nmechanism. The movement of the depletion edge with bias is much less significant in the n-i-p\nstructure and this can be easily corrected for using a simple linear fit [36], allowing hole-initiated\nmultiplication (Mh) to be accurately determined.\nIn order to simulate the bias dependent photocurrent, we require information about the minority\ncarrier diffusion lengths for electrons (Le) and holes (Lh), the rate of movement of the depletion\nedge and the ionization coefficients α and β. The photocurrent of the structure shown in Fig. 1(a)\nwas simulated using a Silvaco TCAD model with the absorption coefficient of the 455 nm light\n(γ), Le, Lh, α and β used as fitting parameters until good agreement with the experimentally\nmeasured photocurrent shown in Fig. 2(a) could be obtained. The red line in Fig. 2(a) shows\n",
+      "blocks": [
+        {
+          "bbox": [
+            138.4029998779297,
+            34.732093811035156,
+            491.01519775390625,
+            41.76164627075195
+          ],
+          "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33144\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            95.59291076660156,
+            495.00128173828125,
+            141.42050170898438
+          ],
+          "text": "diameter with annular optical windows were fabricated using standard wet etching in a solution\ncomposed of [1 ml HCl]: [8 ml H2O2]: [80 ml H2O]. Ti/Au was used for the top and bottom\nmetal contacts. The mesa sidewalls were passivated with SU-8 and coated with gold to prevent\nlight from falling on them.\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            166.88671875,
+            298.04034423828125,
+            176.8493194580078
+          ],
+          "text": "3.\nExperimental methods and results\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            184.3599395751953,
+            496.24749755859375,
+            242.14352416992188
+          ],
+          "text": "In Fig. 1(b), forward current-voltage (I-V) measurements show negligible series resistance and\nscaled with area with an ideality factor of ∼1.8 at high bias. However, the reverse dark currents\nfor both P1 and N1 scaled with device perimeter, indicating that surface leakage effects dominate,\nand that the bulk dark currents are significantly lower. The breakdown voltages for P1 (69 V) and\nN1 (68 V) were similar.\n"
+        },
+        {
+          "bbox": [
+            116.6709976196289,
+            244.1359405517578,
+            495.6678466796875,
+            445.7274169921875
+          ],
+          "text": "Capacitance-voltage (C-V) measurements were performed at a frequency of 1 MHz using an\nHP4275 LCR meter. Device region widths and dopings were extracted from these and using a\ndielectric constant of 11.7, interpolated from those of AlAsSb [24] and GaAsSb [34], giving\nintrinsic region (i-region) thicknesses of 1500 nm (P1) and 1440 nm (N1) with a background\ndoping of 1.5×1016 cm−3 for both structures. This small difference in thickness accounts for the\ndifference in breakdown voltage between P1 and N1. As shown in Fig. 1(c), the capacitance\ndecreases significantly with reverse bias up to approximately 30 V, indicating that the i-regions of\nthe structures are not fully depleted before this point. The capacitance changes very little once\nthe depletion reaches the heavily doped cladding layers. The wavelength dependent photocurrent\nspectra for P1 and N1 were measured using a tungsten halogen bulb and a monochromator\n(Fig. 1(d)) at a reverse bias voltage at which the i-regions were just fully depleted. This data\nconfirms the expected decrease of the band gap with decreasing Al content from the change in the\nabsorption cut-off compared to reports in the literature [35] and with measurements undertaken\non a 1550 nm thick homojunction AlAsSb p-i-n from Yi et al. [25]. P1 and N1 have a similar\ncutoff at ∼870 nm suggesting that the alloy compositions are identical, however P1 has a higher\nshort wavelength response. This is presumably due to the longer electron diffusion lengths (Le)\nin the top p+ doped cladding layer, relative to the minority hole diffusion length in the top n+\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            447.3739013671875,
+            163.664794921875,
+            457.3365173339844
+          ],
+          "text": "layer in N1.\n"
+        },
+        {
+          "bbox": [
+            115.33599853515625,
+            459.32891845703125,
+            495.0035095214844,
+            505.1565246582031
+          ],
+          "text": "Figure 2(a) shows photocurrent versus reverse bias voltage for P1 and N1 undertaken with\nlight from a fibre-coupled 455 nm LED. These measurements were performed using a phase\nsensitive technique to remove the contribution of any DC dark currents. This wavelength ensures\n‘pure’ injection conditions, where more than 99% of photogenerated carriers are generated in\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            503.53289794921875,
+            495.1710510253906,
+            625.9009399414062
+          ],
+          "text": "the top p+ (n+) cladding layers and only electrons (holes) diffuse into the high electric field\navalanching region in the p-i-n and n-i-p structures respectively. The photocurrent in the p-i-n\nincreases rapidly initially with reverse bias unlike that in the n-i-p, leading us to conclude that the\nbackground doping in the intrinsic region is p-type, similar to that seen in higher Al compositions\n[24]. The movement of the depletion edge with bias towards the source of optically generated\ncarriers can lead to an increasing photocurrent [36]. The challenge in the p-i-n structure is to\nseparate the increase in photocurrent due to electron-initiated multiplication (Me) from this other\nmechanism. The movement of the depletion edge with bias is much less significant in the n-i-p\nstructure and this can be easily corrected for using a simple linear fit [36], allowing hole-initiated\nmultiplication (Mh) to be accurately determined.\n"
+        },
+        {
+          "bbox": [
+            116.64099884033203,
+            626.700927734375,
+            495.66729736328125,
+            696.4395141601562
+          ],
+          "text": "In order to simulate the bias dependent photocurrent, we require information about the minority\ncarrier diffusion lengths for electrons (Le) and holes (Lh), the rate of movement of the depletion\nedge and the ionization coefficients α and β. The photocurrent of the structure shown in Fig. 1(a)\nwas simulated using a Silvaco TCAD model with the absorption coefficient of the 455 nm light\n(γ), Le, Lh, α and β used as fitting parameters until good agreement with the experimentally\nmeasured photocurrent shown in Fig. 2(a) could be obtained. The red line in Fig. 2(a) shows\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33145\nFig. 2. a) P1 and N1 photocurrent under 455 nm illumination, shown with Silvaco TCAD\nsimulation of the primary and multiplied photocurrents. b) Multiplication factor versus\nreverse bias voltage for P1 and N1 under 455 nm illumination.\nthat the simulated photocurrent using γ = 1.5 × 105 cm−1, Le = 264 nm, Lh = 100 nm and impact\nionization coefficients given by the Chynoweth expressions [37] in Eqs. (2) and (3) gives excellent\nagreement with experimental measurements from 0 V to 70 V.\nα =\n⎧⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎨\n⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎩\n6.87 × 105 exp\n(︃\n−\n(︂\n1.21×106\nE\n)︂1.43)︃\ncm−1\nwhen E<500kV/cm\n10.0 × 105 exp\n(︃\n−\n(︂\n1.30×106\nE\n)︂1.43)︃\ncm−1,\nwhen 500kV/cm<E<650kV/cm\n(2)\nβ =\n⎧⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎨\n⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎩\n3.12 × 105 exp\n(︃\n−\n(︂\n1.70×106\nE\n)︂1.44)︃\ncm−1,\nwhen E<500kV/cm\n5.62 × 105 exp\n(︃\n−\n(︂\n1.92×106\nE\n)︂1.38)︃\ncm−1,\nwhen 500kV/cm<E<650kV/cm\n,\n(3)\nwhere E is the electric field in kV/cm.\nThe bias dependence of the primary photocurrents is obtained by switching off the ionization\nprocess in the model and is shown by the green lines in Fig. 2(a). The actual avalanche\nmultiplication is obtained by taking the difference between the measured photocurrent and the\nsimulated primary photocurrent from Silvaco TCAD as shown in Fig. 2(b).\nThe α and β from Eqs. (2) and (3) for Al0.75Ga0.25AsSb are shown in Fig. 3(a) together with\ndata for AlAsSb [24] and Al0.85Ga0.15As0.56Sb0.44 [30]. Both α and β appear only marginally\nlarger in Al0.75Ga0.25AsSb when compared to Al0.85Ga0.15As0.56Sb0.44. Similar behavior has\nbeen reported in AlGaAs and AlGaInP lattice-matched to GaAs [38], in which the ionization\ncoefficients do not vary significantly between alloys of high Al content. Figure 3(b) shows Me-1\nand Mh-1 from Fig. 2(a) plotted on a log-scale to emphasize the agreement of the simulated\nmultiplication with experimental results over three orders of magnitude. Also shown are the\nmultiplication curves obtained by using a random path length model [31] and the ionization\n",
+      "blocks": [
+        {
+          "bbox": [
+            138.4029998779297,
+            34.732093811035156,
+            491.01519775390625,
+            41.76164627075195
+          ],
+          "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33145\n"
+        },
+        {
+          "bbox": [
+            143.8990020751953,
+            258.4978942871094,
+            467.8994140625,
+            289.38226318359375
+          ],
+          "text": "Fig. 2. a) P1 and N1 photocurrent under 455 nm illumination, shown with Silvaco TCAD\nsimulation of the primary and multiplied photocurrents. b) Multiplication factor versus\nreverse bias voltage for P1 and N1 under 455 nm illumination.\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            308.826904296875,
+            494.9985656738281,
+            346.3165283203125
+          ],
+          "text": "that the simulated photocurrent using γ = 1.5 × 105 cm−1, Le = 264 nm, Lh = 100 nm and impact\nionization coefficients given by the Chynoweth expressions [37] in Eqs. (2) and (3) gives excellent\nagreement with experimental measurements from 0 V to 70 V.\n"
+        },
+        {
+          "bbox": [
+            211.80799865722656,
+            394.0779113769531,
+            227.05421447753906,
+            404.04052734375
+          ],
+          "text": "α =\n"
+        },
+        {
+          "bbox": [
+            230.22000122070312,
+            362.4508361816406,
+            235.7193603515625,
+            402.3015441894531
+          ],
+          "text": "⎧⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎨\n"
+        },
+        {
+          "bbox": [
+            230.22000122070312,
+            407.4819641113281,
+            235.7193603515625,
+            450.5206604003906
+          ],
+          "text": "⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎩\n"
+        },
+        {
+          "bbox": [
+            242.343994140625,
+            357.1630859375,
+            306.47119140625,
+            374.05078125
+          ],
+          "text": "6.87 × 105 exp\n(︃\n"
+        },
+        {
+          "bbox": [
+            306.66998291015625,
+            363.8667907714844,
+            313.0061950683594,
+            373.8293762207031
+          ],
+          "text": "−\n"
+        },
+        {
+          "bbox": [
+            313.8039855957031,
+            360.2140808105469,
+            317.3506774902344,
+            370.1766662597656
+          ],
+          "text": "(︂\n"
+        },
+        {
+          "bbox": [
+            318.7449951171875,
+            360.9476623535156,
+            346.1107482910156,
+            377.1859436035156
+          ],
+          "text": "1.21×106\nE\n"
+        },
+        {
+          "bbox": [
+            348.00299072265625,
+            357.1628112792969,
+            369.44720458984375,
+            370.1763916015625
+          ],
+          "text": ")︂1.43)︃\n"
+        },
+        {
+          "bbox": [
+            371.9049987792969,
+            362.4612121582031,
+            392.34136962890625,
+            374.0505065917969
+          ],
+          "text": "cm−1\n"
+        },
+        {
+          "bbox": [
+            279.2510070800781,
+            385.91552734375,
+            358.7004089355469,
+            396.4233703613281
+          ],
+          "text": "when E<500kV/cm\n"
+        },
+        {
+          "bbox": [
+            241.09901428222656,
+            399.2098083496094,
+            305.2262268066406,
+            416.0975036621094
+          ],
+          "text": "10.0 × 105 exp\n(︃\n"
+        },
+        {
+          "bbox": [
+            305.4250183105469,
+            405.91351318359375,
+            311.76123046875,
+            415.8760986328125
+          ],
+          "text": "−\n"
+        },
+        {
+          "bbox": [
+            312.5580139160156,
+            402.26080322265625,
+            316.1047058105469,
+            412.223388671875
+          ],
+          "text": "(︂\n"
+        },
+        {
+          "bbox": [
+            317.5,
+            402.994384765625,
+            344.86474609375,
+            419.2329406738281
+          ],
+          "text": "1.30×106\nE\n"
+        },
+        {
+          "bbox": [
+            346.75799560546875,
+            399.2098083496094,
+            368.20220947265625,
+            412.223388671875
+          ],
+          "text": ")︂1.43)︃\n"
+        },
+        {
+          "bbox": [
+            370.6600036621094,
+            404.50921630859375,
+            394.0846862792969,
+            416.0975036621094
+          ],
+          "text": "cm−1,\n"
+        },
+        {
+          "bbox": [
+            254.85702514648438,
+            427.9635009765625,
+            383.0934143066406,
+            438.4713439941406
+          ],
+          "text": "when 500kV/cm<E<650kV/cm\n"
+        },
+        {
+          "bbox": [
+            483.384033203125,
+            394.077880859375,
+            495.0003967285156,
+            404.0404968261719
+          ],
+          "text": "(2)\n"
+        },
+        {
+          "bbox": [
+            211.29302978515625,
+            489.1308898925781,
+            225.65625,
+            499.093505859375
+          ],
+          "text": "β =\n"
+        },
+        {
+          "bbox": [
+            228.82203674316406,
+            457.5038146972656,
+            234.32139587402344,
+            497.3545227050781
+          ],
+          "text": "⎧⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎨\n"
+        },
+        {
+          "bbox": [
+            228.82203674316406,
+            502.5349426269531,
+            234.32139587402344,
+            545.5736694335938
+          ],
+          "text": "⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎩\n"
+        },
+        {
+          "bbox": [
+            239.70103454589844,
+            452.2170715332031,
+            303.8282470703125,
+            469.103759765625
+          ],
+          "text": "3.12 × 105 exp\n(︃\n"
+        },
+        {
+          "bbox": [
+            304.0280456542969,
+            458.9197692871094,
+            310.3642578125,
+            468.8823547363281
+          ],
+          "text": "−\n"
+        },
+        {
+          "bbox": [
+            311.1610412597656,
+            455.26806640625,
+            314.7077331542969,
+            465.23065185546875
+          ],
+          "text": "(︂\n"
+        },
+        {
+          "bbox": [
+            316.10205078125,
+            456.00164794921875,
+            343.4678039550781,
+            472.23895263671875
+          ],
+          "text": "1.70×106\nE\n"
+        },
+        {
+          "bbox": [
+            345.3609924316406,
+            452.2158203125,
+            366.80517578125,
+            465.23040771484375
+          ],
+          "text": ")︂1.44)︃\n"
+        },
+        {
+          "bbox": [
+            369.261962890625,
+            457.5152282714844,
+            392.6876220703125,
+            469.103515625
+          ],
+          "text": "cm−1,\n"
+        },
+        {
+          "bbox": [
+            301.3759765625,
+            480.9695129394531,
+            380.82537841796875,
+            491.47735595703125
+          ],
+          "text": "when E<500kV/cm\n"
+        },
+        {
+          "bbox": [
+            239.7019805908203,
+            494.2637939453125,
+            303.82818603515625,
+            511.1514892578125
+          ],
+          "text": "5.62 × 105 exp\n(︃\n"
+        },
+        {
+          "bbox": [
+            304.0279846191406,
+            500.9674987792969,
+            310.36419677734375,
+            510.9300842285156
+          ],
+          "text": "−\n"
+        },
+        {
+          "bbox": [
+            311.1609802246094,
+            497.3147888183594,
+            314.7076721191406,
+            507.2773742675781
+          ],
+          "text": "(︂\n"
+        },
+        {
+          "bbox": [
+            316.10296630859375,
+            498.0483703613281,
+            343.46771240234375,
+            514.2869262695312
+          ],
+          "text": "1.92×106\nE\n"
+        },
+        {
+          "bbox": [
+            345.3609924316406,
+            494.2638244628906,
+            366.80517578125,
+            507.27740478515625
+          ],
+          "text": ")︂1.38)︃\n"
+        },
+        {
+          "bbox": [
+            369.261962890625,
+            499.5622253417969,
+            392.6876220703125,
+            511.1515197753906
+          ],
+          "text": "cm−1,\n"
+        },
+        {
+          "bbox": [
+            252.6299591064453,
+            523.0165405273438,
+            379.75933837890625,
+            533.5243530273438
+          ],
+          "text": "when 500kV/cm<E<650kV/cm\n"
+        },
+        {
+          "bbox": [
+            397.6689453125,
+            489.13092041015625,
+            495.0035400390625,
+            499.0935363769531
+          ],
+          "text": ",\n(3)\n"
+        },
+        {
+          "bbox": [
+            116.64093017578125,
+            542.326904296875,
+            267.6947021484375,
+            552.6133422851562
+          ],
+          "text": "where E is the electric field in kV/cm.\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            554.2819213867188,
+            495.00079345703125,
+            600.1094970703125
+          ],
+          "text": "The bias dependence of the primary photocurrents is obtained by switching off the ionization\nprocess in the model and is shown by the green lines in Fig. 2(a). The actual avalanche\nmultiplication is obtained by taking the difference between the measured photocurrent and the\nsimulated primary photocurrent from Silvaco TCAD as shown in Fig. 2(b).\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            602.1029052734375,
+            495.7474670410156,
+            695.7515258789062
+          ],
+          "text": "The α and β from Eqs. (2) and (3) for Al0.75Ga0.25AsSb are shown in Fig. 3(a) together with\ndata for AlAsSb [24] and Al0.85Ga0.15As0.56Sb0.44 [30]. Both α and β appear only marginally\nlarger in Al0.75Ga0.25AsSb when compared to Al0.85Ga0.15As0.56Sb0.44. Similar behavior has\nbeen reported in AlGaAs and AlGaInP lattice-matched to GaAs [38], in which the ionization\ncoefficients do not vary significantly between alloys of high Al content. Figure 3(b) shows Me-1\nand Mh-1 from Fig. 2(a) plotted on a log-scale to emphasize the agreement of the simulated\nmultiplication with experimental results over three orders of magnitude. Also shown are the\nmultiplication curves obtained by using a random path length model [31] and the ionization\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33146\nFig. 3.\na) Impact ionization coefficients for Al0.75Ga0.25AsSb, AlAsSb [24] and\nAl0.85Ga0.15AsSb [30]. b) Multiplication data for P1 and N1 under pure injection conditions\nshown with data simulated by an RPL model, in the form log(M-1).\nFig. 4. a) Excess noise for P1 compared with a Hamamatsu Silicon device [6] a Hamamatsu\nInGaAs/InP device [39], a HgCdTe [12] device, and an Al0.85Ga0.15As0.56Sb0.44 SACM\nAPD [22]. b) Excess noise for N1, shown on a different scale due to the much higher noise.\nDashed lines in (a) are the excess noise predicted by McIntyre’s local model for k = 0 to 0.1\nin step of 0.01. Long dash and medium dash line in Fig. 4(b) represents McIntyre’s local\nmodel for k = 15 and 50. Predicted excess noise data for N1 and P1 using a local model and\nan RPL model with a hard ionization threshold energy of 3.6 eV are also shown.\ncoefficients with accurate knowledge of the electric field profiles in the structures investigated\n(including the background doping in the intrinsic region and depletion into the doped cladding\nlayers). The impact ionization coefficients were assumed to be a function only of the local electric\nfield (meaning that dead-space effects are not considered) in the structures. Excellent agreement\ncan be seen between the experimental results and the simulation over three orders of magnitude.\nThe excess noise measurements were performed using the TIA-based system of Lau et al.\n[40], at a centre frequency of 10 MHz with illumination from the 455 nm LED. The excess noise\nmeasured under pure electron injection conditions in P1 (Fe) has sub-McIntyre characteristics\nwith F remaining below the k = 0 limit of 2 up to M > 60, and then increasing linearly to F = 2.45\nat M = 90. This excess noise is shown in Fig. 4(a) together with measurements on a Hamamatsu\nInGaAs/InP APD at 1550 nm [39]. Figure 4(a) also shows the excess noise obtained in a recently\nreported Al0.85Ga0.15As0.56Sb0.44 SACM-APD [22], in a HgCdTe APD [12] operating at 90 K\n",
+      "blocks": [
+        {
+          "bbox": [
+            138.4029998779297,
+            34.732093811035156,
+            491.01519775390625,
+            41.76164627075195
+          ],
+          "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33146\n"
+        },
+        {
+          "bbox": [
+            143.5760040283203,
+            256.5158996582031,
+            467.89990234375,
+            287.6917419433594
+          ],
+          "text": "Fig. 3.\na) Impact ionization coefficients for Al0.75Ga0.25AsSb, AlAsSb [24] and\nAl0.85Ga0.15AsSb [30]. b) Multiplication data for P1 and N1 under pure injection conditions\nshown with data simulated by an RPL model, in the form log(M-1).\n"
+        },
+        {
+          "bbox": [
+            143.5760040283203,
+            459.1208801269531,
+            469.4681396484375,
+            533.8402709960938
+          ],
+          "text": "Fig. 4. a) Excess noise for P1 compared with a Hamamatsu Silicon device [6] a Hamamatsu\nInGaAs/InP device [39], a HgCdTe [12] device, and an Al0.85Ga0.15As0.56Sb0.44 SACM\nAPD [22]. b) Excess noise for N1, shown on a different scale due to the much higher noise.\nDashed lines in (a) are the excess noise predicted by McIntyre’s local model for k = 0 to 0.1\nin step of 0.01. Long dash and medium dash line in Fig. 4(b) represents McIntyre’s local\nmodel for k = 15 and 50. Predicted excess noise data for N1 and P1 using a local model and\nan RPL model with a hard ionization threshold energy of 3.6 eV are also shown.\n"
+        },
+        {
+          "bbox": [
+            116.6709976196289,
+            556.9019165039062,
+            496.6187438964844,
+            614.6854858398438
+          ],
+          "text": "coefficients with accurate knowledge of the electric field profiles in the structures investigated\n(including the background doping in the intrinsic region and depletion into the doped cladding\nlayers). The impact ionization coefficients were assumed to be a function only of the local electric\nfield (meaning that dead-space effects are not considered) in the structures. Excellent agreement\ncan be seen between the experimental results and the simulation over three orders of magnitude.\n"
+        },
+        {
+          "bbox": [
+            116.64099884033203,
+            616.6779174804688,
+            496.7461853027344,
+            699.8665161132812
+          ],
+          "text": "The excess noise measurements were performed using the TIA-based system of Lau et al.\n[40], at a centre frequency of 10 MHz with illumination from the 455 nm LED. The excess noise\nmeasured under pure electron injection conditions in P1 (Fe) has sub-McIntyre characteristics\nwith F remaining below the k = 0 limit of 2 up to M > 60, and then increasing linearly to F = 2.45\nat M = 90. This excess noise is shown in Fig. 4(a) together with measurements on a Hamamatsu\nInGaAs/InP APD at 1550 nm [39]. Figure 4(a) also shows the excess noise obtained in a recently\nreported Al0.85Ga0.15As0.56Sb0.44 SACM-APD [22], in a HgCdTe APD [12] operating at 90 K\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33147\nand a Hamamatsu silicon device [6]. The excess noise shown in this work is ∼10 times lower\nthan a commercially available InGaAs/InP SACM-APD [39] at M = 30 and is ∼32% lower than\nthat reported in the Al0.85Ga0.15As0.56Sb0.44 device [22]. It is even lower than the excess noise\nreported for good low noise commercial silicon APDs operating at ∼420 nm for M < 90 whilst\nhaving a much lower operating voltage. Combined with an InGaAs or GaAsSb absorber, the\nAl0.75Ga0.25AsSb should not only give the lowest excess noise reported SWIR SACM-APD at\nroom temperature to date, but it can potentially work as a better low noise APD in the visible-NIR\nwith a reach through design than most commercial silicon APDs.\n4.\nDiscussion\nThe exact mechanism responsible for the reduction in F relative to Al0.85Ga0.15As0.56Sb0.44 is as\nyet unclear. It may be due to the thicker avalanching region (1500 nm) and hence lower electric\nfields in the Al0.75Ga0.25AsSb devices measured in this work, but it may be also related to the\nshape of the ionization probability density function (PDF) in this alloy. Recently, Lewis et al.\n[29] showed that Al0.85Ga0.15As0.56Sb0.44 gives rise to lower excess noise than predicted by the\nα/β ratio alone due to the non-exponential Weibull-Fréchet ionization PDF. A more ‘peaked’\nionization PDF may also exist in Al0.75Ga0.25As0.56Sb0.44 which may explain this even lower\nexcess noise. Excess noise measurements with pure hole injection in N1 gives an extremely\nhigh F of 90 at M = 4 (Fh Fig. 4(b)), with an equivalent effective keff of 50. Neither a ‘local’\nmodel [31] or an RPL model incorporating a ‘hard’ dead-space can simulate the excess noise\nbehavior in the Al0.75Ga0.25AsSb alloy for P1 or N1 as shown in Fig. 4. A local model for Fe\n(black line in Fig. 4(a)) significantly overestimates the noise and even a hard threshold energy\nof Eth = 3.6 eV (red line) does not fit the experimental results. A local model for Fh (effectively\nthe noise due to the α/β ratio) predicts a much lower excess noise in N1 as shown by the green\nline in Fig. 4(b) and including any dead-space effects will only reduce this excess noise further,\nmaking the difference with experiments even larger. Ongoing work on the extraction of the\nWeibull-Fréchet ionization PDF in this alloy is made more complicated by the presence of the\nbackground doping and non-constant electric field. Impressively, this material shows comparable\nexcess noise (F ≤1.3 up to M = 20) at room temperature to that observed in HgCdTe [12] at\nT = 90 K. This suggests that Al0.75Ga0.25AsSb may be used to produce ultra-low noise devices\nwith performance which has not been previously achieved without cooling.\nFunding. Engineering and Physical Sciences Research Council (Quantum Hub Partnership Project 2786615, Stu-\ndentship EP/R513313/1).\nAcknowledgement. D.L.H. acknowledges financial support provided by the Sêr Cymru National Research Network\nin Advanced Engineering and Materials. S.Y.X. acknowledges financial support from the European Regional Development\nFund through the Welsh Government.\nX.J. and H.I.J.L. contributed equally to data acquisition and data analysis. S.Y.X. and B.L.L designed the structure and\nperformed material growth and preliminary characterization. S.Y.X. and X.J. are responsible for the device fabrication.\nX.Y., Q.Y.T., D.H.F. and C.H.T. supported the results analysis. J.R.P.D. supervised the project. X.J, H.I.J.L. and J.P.R.D.\nwrote the manuscript. All authors reviewed and approved the manuscript.\nDisclosures. The authors declare no conflict of interest.\nData availability. Data underlying the results presented in this paper are available from Baolai Liang (bliang@cnsi.ucla.edu)\nand John David (j.p.david@sheffield.ac.uk) upon reasonable request.\nReferences\n1.\nU. N. Singh, T. F. Refaat, S. Ismail, K. J. Davis, S. R. Kawa, R. T. Menzies, and M. Petros, “Feasibility study of a\nspace-based high pulse energy 2 µm CO2 IPDA lidar,” Appl. Opt. 56(23), 6531–6547 (2017).\n2.\nPaul F. McManamon, LiDAR Technologies and Systems (SPIE, 2019).\n3.\nS. M. Sze, Physics of Semiconductor Devices. (Wiley-Blackwell, 2006).\n4.\nR. J. McIntyre, “Multiplication noise in uniform avalanche diodes,” IEEE Trans. Electron Devices ED-13(1), 164–168\n(1966).\n5.\nR. B. Emmons, “Avalanche-Photodiode Frequency Response,” J. Appl. Phys. 38(9), 3705–3714 (1967).\n",
+      "blocks": [
+        {
+          "bbox": [
+            138.4029998779297,
+            34.732093811035156,
+            491.01519775390625,
+            41.76164627075195
+          ],
+          "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33147\n"
+        },
+        {
+          "bbox": [
+            116.64099884033203,
+            95.37152099609375,
+            495.16583251953125,
+            189.24154663085938
+          ],
+          "text": "and a Hamamatsu silicon device [6]. The excess noise shown in this work is ∼10 times lower\nthan a commercially available InGaAs/InP SACM-APD [39] at M = 30 and is ∼32% lower than\nthat reported in the Al0.85Ga0.15As0.56Sb0.44 device [22]. It is even lower than the excess noise\nreported for good low noise commercial silicon APDs operating at ∼420 nm for M < 90 whilst\nhaving a much lower operating voltage. Combined with an InGaAs or GaAsSb absorber, the\nAl0.75Ga0.25AsSb should not only give the lowest excess noise reported SWIR SACM-APD at\nroom temperature to date, but it can potentially work as a better low noise APD in the visible-NIR\nwith a reach through design than most commercial silicon APDs.\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            202.75177001953125,
+            188.42184448242188,
+            212.71437072753906
+          ],
+          "text": "4.\nDiscussion\n"
+        },
+        {
+          "bbox": [
+            116.53199768066406,
+            220.2249298095703,
+            496.74639892578125,
+            469.2915344238281
+          ],
+          "text": "The exact mechanism responsible for the reduction in F relative to Al0.85Ga0.15As0.56Sb0.44 is as\nyet unclear. It may be due to the thicker avalanching region (1500 nm) and hence lower electric\nfields in the Al0.75Ga0.25AsSb devices measured in this work, but it may be also related to the\nshape of the ionization probability density function (PDF) in this alloy. Recently, Lewis et al.\n[29] showed that Al0.85Ga0.15As0.56Sb0.44 gives rise to lower excess noise than predicted by the\nα/β ratio alone due to the non-exponential Weibull-Fréchet ionization PDF. A more ‘peaked’\nionization PDF may also exist in Al0.75Ga0.25As0.56Sb0.44 which may explain this even lower\nexcess noise. Excess noise measurements with pure hole injection in N1 gives an extremely\nhigh F of 90 at M = 4 (Fh Fig. 4(b)), with an equivalent effective keff of 50. Neither a ‘local’\nmodel [31] or an RPL model incorporating a ‘hard’ dead-space can simulate the excess noise\nbehavior in the Al0.75Ga0.25AsSb alloy for P1 or N1 as shown in Fig. 4. A local model for Fe\n(black line in Fig. 4(a)) significantly overestimates the noise and even a hard threshold energy\nof Eth = 3.6 eV (red line) does not fit the experimental results. A local model for Fh (effectively\nthe noise due to the α/β ratio) predicts a much lower excess noise in N1 as shown by the green\nline in Fig. 4(b) and including any dead-space effects will only reduce this excess noise further,\nmaking the difference with experiments even larger. Ongoing work on the extraction of the\nWeibull-Fréchet ionization PDF in this alloy is made more complicated by the presence of the\nbackground doping and non-constant electric field. Impressively, this material shows comparable\nexcess noise (F ≤1.3 up to M = 20) at room temperature to that observed in HgCdTe [12] at\nT = 90 K. This suggests that Al0.75Ga0.25AsSb may be used to produce ultra-low noise devices\nwith performance which has not been previously achieved without cooling.\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            475.8467102050781,
+            496.32928466796875,
+            493.79901123046875
+          ],
+          "text": "Funding. Engineering and Physical Sciences Research Council (Quantum Hub Partnership Project 2786615, Stu-\ndentship EP/R513313/1).\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            500.752685546875,
+            495.20025634765625,
+            528.1710205078125
+          ],
+          "text": "Acknowledgement. D.L.H. acknowledges financial support provided by the Sêr Cymru National Research Network\nin Advanced Engineering and Materials. S.Y.X. acknowledges financial support from the European Regional Development\nFund through the Welsh Government.\n"
+        },
+        {
+          "bbox": [
+            116.71299743652344,
+            529.6649169921875,
+            496.3957824707031,
+            566.0289916992188
+          ],
+          "text": "X.J. and H.I.J.L. contributed equally to data acquisition and data analysis. S.Y.X. and B.L.L designed the structure and\nperformed material growth and preliminary characterization. S.Y.X. and X.J. are responsible for the device fabrication.\nX.Y., Q.Y.T., D.H.F. and C.H.T. supported the results analysis. J.R.P.D. supervised the project. X.J, H.I.J.L. and J.P.R.D.\nwrote the manuscript. All authors reviewed and approved the manuscript.\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            572.9827270507812,
+            308.8067932128906,
+            581.9490966796875
+          ],
+          "text": "Disclosures. The authors declare no conflict of interest.\n"
+        },
+        {
+          "bbox": [
+            116.99999237060547,
+            588.4246826171875,
+            511.78326416015625,
+            606.3770141601562
+          ],
+          "text": "Data availability. Data underlying the results presented in this paper are available from Baolai Liang (bliang@cnsi.ucla.edu)\nand John David (j.p.david@sheffield.ac.uk) upon reasonable request.\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            615.8217163085938,
+            165.2482147216797,
+            624.7880859375
+          ],
+          "text": "References\n"
+        },
+        {
+          "bbox": [
+            116.99998474121094,
+            630.1738891601562,
+            495.0027160644531,
+            695.1666259765625
+          ],
+          "text": "1.\nU. N. Singh, T. F. Refaat, S. Ismail, K. J. Davis, S. R. Kawa, R. T. Menzies, and M. Petros, “Feasibility study of a\nspace-based high pulse energy 2 µm CO2 IPDA lidar,” Appl. Opt. 56(23), 6531–6547 (2017).\n2.\nPaul F. McManamon, LiDAR Technologies and Systems (SPIE, 2019).\n3.\nS. M. Sze, Physics of Semiconductor Devices. (Wiley-Blackwell, 2006).\n4.\nR. J. McIntyre, “Multiplication noise in uniform avalanche diodes,” IEEE Trans. Electron Devices ED-13(1), 164–168\n(1966).\n5.\nR. B. Emmons, “Avalanche-Photodiode Frequency Response,” J. Appl. Phys. 38(9), 3705–3714 (1967).\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33148\n6.\nHamamatsu, Hamamatsu Product Data Sheet (Silicon APD S16453 Short Wavelength Type APD) (2018).\n7.\nJ. Michel, J. Liu, and L. C. Kimerling, “High-performance Ge-on-Si photodetectors,” Nat. Photonics 4(8), 527–534\n(2010).\n8.\nJ. Campbell, “Evolution of Low-Noise Avalanche Photodetectors,” IEEE J. Sel. Top. Quantum Electron. 28(2: Optical\nDetectors), 1–11 (2022).\n9.\nB. Wang, Z. Huang, Y. Yuan, D. Liang, X. Zeng, M. Fiorentino, and R. G. Beausoleil, “64 Gb/s low-voltage\nwaveguide SiGe avalanche photodiodes with distributed Bragg reflectors,” Photonics Res. 8(7), 1118–1123 (2020).\n10. L. J. J. Tan, J. S. Ng, C. H. Tan, and J. P. R. David, “Avalanche noise characteristics in submicron InP diodes,” IEEE\nJ. Quantum Electron. 44(4), 378–382 (2008).\n11. Y. L. Goh, A. R. J. Marshall, D. J. Massey, J. S. Ng, C. H. Tan, M. Hopkinson, J. P. R. David, S. K. Jones, C. C.\nButton, and S. M. Pinches, “Excess avalanche noise in In0.52Al0.48As,” IEEE J. Quantum Electron. 43(6), 503–507\n(2007).\n12. G. Finger, F. Eisenhauer, R. Genzel, C. Mandla, I. Baker, D. Alvarez, A. Amorim, W. Brandner, C. Dupuy, C. Deen,\nD. Ives, L. Mehrgan, M. Meyer, K. Perraut, G. Perrin, J. Stegmeier, C. Straubmeier, H. J. Weller, and V. Isgar,\n“Scientific detector workshop 2022 on-sky performance verification of near-infrared e−APD technology for wavefront\nsensing and demonstration of e−APD pixel performance to improve the sensitivity of large science focal planes,”\nAstron. Nachrichten e20230069 (2023).\n13. L. Zhu, H. Guo, Z. Deng, L. Yang, J. Huang, D. Yang, Z. Zhou, C. Shen, L. Chen, C. Lin, and B. Chen, “Temperature-\nDependent Characteristics of HgCdTe Mid-Wave Infrared E-Avalanche Photodiode,” IEEE J. Sel. Top. Quantum\nElectron. 28(2: Optical Detectors), 1–9 (2022).\n14. L. Zhu, H. Ge, H. Guo, L. Chen, C. Lin, and B. Chen, “Gain and Excess Noise in HgCdTe e-Avalanche Photodiodes\nat Various Temperatures and Wavelengths,” IEEE Trans. Electron Devices 70(5), 2384–2388 (2023).\n15. P. J. Ker, A. R. J. Marshall, J. P. R. David, and C. H. Tan, “Low noise high responsivity InAs electron avalanche\nphotodiodes for infrared sensing,” Phys. Status Solidi C 9(2), 310–313 (2012).\n16. M. Ren, S. J. Maddox, M. E. Woodson, Y. Chen, S. R. Bank, and J. C. Campbell, “AlInAsSb separate absorption,\ncharge, and multiplication avalanche photodiodes,” Appl. Phys. Lett. 108(19), 191108 (2016).\n17. A. H. Jones, S. D. March, S. R. Bank, and J. C. Campbell, “Low-noise high-temperature AlInAsSb/GaSb avalanche\nphotodiodes for 2-µm applications,” Nat. Photonics 14(9), 559–563 (2020).\n18. A. A. Dadey, J. A. McArthur, A. Kamboj, S. R. Bank, D. Wasserman, and J. C. Campbell, “High-gain low-excess-noise\nMWIR detection with a 3.5-µm cutoff AlInAsSb-based separate absorption, charge, and multiplication avalanche\nphotodiode,” APL Photonics 8(3), 36101 (2023).\n19. X. Collins, B. White, Y. Cao, T. Osman, J. Taylor-Mew, J. S. Ng, and C. H. Tan, “Low-noise AlGaAsSb avalanche\nphotodiodes for 1550 nm light detection,” in (SPIE-Intl Soc Optical Eng, 2022), p. 16.\n20. X. Collins, B. Sheridan, D. Price, Y. Cao, T. Blain, J. S. Ng, C. H. Tan, and B. White, “Low-noise AlGaAsSb\navalanche photodiodes for 1550 nm light detection,” Proc. SPIE 12417, 124170K (2023).\n21. Y. Cao, T. Osman, E. Clarke, P. K. Patil, J. S. Ng, and C. H. Tan, “A GaAsSb/AlGaAsSb Avalanche Photodiode with\na very small Temperature Coefficient of Breakdown Voltage,” J. Lightwave Technol. 40(14), 4709–4713 (2022).\n22. S. Lee, X. Jin, H. Jung, H. Lewis, Y. Liu, B. Guo, S. H. Kodati, M. Schwartz, C. Grein, T. Ronningen, J. Campbell,\nJ. David, and S. Krishna, “High Gain, Low Noise, Room Temperature 1550 nm GaAsSb/AlGaAsSb Avalanche\nPhotodiodes,” Optica 10(2), 147 (2023).\n23. Y. Cao, T. Blain, J. D. Taylor-Mew, L. Li, J. S. Ng, and C. H. Tan, “Extremely low excess noise avalanche photodiode\nwith GaAsSb absorption region and AlGaAsSb avalanche region,” Appl. Phys. Lett. 122(5), 51103 (2023).\n24. X. Yi, S. Xie, B. Liang, L. W. Lim, X. Zhou, M. C. Debnath, D. L. Huffaker, C. H. Tan, and J. P. R. David,\n“Demonstration of large ionization coefficient ratio in AlAs0.56Sb0.44 lattice matched to InP,” Sci. Rep. 8(1),\n9107–9113 (2018).\n25. X. Yi, S. Xie, B. Liang, L. W. Lim, J. S. Cheong, M. C. Debnath, D. L. Huffaker, C. H. Tan, and J. P. R. David,\n“Extremely low excess noise and high sensitivity AlAs0.56Sb0.44 avalanche photodiodes,” Nat. Photonics 13(10),\n683–686 (2019).\n26. S. Lee, S. H. Kodati, B. Guo, A. H. Jones, M. Schwartz, M. Winslow, C. H. Grein, T. J. Ronningen, J. C. Campbell,\nand S. Krishna, “Low noise Al0.85Ga0.15As0.56Sb0.44avalanche photodiodes on InP substrates,” Appl. Phys. Lett.\n118(8), 081106 (2021).\n27. S. Lee, B. Guo, S. H. Kodati, H. Jung, M. Schwartz, A. H. Jones, M. Winslow, C. H. Grein, T. J. Ronningen, J. C.\nCampbell, and S. Krishna, “Random alloy thick AlGaAsSb avalanche photodiodes on InP substrates,” Appl. Phys.\nLett. 120(7), 071101 (2022).\n28. J.\nTaylor-Mew,\nV.\nShulyak,\nB.\nWhite,\nC.\nH.\nTan,\nand\nJ.\nS.\nNg,\n“Low\nExcess\nNoise\nof\nAl0.85Ga0.15As0.56Sb0.44Avalanche Photodiode from Pure Electron Injection,” IEEE Photonics Technol. Lett.\n33(20), 1155–1158 (2021).\n29. H. I. J. Lewis, X. Jin, B. Guo, S. Lee, H. Jung, S. H. Kodati, B. Liang, S. Krishna, D. S. Ong, J. C. Campbell, and J. P.\nR. David, “Anomalous excess noise behavior in thick Al0.85Ga0.15As0.56Sb0.44 avalanche photodiodes,” Sci. Rep.\n13(1), 9936 (2023).\n30. B. Guo, X. Jin, S. Lee, S. Z. Ahmed, A. H. Jones, X. Xue, B. Liang, H. I. J. Lewis, S. H. Kodati, D. Chen, T. J.\nRonningen, C. H. Grein, A. W. Ghosh, S. Krishna, J. P. R. David, and J. C. Campbell, “Impact Ionization Coefficients\n",
+      "blocks": [
+        {
+          "bbox": [
+            138.4029998779297,
+            34.732093811035156,
+            491.01519775390625,
+            41.76164627075195
+          ],
+          "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33148\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            97.18696594238281,
+            496.3945617675781,
+            237.66000366210938
+          ],
+          "text": "6.\nHamamatsu, Hamamatsu Product Data Sheet (Silicon APD S16453 Short Wavelength Type APD) (2018).\n7.\nJ. Michel, J. Liu, and L. C. Kimerling, “High-performance Ge-on-Si photodetectors,” Nat. Photonics 4(8), 527–534\n(2010).\n8.\nJ. Campbell, “Evolution of Low-Noise Avalanche Photodetectors,” IEEE J. Sel. Top. Quantum Electron. 28(2: Optical\nDetectors), 1–11 (2022).\n9.\nB. Wang, Z. Huang, Y. Yuan, D. Liang, X. Zeng, M. Fiorentino, and R. G. Beausoleil, “64 Gb/s low-voltage\nwaveguide SiGe avalanche photodiodes with distributed Bragg reflectors,” Photonics Res. 8(7), 1118–1123 (2020).\n10. L. J. J. Tan, J. S. Ng, C. H. Tan, and J. P. R. David, “Avalanche noise characteristics in submicron InP diodes,” IEEE\nJ. Quantum Electron. 44(4), 378–382 (2008).\n11. Y. L. Goh, A. R. J. Marshall, D. J. Massey, J. S. Ng, C. H. Tan, M. Hopkinson, J. P. R. David, S. K. Jones, C. C.\nButton, and S. M. Pinches, “Excess avalanche noise in In0.52Al0.48As,” IEEE J. Quantum Electron. 43(6), 503–507\n(2007).\n12. G. Finger, F. Eisenhauer, R. Genzel, C. Mandla, I. Baker, D. Alvarez, A. Amorim, W. Brandner, C. Dupuy, C. Deen,\nD. Ives, L. Mehrgan, M. Meyer, K. Perraut, G. Perrin, J. Stegmeier, C. Straubmeier, H. J. Weller, and V. Isgar,\n“Scientific detector workshop 2022 on-sky performance verification of near-infrared e−APD technology for wavefront\n"
+        },
+        {
+          "bbox": [
+            116.99996948242188,
+            238.97683715820312,
+            496.4199523925781,
+            512.3666381835938
+          ],
+          "text": "sensing and demonstration of e−APD pixel performance to improve the sensitivity of large science focal planes,”\nAstron. Nachrichten e20230069 (2023).\n13. L. Zhu, H. Guo, Z. Deng, L. Yang, J. Huang, D. Yang, Z. Zhou, C. Shen, L. Chen, C. Lin, and B. Chen, “Temperature-\nDependent Characteristics of HgCdTe Mid-Wave Infrared E-Avalanche Photodiode,” IEEE J. Sel. Top. Quantum\nElectron. 28(2: Optical Detectors), 1–9 (2022).\n14. L. Zhu, H. Ge, H. Guo, L. Chen, C. Lin, and B. Chen, “Gain and Excess Noise in HgCdTe e-Avalanche Photodiodes\nat Various Temperatures and Wavelengths,” IEEE Trans. Electron Devices 70(5), 2384–2388 (2023).\n15. P. J. Ker, A. R. J. Marshall, J. P. R. David, and C. H. Tan, “Low noise high responsivity InAs electron avalanche\nphotodiodes for infrared sensing,” Phys. Status Solidi C 9(2), 310–313 (2012).\n16. M. Ren, S. J. Maddox, M. E. Woodson, Y. Chen, S. R. Bank, and J. C. Campbell, “AlInAsSb separate absorption,\ncharge, and multiplication avalanche photodiodes,” Appl. Phys. Lett. 108(19), 191108 (2016).\n17. A. H. Jones, S. D. March, S. R. Bank, and J. C. Campbell, “Low-noise high-temperature AlInAsSb/GaSb avalanche\nphotodiodes for 2-µm applications,” Nat. Photonics 14(9), 559–563 (2020).\n18. A. A. Dadey, J. A. McArthur, A. Kamboj, S. R. Bank, D. Wasserman, and J. C. Campbell, “High-gain low-excess-noise\nMWIR detection with a 3.5-µm cutoff AlInAsSb-based separate absorption, charge, and multiplication avalanche\nphotodiode,” APL Photonics 8(3), 36101 (2023).\n19. X. Collins, B. White, Y. Cao, T. Osman, J. Taylor-Mew, J. S. Ng, and C. H. Tan, “Low-noise AlGaAsSb avalanche\nphotodiodes for 1550 nm light detection,” in (SPIE-Intl Soc Optical Eng, 2022), p. 16.\n20. X. Collins, B. Sheridan, D. Price, Y. Cao, T. Blain, J. S. Ng, C. H. Tan, and B. White, “Low-noise AlGaAsSb\navalanche photodiodes for 1550 nm light detection,” Proc. SPIE 12417, 124170K (2023).\n21. Y. Cao, T. Osman, E. Clarke, P. K. Patil, J. S. Ng, and C. H. Tan, “A GaAsSb/AlGaAsSb Avalanche Photodiode with\na very small Temperature Coefficient of Breakdown Voltage,” J. Lightwave Technol. 40(14), 4709–4713 (2022).\n22. S. Lee, X. Jin, H. Jung, H. Lewis, Y. Liu, B. Guo, S. H. Kodati, M. Schwartz, C. Grein, T. Ronningen, J. Campbell,\nJ. David, and S. Krishna, “High Gain, Low Noise, Room Temperature 1550 nm GaAsSb/AlGaAsSb Avalanche\nPhotodiodes,” Optica 10(2), 147 (2023).\n23. Y. Cao, T. Blain, J. D. Taylor-Mew, L. Li, J. S. Ng, and C. H. Tan, “Extremely low excess noise avalanche photodiode\nwith GaAsSb absorption region and AlGaAsSb avalanche region,” Appl. Phys. Lett. 122(5), 51103 (2023).\n24. X. Yi, S. Xie, B. Liang, L. W. Lim, X. Zhou, M. C. Debnath, D. L. Huffaker, C. H. Tan, and J. P. R. David,\n“Demonstration of large ionization coefficient ratio in AlAs0.56Sb0.44 lattice matched to InP,” Sci. Rep. 8(1),\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            513.6248779296875,
+            495.9963684082031,
+            540.7596435546875
+          ],
+          "text": "9107–9113 (2018).\n25. X. Yi, S. Xie, B. Liang, L. W. Lim, J. S. Cheong, M. C. Debnath, D. L. Huffaker, C. H. Tan, and J. P. R. David,\n“Extremely low excess noise and high sensitivity AlAs0.56Sb0.44 avalanche photodiodes,” Nat. Photonics 13(10),\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            542.0189208984375,
+            496.3965759277344,
+            682.4920043945312
+          ],
+          "text": "683–686 (2019).\n26. S. Lee, S. H. Kodati, B. Guo, A. H. Jones, M. Schwartz, M. Winslow, C. H. Grein, T. J. Ronningen, J. C. Campbell,\nand S. Krishna, “Low noise Al0.85Ga0.15As0.56Sb0.44avalanche photodiodes on InP substrates,” Appl. Phys. Lett.\n118(8), 081106 (2021).\n27. S. Lee, B. Guo, S. H. Kodati, H. Jung, M. Schwartz, A. H. Jones, M. Winslow, C. H. Grein, T. J. Ronningen, J. C.\nCampbell, and S. Krishna, “Random alloy thick AlGaAsSb avalanche photodiodes on InP substrates,” Appl. Phys.\nLett. 120(7), 071101 (2022).\n28. J.\nTaylor-Mew,\nV.\nShulyak,\nB.\nWhite,\nC.\nH.\nTan,\nand\nJ.\nS.\nNg,\n“Low\nExcess\nNoise\nof\nAl0.85Ga0.15As0.56Sb0.44Avalanche Photodiode from Pure Electron Injection,” IEEE Photonics Technol. Lett.\n33(20), 1155–1158 (2021).\n29. H. I. J. Lewis, X. Jin, B. Guo, S. Lee, H. Jung, S. H. Kodati, B. Liang, S. Krishna, D. S. Ong, J. C. Campbell, and J. P.\nR. David, “Anomalous excess noise behavior in thick Al0.85Ga0.15As0.56Sb0.44 avalanche photodiodes,” Sci. Rep.\n13(1), 9936 (2023).\n30. B. Guo, X. Jin, S. Lee, S. Z. Ahmed, A. H. Jones, X. Xue, B. Liang, H. I. J. Lewis, S. H. Kodati, D. Chen, T. J.\nRonningen, C. H. Grein, A. W. Ghosh, S. Krishna, J. P. R. David, and J. C. Campbell, “Impact Ionization Coefficients\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33149\nof Digital Alloy and Random Alloy Al0.85Ga0.15As0.56Sb0.44 in a Wide Electric Field Range,” J. Lightwave\nTechnol. 40(14), 4758–4764 (2022).\n31. D. S. Ong, K. F. Li, G. J. Rees, J. P. R. David, and P. N. Robson, “A simple model to determine multiplication and\nnoise in avalanche photodiodes,” J. Appl. Phys. 83(6), 3426–3428 (1998).\n32. M. M. Hayat, W. L. Sargeant, and B. E. A. Saleh, “Effect of Dead Space on Gain and Noise in Si and GaAs Avalanche\nPhotodiodes,” IEEE J. Quantum Electron. 28(5), 1360–1365 (1992).\n33. H. Xu, E. W. Iverson, C.-C. Liao, K. Y. Cheng, and M. Feng, “Composition-Graded AlInP/AlGaAsSb/InP Type-II\nDHBTs With fT/fMAX = 450/510 GHz,” IEEE Electron Device Lett. 34(1), 33–35 (2013).\n34. H. Jung, S. Lee, Y. Liu, X. Jin, J. P. R. David, and S. Krishna, “High electric field characteristics of GaAsSb\nphotodiodes on InP substrates,” Appl. Phys. Lett. 122(22), 221102 (2023).\n35. X. Zhou, S. Zhang, J. P. R. David, J. S. Ng, and C. H. Tan, “Avalanche Breakdown Characteristics of\nAl1–xGaxAs0.56Sb0.44 Quaternary Alloys,” IEEE Photonics Technol. Lett. 28(22), 2495–2498 (2016).\n36. M. H. Woods, W. C. Johnson, and M. A. Lampert, “Use of a Schottky barrier to measure impact ionization coefficients\nin semiconductors,” Solid-State Electron. 16(3), 381–394 (1973).\n37. A. G. Chynoweth, “Ionization Rates for Electrons and Holes in Silicon,” Phys. Rev. 109(5), 1537–1540 (1958).\n38. H. I. J. Lewis, L. Qiao, J. S. Cheong, A. N. A. P. Baharuddin, A. B. Krysa, B. K. Ng, J. E. Green, and J. P. R. David,\n“Impact Ionization Coefficients in (AlxGa1-x)0.52In0.48P and AlxGa1-xAs Lattice-Matched to GaAs,” IEEE Trans.\nElectron Devices 68(8), 4045–4050 (2021).\n39. Hamamatsu, Hamamatsu Product Datasheet: InGaAs APD (G14858-0020AA) (2010).\n40. K. S. Lau, C. H. Tan, B. K. Ng, K. F. Li, R. C. Tozer, J. P. R. David, and G. J. Rees, “Excess noise measurement in\navalanche photodiodes using a transimpedance amplifier front-end,” Meas. Sci. Technol. 17(7), 1941–1946 (2006).\n",
+      "blocks": [
+        {
+          "bbox": [
+            138.4029998779297,
+            34.732093811035156,
+            491.01519775390625,
+            41.76164627075195
+          ],
+          "text": "Research Article\nVol. 31, No. 20 / 25 Sep 2023 / Optics Express 33149\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            97.18690490722656,
+            496.3918762207031,
+            256.5890197753906
+          ],
+          "text": "of Digital Alloy and Random Alloy Al0.85Ga0.15As0.56Sb0.44 in a Wide Electric Field Range,” J. Lightwave\nTechnol. 40(14), 4758–4764 (2022).\n31. D. S. Ong, K. F. Li, G. J. Rees, J. P. R. David, and P. N. Robson, “A simple model to determine multiplication and\nnoise in avalanche photodiodes,” J. Appl. Phys. 83(6), 3426–3428 (1998).\n32. M. M. Hayat, W. L. Sargeant, and B. E. A. Saleh, “Effect of Dead Space on Gain and Noise in Si and GaAs Avalanche\nPhotodiodes,” IEEE J. Quantum Electron. 28(5), 1360–1365 (1992).\n33. H. Xu, E. W. Iverson, C.-C. Liao, K. Y. Cheng, and M. Feng, “Composition-Graded AlInP/AlGaAsSb/InP Type-II\nDHBTs With fT/fMAX = 450/510 GHz,” IEEE Electron Device Lett. 34(1), 33–35 (2013).\n34. H. Jung, S. Lee, Y. Liu, X. Jin, J. P. R. David, and S. Krishna, “High electric field characteristics of GaAsSb\nphotodiodes on InP substrates,” Appl. Phys. Lett. 122(22), 221102 (2023).\n35. X. Zhou, S. Zhang, J. P. R. David, J. S. Ng, and C. H. Tan, “Avalanche Breakdown Characteristics of\nAl1–xGaxAs0.56Sb0.44 Quaternary Alloys,” IEEE Photonics Technol. Lett. 28(22), 2495–2498 (2016).\n36. M. H. Woods, W. C. Johnson, and M. A. Lampert, “Use of a Schottky barrier to measure impact ionization coefficients\nin semiconductors,” Solid-State Electron. 16(3), 381–394 (1973).\n37. A. G. Chynoweth, “Ionization Rates for Electrons and Holes in Silicon,” Phys. Rev. 109(5), 1537–1540 (1958).\n38. H. I. J. Lewis, L. Qiao, J. S. Cheong, A. N. A. P. Baharuddin, A. B. Krysa, B. K. Ng, J. E. Green, and J. P. R. David,\n“Impact Ionization Coefficients in (AlxGa1-x)0.52In0.48P and AlxGa1-xAs Lattice-Matched to GaAs,” IEEE Trans.\n"
+        },
+        {
+          "bbox": [
+            117.0,
+            258.0839538574219,
+            495.5439453125,
+            294.6826477050781
+          ],
+          "text": "Electron Devices 68(8), 4045–4050 (2021).\n39. Hamamatsu, Hamamatsu Product Datasheet: InGaAs APD (G14858-0020AA) (2010).\n40. K. S. Lau, C. H. Tan, B. K. Ng, K. F. Li, R. C. Tozer, J. P. R. David, and G. J. Rees, “Excess noise measurement in\navalanche photodiodes using a transimpedance amplifier front-end,” Meas. Sci. Technol. 17(7), 1941–1946 (2006).\n"
+        }
+      ]
+    }
+  ]
+}

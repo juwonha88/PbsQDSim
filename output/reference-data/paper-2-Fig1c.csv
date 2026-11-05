@@ -1,0 +1,7 @@
+﻿source_row,column_1,column_2,column_3,column_4,column_5
+1,Fig1c,Temperature [K],VB/VB@300K,,
+2,,,360 nm,495 nm,585 nm
+3,,303,0,0,0
+4,,313,-0.5,-0.3,0.2
+5,,323,-1,-0.8,0.6
+6,,333,-2,-1.5,1.3

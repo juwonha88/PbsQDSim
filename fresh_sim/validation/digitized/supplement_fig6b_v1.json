@@ -1,0 +1,54 @@
+{
+  "source_pdf": "검증용 논문과 데이터\\avalanch effect, pbs qd, nature elec (2).pdf",
+  "source_sha256": "1e763da450af0dd95464c4c4a03c568a3eec74b76217938ed9355b0612d42d10",
+  "pdf_page_1based": 14,
+  "printed_page": 13,
+  "figure": "Supplementary Fig.6b",
+  "raster_png": "fresh_sim\\validation\\rendered\\supplement-p14.png",
+  "raster_sha256": "a005385ba18758630351a92cd9ca600d239859f464a803d6fc5e58fd76a87c58",
+  "render_matrix": 3,
+  "render_dpi": 216,
+  "raster_width": 1786,
+  "raster_height": 2526,
+  "axes": {
+    "x0_px": 1002.0,
+    "x25_px": 1547.0,
+    "y0_px": 714.0,
+    "y40_px": 306.0,
+    "x_type": "linear",
+    "y_type": "linear",
+    "voltage_units": "V",
+    "M_units": "1"
+  },
+  "method": "five-column strip RGB selection; median accepted pixel y, with no fitted interpolation/smoothing",
+  "color_rule": {
+    "electron": "r<160,g>90,b>90,g-r>20,b-r>20,abs(g-b)<45",
+    "hole": "r>150,g<120,b<120,r-g>70,r-b>70"
+  },
+  "selection_y_limits_px": [
+    307,
+    713
+  ],
+  "legend_exclusion_rect_px": [
+    1005,
+    307,
+    1299,
+    374
+  ],
+  "pixel_sensitivity": {
+    "y_px": 2,
+    "M_absolute": 0.19607843137254902,
+    "x_px": 2,
+    "voltage_absolute_V": 0.09174311926605505,
+    "interpretation": "pixel coordinate sensitivity only, not measurement sigma or statistical CI"
+  },
+  "exclusions": "x<10 V omitted from sampled fixture; x<1300 and y<375 excludes legend while preserving high-voltage electron curve; right/left axis margins excluded; inverse excludes either M-1 <= two-y-pixel sensitivity; 22<V<23 reserved gap not fitted or evaluated",
+  "split_protocol": {
+    "calibration_max_V": 22,
+    "holdout_min_V": 23,
+    "fixed_before_fit": true
+  },
+  "datum_type": "median raster curve at specified voltage; not original numerical measurement samples",
+  "csv_sha256": "55457ad3afcfbbbd1cf00b9494c3cdb28ea7976835d8ddb8a5aab63eccc187a7",
+  "do_not_overwrite": "v1 fixture is immutable; corrections require a new version and audit rationale"
+}

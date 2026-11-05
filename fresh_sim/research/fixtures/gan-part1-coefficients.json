@@ -1,0 +1,128 @@
+﻿{
+    "source":  "Theory of high field carrier transport and impact ionization in wurtzite GaN. Part I- A full band Monte Carlo model.pdf",
+    "independent_evaluator":  "Windows PowerShell System.Math (no fresh_sim core import)",
+    "table_pdf_page":  11,
+    "purpose":  "Equation/table evaluation regression only; not PbS validation or experimental graph reproduction.",
+    "doi":  "10.1063/1.3213363",
+    "equation_pdf_page":  10,
+    "table":  "II",
+    "material":  "wurtzite GaN",
+    "temperature_K":  300,
+    "equation":  "13",
+    "cases":  [
+                  {
+                      "hole_cm":  {
+                                      "Ecrit":  9141000,
+                                      "exponent":  1.41,
+                                      "A":  2041500
+                                  },
+                      "field_V_per_cm":  2000000,
+                      "direction":  "Gamma-A",
+                      "electron_cm":  {
+                                          "Ecrit":  12700000,
+                                          "exponent":  1.07,
+                                          "A":  2049600
+                                      },
+                      "expected":  {
+                                       "beta_cm_inverse":  406.28383989807043,
+                                       "alpha_cm_inverse":  1489.1959270593754,
+                                       "k":  0.27282094485735964
+                                   }
+                  },
+                  {
+                      "hole_cm":  {
+                                      "Ecrit":  9141000,
+                                      "exponent":  1.41,
+                                      "A":  2041500
+                                  },
+                      "field_V_per_cm":  3500000,
+                      "direction":  "Gamma-A",
+                      "electron_cm":  {
+                                          "Ecrit":  12700000,
+                                          "exponent":  1.07,
+                                          "A":  2049600
+                                      },
+                      "expected":  {
+                                       "beta_cm_inverse":  42523.871190361009,
+                                       "alpha_cm_inverse":  38638.216987254244,
+                                       "k":  1.1005650494790828
+                                   }
+                  },
+                  {
+                      "hole_cm":  {
+                                      "Ecrit":  9141000,
+                                      "exponent":  1.41,
+                                      "A":  2041500
+                                  },
+                      "field_V_per_cm":  4000000,
+                      "direction":  "Gamma-A",
+                      "electron_cm":  {
+                                          "Ecrit":  12700000,
+                                          "exponent":  1.07,
+                                          "A":  2049600
+                                      },
+                      "expected":  {
+                                       "beta_cm_inverse":  82637.036750913525,
+                                       "alpha_cm_inverse":  65559.924216807136,
+                                       "k":  1.2604809681846527
+                                   }
+                  },
+                  {
+                      "hole_cm":  {
+                                      "Ecrit":  8179000,
+                                      "exponent":  1.615,
+                                      "A":  1514000
+                                  },
+                      "field_V_per_cm":  2000000,
+                      "direction":  "Gamma-M",
+                      "electron_cm":  {
+                                          "Ecrit":  11320000,
+                                          "exponent":  1,
+                                          "A":  1127000
+                                      },
+                      "expected":  {
+                                       "beta_cm_inverse":  90.577968654728878,
+                                       "alpha_cm_inverse":  3924.7965442845443,
+                                       "k":  0.023078385753939876
+                                   }
+                  },
+                  {
+                      "hole_cm":  {
+                                      "Ecrit":  8179000,
+                                      "exponent":  1.615,
+                                      "A":  1514000
+                                  },
+                      "field_V_per_cm":  3500000,
+                      "direction":  "Gamma-M",
+                      "electron_cm":  {
+                                          "Ecrit":  11320000,
+                                          "exponent":  1,
+                                          "A":  1127000
+                                      },
+                      "expected":  {
+                                       "beta_cm_inverse":  29486.097643094286,
+                                       "alpha_cm_inverse":  44390.647251230104,
+                                       "k":  0.66424121901662969
+                                   }
+                  },
+                  {
+                      "hole_cm":  {
+                                      "Ecrit":  8179000,
+                                      "exponent":  1.615,
+                                      "A":  1514000
+                                  },
+                      "field_V_per_cm":  4000000,
+                      "direction":  "Gamma-M",
+                      "electron_cm":  {
+                                          "Ecrit":  11320000,
+                                          "exponent":  1,
+                                          "A":  1127000
+                                      },
+                      "expected":  {
+                                       "beta_cm_inverse":  63303.93133363175,
+                                       "alpha_cm_inverse":  66507.486085467724,
+                                       "k":  0.95183166677328424
+                                   }
+                  }
+              ]
+}

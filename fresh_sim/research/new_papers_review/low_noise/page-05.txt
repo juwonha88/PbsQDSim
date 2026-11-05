@@ -1,0 +1,66 @@
+Research Article
+Vol. 31, No. 20 / 25 Sep 2023 / Optics Express 33145
+Fig. 2. a) P1 and N1 photocurrent under 455 nm illumination, shown with Silvaco TCAD
+simulation of the primary and multiplied photocurrents. b) Multiplication factor versus
+reverse bias voltage for P1 and N1 under 455 nm illumination.
+that the simulated photocurrent using γ = 1.5 × 105 cm−1, Le = 264 nm, Lh = 100 nm and impact
+ionization coefficients given by the Chynoweth expressions [37] in Eqs. (2) and (3) gives excellent
+agreement with experimental measurements from 0 V to 70 V.
+α =
+⎧⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎨
+⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎩
+6.87 × 105 exp
+(︃
+−
+(︂
+1.21×106
+E
+)︂1.43)︃
+cm−1
+when E<500kV/cm
+10.0 × 105 exp
+(︃
+−
+(︂
+1.30×106
+E
+)︂1.43)︃
+cm−1,
+when 500kV/cm<E<650kV/cm
+(2)
+β =
+⎧⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎨
+⎪⎪⎪⎪⎪⎪⎪⎪⎪⎪⎩
+3.12 × 105 exp
+(︃
+−
+(︂
+1.70×106
+E
+)︂1.44)︃
+cm−1,
+when E<500kV/cm
+5.62 × 105 exp
+(︃
+−
+(︂
+1.92×106
+E
+)︂1.38)︃
+cm−1,
+when 500kV/cm<E<650kV/cm
+,
+(3)
+where E is the electric field in kV/cm.
+The bias dependence of the primary photocurrents is obtained by switching off the ionization
+process in the model and is shown by the green lines in Fig. 2(a). The actual avalanche
+multiplication is obtained by taking the difference between the measured photocurrent and the
+simulated primary photocurrent from Silvaco TCAD as shown in Fig. 2(b).
+The α and β from Eqs. (2) and (3) for Al0.75Ga0.25AsSb are shown in Fig. 3(a) together with
+data for AlAsSb [24] and Al0.85Ga0.15As0.56Sb0.44 [30]. Both α and β appear only marginally
+larger in Al0.75Ga0.25AsSb when compared to Al0.85Ga0.15As0.56Sb0.44. Similar behavior has
+been reported in AlGaAs and AlGaInP lattice-matched to GaAs [38], in which the ionization
+coefficients do not vary significantly between alloys of high Al content. Figure 3(b) shows Me-1
+and Mh-1 from Fig. 2(a) plotted on a log-scale to emphasize the agreement of the simulated
+multiplication with experimental results over three orders of magnitude. Also shown are the
+multiplication curves obtained by using a random path length model [31] and the ionization

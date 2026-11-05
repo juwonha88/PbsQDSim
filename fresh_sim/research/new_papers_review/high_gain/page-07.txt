@@ -1,0 +1,125 @@
+Research Article
+Vol. 10, No. 2 / February 2023 / Optica
+153
+B. Device Fabrication
+Optimizing the device fabrication process is important to achieve
+high gain and low noise SACM APDs. If the fabrication is not done
+well, high leakage current and early edge breakdown prevent char-
+acterization of representative gain and noise of the APDs. For us
+to successfully perform the characterizations, iterative fabrication
+runs were carried out with characterization of current and noise
+characteristics to guide the optimization. The fabrication for the
+SACM APDs was done with conventional lithography and wet
+etching processes to delineate a clear mesa shape of the devices, and
+the surface was covered by SU-8 for passivation. Last, Ti/Au were
+deposited on the top and bottom contact layers to make ohmic
+contacts. The low series resistance for all devices was conﬁrmed by
+forward IV characteristics. More details on the fabrication can be
+found elsewhere [6,7].
+C. IV and CV Measurements
+The dark current–voltage measurements were performed with an
+HP4140B picoammeter and a probe station. CV measurements
+were undertaken using an HP4275A LCR meter as a frequency of
+100 KHz. The depletion width and background doping concen-
+tration were determined with a static dielectric constant of 11.4 for
+AlGaAsSb and 14.1 forGaAsSb.
+D. Multiplication and Excess Noise
+A transimpedance-ampliﬁer-based circuit with a center frequency
+of 10 MHz and bandwidth of 4.2 MHz was used to determine the
+multiplication and excess noise in these structures as described
+in Ref. [49]. Phase-sensitive detection was used to remove the
+effects of the DC dark leakage current. The measurement setup
+was calibrated by using a reference device (SFH2701 Silicon PIN
+photodiode) that operates with shot noise only. The measured
+noise power of the device under test (DUT) was compared to the
+measured noise power of the reference device at a given photocur-
+rent to determine the excess noise factor. A Thorlabs ﬁber-coupled
+LED (M1450F1) with an emission peak at 1550 nm was used to
+illuminate the devices for multiplication and excess noise measure-
+ments. The gain value of the GaAsSb/AlGaAsSb SACM at a given
+voltage was determined by comparing the absolute photocurrent
+value to a GaAsSb p+−i−n+ diode of identical optical sensing area
+atunity gain, correctingfordifferencesinphotonabsorption.
+E. Quantum Efficiency
+QE measurements are performed to study the optical properties
+of the SACM. A 100 W tungsten bulb source was focused into a
+monochromator (IHR320). The output light from the monochro-
+mator was focused onto the DUT using optical lenses. The light
+was modulated at 180 Hz by a mechanical chopper to remove
+any DC dark leakage current, and photocurrent was measured
+using a lock-in ampliﬁer. The DUT was biased with a Keithley 236
+source meter unit. A Thorlabs InGaAs photodiode (FD05D), with
+known responsivity, was used as a reference sample to calculate the
+relative power of the monochromatorateachwavelength.
+F. Bandwidth Measurements
+A CW optical signal from a 1.55 µm semiconductor laser was
+passed through a polarization controller and then modulated by a
+LiNbO3MZM.Abiaswasappliedtothemodulatoratthequadra-
+ture point, and it was driven by a VNA. Then, the modulated
+optical signal was focused onto the SACM device via a lensed ﬁber,
+and a G-S probe collected the photo-response. The VNA using
+a bias-tee measured the RF photo-response. More details can be
+foundinRef.[28].
+Funding.
+Directed Energy-Joint Technology Ofﬁce (N00014-17-1-2440);
+Engineering and Physical Sciences Research Council (EP/R513313/1).
+Acknowledgment.
+The work of Harry Lewis was supported in part by an
+EPSRC studentship. S.L. and H.J. designed the structures and performed material
+growth, fabrication, and preliminary device characterizations for all GaAsSb PINs,
+AlGaAsSb PINs, and SACM structures. X.J. and H.L. undertook IV, CV, QE,
+multiplication, and excess noise for AlGaAsSb PINs and the SACM structure.
+Y.L. carried out the IV, CV, and QE on GaAsSb PINs. B.G. was responsible for
+bandwidth measurement on the SACM structure. C.H.G. calculated spin–orbit
+energy of AlGaAsSb using the 14-band k · p method. All authors discussed and
+analyzed the results, and S.L., X.J., H.J., B.G., C.H.G., J.C.C., J.P.R.D., and S.K.
+wrote the manuscript. S.K. helped with the design and data analysis and supervised
+the entire project. All authors reviewed and approved the manuscript.
+Disclosures.
+The authors declare no conﬂicts of interest.
+Data availability.
+The data that support the plots within this paper and other
+ﬁndings of this study are available from the corresponding author upon reasonable
+request.
+Supplemental document.
+See Supplement 1 for supporting content.
+†These authors contributed equally to this paper.
+REFERENCES
+1. U. N. Singh, T. F. Refaat, S. Ismail, K. J. Davis, S. R. Kawa, R. T. Menzies,
+and M. Petros, “Feasibility study of a space-based high pulse energy
+2 µm CO2 IPDA lidars,” Appl. Opt. 56, 6531–6547 (2017).
+2. P. F. McManamon, Lidar Technologies and Systems (SPIE, 2019).
+3. R. McIntyre, “Multiplication noise in uniform avalanche diodes,” IEEE
+Trans. Electron Devices ED-13, 164–168 (1966).
+4. P. Yuan, C. C. Hansing, K. A. Anselm, C. V. Lenox, H. Nie, A. L. Holmes,
+Jr., B. G. Streetman, and J. C. Campbell, “Impact ionization character-
+istics of III-V semiconductors for a wide range of multiplication region
+thicknesses,” IEEE J. Quantum Electron. 36, 198–204 (2000).
+5. “Hamamatsu product datasheet: InGaAs APD (G14858-0020AA),” 2019,
+https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sit
+es/documents/99_SALES_LIBRARY/ssd/g14858-0020aa_kapd1068e.
+pdf.
+6. S. Lee, S. H. Kodati, B. Guo, A. H. Jones, M. Schwartz, M. Winslow, C.
+H. Grein, T. J. Ronningen, J. C. Campbell, and S. Krishna, “Low noise
+Al0.85Ga0.15As0.56Sb0.44 avalanche photodiodes on InP substrates,”
+Appl. Phys. Lett. 118, 081106 (2021).
+7. S. Lee, B. Guo, S. H. Kodati, H. Jung, M. Schwartz, A. H. Jones,
+M. Winslow, C. H. Grein, T. J. Ronningen, J. C. Campbell, and S.
+Krishna, “Random alloy thick AlGaAsSb avalanche photodiodes on
+InP substrates,” Appl. Phys. Lett. 120, 071101 (2022).
+8. M. S. Park and J. H. Jang, “GaAs0.5Sb0.5 lattice matched to InP for
+1.55 µm photo-detection,” Electron. Lett. 44, 549 (2008).
+9. H. Inada, K. Miura, H. Mori, Y. Nagai, Y. Iguchi, and Y. Kawamura,
+“Uncooled SWIR InGaAs/GaAsSb type-II quantum well focal plane
+array,” Proc. SPIE 7660, 76603N (2010).
+10. Y. Cao, T. Osman, E. Clarke, P. K. Patil, J. S. Ng, and C. H. Tan, “A
+GaAsSb/AlGaAsSb avalanche photodiode with a very small temper-
+ature coefficient of breakdown voltage,” J. Lightwave Technol. 40,
+4709–4713 (2022).
+11. Y. Xiao, Z. Li, and Z. S. Li, “Modeling of InGaAs/AlGaAsSb APDs with
+high gain-bandwidth product,” Proc. SPIE 11498, 114980R (2020).
+12. S. Xie, X. Zhou, S. Zhang, D. J. Thomson, X. Chen, G. T. Reed, J. S. Ng,
+and C. H. Tan, “InGaAs/AlGaAsSb avalanche photodiode with high gain-
+bandwidth product,” Opt. Express 24, 24242–24247 (2016).
+13. D. Hahn, O. Jaschinski, H.-H. Wehmann, A. Schlachetzki, and M. V.
+Ortenberg, “Electron-concentration dependence of absorption and

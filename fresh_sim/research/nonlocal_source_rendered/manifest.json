@@ -1,0 +1,32 @@
+[
+  {
+    "source": "Theory of high field carrier transport and impact ionization in wurtzite GaN. Part II- Application to avalanche photodetectors.pdf",
+    "pdf_page": 7,
+    "render_scale": 2,
+    "png": "partII-p07.png"
+  },
+  {
+    "source": "Theory of high field carrier transport and impact ionization in wurtzite GaN. Part II- Application to avalanche photodetectors.pdf",
+    "pdf_page": 8,
+    "render_scale": 2,
+    "png": "partII-p08.png"
+  },
+  {
+    "source": "Nonlocal impact ionization and avalanche multiplication.pdf",
+    "pdf_page": 5,
+    "render_scale": 2,
+    "png": "review-p05.png"
+  },
+  {
+    "source": "Nonlocal impact ionization and avalanche multiplication.pdf",
+    "pdf_page": 8,
+    "render_scale": 2,
+    "png": "review-p08.png"
+  },
+  {
+    "source": "Nonlocal impact ionization and avalanche multiplication.pdf",
+    "pdf_page": 15,
+    "render_scale": 2,
+    "png": "review-p15.png"
+  }
+]

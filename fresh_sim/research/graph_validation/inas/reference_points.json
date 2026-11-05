@@ -1,0 +1,853 @@
+{
+  "source": {
+    "file": "Impact_Ionization_in_InAs_Electron_Avalanche_Photodiodes.pdf",
+    "sha256": "3779d55afc26a5c9c11d73eda7e52288ce61ec51fc88c7b77b4d01fa9ac55aae",
+    "doi": "10.1109/TED.2010.2058330"
+  },
+  "method": "Manual source-only series/ROI selection followed by foreground run centre extraction from unchanged embedded raster. No model, fitting, or material parameterization is imported.",
+  "polarity": "Embedded image has white foreground/black background due to PDF image Decode inversion; source pixel geometry is unchanged.",
+  "uncertaintyPolicy": {
+    "axisCalibrationPixels": 2,
+    "centreSelectionPixels": 1,
+    "lineHalfWidth": "measured foreground width / 2",
+    "horizontalPixels": 2,
+    "interpretation": "Conservative graphical sensitivity envelope, not measurement error or statistical confidence interval. Rules fixed before model comparison."
+  },
+  "excludedRegions": "Dense markers/intersections that hide the solid curve were excluded; this is not digitization of the full experimental point sets.",
+  "cases": [
+    {
+      "id": "fig9_alpha_parameterization",
+      "quantity": "alpha_cm_inverse",
+      "structure": null,
+      "scope": "published parameterized solid line; clean visible subset only",
+      "pdfPage": 6,
+      "figure": 9,
+      "sourceImage": "source/page-06-image-01.png",
+      "sourceImageSHA256": "cc854b636cdf59845115aa292a1c79b2029088d7c2b017b25b676908da9275b9",
+      "calibration": {
+        "x": {
+          "kind": "linear",
+          "pixel0": 247,
+          "value0": 0,
+          "pixel1": 1809,
+          "value1": 2,
+          "unit": "inverse field in 1e-4 cm/V"
+        },
+        "y": {
+          "kind": "log10",
+          "pixel0": 1146,
+          "value0": 100,
+          "pixel1": 455,
+          "value1": 10000,
+          "unit": "1/cm"
+        }
+      },
+      "points": [
+        {
+          "x": 0.5505761843790012,
+          "requestedX": 0.55,
+          "xLow": 0.5480153649167734,
+          "xHigh": 0.5531370038412292,
+          "reference": 5362.628518775721,
+          "referenceLow": 5084.202799227702,
+          "referenceHigh": 5656.301639807727,
+          "xPixel": 677,
+          "yPixel": 548.5,
+          "lineWidthPixels": 10,
+          "yRadiusPixels": 8,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 677,
+            "yMin": 540,
+            "yMax": 557
+          }
+        },
+        {
+          "x": 0.6504481434058899,
+          "requestedX": 0.65,
+          "xLow": 0.647887323943662,
+          "xHigh": 0.6530089628681178,
+          "reference": 4631.288987274824,
+          "referenceLow": 4390.834149837903,
+          "referenceHigh": 4884.911830351163,
+          "xPixel": 755,
+          "yPixel": 570.5,
+          "lineWidthPixels": 10,
+          "yRadiusPixels": 8,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 755,
+            "yMin": 562,
+            "yMax": 579
+          }
+        },
+        {
+          "x": 0.7503201024327785,
+          "requestedX": 0.75,
+          "xLow": 0.7477592829705506,
+          "xHigh": 0.7528809218950064,
+          "reference": 4080.4599278196515,
+          "referenceLow": 3868.6039345297386,
+          "referenceHigh": 4303.917770937676,
+          "xPixel": 833,
+          "yPixel": 589.5,
+          "lineWidthPixels": 10,
+          "yRadiusPixels": 8,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 833,
+            "yMin": 581,
+            "yMax": 598
+          }
+        },
+        {
+          "x": 0.8501920614596671,
+          "requestedX": 0.85,
+          "xLow": 0.8476312419974392,
+          "xHigh": 0.852752880921895,
+          "reference": 3619.18438195692,
+          "referenceLow": 3431.2776470049753,
+          "referenceHigh": 3817.381435755871,
+          "xPixel": 911,
+          "yPixel": 607.5,
+          "lineWidthPixels": 10,
+          "yRadiusPixels": 8,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 911,
+            "yMin": 599,
+            "yMax": 616
+          }
+        },
+        {
+          "x": 0.9500640204865557,
+          "requestedX": 0.95,
+          "xLow": 0.9475032010243278,
+          "xHigh": 0.9526248399487837,
+          "reference": 3274.8798346657495,
+          "referenceLow": 3104.8492664084733,
+          "referenceHigh": 3454.221770935214,
+          "xPixel": 989,
+          "yPixel": 622.5,
+          "lineWidthPixels": 10,
+          "yRadiusPixels": 8,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 989,
+            "yMin": 614,
+            "yMax": 631
+          }
+        },
+        {
+          "x": 1.0499359795134442,
+          "requestedX": 1.05,
+          "xLow": 1.0473751600512164,
+          "xHigh": 1.0524967989756722,
+          "reference": 2943.6466233275246,
+          "referenceLow": 2790.813562763003,
+          "referenceHigh": 3104.8492664084733,
+          "xPixel": 1067,
+          "yPixel": 638.5,
+          "lineWidthPixels": 10,
+          "yRadiusPixels": 8,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1067,
+            "yMin": 630,
+            "yMax": 647
+          }
+        },
+        {
+          "x": 1.1498079385403328,
+          "requestedX": 1.15,
+          "xLow": 1.147247119078105,
+          "xHigh": 1.1523687580025608,
+          "reference": 2681.4190399950885,
+          "referenceLow": 2542.2007400501143,
+          "referenceHigh": 2828.26133860163,
+          "xPixel": 1145,
+          "yPixel": 652.5,
+          "lineWidthPixels": 10,
+          "yRadiusPixels": 8,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1145,
+            "yMin": 644,
+            "yMax": 661
+          }
+        },
+        {
+          "x": 1.2496798975672214,
+          "requestedX": 1.25,
+          "xLow": 1.2471190781049937,
+          "xHigh": 1.2522407170294494,
+          "reference": 2442.551361657854,
+          "referenceLow": 2315.7349845730882,
+          "referenceHigh": 2576.3125720694256,
+          "xPixel": 1223,
+          "yPixel": 666.5,
+          "lineWidthPixels": 10,
+          "yRadiusPixels": 8,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1223,
+            "yMin": 658,
+            "yMax": 675
+          }
+        },
+        {
+          "x": 1.34955185659411,
+          "requestedX": 1.35,
+          "xLow": 1.3469910371318823,
+          "xHigh": 1.352112676056338,
+          "reference": 2239.8404152170847,
+          "referenceLow": 2123.5487166412668,
+          "referenceHigh": 2362.500585140732,
+          "xPixel": 1301,
+          "yPixel": 679.5,
+          "lineWidthPixels": 10,
+          "yRadiusPixels": 8,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1301,
+            "yMin": 671,
+            "yMax": 685
+          }
+        }
+      ]
+    },
+    {
+      "id": "fig10_P1_nominal_width",
+      "quantity": "Me_minus_one",
+      "structure": "P1",
+      "scope": "nominal-width approximation versus published modeled line; actual W(V) missing",
+      "pdfPage": 7,
+      "figure": 10,
+      "sourceImage": "source/page-07-image-01.png",
+      "sourceImageSHA256": "910111fc5128b6e02a531d72c1f7b569bcbf9b0c5558866685747e733a5b8389",
+      "calibration": {
+        "x": {
+          "kind": "linear",
+          "pixel0": 406,
+          "value0": 0,
+          "pixel1": 1540,
+          "value1": 6,
+          "unit": "field in 1e4 V/cm"
+        },
+        "y": {
+          "kind": "log10",
+          "pixel0": 590,
+          "value0": 1,
+          "pixel1": 28,
+          "value1": 100,
+          "unit": "M-1"
+        }
+      },
+      "points": [
+        {
+          "x": 1,
+          "requestedX": 1,
+          "xLow": 0.9894179894179893,
+          "xHigh": 1.0105820105820105,
+          "reference": 0.15887940899769143,
+          "referenceLow": 0.14758395547104275,
+          "referenceHigh": 0.1710393688994773,
+          "xPixel": 595,
+          "yPixel": 814.5,
+          "lineWidthPixels": 12,
+          "yRadiusPixels": 9,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 595,
+            "yMin": 807,
+            "yMax": 823
+          }
+        },
+        {
+          "x": 1.5026455026455026,
+          "requestedX": 1.5,
+          "xLow": 1.492063492063492,
+          "xHigh": 1.513227513227513,
+          "reference": 0.2973785287803816,
+          "referenceLow": 0.279652829014627,
+          "referenceHigh": 0.31622776601683794,
+          "xPixel": 690,
+          "yPixel": 738,
+          "lineWidthPixels": 9,
+          "yRadiusPixels": 7.5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 690,
+            "yMin": 730,
+            "yMax": 746
+          }
+        },
+        {
+          "x": 2,
+          "requestedX": 2,
+          "xLow": 1.9894179894179893,
+          "xHigh": 2.0105820105820102,
+          "reference": 0.4516523460515869,
+          "referenceLow": 0.42473092062977513,
+          "referenceHigh": 0.4802801768974905,
+          "xPixel": 784,
+          "yPixel": 687,
+          "lineWidthPixels": 9,
+          "yRadiusPixels": 7.5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 784,
+            "yMin": 680,
+            "yMax": 695
+          }
+        },
+        {
+          "x": 2.502645502645503,
+          "requestedX": 2.5,
+          "xLow": 2.492063492063492,
+          "xHigh": 2.5132275132275135,
+          "reference": 0.6091124955959919,
+          "referenceLow": 0.5751570888488468,
+          "referenceHigh": 0.6450725192899117,
+          "xPixel": 879,
+          "yPixel": 650.5,
+          "lineWidthPixels": 8,
+          "yRadiusPixels": 7,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 879,
+            "yMin": 643,
+            "yMax": 658
+          }
+        },
+        {
+          "x": 3,
+          "requestedX": 3,
+          "xLow": 2.9894179894179893,
+          "xHigh": 3.010582010582011,
+          "reference": 0.7537445748597841,
+          "referenceLow": 0.711726550590268,
+          "referenceHigh": 0.7982432068318643,
+          "xPixel": 973,
+          "yPixel": 624.5,
+          "lineWidthPixels": 8,
+          "yRadiusPixels": 7,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 973,
+            "yMin": 617,
+            "yMax": 632
+          }
+        },
+        {
+          "x": 5,
+          "requestedX": 5,
+          "xLow": 4.989417989417989,
+          "xHigh": 5.01058201058201,
+          "reference": 1.2839287543980378,
+          "referenceLow": 1.2123552381672085,
+          "referenceHigh": 1.359727738597636,
+          "xPixel": 1351,
+          "yPixel": 559.5,
+          "lineWidthPixels": 8,
+          "yRadiusPixels": 7,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1351,
+            "yMin": 552,
+            "yMax": 567
+          }
+        }
+      ]
+    },
+    {
+      "id": "fig10_P2_nominal_width",
+      "quantity": "Me_minus_one",
+      "structure": "P2",
+      "scope": "nominal-width approximation versus published modeled line; actual W(V) missing",
+      "pdfPage": 7,
+      "figure": 10,
+      "sourceImage": "source/page-07-image-01.png",
+      "sourceImageSHA256": "910111fc5128b6e02a531d72c1f7b569bcbf9b0c5558866685747e733a5b8389",
+      "calibration": {
+        "x": {
+          "kind": "linear",
+          "pixel0": 406,
+          "value0": 0,
+          "pixel1": 1540,
+          "value1": 6,
+          "unit": "field in 1e4 V/cm"
+        },
+        "y": {
+          "kind": "log10",
+          "pixel0": 590,
+          "value0": 1,
+          "pixel1": 28,
+          "value1": 100,
+          "unit": "M-1"
+        }
+      },
+      "points": [
+        {
+          "x": 1.201058201058201,
+          "requestedX": 1.2,
+          "xLow": 1.1904761904761905,
+          "xHigh": 1.2116402116402116,
+          "reference": 0.9637974327062281,
+          "referenceLow": 0.9026429910399876,
+          "referenceHigh": 1.029095113474343,
+          "xPixel": 633,
+          "yPixel": 594.5,
+          "lineWidthPixels": 10,
+          "yRadiusPixels": 8,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 633,
+            "yMin": 588,
+            "yMax": 602
+          }
+        },
+        {
+          "x": 1.6984126984126986,
+          "requestedX": 1.7,
+          "xLow": 1.687830687830688,
+          "xHigh": 1.708994708994709,
+          "reference": 1.582297916517361,
+          "referenceLow": 1.4879826412243045,
+          "referenceHigh": 1.682591333562317,
+          "xPixel": 727,
+          "yPixel": 534,
+          "lineWidthPixels": 9,
+          "yRadiusPixels": 7.5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 727,
+            "yMin": 527,
+            "yMax": 541
+          }
+        },
+        {
+          "x": 2.201058201058201,
+          "requestedX": 2.2,
+          "xLow": 2.1904761904761902,
+          "xHigh": 2.2116402116402116,
+          "reference": 2.241474527479968,
+          "referenceLow": 2.1165219450846977,
+          "referenceHigh": 2.373803904565937,
+          "xPixel": 822,
+          "yPixel": 491.5,
+          "lineWidthPixels": 8,
+          "yRadiusPixels": 7,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 822,
+            "yMin": 485,
+            "yMax": 499
+          }
+        },
+        {
+          "x": 2.698412698412698,
+          "requestedX": 2.7,
+          "xLow": 2.6878306878306875,
+          "xHigh": 2.708994708994709,
+          "reference": 2.93745708351763,
+          "referenceLow": 2.773706461433397,
+          "referenceHigh": 3.1108750105621428,
+          "xPixel": 916,
+          "yPixel": 458.5,
+          "lineWidthPixels": 8,
+          "yRadiusPixels": 7,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 916,
+            "yMin": 452,
+            "yMax": 466
+          }
+        },
+        {
+          "x": 3.1005291005291005,
+          "requestedX": 3.1,
+          "xLow": 3.0899470899470898,
+          "xHigh": 3.1111111111111107,
+          "reference": 3.5466804747582894,
+          "referenceLow": 3.3489682639707894,
+          "referenceHigh": 3.7560649724154582,
+          "xPixel": 992,
+          "yPixel": 435.5,
+          "lineWidthPixels": 8,
+          "yRadiusPixels": 7,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 992,
+            "yMin": 429,
+            "yMax": 443
+          }
+        }
+      ]
+    },
+    {
+      "id": "fig10_P3_nominal_width",
+      "quantity": "Me_minus_one",
+      "structure": "P3",
+      "scope": "nominal-width approximation versus published modeled line; actual W(V) missing",
+      "pdfPage": 7,
+      "figure": 10,
+      "sourceImage": "source/page-07-image-01.png",
+      "sourceImageSHA256": "910111fc5128b6e02a531d72c1f7b569bcbf9b0c5558866685747e733a5b8389",
+      "calibration": {
+        "x": {
+          "kind": "linear",
+          "pixel0": 406,
+          "value0": 0,
+          "pixel1": 1540,
+          "value1": 6,
+          "unit": "field in 1e4 V/cm"
+        },
+        "y": {
+          "kind": "log10",
+          "pixel0": 590,
+          "value0": 1,
+          "pixel1": 28,
+          "value1": 100,
+          "unit": "M-1"
+        }
+      },
+      "points": [
+        {
+          "x": 1,
+          "requestedX": 1,
+          "xLow": 0.9894179894179893,
+          "xHigh": 1.0105820105820105,
+          "reference": 1.38786989208377,
+          "referenceLow": 1.3158824109103588,
+          "referenceHigh": 1.463795565152388,
+          "xPixel": 595,
+          "yPixel": 550,
+          "lineWidthPixels": 7,
+          "yRadiusPixels": 6.5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 595,
+            "yMin": 544,
+            "yMax": 557
+          }
+        },
+        {
+          "x": 1.5026455026455026,
+          "requestedX": 1.5,
+          "xLow": 1.492063492063492,
+          "xHigh": 1.513227513227513,
+          "reference": 3.4323153976890914,
+          "referenceLow": 3.1882966207564487,
+          "referenceHigh": 3.695010342675877,
+          "xPixel": 690,
+          "yPixel": 439.5,
+          "lineWidthPixels": 12,
+          "yRadiusPixels": 9,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 690,
+            "yMin": 431,
+            "yMax": 449
+          }
+        },
+        {
+          "x": 2.502645502645503,
+          "requestedX": 2.5,
+          "xLow": 2.492063492063492,
+          "xHigh": 2.5132275132275135,
+          "reference": 9.063488199996517,
+          "referenceLow": 8.523245192801314,
+          "referenceHigh": 9.637974327062281,
+          "xPixel": 879,
+          "yPixel": 321,
+          "lineWidthPixels": 9,
+          "yRadiusPixels": 7.5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 879,
+            "yMin": 312,
+            "yMax": 327
+          }
+        },
+        {
+          "x": 2.698412698412698,
+          "requestedX": 2.7,
+          "xLow": 2.6878306878306875,
+          "xHigh": 2.708994708994709,
+          "reference": 10.590367525767707,
+          "referenceLow": 9.959112552718219,
+          "referenceHigh": 11.261634381290689,
+          "xPixel": 916,
+          "yPixel": 302,
+          "lineWidthPixels": 9,
+          "yRadiusPixels": 7.5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 916,
+            "yMin": 294,
+            "yMax": 310
+          }
+        },
+        {
+          "x": 3.2010582010582014,
+          "requestedX": 3.2,
+          "xLow": 3.1904761904761907,
+          "xHigh": 3.2116402116402116,
+          "reference": 15.002256400556234,
+          "referenceLow": 14.165945009985576,
+          "referenceHigh": 15.887940899769147,
+          "xPixel": 1011,
+          "yPixel": 259.5,
+          "lineWidthPixels": 8,
+          "yRadiusPixels": 7,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1011,
+            "yMin": 252,
+            "yMax": 268
+          }
+        },
+        {
+          "x": 3.502645502645503,
+          "requestedX": 3.5,
+          "xLow": 3.492063492063492,
+          "xHigh": 3.513227513227513,
+          "reference": 17.965876029377696,
+          "referenceLow": 16.964355567136305,
+          "referenceHigh": 19.026523007349002,
+          "xPixel": 1068,
+          "yPixel": 237.5,
+          "lineWidthPixels": 8,
+          "yRadiusPixels": 7,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1068,
+            "yMin": 230,
+            "yMax": 245
+          }
+        },
+        {
+          "x": 4.201058201058201,
+          "requestedX": 4.2,
+          "xLow": 4.19047619047619,
+          "xHigh": 4.211640211640211,
+          "reference": 26.190842335590496,
+          "referenceLow": 24.730815311050215,
+          "referenceHigh": 27.737064614333963,
+          "xPixel": 1200,
+          "yPixel": 191.5,
+          "lineWidthPixels": 8,
+          "yRadiusPixels": 7,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1200,
+            "yMin": 184,
+            "yMax": 199
+          }
+        },
+        {
+          "x": 4.698412698412698,
+          "requestedX": 4.7,
+          "xLow": 4.687830687830688,
+          "xHigh": 4.708994708994709,
+          "reference": 33.489682639707894,
+          "referenceLow": 31.622776601683793,
+          "referenceHigh": 35.4668047475829,
+          "xPixel": 1294,
+          "yPixel": 161.5,
+          "lineWidthPixels": 8,
+          "yRadiusPixels": 7,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1294,
+            "yMin": 154,
+            "yMax": 169
+          }
+        }
+      ]
+    },
+    {
+      "id": "fig7_local_k0_reference",
+      "quantity": "Fe",
+      "structure": null,
+      "scope": "local k=0 mathematical reference, not InAs measured noise",
+      "pdfPage": 5,
+      "figure": 7,
+      "sourceImage": "source/page-05-image-01.png",
+      "sourceImageSHA256": "4548209c2d9707cefef2aa65f9a89f55b29ebed5580cb1905795faac89097b28",
+      "calibration": {
+        "x": {
+          "kind": "linear",
+          "pixel0": 521,
+          "value0": 5,
+          "pixel1": 1642,
+          "value1": 20,
+          "unit": "M"
+        },
+        "y": {
+          "kind": "linear",
+          "pixel0": 1064,
+          "value0": 1,
+          "pixel1": 27,
+          "value1": 3.5,
+          "unit": "F"
+        }
+      },
+      "points": [
+        {
+          "x": 3.9964317573595003,
+          "requestedX": 4,
+          "xLow": 3.9696699375557536,
+          "xHigh": 4.023193577163247,
+          "reference": 1.7557859209257474,
+          "referenceLow": 1.7364995178399227,
+          "referenceHigh": 1.775072324011572,
+          "xPixel": 446,
+          "yPixel": 750.5,
+          "lineWidthPixels": 10,
+          "yRadiusPixels": 8,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 446,
+            "yMin": 743,
+            "yMax": 759
+          }
+        },
+        {
+          "x": 6.003568242640499,
+          "requestedX": 6,
+          "xLow": 5.976806422836753,
+          "xHigh": 6.030330062444246,
+          "reference": 1.8329315332690452,
+          "referenceLow": 1.8208775313404049,
+          "referenceHigh": 1.8449855351976856,
+          "xPixel": 596,
+          "yPixel": 718.5,
+          "lineWidthPixels": 4,
+          "yRadiusPixels": 5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 596,
+            "yMin": 713,
+            "yMax": 724
+          }
+        },
+        {
+          "x": 7.997323818019625,
+          "requestedX": 8,
+          "xLow": 7.970561998215879,
+          "xHigh": 8.024085637823372,
+          "reference": 1.8787367405978785,
+          "referenceLow": 1.8666827386692382,
+          "referenceHigh": 1.890790742526519,
+          "xPixel": 745,
+          "yPixel": 699.5,
+          "lineWidthPixels": 4,
+          "yRadiusPixels": 5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 745,
+            "yMin": 694,
+            "yMax": 705
+          }
+        },
+        {
+          "x": 10.004460303300624,
+          "requestedX": 10,
+          "xLow": 9.977698483496878,
+          "xHigh": 10.03122212310437,
+          "reference": 1.9004339440694311,
+          "referenceLow": 1.8883799421407907,
+          "referenceHigh": 1.9124879459980715,
+          "xPixel": 895,
+          "yPixel": 690.5,
+          "lineWidthPixels": 4,
+          "yRadiusPixels": 5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 895,
+            "yMin": 685,
+            "yMax": 696
+          }
+        },
+        {
+          "x": 11.998215878679751,
+          "requestedX": 12,
+          "xLow": 11.971454058876002,
+          "xHigh": 12.024977698483497,
+          "reference": 1.9173095467695274,
+          "referenceLow": 1.9052555448408872,
+          "referenceHigh": 1.9293635486981677,
+          "xPixel": 1044,
+          "yPixel": 683.5,
+          "lineWidthPixels": 4,
+          "yRadiusPixels": 5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1044,
+            "yMin": 678,
+            "yMax": 689
+          }
+        },
+        {
+          "x": 14.005352363960748,
+          "requestedX": 14,
+          "xLow": 13.978590544157003,
+          "xHigh": 14.032114183764497,
+          "reference": 1.931774349083896,
+          "referenceLow": 1.9197203471552555,
+          "referenceHigh": 1.9438283510125363,
+          "xPixel": 1194,
+          "yPixel": 677.5,
+          "lineWidthPixels": 4,
+          "yRadiusPixels": 5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1194,
+            "yMin": 672,
+            "yMax": 683
+          }
+        },
+        {
+          "x": 15.999107939339876,
+          "requestedX": 16,
+          "xLow": 15.972346119536128,
+          "xHigh": 16.02586975914362,
+          "reference": 1.9390067502410802,
+          "referenceLow": 1.9269527483124396,
+          "referenceHigh": 1.9510607521697203,
+          "xPixel": 1343,
+          "yPixel": 674.5,
+          "lineWidthPixels": 4,
+          "yRadiusPixels": 5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1343,
+            "yMin": 669,
+            "yMax": 680
+          }
+        },
+        {
+          "x": 18.006244424620874,
+          "requestedX": 18,
+          "xLow": 17.97948260481713,
+          "xHigh": 18.03300624442462,
+          "reference": 1.9486499517839924,
+          "referenceLow": 1.936595949855352,
+          "referenceHigh": 1.9607039537126325,
+          "xPixel": 1493,
+          "yPixel": 670.5,
+          "lineWidthPixels": 4,
+          "yRadiusPixels": 5,
+          "xRadiusPixels": 2,
+          "selectionROI": {
+            "x": 1493,
+            "yMin": 665,
+            "yMax": 676
+          }
+        }
+      ]
+    }
+  ]
+}

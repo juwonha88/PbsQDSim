@@ -1,0 +1,60 @@
+Research Article
+Vol. 31, No. 20 / 25 Sep 2023 / Optics Express 33141
+Very low excess noise Al0.75Ga0.25As0.56Sb0.44
+avalanche photodiode
+XIAO JIN,1,†
+HARRY I. J. LEWIS,1,2,† XIN YI,3
+SHIYU XIE,4,5
+BAOLAI LIANG,6,8
+QINGYU TIAN,1
+DIANA L. HUFFAKER,3,4,7
+CHEE HING TAN,1
+AND JOHN P. R. DAVID1,9
+1Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield, S1 3JD, UK
+2Currently with: TRIUMF, 4004 Westbrook Mall, Vancouver, BC, V6T 2A3, Canada
+3Institute of Photonics and Quantum Sciences, School of Engineering and Physical Sciences, Heriot-Watt
+University, David Brewster Building, Edinburgh, EH14 4AS, UK
+4School of Physics and Astronomy, Cardiff University, Queen’s Building, The Parade, Cardiff, CF24, UK
+5Microsemi Ltd., Shanghai, 200001, China
+6California NanoSystems Institute, University of California, Los Angeles, California, 90095, USA
+7Electrical Engineering Department, The University of Texas at Arlington, Texas, 76019, USA
+8bliang@cnsi.ucla.edu
+9j.p.david@sheffield.ac.uk
+†These authors contributed equally.
+Abstract: AlxGa1−xAsySb1−y grown lattice-matched to InP has attracted significant research
+interest as a material for low noise, high sensitivity avalanche photodiodes (APDs) due to its very
+dissimilar electron and hole ionization coefficients, especially at low electric fields. All work
+reported to date has been on Al concentrations of x = 0.85 or higher. This work demonstrates that
+much lower excess noise (F = 2.4) at a very high multiplication of 90 can be obtained in thick
+Al0.75Ga0.25As0.56Sb0.44 grown on InP substrates. This is the lowest excess noise that has been
+reported in any III-V APD operating at room temperature. The impact ionization coefficients for
+both electrons and holes are determined over a wide electric field range (up to 650 kV/cm) from
+avalanche multiplication measurements undertaken on complementary p-i-n and n-i-p diode
+structures. While these ionization coefficients can fit the experimental multiplication over three
+orders of magnitude, the measured excess noise is significantly lower than that expected from the
+β/α ratio and the conventional local McIntyre noise theory. These results are of importance not
+just for the design of APDs but other high field devices, such as transistors using this material.
+Published by Optica Publishing Group under the terms of the Creative Commons Attribution 4.0 License.
+Further distribution of this work must maintain attribution to the author(s) and the published article’s title,
+journal citation, and DOI.
+1.
+Introduction
+There is significant interest in LiDAR systems for applications ranging from space-borne
+instruments for greenhouse gas emissions to accurate 3D sensing and mapping in urban
+environments for next-generation fully autonomous vehicles [1,2]. For these photon-starved
+applications, the detector requirements can be fulfilled by avalanche photodiodes (APDs). These
+can provide higher sensitivity than conventional p-i-n diodes due to their internal multiplication,
+which is provided by the process of impact ionization [3]. However, the stochastic nature of this
+process results in an excess noise factor (F), which increases with multiplication as described by
+McIntyre’s local field theory [4]:
+F = kM +
+(︃
+2 −1
+M
+)︃
+(1 −k)
+(1)
+#500169
+https://doi.org/10.1364/OE.500169
+Journal © 2023
+Received 10 Jul 2023; revised 10 Sep 2023; accepted 10 Sep 2023; published 19 Sep 2023

@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "date": "2026-11-03",
+  "policy": "Public physical example data come exclusively from the five PDFs in 로직참고용. Algorithm/display settings are separate. Validation-paper values, synthetic test data and inferred missing material constants are not public examples.",
+  "sources": {
+    "partI": {
+      "file": "로직참고용/Theory of high field carrier transport and impact ionization in wurtzite GaN. Part I- A full band Monte Carlo model.pdf",
+      "sha256": "4fcb9cb28d261c392913e42cc9fa6de1543c4fa2aed1e9366ec7276f736e2e67"
+    },
+    "partII": {
+      "file": "로직참고용/Theory of high field carrier transport and impact ionization in wurtzite GaN. Part II- Application to avalanche photodetectors.pdf",
+      "sha256": "df3fe71f4db8ad6cf3859497bcef03ca4ba95aa284997174f62eb9247b93b27d"
+    },
+    "inas": {
+      "file": "로직참고용/Impact_Ionization_in_InAs_Electron_Avalanche_Photodiodes.pdf",
+      "sha256": "3779d55afc26a5c9c11d73eda7e52288ce61ec51fc88c7b77b4d01fa9ac55aae"
+    },
+    "review": {
+      "file": "로직참고용/Nonlocal impact ionization and avalanche multiplication.pdf",
+      "sha256": "4c3cc884ba1b5ab71e6d7cc1479f22249cf1b6d97d086af2c314d7cbf4e91ef3"
+    },
+    "gaas": {
+      "file": "로직참고용/Full band Monte Carlo modeling of impact ionization,.pdf",
+      "sha256": "6a5803bf011bc34f9ff9b62fc367d716e1b2fa252c8590d4a2063ae7dbac9ba8"
+    }
+  },
+  "available": [
+    {
+      "id": "gan_partI_bulk_GammaA",
+      "status": "available_default",
+      "source": "partI",
+      "material": "wurtzite GaN",
+      "direction": "Gamma-A",
+      "temperatureK": 300,
+      "sourceLocations": [
+        {
+          "pdfPage": 10,
+          "printedPage": "063718-9",
+          "equation": "13",
+          "figures": [
+            "11",
+            "12"
+          ]
+        },
+        {
+          "pdfPage": 11,
+          "printedPage": "063718-10",
+          "table": "II"
+        }
+      ],
+      "originalParameters": {
+        "A_unit": "cm^-1",
+        "Ecrit_unit": "V/cm",
+        "electron": {
+          "A": 2049600,
+          "Ecrit": 12700000,
+          "exponent": 1.07
+        },
+        "hole": {
+          "A": 2041500,
+          "Ecrit": 9141000,
+          "exponent": 1.41
+        }
+      },
+      "unitConversions": {
+        "A": "cm^-1 to m^-1: multiply by 100",
+        "Ecrit": "V/cm to V/m: multiply by 100",
+        "exponent": "unchanged"
+      },
+      "sourceGraphDomain": {
+        "inverseFieldMin": 2.5,
+        "inverseFieldMax": 5.5,
+        "inverseFieldScale": 1e-7,
+        "inverseFieldUnit": "cm/V",
+        "coefficientAxisMin": 100,
+        "coefficientAxisMax": 100000,
+        "coefficientAxisUnit": "cm^-1",
+        "fieldMin_V_m": 181818181.8181818,
+        "fieldMax_V_m": 400000000
+      },
+      "payload": {
+        "model": "coefficients",
+        "electron": {
+          "A": 204960000,
+          "Ecrit": 1270000000,
+          "exponent": 1.07
+        },
+        "hole": {
+          "A": 204150000,
+          "Ecrit": 914100000,
+          "exponent": 1.41
+        },
+        "fieldMin": 181818181.8181818,
+        "fieldMax": 400000000,
+        "probeField": 400000000,
+        "points": 201
+      },
+      "algorithmSettings": {
+        "points": {
+          "value": 201,
+          "role": "display sampling resolution, not a paper material parameter"
+        }
+      },
+      "scope": "Published bulk coefficient fit evaluation only. No width, multiplication, noise, transit time, full-band or tunnelling solver is implied.",
+      "notes": [
+        "Part I bulk coefficients include dead space in their reciprocal mean-path definition; they are not the Part II enabled hazards.",
+        "Fig.12 fit provenance includes band-to-band tunnelling in the original FBMC; evaluating its fitted law does not implement tunnelling.",
+        "The two hole exponents 1.41 and 1.615 belong to different directions."
+      ]
+    },
+    {
+      "id": "gan_partI_bulk_GammaM",
+      "status": "available_variant",
+      "source": "partI",
+      "material": "wurtzite GaN",
+      "direction": "Gamma-M",
+      "temperatureK": 300,
+      "sourceLocations": [
+        {
+          "pdfPage": 10,
+          "printedPage": "063718-9",
+          "equation": "13",
+          "figures": [
+            "11",
+            "12"
+          ]
+        },
+        {
+          "pdfPage": 11,
+          "printedPage": "063718-10",
+          "table": "II"
+        }
+      ],
+      "originalParameters": {
+        "A_unit": "cm^-1",
+        "Ecrit_unit": "V/cm",
+        "electron": {
+          "A": 1127000,
+          "Ecrit": 11320000,
+          "exponent": 1
+        },
+        "hole": {
+          "A": 1514000,
+          "Ecrit": 8179000,
+          "exponent": 1.615
+        }
+      },
+      "unitConversions": {
+        "A": "cm^-1 to m^-1: multiply by 100",
+        "Ecrit": "V/cm to V/m: multiply by 100",
+        "exponent": "unchanged"
+      },
+      "sourceGraphDomain": {
+        "inverseFieldMin": 2.5,
+        "inverseFieldMax": 5.5,
+        "inverseFieldScale": 1e-7,
+        "inverseFieldUnit": "cm/V",
+        "coefficientAxisMin": 100,
+        "coefficientAxisMax": 100000,
+        "coefficientAxisUnit": "cm^-1",
+        "fieldMin_V_m": 181818181.8181818,
+        "fieldMax_V_m": 400000000
+      },
+      "payload": {
+        "model": "coefficients",
+        "electron": {
+          "A": 112700000,
+          "Ecrit": 1132000000,
+          "exponent": 1
+        },
+        "hole": {
+          "A": 151400000,
+          "Ecrit": 817900000,
+          "exponent": 1.615
+        },
+        "fieldMin": 181818181.8181818,
+        "fieldMax": 400000000,
+        "probeField": 400000000,
+        "points": 201
+      },
+      "algorithmSettings": {
+        "points": {
+          "value": 201,
+          "role": "display sampling resolution, not a paper material parameter"
+        }
+      },
+      "scope": "Published bulk coefficient fit evaluation only. No width, multiplication, noise, transit time, full-band or tunnelling solver is implied.",
+      "notes": [
+        "Part I bulk coefficients include dead space in their reciprocal mean-path definition; they are not the Part II enabled hazards.",
+        "Fig.12 fit provenance includes band-to-band tunnelling in the original FBMC; evaluating its fitted law does not implement tunnelling.",
+        "The two hole exponents 1.41 and 1.615 belong to different directions."
+      ]
+    },
+    {
+      "id": "gan_partII_fig6_hard_threshold_path",
+      "status": "available_default",
+      "source": "partII",
+      "material": "wurtzite GaN",
+      "direction": "Gamma-A",
+      "temperatureK": null,
+      "temperatureNote": "Fig.6/TableII does not independently state a temperature in its caption. No temperature-dependent law or input is needed for this fixed published fit; do not add a guessed temperature.",
+      "sourceLocations": [
+        {
+          "pdfPage": 7,
+          "printedPage": "063719-6",
+          "equation": "1a/1b"
+        },
+        {
+          "pdfPage": 8,
+          "printedPage": "063719-7",
+          "equations": [
+            "3",
+            "4"
+          ],
+          "table": "II",
+          "figure": "6"
+        }
+      ],
+      "physicalConditions": {
+        "uniformField_V_m": 400000000,
+        "pairCreationPosition_m": 0,
+        "electronThresholdEv": 3.5,
+        "holeThresholdEv": 3.5
+      },
+      "originalParameters": {
+        "A_unit": "cm^-1",
+        "Ecrit_unit": "V/cm",
+        "threshold_unit": "eV",
+        "electron": {
+          "A": 613800,
+          "Ecrit": 6656000,
+          "exponent": 1.562,
+          "thresholdEv": 3.5
+        },
+        "hole": {
+          "A": 4181000,
+          "Ecrit": 11810000,
+          "exponent": 1.244,
+          "thresholdEv": 3.5
+        }
+      },
+      "derived": {
+        "electronEnabled_per_m": 6697527.573519899,
+        "holeEnabled_per_m": 8940079.280717585,
+        "electronDeadSpace_m": 8.75e-9,
+        "holeDeadSpace_m": 8.75e-9,
+        "formulae": {
+          "coefficient": "A_SI exp[-(Ecrit_SI/E)^m]",
+          "deadSpace": "threshold[eV]/field[V/m]"
+        }
+      },
+      "sourceGraphDomain": {
+        "coordinateMin_m": -4e-7,
+        "coordinateMax_m": 4e-7,
+        "displayDistanceMax_m": 4e-7,
+        "pdfAxisMax_per_um": 10,
+        "foldingNote": "The paper draws electron and hole branches on opposite sides of x=0. A common positive distance plot explicitly folds the two signed branches; this is presentation, not a device width."
+      },
+      "payload": {
+        "model": "path",
+        "rateElectron": 6697527.573519899,
+        "rateHole": 8940079.280717585,
+        "deadElectron": 8.75e-9,
+        "deadHole": 8.75e-9,
+        "pathMax": 4e-7,
+        "probeDistance": 1e-7,
+        "points": 401
+      },
+      "algorithmSettings": {
+        "points": {
+          "value": 401,
+          "role": "display resolution"
+        },
+        "probeDistance": {
+          "value": 1e-7,
+          "role": "readout coordinate matching a visible 0.1 um plot tick; not another physical device condition"
+        }
+      },
+      "scope": "Fig.6 hard-threshold first-event path law only; no finite device width, M(V), F(M), time response or full FBMC distribution is specified by this example.",
+      "notAllowed": [
+        "Do not use the 0.4 um display window as a multiplication-region width.",
+        "Do not combine the separate TableI nominal widths 0.1 or 0.3 um with this uniform field and present it as a source-reproduced finite device.",
+        "Do not append arbitrary drift velocities or trial gain settings."
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "inas_eq2_electron_coefficient",
+      "status": "text_confirmed_pending_visual_and_zero_branch_api",
+      "source": "inas",
+      "sourceLocations": [
+        {
+          "pdfPage": 6,
+          "printedPage": "2636",
+          "equation": "1"
+        },
+        {
+          "pdfPage": 7,
+          "printedPage": "2637",
+          "equation": "2"
+        }
+      ],
+      "originalParameters": {
+        "electron": {
+          "A_cm_inverse": 46200,
+          "Ecrit_V_cm": 139000,
+          "exponent": 0.378
+        },
+        "holeCoefficientRule": "beta=0 is the explicitly stated room-temperature local approximation, not a fabricated exponent/prefactor."
+      },
+      "domain": {
+        "fieldMin_V_cm": 6000,
+        "fieldMax_V_cm": 50000
+      },
+      "scope": "Electron coefficient only; do not infer a finite width or silently assign unused hole Ecrit/exponent=1."
+    }
+  ],
+  "unavailable": [
+    {
+      "models": [
+        "local",
+        "nonlocal",
+        "coupled"
+      ],
+      "reason": "Finite gain needs a source-matched width and field profile plus injection conditions. PartII TableI nominal widths belong to different nonuniform Poisson–Fermi devices. Uniform Fig6 path field is a separate calculation; arbitrary cross-combination is not a source-only device example.",
+      "sourceWidthEvidence": {
+        "source": "partII",
+        "pdfPage": 4,
+        "table": "I",
+        "nominalWidths_um": [
+          0.1,
+          0.25,
+          0.3,
+          0.2,
+          0.15,
+          0.26
+        ],
+        "fieldProfileDiscussionPdfPages": [
+          4,
+          6
+        ]
+      },
+      "forbiddenLegacyWidth_m": 5e-7
+    },
+    {
+      "models": [
+        "device",
+        "dd",
+        "dd_transient",
+        "hybrid",
+        "illuminated"
+      ],
+      "reason": "A complete same-device physical payload for DOS, dielectric, contacts, capture/recombination, doping-ionization and full field/boundary conditions has not been verified in the five logic PDFs. Do not fill missing inputs with synthetic values."
+    },
+    {
+      "models": [
+        "energy"
+      ],
+      "reason": "Full-band scattering/band information or a complete same-material effective rate tensor, masses, phonon data and boundary conditions are not a verified ready-to-run payload for the implemented effective MC."
+    },
+    {
+      "models": [
+        "optics"
+      ],
+      "reason": "A complete source-matched incident spectrum, refractive/absorption data and geometry for the implemented optical model has not been verified. A single reported absorption number is not a spectrum."
+    },
+    {
+      "models": [
+        "contact",
+        "conditions"
+      ],
+      "reason": "No complete source-only contact Nc/Nv/barrier/exchange or condition tensor payload is verified. These mathematical extensions require user material data."
+    },
+    {
+      "models": [
+        "circuit",
+        "transient_circuit"
+      ],
+      "reason": "No complete source-only R/C/area/source waveform/readout payload has been verified. Source discussion of quenching or RC alone does not supply the missing values."
+    }
+  ],
+  "excluded": [
+    "GaN full-band/band-phonon-direction simulation",
+    "PartI Fig14 quantum yield"
+  ],
+  "audit": {
+    "visuallyReviewed": [
+      "partI PDF10/11",
+      "partII PDF4/6/8"
+    ],
+    "renderManifest": "research/example_source_rendered/manifest.json",
+    "physicsModulesModified": false,
+    "zipModified": false
+  }
+}

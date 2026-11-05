@@ -1,0 +1,1402 @@
+{
+  "method": "Fixed source axes and foreground runs, no model imported; ambiguous columns withheld.",
+  "ratio": [
+    {
+      "sample": "QW05",
+      "points": [
+        {
+          "field": 21991701.24481328,
+          "k": 0.18170839820114865,
+          "xPixel": 1532,
+          "yPixel": 185.5,
+          "tolerancePixels": 5.0
+        },
+        {
+          "field": 24979253.112033196,
+          "k": 0.26607250597988097,
+          "xPixel": 1580,
+          "yPixel": 159.0,
+          "tolerancePixels": 4.5
+        },
+        {
+          "field": 28029045.64315353,
+          "k": 0.3497437803664179,
+          "xPixel": 1629,
+          "yPixel": 140.0,
+          "tolerancePixels": 4.5
+        },
+        {
+          "field": 30020746.887966804,
+          "k": 0.3981071705534972,
+          "xPixel": 1661,
+          "yPixel": 131.0,
+          "tolerancePixels": 4.5
+        },
+        {
+          "field": 34004149.37759336,
+          "k": 0.48347608866969716,
+          "xPixel": 1725,
+          "yPixel": 117.5,
+          "tolerancePixels": 5.0
+        }
+      ]
+    },
+    {
+      "sample": "QW20",
+      "points": [
+        {
+          "field": 21991701.24481328,
+          "k": 0.08976871324473142,
+          "xPixel": 1532,
+          "yPixel": 234.5,
+          "tolerancePixels": 5.0
+        },
+        {
+          "field": 24979253.112033196,
+          "k": 0.16788040181225602,
+          "xPixel": 1580,
+          "yPixel": 191.0,
+          "tolerancePixels": 4.5
+        },
+        {
+          "field": 28029045.64315353,
+          "k": 0.25852348395621905,
+          "xPixel": 1629,
+          "yPixel": 161.0,
+          "tolerancePixels": 4.5
+        },
+        {
+          "field": 30020746.887966804,
+          "k": 0.31622776601683794,
+          "xPixel": 1661,
+          "yPixel": 147.0,
+          "tolerancePixels": 4.5
+        },
+        {
+          "field": 34004149.37759336,
+          "k": 0.415671261997731,
+          "xPixel": 1725,
+          "yPixel": 128.0,
+          "tolerancePixels": 4.5
+        }
+      ]
+    },
+    {
+      "sample": "QW40",
+      "points": [
+        {
+          "field": 21991701.24481328,
+          "k": 0.04869675251658631,
+          "xPixel": 1532,
+          "yPixel": 277.0,
+          "tolerancePixels": 5.5
+        },
+        {
+          "field": 24979253.112033196,
+          "k": 0.1082368139697192,
+          "xPixel": 1580,
+          "yPixel": 221.5,
+          "tolerancePixels": 5.0
+        },
+        {
+          "field": 28029045.64315353,
+          "k": 0.18434229924091106,
+          "xPixel": 1629,
+          "yPixel": 184.5,
+          "tolerancePixels": 5.0
+        },
+        {
+          "field": 30020746.887966804,
+          "k": 0.23713737056616552,
+          "xPixel": 1661,
+          "yPixel": 167.0,
+          "tolerancePixels": 4.5
+        },
+        {
+          "field": 34004149.37759336,
+          "k": 0.33982083289425596,
+          "xPixel": 1725,
+          "yPixel": 142.0,
+          "tolerancePixels": 4.5
+        }
+      ]
+    },
+    {
+      "sample": "QW54",
+      "points": [
+        {
+          "field": 21991701.24481328,
+          "k": 0.017403035255793644,
+          "xPixel": 1532,
+          "yPixel": 348.5,
+          "tolerancePixels": 6.0
+        },
+        {
+          "field": 24979253.112033196,
+          "k": 0.05048065716667471,
+          "xPixel": 1580,
+          "yPixel": 274.5,
+          "tolerancePixels": 5.0
+        },
+        {
+          "field": 28029045.64315353,
+          "k": 0.10441190029805644,
+          "xPixel": 1629,
+          "yPixel": 224.0,
+          "tolerancePixels": 4.5
+        },
+        {
+          "field": 30020746.887966804,
+          "k": 0.14748572927641243,
+          "xPixel": 1661,
+          "yPixel": 200.0,
+          "tolerancePixels": 4.5
+        },
+        {
+          "field": 34004149.37759336,
+          "k": 0.244061906804198,
+          "xPixel": 1725,
+          "yPixel": 165.0,
+          "tolerancePixels": 4.5
+        },
+        {
+          "field": 36991701.24481328,
+          "k": 0.3208115532823636,
+          "xPixel": 1773,
+          "yPixel": 146.0,
+          "tolerancePixels": 4.5
+        }
+      ]
+    },
+    {
+      "sample": "QW63",
+      "points": [
+        {
+          "field": 21991701.24481328,
+          "k": 0.006401032024709308,
+          "xPixel": 1532,
+          "yPixel": 418.0,
+          "tolerancePixels": 6.5
+        },
+        {
+          "field": 24979253.112033196,
+          "k": 0.025118864315095794,
+          "xPixel": 1580,
+          "yPixel": 323.0,
+          "tolerancePixels": 5.5
+        },
+        {
+          "field": 28029045.64315353,
+          "k": 0.06355138211119615,
+          "xPixel": 1629,
+          "yPixel": 258.5,
+          "tolerancePixels": 5.0
+        },
+        {
+          "field": 30020746.887966804,
+          "k": 0.09786445908077362,
+          "xPixel": 1661,
+          "yPixel": 228.5,
+          "tolerancePixels": 5.0
+        },
+        {
+          "field": 34004149.37759336,
+          "k": 0.18567353246307064,
+          "xPixel": 1725,
+          "yPixel": 184.0,
+          "tolerancePixels": 4.5
+        },
+        {
+          "field": 36991701.24481328,
+          "k": 0.2603904187398695,
+          "xPixel": 1773,
+          "yPixel": 160.5,
+          "tolerancePixels": 4.0
+        }
+      ]
+    }
+  ],
+  "gain": [
+    {
+      "panel": "electron",
+      "minusOne": 0.3,
+      "yPixel": 336,
+      "allRuns": [
+        [
+          264
+        ],
+        [
+          280,
+          281,
+          282
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "electron",
+      "minusOne": 0.5,
+      "yPixel": 312,
+      "allRuns": [
+        [
+          303
+        ],
+        [
+          310,
+          311,
+          312,
+          313,
+          314
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "electron",
+      "minusOne": 1,
+      "yPixel": 280,
+      "allRuns": [
+        [
+          315,
+          316,
+          317
+        ],
+        [
+          320,
+          321,
+          322,
+          323
+        ],
+        [
+          334,
+          335
+        ],
+        [
+          355,
+          356,
+          357,
+          358,
+          359
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "electron",
+      "minusOne": 2,
+      "yPixel": 247,
+      "allRuns": [
+        [
+          355,
+          356,
+          357,
+          358,
+          359,
+          360,
+          361,
+          362,
+          363,
+          364,
+          366,
+          367,
+          368,
+          369
+        ],
+        [
+          375,
+          376,
+          377,
+          378,
+          379
+        ],
+        [
+          401,
+          402,
+          403,
+          404,
+          405
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "electron",
+      "minusOne": 3,
+      "yPixel": 228,
+      "allRuns": [
+        [
+          264
+        ],
+        [
+          272,
+          273
+        ],
+        [
+          281,
+          282,
+          283
+        ],
+        [
+          293,
+          294,
+          295,
+          296,
+          297
+        ],
+        [
+          368,
+          369,
+          370,
+          372,
+          373,
+          374,
+          375,
+          376,
+          377,
+          378,
+          379
+        ],
+        [
+          386,
+          387
+        ],
+        [
+          397
+        ],
+        [
+          427,
+          428,
+          429
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "electron",
+      "minusOne": 5,
+      "yPixel": 203,
+      "allRuns": [
+        [
+          274,
+          275,
+          276
+        ],
+        [
+          384,
+          385,
+          386
+        ],
+        [
+          389,
+          390,
+          391,
+          392,
+          393,
+          394,
+          395
+        ],
+        [
+          403,
+          404,
+          405
+        ],
+        [
+          413
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "electron",
+      "minusOne": 8,
+      "yPixel": 181,
+      "allRuns": [
+        [
+          266,
+          267
+        ],
+        [
+          277,
+          278,
+          279,
+          280,
+          281,
+          282
+        ],
+        [
+          295,
+          296
+        ],
+        [
+          393,
+          394,
+          395,
+          396,
+          397,
+          398,
+          399,
+          400,
+          401,
+          402,
+          403,
+          404,
+          405
+        ],
+        [
+          414,
+          415,
+          416
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "electron",
+      "minusOne": 15,
+      "yPixel": 152,
+      "allRuns": [
+        [
+          265,
+          266
+        ],
+        [
+          276,
+          277,
+          278,
+          279,
+          280,
+          281
+        ],
+        [
+          288,
+          289
+        ],
+        [
+          297,
+          298
+        ],
+        [
+          403,
+          404,
+          405,
+          406
+        ],
+        [
+          409,
+          410,
+          411,
+          412,
+          413,
+          414
+        ],
+        [
+          436
+        ],
+        [
+          449,
+          450,
+          451
+        ],
+        [
+          475,
+          476,
+          477
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "mixed",
+      "minusOne": 0.3,
+      "yPixel": 336,
+      "allRuns": [
+        [
+          896,
+          897,
+          898,
+          899,
+          900,
+          901,
+          902
+        ],
+        [
+          914,
+          915,
+          916,
+          917
+        ],
+        [
+          936
+        ],
+        [
+          1021,
+          1022
+        ],
+        [
+          1152,
+          1153,
+          1154
+        ],
+        [
+          1158,
+          1159,
+          1160,
+          1161,
+          1162,
+          1164,
+          1165,
+          1166,
+          1167
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "mixed",
+      "minusOne": 0.5,
+      "yPixel": 312,
+      "allRuns": [
+        [
+          923,
+          924,
+          925,
+          926,
+          927,
+          928,
+          929,
+          930
+        ],
+        [
+          943,
+          944,
+          945
+        ],
+        [
+          956,
+          957,
+          958
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "mixed",
+      "minusOne": 1,
+      "yPixel": 280,
+      "allRuns": [
+        [
+          917,
+          918,
+          919,
+          920,
+          921,
+          922,
+          923,
+          924,
+          925
+        ],
+        [
+          952,
+          953,
+          954,
+          955,
+          956,
+          957,
+          958,
+          959,
+          960,
+          961,
+          962,
+          963,
+          964
+        ],
+        [
+          971,
+          972,
+          973,
+          974
+        ],
+        [
+          983,
+          984,
+          985,
+          986
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "mixed",
+      "minusOne": 2,
+      "yPixel": 247,
+      "allRuns": [
+        [
+          985,
+          986,
+          987,
+          988,
+          989,
+          990,
+          991,
+          992,
+          993,
+          994,
+          995,
+          996
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "mixed",
+      "minusOne": 3,
+      "yPixel": 228,
+      "allRuns": [
+        [
+          886
+        ],
+        [
+          892
+        ],
+        [
+          901,
+          902,
+          903
+        ],
+        [
+          906,
+          907,
+          908,
+          909,
+          910,
+          911
+        ],
+        [
+          920,
+          921,
+          922,
+          923,
+          924,
+          925
+        ],
+        [
+          1000,
+          1001,
+          1002,
+          1003,
+          1004,
+          1005,
+          1006,
+          1007,
+          1008,
+          1009,
+          1010
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "mixed",
+      "minusOne": 5,
+      "yPixel": 203,
+      "allRuns": [
+        [
+          888,
+          889
+        ],
+        [
+          900,
+          901,
+          902,
+          903,
+          904,
+          905,
+          906,
+          907,
+          908
+        ],
+        [
+          923,
+          924
+        ],
+        [
+          1015,
+          1016,
+          1017,
+          1018,
+          1019,
+          1020,
+          1021,
+          1022,
+          1023,
+          1024
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "mixed",
+      "minusOne": 8,
+      "yPixel": 181,
+      "allRuns": [
+        [
+          1023,
+          1024,
+          1025,
+          1026,
+          1027,
+          1028,
+          1029,
+          1030,
+          1031,
+          1032
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    },
+    {
+      "panel": "mixed",
+      "minusOne": 15,
+      "yPixel": 152,
+      "allRuns": [
+        [
+          894,
+          895
+        ],
+        [
+          906,
+          907,
+          908,
+          909
+        ],
+        [
+          917,
+          918,
+          919
+        ],
+        [
+          924,
+          925,
+          926
+        ],
+        [
+          1033,
+          1034,
+          1035,
+          1036,
+          1037,
+          1038,
+          1039
+        ],
+        [
+          1075,
+          1076,
+          1077
+        ],
+        [
+          1102,
+          1103,
+          1104
+        ]
+      ],
+      "points": [],
+      "note": "Black fits obscured by markers/legend: no automatic branch assignment."
+    }
+  ],
+  "markers": [
+    {
+      "sample": "QW20",
+      "panel": "electron",
+      "field": 37660550.458715595,
+      "minusOne": 29.598136438421832,
+      "xPixel": 432.0,
+      "yPixel": 119.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW20",
+      "panel": "electron",
+      "field": 34220183.48623853,
+      "minusOne": 2.2357605427882126,
+      "xPixel": 372.0,
+      "yPixel": 241.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW20",
+      "panel": "electron",
+      "field": 33388761.467889912,
+      "minusOne": 1.6622244079924984,
+      "xPixel": 357.5,
+      "yPixel": 255.5,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW20",
+      "panel": "electron",
+      "field": 32557339.449541286,
+      "minusOne": 1.2358165955824114,
+      "xPixel": 343.0,
+      "yPixel": 269.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 5.0
+    },
+    {
+      "sample": "QW20",
+      "panel": "electron",
+      "field": 31725917.43119266,
+      "minusOne": 0.9384557359249333,
+      "xPixel": 328.5,
+      "yPixel": 282.5,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 5.0
+    },
+    {
+      "sample": "QW20",
+      "panel": "electron",
+      "field": 30894495.412844036,
+      "minusOne": 0.7278953843983154,
+      "xPixel": 314.0,
+      "yPixel": 294.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 4.0
+    },
+    {
+      "sample": "QW40",
+      "panel": "electron",
+      "field": 34076834.86238532,
+      "minusOne": 1.7158635894253231,
+      "xPixel": 369.5,
+      "yPixel": 254.0,
+      "halfWidthPixels": 4.0,
+      "halfHeightPixels": 3.5
+    },
+    {
+      "sample": "QW40",
+      "panel": "electron",
+      "field": 33331422.018348623,
+      "minusOne": 1.289272821396813,
+      "xPixel": 356.5,
+      "yPixel": 267.5,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 3.0
+    },
+    {
+      "sample": "QW40",
+      "panel": "electron",
+      "field": 32528669.72477064,
+      "minusOne": 1.0322695185890127,
+      "xPixel": 342.5,
+      "yPixel": 278.0,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 2.5
+    },
+    {
+      "sample": "QW40",
+      "panel": "electron",
+      "field": 31639908.256880734,
+      "minusOne": 0.8177935448079765,
+      "xPixel": 327.0,
+      "yPixel": 289.0,
+      "halfWidthPixels": 4.5,
+      "halfHeightPixels": 3.5
+    },
+    {
+      "sample": "QW54",
+      "panel": "electron",
+      "field": 33360091.743119266,
+      "minusOne": 1.1354615015036016,
+      "xPixel": 357.0,
+      "yPixel": 273.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW54",
+      "panel": "electron",
+      "field": 32557339.449541286,
+      "minusOne": 0.9187945084751712,
+      "xPixel": 343.0,
+      "yPixel": 283.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW54",
+      "panel": "electron",
+      "field": 31725917.43119266,
+      "minusOne": 0.7356422544596414,
+      "xPixel": 328.5,
+      "yPixel": 294.0,
+      "halfWidthPixels": 5.0,
+      "halfHeightPixels": 5.5
+    },
+    {
+      "sample": "QW54",
+      "panel": "electron",
+      "field": 30923165.137614682,
+      "minusOne": 0.6016034869850816,
+      "xPixel": 314.5,
+      "yPixel": 303.5,
+      "halfWidthPixels": 5.0,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW63",
+      "panel": "electron",
+      "field": 40527522.93577982,
+      "minusOne": 24.986253936948554,
+      "xPixel": 482.0,
+      "yPixel": 127.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW63",
+      "panel": "electron",
+      "field": 35538990.82568807,
+      "minusOne": 1.7525812493517456,
+      "xPixel": 395.0,
+      "yPixel": 253.0,
+      "halfWidthPixels": 6.5,
+      "halfHeightPixels": 5.5
+    },
+    {
+      "sample": "QW63",
+      "panel": "electron",
+      "field": 34678899.08256881,
+      "minusOne": 1.3450413386050475,
+      "xPixel": 380.0,
+      "yPixel": 265.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW63",
+      "panel": "electron",
+      "field": 33847477.06422018,
+      "minusOne": 1.0655803590079922,
+      "xPixel": 365.5,
+      "yPixel": 276.5,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW63",
+      "panel": "electron",
+      "field": 32987385.32110092,
+      "minusOne": 0.862247976614855,
+      "xPixel": 350.5,
+      "yPixel": 286.5,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW63",
+      "panel": "electron",
+      "field": 32127293.57798165,
+      "minusOne": 0.6977151623445365,
+      "xPixel": 335.5,
+      "yPixel": 296.5,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW63",
+      "panel": "electron",
+      "field": 31267201.834862385,
+      "minusOne": 0.5586328066431622,
+      "xPixel": 320.5,
+      "yPixel": 307.0,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 5.5
+    },
+    {
+      "sample": "QW63",
+      "panel": "electron",
+      "field": 30493119.266055044,
+      "minusOne": 0.43790440141437287,
+      "xPixel": 307.0,
+      "yPixel": 318.5,
+      "halfWidthPixels": 3.5,
+      "halfHeightPixels": 6.0
+    },
+    {
+      "sample": "QW20",
+      "panel": "mixed",
+      "field": 34191513.76146789,
+      "minusOne": 1.5111596361066764,
+      "xPixel": 993.5,
+      "yPixel": 260.0,
+      "halfWidthPixels": 5.0,
+      "halfHeightPixels": 4.5
+    },
+    {
+      "sample": "QW20",
+      "panel": "mixed",
+      "field": 33360091.743119266,
+      "minusOne": 1.1116728815539267,
+      "xPixel": 979.0,
+      "yPixel": 274.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 5.0
+    },
+    {
+      "sample": "QW20",
+      "panel": "mixed",
+      "field": 32528669.72477064,
+      "minusOne": 0.8714247390709022,
+      "xPixel": 964.5,
+      "yPixel": 286.0,
+      "halfWidthPixels": 5.0,
+      "halfHeightPixels": 4.5
+    },
+    {
+      "sample": "QW20",
+      "panel": "mixed",
+      "field": 31697247.70642202,
+      "minusOne": 0.6547747961440262,
+      "xPixel": 950.0,
+      "yPixel": 299.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 3.0
+    },
+    {
+      "sample": "QW20",
+      "panel": "mixed",
+      "field": 30894495.412844036,
+      "minusOne": 0.5025154574808822,
+      "xPixel": 936.0,
+      "yPixel": 312.0,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 2.5
+    },
+    {
+      "sample": "QW40",
+      "panel": "mixed",
+      "field": 38491972.47706422,
+      "minusOne": 25.25217850072201,
+      "xPixel": 1068.5,
+      "yPixel": 127.0,
+      "halfWidthPixels": 5.0,
+      "halfHeightPixels": 5.5
+    },
+    {
+      "sample": "QW40",
+      "panel": "mixed",
+      "field": 34191513.76146789,
+      "minusOne": 1.2099254744119612,
+      "xPixel": 993.5,
+      "yPixel": 270.5,
+      "halfWidthPixels": 5.0,
+      "halfHeightPixels": 5.0
+    },
+    {
+      "sample": "QW40",
+      "panel": "mixed",
+      "field": 33360091.743119266,
+      "minusOne": 0.9187945084751712,
+      "xPixel": 979.0,
+      "yPixel": 283.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 4.0
+    },
+    {
+      "sample": "QW40",
+      "panel": "mixed",
+      "field": 32557339.449541286,
+      "minusOne": 0.7202300947456496,
+      "xPixel": 965.0,
+      "yPixel": 295.0,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 3.5
+    },
+    {
+      "sample": "QW40",
+      "panel": "mixed",
+      "field": 31697247.70642202,
+      "minusOne": 0.582796911224697,
+      "xPixel": 950.0,
+      "yPixel": 305.0,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 4.5
+    },
+    {
+      "sample": "QW54",
+      "panel": "mixed",
+      "field": 38836009.17431193,
+      "minusOne": 11.414877741680032,
+      "xPixel": 1074.5,
+      "yPixel": 164.5,
+      "halfWidthPixels": 5.0,
+      "halfHeightPixels": 5.0
+    },
+    {
+      "sample": "QW54",
+      "panel": "mixed",
+      "field": 33331422.018348623,
+      "minusOne": 0.7593810758647901,
+      "xPixel": 978.5,
+      "yPixel": 292.5,
+      "halfWidthPixels": 5.0,
+      "halfHeightPixels": 5.0
+    },
+    {
+      "sample": "QW54",
+      "panel": "mixed",
+      "field": 32557339.449541286,
+      "minusOne": 0.614477163180441,
+      "xPixel": 965.0,
+      "yPixel": 302.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 5.0
+    },
+    {
+      "sample": "QW54",
+      "panel": "mixed",
+      "field": 31725917.43119266,
+      "minusOne": 0.5025154574808822,
+      "xPixel": 950.5,
+      "yPixel": 312.0,
+      "halfWidthPixels": 5.0,
+      "halfHeightPixels": 2.5
+    },
+    {
+      "sample": "QW63",
+      "panel": "mixed",
+      "field": 35538990.82568807,
+      "minusOne": 1.0213989387925178,
+      "xPixel": 1017.0,
+      "yPixel": 278.5,
+      "halfWidthPixels": 4.5,
+      "halfHeightPixels": 5.0
+    },
+    {
+      "sample": "QW63",
+      "panel": "mixed",
+      "field": 34678899.08256881,
+      "minusOne": 0.8006602648077539,
+      "xPixel": 1002.0,
+      "yPixel": 290.0,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 4.5
+    },
+    {
+      "sample": "QW63",
+      "panel": "mixed",
+      "field": 33818807.33944954,
+      "minusOne": 0.6276263223847388,
+      "xPixel": 987.0,
+      "yPixel": 301.5,
+      "halfWidthPixels": 4.5,
+      "halfHeightPixels": 5.0
+    },
+    {
+      "sample": "QW63",
+      "panel": "mixed",
+      "field": 32987385.32110092,
+      "minusOne": 0.5187313893773279,
+      "xPixel": 972.5,
+      "yPixel": 310.5,
+      "halfWidthPixels": 5.0,
+      "halfHeightPixels": 4.0
+    },
+    {
+      "sample": "QW05",
+      "panel": "electron",
+      "field": 30493119.266055044,
+      "minusOne": 0.7756310250274167,
+      "xPixel": 307,
+      "yPixel": 291.5,
+      "halfWidthPixels": 3,
+      "halfHeightPixels": 3,
+      "method": "Manual center of visually identified black QW05 measurement marker; fixed crop coordinates."
+    },
+    {
+      "sample": "QW05",
+      "panel": "electron",
+      "field": 31267201.834862385,
+      "minusOne": 0.989469242672831,
+      "xPixel": 320.5,
+      "yPixel": 280,
+      "halfWidthPixels": 3,
+      "halfHeightPixels": 3,
+      "method": "Manual center of visually identified black QW05 measurement marker; fixed crop coordinates."
+    },
+    {
+      "sample": "QW05",
+      "panel": "electron",
+      "field": 32055619.266055044,
+      "minusOne": 1.2961154220048046,
+      "xPixel": 334.25,
+      "yPixel": 267.25,
+      "halfWidthPixels": 3,
+      "halfHeightPixels": 3,
+      "method": "Manual center of visually identified black QW05 measurement marker; fixed crop coordinates."
+    },
+    {
+      "sample": "QW05",
+      "panel": "electron",
+      "field": 32858371.55963303,
+      "minusOne": 1.7068050063385858,
+      "xPixel": 348.25,
+      "yPixel": 254.25,
+      "halfWidthPixels": 3,
+      "halfHeightPixels": 3,
+      "method": "Manual center of visually identified black QW05 measurement marker; fixed crop coordinates."
+    },
+    {
+      "sample": "QW05",
+      "panel": "electron",
+      "field": 33661123.85321101,
+      "minusOne": 2.283603445798064,
+      "xPixel": 362.25,
+      "yPixel": 240.5,
+      "halfWidthPixels": 3,
+      "halfHeightPixels": 3,
+      "method": "Manual center of visually identified black QW05 measurement marker; fixed crop coordinates."
+    },
+    {
+      "sample": "QW05",
+      "panel": "electron",
+      "field": 34291857.798165135,
+      "minusOne": 2.882505302968229,
+      "xPixel": 373.25,
+      "yPixel": 229.5,
+      "halfWidthPixels": 3,
+      "halfHeightPixels": 3,
+      "method": "Manual center of visually identified black QW05 measurement marker; fixed crop coordinates."
+    },
+    {
+      "sample": "QW05",
+      "panel": "mixed",
+      "field": 30478784.403669726,
+      "minusOne": 0.5556836085104311,
+      "xPixel": 928.75,
+      "yPixel": 307.25,
+      "halfWidthPixels": 3,
+      "halfHeightPixels": 3,
+      "method": "Manual center of visually identified black QW05 measurement marker; fixed crop coordinates."
+    },
+    {
+      "sample": "QW05",
+      "panel": "mixed",
+      "field": 31267201.834862385,
+      "minusOne": 0.6903676932863998,
+      "xPixel": 942.5,
+      "yPixel": 297,
+      "halfWidthPixels": 3,
+      "halfHeightPixels": 3,
+      "method": "Manual center of visually identified black QW05 measurement marker; fixed crop coordinates."
+    },
+    {
+      "sample": "QW05",
+      "panel": "mixed",
+      "field": 32041284.403669726,
+      "minusOne": 0.9187945084751712,
+      "xPixel": 956,
+      "yPixel": 283.5,
+      "halfWidthPixels": 3,
+      "halfHeightPixels": 3,
+      "method": "Manual center of visually identified black QW05 measurement marker; fixed crop coordinates."
+    },
+    {
+      "sample": "QW05",
+      "panel": "mixed",
+      "field": 32829701.834862385,
+      "minusOne": 1.2358165955824114,
+      "xPixel": 969.75,
+      "yPixel": 269.5,
+      "halfWidthPixels": 3,
+      "halfHeightPixels": 3,
+      "method": "Manual center of visually identified black QW05 measurement marker; fixed crop coordinates."
+    },
+    {
+      "sample": "QW05",
+      "panel": "mixed",
+      "field": 33618119.26605504,
+      "minusOne": 1.671046386984055,
+      "xPixel": 983.5,
+      "yPixel": 255.25,
+      "halfWidthPixels": 3,
+      "halfHeightPixels": 3,
+      "method": "Manual center of visually identified black QW05 measurement marker; fixed crop coordinates."
+    }
+  ],
+  "noise": [
+    {
+      "M": 11.012658227848101,
+      "F": 4.049682875264271,
+      "xPixel": 423,
+      "yPixel": 196.5,
+      "halfWidthPixels": 4.0,
+      "allRuns": [
+        [
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200
+        ]
+      ]
+    },
+    {
+      "M": 11.987341772151899,
+      "F": 4.335095137420719,
+      "xPixel": 456,
+      "yPixel": 169.5,
+      "halfWidthPixels": 4.0,
+      "allRuns": [
+        [
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173
+        ]
+      ]
+    },
+    {
+      "M": 12.9915611814346,
+      "F": 4.6257928118393234,
+      "xPixel": 490,
+      "yPixel": 142.0,
+      "halfWidthPixels": 3.5,
+      "allRuns": [
+        [
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145
+        ]
+      ]
+    }
+  ]
+}

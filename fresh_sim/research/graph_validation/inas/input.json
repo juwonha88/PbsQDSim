@@ -1,0 +1,26 @@
+{
+  "operation": "coefficient_and_pure_electron_multiplication",
+  "entryPoints": ["core/local.mjs:coefficientParameters", "core/local.mjs:coefficient", "core/local.mjs:multiplication"],
+  "source": {
+    "file": "Impact_Ionization_in_InAs_Electron_Avalanche_Photodiodes.pdf",
+    "doi": "10.1109/TED.2010.2058330",
+    "coefficientEquation": "Eq.2, PDF p.7 / printed 2637",
+    "widthTable": "Table II, PDF p.2 / printed 2632",
+    "multiplicationAssumption": "Eq.1, PDF p.6: uniform field and beta=0",
+    "temperatureK": 293,
+    "reportedTemperatureUncertaintyK": 1
+  },
+  "electron": {"A": 4620000, "Ecrit": 13900000, "exponent": 0.378},
+  "coefficientUnits": {"A": "1/m", "Ecrit": "V/m", "exponent": "dimensionless"},
+  "applicabilityFieldRange_V_m": [600000, 5000000],
+  "holeCoefficient_per_m": 0,
+  "holeCondition": "beta=0 is the paper's explicit electron-APD approximation, not an invented fitted hole law",
+  "structures": [
+    {"id": "P1", "nominalWidth_m": 8e-7, "cvWidth_m": 9e-7},
+    {"id": "P2", "nominalWidth_m": 1.9e-6, "cvWidth_m": 1.9e-6},
+    {"id": "P3", "nominalWidth_m": 3.5e-6, "cvWidth_m": 3.5e-6}
+  ],
+  "widthPolicy": "Use SIMS nominal widths unchanged; no fitted effective width. The paper used bias-dependent total depletion width from SIMS modeling, which is not supplied as a numeric W(V) table.",
+  "noiseReference": {"k": 0, "widthStructure": "P3", "scope": "Fig.7 local reference line only; not InAs measured nonlocal excess noise"},
+  "fittingPerformed": false
+}

@@ -1,0 +1,31 @@
+{
+  "confirmed": {
+    "diameter_nm": 7,
+    "shape": "cuboctahedron",
+    "scope": "whole_QD",
+    "comparison": ["OLA", "1,2-EDT", "FPA-S"],
+    "defect_category": "oxidized_surface",
+    "FPA_S_activation": "365 nm UV opens S-S ring"
+  },
+  "xyz": null,
+  "model_description": "Whole 7 nm cuboctahedral PbS QD",
+  "oxidation_description": null,
+  "ligand_description": null,
+  "geometry_status": null,
+  "charge": null,
+  "multiplicity": null,
+  "cutoff_ry": null,
+  "rel_cutoff_ry": null,
+  "eps_scf": null,
+  "max_scf": null,
+  "vacuum_angstrom": null,
+  "nlumo": null,
+  "kinds": null,
+  "pending_structure": [
+    "lattice parameter and diameter definition",
+    "facet termination and Pb:S stoichiometry",
+    "oxide species, number and positions",
+    "OLA identity/protonation and surface coverage",
+    "opened FPA-S connectivity, charge and surface coverage"
+  ]
+}

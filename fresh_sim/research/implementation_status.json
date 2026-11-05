@@ -1,0 +1,20 @@
+{
+  "historicalSnapshot":true,
+  "currentGraphValidation":"graph_validation/원문그래프_비교검증.md",
+  "correction":"기능 존재와 원문 그래프 재현은 다르다. 최신 감사 판정은 부분 검증이며 전체 모델 동등성은 입증되지 않았다.",
+  "version":"0.2.0",
+  "status":"declared-method modules implemented; full material-specific device physics not claimed",
+  "validationPolicy":"기능을 먼저 구현하고 PbS 논문을 나중에 일괄 검증한다. 과거 실패 기록은 보존한다.",
+  "features":[
+    {"id":1,"name":"전기장·증배 영역·M(V)·II 생성","modules":["device","nonlocal","coupled"],"available":["지정 전하 Poisson","위치별 전위/field/n/p/II","국소 전류 BVP","비국소 recurrence와 field 연결"],"boundary":"자기일관 Poisson–Fermi/mobile-charge DD가 아닌 low-photocurrent fixed-background closure"},
+    {"id":2,"name":"이동도·속도·응답 일관성","modules":["device","nonlocal","coupled","energy"],"available":["mu|E|·통과시간·밀도","같은 속도 profile의 Ramo impulse","시간 해상도/전하 수지","table-scattering drift"],"boundary":"diffusion·trap/contact·외부RC 미포함; energy와drift는 별도모델수준"},
+    {"id":3,"name":"alpha/beta/k와 계수 범위","modules":["local","inverse","nonlocal","fit"],"available":["전자/정공 독립 지수","bulk/enabled 구분·정의역","선택주입 역산·corner 민감도","명시적 sigma·국소 식별성"],"boundary":"혼합 주입 한 곡선의 유일한 물성 추정 또는 global confidence 주장 금지"},
+    {"id":4,"name":"II OFF/ON 및 독립 조건 예측 도구","modules":["compare","sweep","fit"],"available":["동일 배경 switch 비교","조건별 수치와 실패 보존","보정/holdout 분리"],"boundary":"비교 모델 밖의 실제 PM 메커니즘 배제 아님; 과거 holdout은 이미 본 개발자료"},
+    {"id":5,"name":"에너지 분포·냉각·이온화 경쟁","modules":["energy"],"available":["공급 rate table의 simple MC","시간가중 유한소자 occupancy","포논흡수/방출·II·3분배","firstII/noII/검열·에너지 수지"],"boundary":"full-band/DOS·실제 PbS 산란률 독립 예측·bulk steady state와 구분"},
+    {"id":6,"name":"F(M)·온도/두께/광생성/시간 변화","modules":["nonlocal","energy","sweep","device"],"available":["사건 분포 F 및 근사SE","명시적 조건 탐색","Bose-scaled rate의 온도","RPL시간파형과 회수응답 구분"],"boundary":"모델에 없는 물성 온도법칙·흡수·강도 차폐를 자동 생성하지 않음; 전체 PSD·detectivity 아님"}
+  ],
+  "excludedByUser":["GaN full-band/phonon/directional calculations","initial hot-carrier quantum yield"],
+  "sourceDependentUnimplemented":["self-consistent mobile-charge drift-diffusion/Fermi","trap/SRH/contact tunnelling dynamics","actual optical generation/dissociation","external circuit/readout convolution"],
+  "ui":"입력 JSON·숫자표·선택형 그래프·수식과정·입출력파일; 실제 브라우저 시각 QA 제한은 verification-v0.2.md 참조",
+  "previousProblems":"../validation/issues_by_feature.json"
+}

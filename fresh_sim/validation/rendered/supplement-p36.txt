@@ -1,0 +1,16 @@
+Effective particle coefficient, 𝒂𝒊       0.13           0.13           0.13        DFT
+  Localization coefficient, 𝒂𝒏         0.25           0.18           0.17        DFT
+           [1/nm]
+ Effective interface coefficient,         0.5             0.5            0.5         Fitted to Exp.
+            𝒂𝒆
+    Empirical exponent, 𝒎             3.7             3.7            3.7            Exp.38
+
+    Multiplication Factor, 𝑴          1.364          2.366         3.629        DFT
+
+Effective hopping probability,  𝒑̅       0.792          0.452         0.285         Model
+
+
+
+
+
+                                           35

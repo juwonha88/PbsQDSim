@@ -1,0 +1,65 @@
+063719-3    Moresco, Bertazzi, and Bellotti                                                                         J. Appl. Phys. 106, 063719 2009
+
+
+                                                     TABLE I. Summary of the experimental data available in literature for some
+                                                  APD devices. The device types are SACM and PIN. The carrier type injec-
+                                                                                     tions are electrons  elec. and holes  holes .   xm is the nominal multiplica-
+#                                                                                 tion region thickness.
+
+                                                                                                   Device   Carrier     Gain at        xm"                                                                    Source                           type    injected      Vbias V    m
+
+                                                                        Carrano et al.  Ref. 6       SACM    Elec.    28 at 49.5    0.1
+                                                                        Verghese et al.  Ref. 3          PIN      Elec.          at 101     0.25
+                                                             Limb et al.  Ref. 2            PIN      Elec.   1000 at 86.5   0.3
+                                                                     McClintock et al. A  Ref. 4    PIN     Hole     43 at 108     0.2
+                                                                     McClintock et al. A  Ref. 4    PIN      Elec.     9 at 108     0.2
+                                                                     McClintock et al. B  Ref. 4    PIN     Hole     70 at 81     0.15
+                                                                     McClintock et al. B  Ref. 4    PIN      Elec.      7 at 81      0.15
+                                                                     Dupuis et al.  Ref. 5           PIN      Elec.    493 at 98.7    0.26
+
+
+
+                                                                     separately. In this section we will employ the FBMC model
+                                                              described in Part I Ref. 18  to study the GaN APD structuresFIG. 2.  Color online  Calculated average gain values for different reverse
+bias voltages as a function of the number of realizations  carrier multiplica-    reported in literature and to assess the ability of the proposed
+tion history employed in the FBMC run.                  FBMC model to reproduce the experimental multiplication
+                                                             gain and breakdown voltage properties. Several issues have
+an  electron-hole  pair  in  the  p-side  n-side  of a  front-     to be addressed in order to perform a meaningful compari-
+illuminated  back-illuminated  device. As primary carriers    son.
+move in the device and impact ionizations occur, secondary          First of all, for the reported experimental data, there is
+carriers are simulated and the number of ionization events    no uniform deﬁnition of the breakdown voltage. Although
+per carrier is recorded along with the information on the    the breakdown voltage can be deﬁned as the asymptotic            03
+parents and related offsprings  see Fig. 1 . If the applied    value for which the multiplication becomes inﬁnite,33 this is
+voltage  is below the minimum required to have a  self-     difﬁcult to determine in practice since, as the gain becomes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Novembersustaining avalanche, the simulation terminates when all par-     large, maintaining a stable device operation can be problem-
+ents and generated carriers have left the multiplication re-     atic. Alternatively, one can specify the voltage necessary to                         2026
+                                                                  a speciﬁc                                                                              gain value.gion.    A        random                   variable                     Z Y   is                                      associated                                              with                                                  each    obtain
+                                                      The                                                                 second issue                                                                                                           is related to the details of the device                                                  05:28:16primary         electron                 hole                         to represent                                    the                                random total                                          number
+of generated offsprings including the primary carrier. Each     structure itself. In fact, even if two structures have a similar
+carrier history provides a statically independent realization of    nominal multiplication region thickness, the rest of the de-
+the multiplication process.32 The average multiplication gain    vice will also concur in establishing the electric ﬁeld region
+is computed as the ensemble average on all the realizations      effective multiplication region  in which carriers undergo
+as G =1/2 Z+Y  . The procedure is repeated for many tri-    impact ionization and the “warm up” regions in which carri-
+als, until G has reached convergence. The required number     ers gain energy without impact ionizing. This is particularly
+of realizations necessary to achieve convergence depends on    signiﬁcant in GaN APDs because of the role of the space-
+the magnitude of the average gain. In general for bias con-    dependent partial acceptor ionization in the p-type layer.
+ditions for which the average gain is below 10, less than        Furthermore, most of the geometrical and doping param-
+4000 realizations are sufﬁcient to reach convergence. If the     eters of the device structures described in literature are not
+average gain is above 10, up to 10 000 realizations may be    well deﬁned. This introduces an additional uncertainty in the
+necessary. The maximum practical gain that can be evaluated    determination of the electric ﬁeld in the device, speciﬁcally
+using this approach is of the order of 100, the main limitation    the length of the effective multiplication region. Addition-
+only being the computing time needed. As an example, Fig. 2     ally, a given measured value of the multiplication gain for
+presents the convergence characteristics of the electron mul-     different devices is obtained for a range of applied voltages.
+tiplication gain of the APD structure considered in Fig. 1.    A variation of several volts is typically observed for devices
+                                                           with a breakdown voltage in the range of 100 V.3
+                                                             For each APD structure we will compare the calculated
+B. Discussion and comparison with experimental
+                                                       and measured multiplication gains; subsequently we will de-
+results
+                                                            termine the device breakdown voltage, deﬁned as the applied
+   To date, a number of research groups have fabricated    bias  value  for which  the  simulation  results  in  a  self-
+and characterized GaN-based APDs.2–6 Most of these de-    sustaining avalanche. For each device structure, the electric
+vices have  structures2,3,5,6 designed for electron injection,    ﬁeld is determined by solving the Poisson–Fermi equation
+and,  consequently, only  the  electron  multiplication  gain    including partial dopant ionization using, when available,
+could be measured. McClintock  et  al.4  fabricated back-    measured data on doping proﬁles obtained from secondary
+illuminated APD devices and measured both the electron and    ion  mass  spectroscopy  SIMS  and  dopant  activation
+hole multiplication gains injecting the two carrier species     energies.3,6 Table I summarizes the data reported in literature

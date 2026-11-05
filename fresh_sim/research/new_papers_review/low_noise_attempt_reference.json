@@ -1,0 +1,1747 @@
+{
+  "fig2a": [
+    {
+      "sample": "P1",
+      "voltage": 56.792355371900825,
+      "value": 5.738510383954419e-07,
+      "xPixel": 490.5,
+      "yPixel": 238.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 7.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 57.4896694214876,
+      "value": 4.973789149847085e-07,
+      "xPixel": 495.0,
+      "yPixel": 244.5,
+      "halfWidthPixels": 4.5,
+      "halfHeightPixels": 4.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 53.77066115702479,
+      "value": 4.2094330104667074e-07,
+      "xPixel": 471.0,
+      "yPixel": 251.5,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 7.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 50.82644628099173,
+      "value": 3.162277660168379e-07,
+      "xPixel": 452.0,
+      "yPixel": 263.5,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 47.88223140495868,
+      "value": 2.491611526251813e-07,
+      "xPixel": 433.0,
+      "yPixel": 273.5,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 44.860537190082646,
+      "value": 2.108708570443958e-07,
+      "xPixel": 413.5,
+      "yPixel": 280.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 41.83884297520662,
+      "value": 1.827699369019217e-07,
+      "xPixel": 394.0,
+      "yPixel": 286.5,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 38.81714876033058,
+      "value": 1.6418024937064564e-07,
+      "xPixel": 374.5,
+      "yPixel": 291.0,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 35.79545454545455,
+      "value": 1.546824327564267e-07,
+      "xPixel": 355.0,
+      "yPixel": 293.5,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 32.85123966942149,
+      "value": 1.4924955450518322e-07,
+      "xPixel": 336.0,
+      "yPixel": 295.0,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 6.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 29.90702479338843,
+      "value": 1.3406925390726583e-07,
+      "xPixel": 317.0,
+      "yPixel": 299.5,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 26.807851239669418,
+      "value": 1.2631335639768368e-07,
+      "xPixel": 297.0,
+      "yPixel": 302.0,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 23.863636363636363,
+      "value": 1.1482630975817813e-07,
+      "xPixel": 278.0,
+      "yPixel": 306.0,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 20.91942148760331,
+      "value": 1.0071765140155616e-07,
+      "xPixel": 259.0,
+      "yPixel": 311.5,
+      "halfWidthPixels": 9.5,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 17.897727272727273,
+      "value": 8.030857221391521e-08,
+      "xPixel": 239.5,
+      "yPixel": 321.0,
+      "halfWidthPixels": 9.0,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 15.03099173553719,
+      "value": 6.32764689531919e-08,
+      "xPixel": 221.0,
+      "yPixel": 331.0,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 11.31198347107438,
+      "value": 5.419440485175402e-08,
+      "xPixel": 197.0,
+      "yPixel": 337.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 5.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 12.086776859504132,
+      "value": 4.697238913913498e-08,
+      "xPixel": 202.0,
+      "yPixel": 343.5,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 7.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 8.600206611570249,
+      "value": 3.613857423731676e-08,
+      "xPixel": 179.5,
+      "yPixel": 354.5,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 6.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 9.22004132231405,
+      "value": 3.2852100822404764e-08,
+      "xPixel": 183.5,
+      "yPixel": 358.5,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 6.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 5.733471074380165,
+      "value": 2.2976487852227664e-08,
+      "xPixel": 161.0,
+      "yPixel": 373.5,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 2.8667355371900825,
+      "value": 1.3279704334235529e-08,
+      "xPixel": 142.5,
+      "yPixel": 396.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": -0.07747933884297521,
+      "value": 5.9758201111342015e-09,
+      "xPixel": 123.5,
+      "yPixel": 430.0,
+      "halfWidthPixels": 7.0,
+      "halfHeightPixels": 9.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 59.81404958677686,
+      "value": 6.1933477494763356e-09,
+      "xPixel": 510.0,
+      "yPixel": 428.5,
+      "halfWidthPixels": 9.5,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 63.45557851239669,
+      "value": 6.119972665537604e-09,
+      "xPixel": 533.5,
+      "yPixel": 429.0,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 4.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 56.94731404958678,
+      "value": 5.118111357693327e-09,
+      "xPixel": 491.5,
+      "yPixel": 436.5,
+      "halfWidthPixels": 9.0,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 38.89462809917355,
+      "value": 3.984869273974217e-09,
+      "xPixel": 375.0,
+      "yPixel": 447.0,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 9.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 41.91632231404959,
+      "value": 3.984869273974217e-09,
+      "xPixel": 394.5,
+      "yPixel": 447.0,
+      "halfWidthPixels": 9.0,
+      "halfHeightPixels": 9.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 32.85123966942149,
+      "value": 3.891007893180524e-09,
+      "xPixel": 336.0,
+      "yPixel": 448.0,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 9.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 35.87293388429752,
+      "value": 3.891007893180524e-09,
+      "xPixel": 355.5,
+      "yPixel": 448.0,
+      "halfWidthPixels": 9.0,
+      "halfHeightPixels": 9.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 26.885330578512395,
+      "value": 3.799357365039398e-09,
+      "xPixel": 297.5,
+      "yPixel": 449.0,
+      "halfWidthPixels": 9.0,
+      "halfHeightPixels": 9.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 29.90702479338843,
+      "value": 3.844909556333134e-09,
+      "xPixel": 317.0,
+      "yPixel": 448.5,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 14.953512396694215,
+      "value": 3.709865614145506e-09,
+      "xPixel": 220.5,
+      "yPixel": 450.0,
+      "halfWidthPixels": 9.0,
+      "halfHeightPixels": 9.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 17.897727272727273,
+      "value": 3.709865614145506e-09,
+      "xPixel": 239.5,
+      "yPixel": 450.0,
+      "halfWidthPixels": 9.0,
+      "halfHeightPixels": 9.5,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 20.99690082644628,
+      "value": 3.754344848893106e-09,
+      "xPixel": 259.5,
+      "yPixel": 449.5,
+      "halfWidthPixels": 9.0,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 23.863636363636363,
+      "value": 3.754344848893106e-09,
+      "xPixel": 278.0,
+      "yPixel": 449.5,
+      "halfWidthPixels": 8.5,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 5.8884297520661155,
+      "value": 3.579564791673524e-09,
+      "xPixel": 162.0,
+      "yPixel": 451.5,
+      "halfWidthPixels": 9.5,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        124,
+        608,
+        0,
+        75,
+        22,
+        505,
+        -9,
+        -4
+      ],
+      "mode": "log"
+    }
+  ],
+  "fig2b": [
+    {
+      "sample": "P1",
+      "voltage": 68.02685950413223,
+      "value": 44.927536231884055,
+      "xPixel": 1209.0,
+      "yPixel": 71.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "N1",
+      "voltage": 68.72417355371901,
+      "value": 40.57971014492753,
+      "xPixel": 1213.5,
+      "yPixel": 113.0,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 67.09710743801652,
+      "value": 29.19254658385093,
+      "xPixel": 1203.0,
+      "yPixel": 223.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 66.01239669421487,
+      "value": 21.325051759834366,
+      "xPixel": 1196.0,
+      "yPixel": 299.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "N1",
+      "voltage": 68.49173553719008,
+      "value": 14.492753623188406,
+      "xPixel": 1212.0,
+      "yPixel": 365.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 63.99793388429752,
+      "value": 13.354037267080741,
+      "xPixel": 1183.0,
+      "yPixel": 376.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "N1",
+      "voltage": 68.02685950413223,
+      "value": 12.888198757763973,
+      "xPixel": 1209.0,
+      "yPixel": 380.5,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 61.98347107438017,
+      "value": 9.523809523809526,
+      "xPixel": 1170.0,
+      "yPixel": 413.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "N1",
+      "voltage": 67.48450413223141,
+      "value": 8.074534161490682,
+      "xPixel": 1205.5,
+      "yPixel": 427.0,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 59.96900826446281,
+      "value": 7.349896480331267,
+      "xPixel": 1157.0,
+      "yPixel": 434.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 57.02479338842976,
+      "value": 5.383022774327124,
+      "xPixel": 1138.0,
+      "yPixel": 453.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 54.00309917355372,
+      "value": 4.140786749482402,
+      "xPixel": 1118.5,
+      "yPixel": 465.0,
+      "halfWidthPixels": 7.0,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 48.03719008264463,
+      "value": 2.7432712215320905,
+      "xPixel": 1080.0,
+      "yPixel": 478.5,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 45.01549586776859,
+      "value": 2.587991718426501,
+      "xPixel": 1060.5,
+      "yPixel": 480.0,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 42.07128099173554,
+      "value": 2.484472049689437,
+      "xPixel": 1041.5,
+      "yPixel": 481.0,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 6.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "N1",
+      "voltage": 59.96900826446281,
+      "value": 2.484472049689437,
+      "xPixel": 1157.0,
+      "yPixel": 481.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 6.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 39.049586776859506,
+      "value": 2.4327122153209118,
+      "xPixel": 1022.0,
+      "yPixel": 481.5,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 6.0,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 33.006198347107436,
+      "value": 2.3809523809523867,
+      "xPixel": 983.0,
+      "yPixel": 482.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 5.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 35.950413223140494,
+      "value": 2.3809523809523867,
+      "xPixel": 1002.0,
+      "yPixel": 482.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 5.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "N1",
+      "voltage": 57.02479338842976,
+      "value": 2.3809523809523867,
+      "xPixel": 1138.0,
+      "yPixel": 482.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 5.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 29.90702479338843,
+      "value": 2.3291925465838546,
+      "xPixel": 963.0,
+      "yPixel": 482.5,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 5.0,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "N1",
+      "voltage": 54.00309917355372,
+      "value": 2.3291925465838546,
+      "xPixel": 1118.5,
+      "yPixel": 482.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 5.0,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    },
+    {
+      "sample": "P1",
+      "voltage": 27.195247933884296,
+      "value": 2.2774327122153224,
+      "xPixel": 945.5,
+      "yPixel": 483.0,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 4.5,
+      "frame": [
+        770,
+        1254,
+        0,
+        75,
+        22,
+        505,
+        0,
+        50
+      ],
+      "mode": "linear"
+    }
+  ],
+  "fig3b": [
+    {
+      "sample": "P1",
+      "voltage": 66.63573085846868,
+      "value": 28.505366207175943,
+      "xPixel": 1440.0,
+      "yPixel": 87.0,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 65.70765661252901,
+      "value": 20.331812717414422,
+      "xPixel": 1432.0,
+      "yPixel": 104.5,
+      "halfWidthPixels": 5.5,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 63.851508120649655,
+      "value": 12.07149353950305,
+      "xPixel": 1416.0,
+      "yPixel": 131.5,
+      "halfWidthPixels": 6.5,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 61.82134570765662,
+      "value": 7.9701685400608175,
+      "xPixel": 1398.5,
+      "yPixel": 153.0,
+      "halfWidthPixels": 7.0,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 67.15777262180976,
+      "value": 6.445020731276016,
+      "xPixel": 1444.5,
+      "yPixel": 164.0,
+      "halfWidthPixels": 6.0,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 59.90719257540603,
+      "value": 5.576108772412133,
+      "xPixel": 1382.0,
+      "yPixel": 171.5,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 56.94895591647332,
+      "value": 3.54214428255431,
+      "xPixel": 1356.5,
+      "yPixel": 195.0,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 53.932714617169374,
+      "value": 2.2939661340369177,
+      "xPixel": 1330.5,
+      "yPixel": 217.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 51.03248259860789,
+      "value": 1.5441135899948315,
+      "xPixel": 1305.5,
+      "yPixel": 238.0,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 64.95359628770302,
+      "value": 1.5292777616006707,
+      "xPixel": 1425.5,
+      "yPixel": 238.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 63.90951276102088,
+      "value": 1.0907766915109554,
+      "xPixel": 1416.5,
+      "yPixel": 256.0,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 47.95823665893272,
+      "value": 1.0293868508027717,
+      "xPixel": 1279.0,
+      "yPixel": 259.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 44.94199535962877,
+      "value": 0.6929004757752719,
+      "xPixel": 1253.0,
+      "yPixel": 279.5,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 62.80742459396752,
+      "value": 0.6111721021545632,
+      "xPixel": 1407.0,
+      "yPixel": 286.0,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 41.98375870069606,
+      "value": 0.4754981668327458,
+      "xPixel": 1227.5,
+      "yPixel": 299.0,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 7.5,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 59.96519721577726,
+      "value": 0.3882384393242388,
+      "xPixel": 1382.5,
+      "yPixel": 309.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 38.967517401392115,
+      "value": 0.32630733354357255,
+      "xPixel": 1201.5,
+      "yPixel": 318.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 36.009280742459396,
+      "value": 0.21337349024289207,
+      "xPixel": 1176.0,
+      "yPixel": 340.5,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 56.94895591647332,
+      "value": 0.2113233998184452,
+      "xPixel": 1356.5,
+      "yPixel": 341.0,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 32.93503480278422,
+      "value": 0.1478465929071304,
+      "xPixel": 1149.5,
+      "yPixel": 359.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 53.932714617169374,
+      "value": 0.11174240886684621,
+      "xPixel": 1330.5,
+      "yPixel": 374.0,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 8.5,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 30.034802784222737,
+      "value": 0.08949153773762063,
+      "xPixel": 1124.5,
+      "yPixel": 385.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 51.03248259860789,
+      "value": 0.06698781420837387,
+      "xPixel": 1305.5,
+      "yPixel": 400.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "P1",
+      "voltage": 27.07656612529002,
+      "value": 0.034079621202776265,
+      "xPixel": 1099.0,
+      "yPixel": 435.5,
+      "halfWidthPixels": 7.5,
+      "halfHeightPixels": 8.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 48.01624129930394,
+      "value": 0.022284781782941552,
+      "xPixel": 1279.5,
+      "yPixel": 457.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 9.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    },
+    {
+      "sample": "N1",
+      "voltage": 45.0,
+      "value": 0.011337239925261509,
+      "xPixel": 1253.5,
+      "yPixel": 492.5,
+      "halfWidthPixels": 8.0,
+      "halfHeightPixels": 5.0,
+      "frame": [
+        1038,
+        1469,
+        20,
+        70,
+        22,
+        499,
+        -2,
+        2
+      ],
+      "mode": "log"
+    }
+  ],
+  "zeroCurrentAnchors": [
+    {
+      "sample": "P1",
+      "voltage": 0,
+      "xPixel": 124,
+      "yPixel": 430.5,
+      "halfHeightPixels": 9.0,
+      "currentA": 5.905022164693312e-09
+    },
+    {
+      "sample": "N1",
+      "voltage": 0,
+      "xPixel": 124,
+      "yPixel": 455.5,
+      "halfHeightPixels": 9.0,
+      "currentA": 3.2540360520077974e-09
+    }
+  ],
+  "method": "Fixed axes and independent colored-component centers. P1 filled / N1 hollow. Ambiguous/overlapped components withheld geometrically, no gain prediction used. Marker uncertainty is half bounding box plus 3 pixels calibration."
+}

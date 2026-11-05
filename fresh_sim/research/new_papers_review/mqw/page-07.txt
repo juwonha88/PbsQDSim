@@ -1,0 +1,141 @@
+stoichiometric As:III atomic ratio of 2 to enable Bi
+incorporation.35
+Device Fabrication. Circular mesa diodes with diameters
+ranging from 400 to 100 μm were made by conventional
+photolithography and wet chemical etching using equal parts
+of hydrobromic acid (HBr), acetic acid (CH3COOH), and
+potassium dichromate (K2Cr2O7). The back n-type contact
+was made using InGe/Au and the top p-type annular contacts
+with optical windows were made using Au/Zn/Au.
+Multiplication and Excess Noise Measurements. The
+multiplication is obtained by focusing laser light onto the
+optical window of a device and increasing the reverse bias
+voltage. Using a lock-in amplifier and modulated laser light
+enables any dark currents to be ignored, increasing the
+sensitivity of the measurement. The excess noise measure-
+ments were performed at a center frequency of 10 MHz using
+the measurement system described by Lau et al.31 A phase-
+sensitive technique was used to remove any contributions from
+dark currents, enabling excess noise to be measured at high
+values of multiplication. A baseline correction to the increasing
+photocurrent has to be applied to account for changes to the
+carrier collection efficiency. This baseline correction is essential
+because the accurate calculation of F is highly sensitive to small
+changes in the calculated multiplication.
+RPL Modeling of Excess Noise. This model employs a
+randomly generated ionization path length to determine where
+an ionization event will occur. Secondary carriers generated at
+this point undergo a similar process until all carriers exit the
+device. The ionization probability distribution functions
+(PDFs) of the electron and hole ionization path lengths are
+used in this simulation. This model can include “nonlocal”
+ionization by displacing the PDF by the “dead space” distance.
+This dead space is the minimum distance that an electron or a
+hole must travel to attain sufficient energy for impact
+ionization, calculated from the threshold energy of carriers
+traveling in an electric field. Further details of this model are
+given in Ong et al.33
+■ASSOCIATED CONTENT
+Data Availability Statement
+The data that support the findings of this study are available
+from the corresponding authors upon reasonable request.
+*
+sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acsphotonics.4c01343.
+Transmission electron microscope (TEM) results on
+QW20 and QW54; bias-dependent photocurrent spectra
+for QW5, QW20, QW54, and QW63; and avalanche
+multiplication (M) and M −1 results on QW5, QW20,
+QW54, and QW63 at different wavelengths (PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+Xiao Jin −Department of Electronic and Electrical
+Engineering, University of Sheffield, Sheffield S1 3JD, United
+Kingdom; Email: xjin4@outlook.com
+John P. R. David −Department of Electronic and Electrical
+Engineering, University of Sheffield, Sheffield S1 3JD, United
+Kingdom;
+orcid.org/0000-0002-1105-208X;
+Email: j.p.david@sheffield.ac.uk
+Authors
+Xiaofeng Tao −Department of Electronic and Electrical
+Engineering, University of Sheffield, Sheffield S1 3JD, United
+Kingdom;
+orcid.org/0009-0007-0794-7319
+Shiyuan Gao −Department of Electronic and Electrical
+Engineering, University of Sheffield, Sheffield S1 3JD, United
+Kingdom
+Xin Yi −Department of Electronic and Electrical Engineering,
+University of Sheffield, Sheffield S1 3JD, United Kingdom;
+School of Engineering & Physical Sciences, Heriot-Watt’s
+University, Edinburgh EH14 4AS, United Kingdom
+Yuchen Liu −Department of Electronic and Electrical
+Engineering, University of Sheffield, Sheffield S1 3JD, United
+Kingdom
+Thomas B. O. Rockett −Department of Electronic and
+Electrical Engineering, University of Sheffield, Sheffield S1
+3JD, United Kingdom
+Nicholas. J. Bailey −Department of Electronic and Electrical
+Engineering, University of Sheffield, Sheffield S1 3JD, United
+Kingdom;
+orcid.org/0000-0001-8131-8544
+Faezah Harun −Department of Electronic and Electrical
+Engineering, University of Sheffield, Sheffield S1 3JD, United
+Kingdom; British Malaysian Institute, Universiti Kuala
+Lumpur, 53100 Kuala Lumpur, Malaysia
+Nada A. Adham −Department of Electronic and Electrical
+Engineering, University of Sheffield, Sheffield S1 3JD, United
+Kingdom
+Chee H Tan −Department of Electronic and Electrical
+Engineering, University of Sheffield, Sheffield S1 3JD, United
+Kingdom
+Robert D. Richards −Department of Electronic and Electrical
+Engineering, University of Sheffield, Sheffield S1 3JD, United
+Kingdom;
+orcid.org/0000-0001-7043-8372
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acsphotonics.4c01343
+Funding
+The work of R.D.R. was supported by the Royal Academy of
+Engineering under the Research Fellowships scheme. The
+work of T.B.O.R. and R.D.R. was part-funded by an EPSRC
+New Investigator Award (EP/S036792/1). The work of N.J.B.
+was part-funded by an EPSRC Doctoral Training Programme.
+Notes
+The authors declare no competing financial interest.
+■REFERENCES
+(1) Agrawal, G. P.Fiber-Optic Communication Systems; John Wiley &
+Sons, 2021.
+(2) McIntyre, R. J. Multiplication noise in uniform avalanche diodes.
+IEEE Trans. Electron Devices 1966, ED-13 (1), 164−168.
+(3) Beck, J. D.; Wan, C. F.; Kinch, M. A.; Robinson, J. E.; Ma, F.;
+Campbell, J. C.; et al. The HgCdTe electron avalanche photodiode. J.
+Electron. Mater. 2006, 35 (6), 1166−1173.
+(4) Marshall, A. R. J.; David, J. P. R.; Tan, C. H. Impact ionization in
+InAs electron avalanche photodiodes. IEEE Trans. Electron Devices
+2010, 57 (10), 2631−2638.
+(5) Si APD S16453−10K. Hamamatsu Photonics, 2024. https://
+www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/
+documents/99_SALES_LIBRARY/ssd/s16453_series_kapd1086e.
+pdf. (accessed April 21, 2024).
+(6) Jin, X.; Lewis, H.; Yi, X.; Xie, S.; Liang, B.; Tian, Q.; Huffaker,
+D.;
+Tan,
+C.
+H.;
+David,
+J.
+Very
+Low
+Excess
+Noise
+Al0.75Ga0.25As0.56Sb0.44 Avalanche Photodiode. Opt. Express 2023, 31,
+33143−33149.
+ACS Photonics
+pubs.acs.org/journal/apchd5
+Article
+https://doi.org/10.1021/acsphotonics.4c01343
+ACS Photonics 2024, 11, 4846−4853
+4852
+Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026

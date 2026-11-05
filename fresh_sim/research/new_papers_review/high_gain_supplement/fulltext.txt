@@ -1,0 +1,138 @@
+=== PAGE 1 ===
+Supplemental Document
+High gain, low noise 1550 nm GaAsSb/AlGaAsSb
+avalanche photodiodes: supplement
+S. LEE,1,†
+X. JIN,2,†
+H. JUNG,1,† H. LEWIS,2 Y. LIU,2 B.
+GUO,3
+S. H. KODATI,1 M. SCHWARTZ,1 C. GREIN,4 T. J.
+RONNINGEN,1
+J. P. R. DAVID,2 JOE. C. CAMPBELL,3
+AND S.
+KRISHNA1,∗
+1Department of Electrical and Computer Engineering, The Ohio State University, Columbus, Ohio 43210,
+USA
+2Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield S1 3JD, UK
+3Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, Virginia
+22904, USA
+4Department of Physics, University of Illinois, Chicago, Illinois 60607, USA
+†These authors contributed equally to this paper.
+∗Corresponding author: krishna.53@osu.edu
+This supplement published with Optica Publishing Group on 24 January 2023 by The Authors
+under the terms of the Creative Commons Attribution 4.0 License in the format provided by the
+authors and unedited. Further distribution of this work must maintain attribution to the author(s)
+and the published article’s title, journal citation, and DOI.
+Supplement DOI: https://doi.org/10.6084/m9.figshare.21713888
+Parent Article DOI: https://doi.org/10.1364/OPTICA.476963
+
+
+=== PAGE 2 ===
+1
+Supplementary Information
+High Gain, Low Noise, Room Temperature 1550 nm 
+GaAsSb/AlGaAsSb Avalanche Photodiodes
+S. LEE1,†,*, X. JIN2,†, H. JUNG1,†, H. LEWIS2, Y. LIU2, B. GUO3, S. H. KODATI1, M. SCHWARTZ1, 
+C. H. GREIN4, T. J. RONNINGEN1, J. P. R. DAVID2, JOE. C. CAMPBELL3, AND S. KRISHNA1,*
+1Department of Electrical and Computer Engineering, The Ohio State University, Columbus, Ohio, 43210, USA
+2Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield S1 3JD, UK
+3Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, Virginia, 22904, USA
+4Department of Physics, University of Illinois, Chicago, Illinois 60607, USA
+†These authors contributed equally to this work.
+*krishna.53@osu.edu
+
+
+=== PAGE 3 ===
+2
+S1. Table S1. Stack information on p-i-n samples
+Types
+Material
+Doping (cm-3)
+Thickness (nm)
+GaAsSb
+p++: 1×1019
+20
+AlInAs
+p+: 2×1018
+150
+GaAsSb
+UID
+1000
+GaAsSb
+n+: 2×1018
+100
+AlInAs
+n++: 1×1019
+500
+PIN1
+Semi-insulating InP substrate
+InGaAs
+p++: 1×1019
+20
+AlInAs
+p+: 2×1018
+150
+GaAsSb
+UID
+1800
+GaAsSb
+n+: 2×1018
+100
+AlInAs
+n++: 1×1019
+500
+PIN2
+Semi-insulating InP substrate
+InGaAs
+p++: 1×1019
+20
+AlGaAsSb
+p+: 2×1018
+300
+AlGaAsSb
+UID
+390
+AlGaAsSb
+n+: 2×1018
+100
+AlInAs
+n++: 1×1019
+500
+PIN3
+Semi-insulating InP substrate
+InGaAs
+p++: 1×1019
+20
+AlGaAsSb
+p+: 2×1018
+300
+AlGaAsSb
+UID
+590
+AlGaAsSb
+n+: 2×1018
+100
+AlInAs
+n++: 1×1019
+500
+PIN4
+Semi-insulating InP substrate
+InGaAs
+p++: 1×1019
+20
+AlGaAsSb
+p+: 2×1018
+300
+AlGaAsSb
+UID
+1020
+AlGaAsSb
+n+: 2×1018
+100
+InGaAs
+n++: 1×1019
+500
+PIN5
+Semi-insulating InP substrate
+*All grown layers are nearly lattice-matched to InP substrates.
+* In0.53Ga0.47As (InGaAs), Al0.48In0.52As (AlInAs), GaAs0.51Sb0.49 (GaAsSb), Al0.85Ga0.15AsSb (AlGaAsSb)

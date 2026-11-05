@@ -1,0 +1,14 @@
+Figure S2.1(a) XRD of QW40 and QW63 compared with 4%GaAsBi bulk samples
+(b) PL of QW40 and QW63 compared with 4% bulk samples renormalise the bulk PL from 0
+to 1.0.
+3.
+Current -Voltage characteristics: MQW vs Bulk comparison
+The forward and reverse I-V characteristics of QW40 and QW63 are compared to those of 
+400 nm and 800 nm bulk 4 % GaAsBi p-i-n diodes
+Figure S3.1 (a)Reverse current density of QW40, QW63 compared with 4.0% bulk samples; 
+(b)Forward current density of QW40, QW63 compared with 4.0% bulk samples
+4.
+Bias dependent photocurrent spectra
+Figs S4.1 (a)-(d) show the photocurrent spectra as a function of reverse bias for QW05, 
+QW20, QW54 and QW63. In all cases, illumination with 980 nm light would give rise to 
+mixed carrier multiplication.

@@ -1,0 +1,426 @@
+{
+  "id": "mqw_supplement",
+  "file": "새논문\\Supply_Engineering of Impact Ionization Characteristics in GaAs_GaAsBi Multiple Quantum Well Avalanche Photodiodes.pdf",
+  "sha256": "811681939af896e17565dc0f5c251776225aa2f2ed110228504d587c0dfc2d98",
+  "pageCount": 5,
+  "pages": [
+    {
+      "pdfPage": 1,
+      "width": 595.2999877929688,
+      "height": 841.9000244140625,
+      "text": "Supporting Information\nEngineering of impact ionization characteristics in \nGaAs/GaAsBi multiple quantum well avalanche photodiodes\nXiaofeng Tao1, Xiao Jin1, *, Shiyuan Gao1, Xin Yi1, 2, Yuchen Liu1, Thomas B. O. Rockett1, Nicholas. J. \nBailey1, Faezah Harun1, Nada A. Adham1, Chee H. Tan1, Robert D. Richards1, and John P R David1, *\n1Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield, S1 3JD, United Kingdom\n2School of Engineering & Physical Sciences, Heriot-Watt’s University, Edinburgh, EH14 4AS, United Kingdom\n*Corresponding authors xjin4@outlook.com & j.p.david@sheffield.ac.uk\n1.\nTEM\nTEM shows that QW20 below (Fig, S1a) has no defects or dislocations. When the barrier \nwidth decreases to 6 nm and the number of periods increases to 54 (Fig. S1b), dislocations \nstart at the interface between the MQW and the cladding layers.\nFigure S1.1 (a) TEM of QW20; (b) TEM of QW54\n2.\nPL and XRD: MQW vs Bulk comparison\nThe PL and XRD of QW40 and QW63 are compared to those of 400 nm and 800 nm bulk 4 % \nGaAsBi p-i-n diodes.\n",
+      "blocks": [
+        {
+          "bbox": [
+            90.0,
+            88.11100006103516,
+            203.65200805664062,
+            101.39500427246094
+          ],
+          "text": "Supporting Information\n"
+        },
+        {
+          "bbox": [
+            90.0,
+            117.68000793457031,
+            503.8399658203125,
+            153.7899932861328
+          ],
+          "text": "Engineering of impact ionization characteristics in \nGaAs/GaAsBi multiple quantum well avalanche photodiodes\n"
+        },
+        {
+          "bbox": [
+            90.0,
+            169.39698791503906,
+            492.41448974609375,
+            192.8409881591797
+          ],
+          "text": "Xiaofeng Tao1, Xiao Jin1, *, Shiyuan Gao1, Xin Yi1, 2, Yuchen Liu1, Thomas B. O. Rockett1, Nicholas. J. \nBailey1, Faezah Harun1, Nada A. Adham1, Chee H. Tan1, Robert D. Richards1, and John P R David1, *\n"
+        },
+        {
+          "bbox": [
+            90.0,
+            211.55499267578125,
+            456.8518981933594,
+            220.93099975585938
+          ],
+          "text": "1Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield, S1 3JD, United Kingdom\n"
+        },
+        {
+          "bbox": [
+            90.0,
+            226.68299865722656,
+            453.66162109375,
+            237.0030059814453
+          ],
+          "text": "2School of Engineering & Physical Sciences, Heriot-Watt’s University, Edinburgh, EH14 4AS, United Kingdom\n"
+        },
+        {
+          "bbox": [
+            90.0,
+            240.0904998779297,
+            327.05499267578125,
+            251.71400451660156
+          ],
+          "text": "*Corresponding authors xjin4@outlook.com & j.p.david@sheffield.ac.uk\n"
+        },
+        {
+          "bbox": [
+            90.0,
+            267.9140319824219,
+            143.88600158691406,
+            283.4120178222656
+          ],
+          "text": "1.\nTEM\n"
+        },
+        {
+          "bbox": [
+            90.0,
+            293.1600036621094,
+            490.8070373535156,
+            336.5370178222656
+          ],
+          "text": "TEM shows that QW20 below (Fig, S1a) has no defects or dislocations. When the barrier \nwidth decreases to 6 nm and the number of periods increases to 54 (Fig. S1b), dislocations \nstart at the interface between the MQW and the cladding layers.\n"
+        },
+        {
+          "bbox": [
+            190.66900634765625,
+            526.863037109375,
+            404.6379699707031,
+            539.1690063476562
+          ],
+          "text": "Figure S1.1 (a) TEM of QW20; (b) TEM of QW54\n"
+        },
+        {
+          "bbox": [
+            90.0,
+            557.0130004882812,
+            357.8059997558594,
+            572.510986328125
+          ],
+          "text": "2.\nPL and XRD: MQW vs Bulk comparison\n"
+        },
+        {
+          "bbox": [
+            90.0,
+            582.5255126953125,
+            490.3755187988281,
+            609.7490234375
+          ],
+          "text": "The PL and XRD of QW40 and QW63 are compared to those of 400 nm and 800 nm bulk 4 % \nGaAsBi p-i-n diodes.\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "width": 595.2999877929688,
+      "height": 841.9000244140625,
+      "text": "Figure S2.1(a) XRD of QW40 and QW63 compared with 4%GaAsBi bulk samples\n(b) PL of QW40 and QW63 compared with 4% bulk samples renormalise the bulk PL from 0\nto 1.0.\n3.\nCurrent -Voltage characteristics: MQW vs Bulk comparison\nThe forward and reverse I-V characteristics of QW40 and QW63 are compared to those of \n400 nm and 800 nm bulk 4 % GaAsBi p-i-n diodes\nFigure S3.1 (a)Reverse current density of QW40, QW63 compared with 4.0% bulk samples; \n(b)Forward current density of QW40, QW63 compared with 4.0% bulk samples\n4.\nBias dependent photocurrent spectra\nFigs S4.1 (a)-(d) show the photocurrent spectra as a function of reverse bias for QW05, \nQW20, QW54 and QW63. In all cases, illumination with 980 nm light would give rise to \nmixed carrier multiplication.\n",
+      "blocks": [
+        {
+          "bbox": [
+            92.79700469970703,
+            253.24703979492188,
+            502.5069580078125,
+            281.15301513671875
+          ],
+          "text": "Figure S2.1(a) XRD of QW40 and QW63 compared with 4%GaAsBi bulk samples\n(b) PL of QW40 and QW63 compared with 4% bulk samples renormalise the bulk PL from 0\n"
+        },
+        {
+          "bbox": [
+            283.9630126953125,
+            284.4469909667969,
+            311.33648681640625,
+            296.75299072265625
+          ],
+          "text": "to 1.0.\n"
+        },
+        {
+          "bbox": [
+            90.00001525878906,
+            314.59698486328125,
+            473.60003662109375,
+            330.094970703125
+          ],
+          "text": "3.\nCurrent -Voltage characteristics: MQW vs Bulk comparison\n"
+        },
+        {
+          "bbox": [
+            90.00001525878906,
+            339.8429870605469,
+            490.41107177734375,
+            367.6199951171875
+          ],
+          "text": "The forward and reverse I-V characteristics of QW40 and QW63 are compared to those of \n400 nm and 800 nm bulk 4 % GaAsBi p-i-n diodes\n"
+        },
+        {
+          "bbox": [
+            94.17301177978516,
+            550.3460083007812,
+            503.44195556640625,
+            562.6519775390625
+          ],
+          "text": "Figure S3.1 (a)Reverse current density of QW40, QW63 compared with 4.0% bulk samples; \n"
+        },
+        {
+          "bbox": [
+            120.08401489257812,
+            565.946044921875,
+            475.2149963378906,
+            578.2520141601562
+          ],
+          "text": "(b)Forward current density of QW40, QW63 compared with 4.0% bulk samples\n"
+        },
+        {
+          "bbox": [
+            90.00001525878906,
+            596.0960083007812,
+            333.27801513671875,
+            611.593994140625
+          ],
+          "text": "4.\nBias dependent photocurrent spectra\n"
+        },
+        {
+          "bbox": [
+            90.00001525878906,
+            621.3419799804688,
+            484.4052734375,
+            664.718994140625
+          ],
+          "text": "Figs S4.1 (a)-(d) show the photocurrent spectra as a function of reverse bias for QW05, \nQW20, QW54 and QW63. In all cases, illumination with 980 nm light would give rise to \nmixed carrier multiplication.\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "width": 595.2999877929688,
+      "height": 841.9000244140625,
+      "text": "Figure S4.1 (a) Photo spectrum of QW05; (b) Photo spectrum of QW20; (c) Photo spectrum \nof QW54; (d) Photo spectrum of QW63 at different biases. \nFig S4.2 shows the absorption coefficient of MQWs for QW05, QW20, QW40, QW54, QW63 \nwhen they are fully depleted. [Why -2, -3, -5 V? Just say when they are fully depleted?]\nFigure S4.2 Absorption of MQWs \n5.\nMultiplication characteristics\nThe pure electron (𝑀𝑒) and mixed electron and hole (𝑀𝑚𝑖𝑥) carrier multiplication for QW05, \nQW20, QW54 and QW63 are shown in Fig.S5.1, Fig. S5.2, Fig. S5.3 and Fig. S5.4 \nEnergy (eV)\n1.0\n1.1\n1.2\n1.3\n1.4\nAbsorption coefficient (cm-1)\n101\n102\n103\n104\nQW05\nQW20\nQW40\nQW54\nQW63\n",
+      "blocks": [
+        {
+          "bbox": [
+            94.52400207519531,
+            416.8470153808594,
+            503.08941650390625,
+            429.15301513671875
+          ],
+          "text": "Figure S4.1 (a) Photo spectrum of QW05; (b) Photo spectrum of QW20; (c) Photo spectrum \n"
+        },
+        {
+          "bbox": [
+            168.59799194335938,
+            432.4469909667969,
+            429.0085754394531,
+            444.75299072265625
+          ],
+          "text": "of QW54; (d) Photo spectrum of QW63 at different biases. \n"
+        },
+        {
+          "bbox": [
+            90.0,
+            464.21051025390625,
+            490.385986328125,
+            491.43402099609375
+          ],
+          "text": "Fig S4.2 shows the absorption coefficient of MQWs for QW05, QW20, QW40, QW54, QW63 \nwhen they are fully depleted. [Why -2, -3, -5 V? Just say when they are fully depleted?]\n"
+        },
+        {
+          "bbox": [
+            224.6199951171875,
+            674.447021484375,
+            372.9850158691406,
+            686.7529907226562
+          ],
+          "text": "Figure S4.2 Absorption of MQWs \n"
+        },
+        {
+          "bbox": [
+            90.0,
+            704.5969848632812,
+            288.1280212402344,
+            720.094970703125
+          ],
+          "text": "5.\nMultiplication characteristics\n"
+        },
+        {
+          "bbox": [
+            90.0,
+            729.8829345703125,
+            499.912109375,
+            757.7139892578125
+          ],
+          "text": "The pure electron (𝑀𝑒) and mixed electron and hole (𝑀𝑚𝑖𝑥) carrier multiplication for QW05, \nQW20, QW54 and QW63 are shown in Fig.S5.1, Fig. S5.2, Fig. S5.3 and Fig. S5.4 \n"
+        },
+        {
+          "bbox": [
+            286.39239501953125,
+            654.2557373046875,
+            322.7786560058594,
+            662.3968505859375
+          ],
+          "text": "Energy (eV)\n"
+        },
+        {
+          "bbox": [
+            239.6011505126953,
+            640.004150390625,
+            363.9349670410156,
+            649.3203125
+          ],
+          "text": "1.0\n1.1\n1.2\n1.3\n1.4\n"
+        },
+        {
+          "bbox": [
+            213.0967559814453,
+            531.4039306640625,
+            222.64212036132812,
+            616.9862060546875
+          ],
+          "text": "Absorption coefficient (cm-1)\n"
+        },
+        {
+          "bbox": [
+            227.5052032470703,
+            629.0757446289062,
+            238.76663208007812,
+            638.4405517578125
+          ],
+          "text": "101\n"
+        },
+        {
+          "bbox": [
+            227.5052032470703,
+            592.9110717773438,
+            238.76663208007812,
+            602.2759399414062
+          ],
+          "text": "102\n"
+        },
+        {
+          "bbox": [
+            227.5052032470703,
+            556.7464599609375,
+            238.76663208007812,
+            566.1112670898438
+          ],
+          "text": "103\n"
+        },
+        {
+          "bbox": [
+            227.5052032470703,
+            520.581787109375,
+            238.76663208007812,
+            529.9465942382812
+          ],
+          "text": "104\n"
+        },
+        {
+          "bbox": [
+            338.226806640625,
+            581.8526000976562,
+            360.6360778808594,
+            629.3804321289062
+          ],
+          "text": "QW05\nQW20\nQW40\nQW54\nQW63\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "width": 595.2999877929688,
+      "height": 841.9000244140625,
+      "text": "respectively.\nFigure S5.1 (a) 𝑀𝑒 (blue dots) and 𝑀𝑚𝑖𝑥 (purple dots) of QW40 with RPL fitting (solid \nlines); (b) 𝑀𝑒―1 (blue dots) and 𝑀𝑚𝑖𝑥―1 (purple dots) of QW40 in log plot with RPL \nfitting (solid lines). \nFigure S5.2 (a) 𝑀𝑒 (blue dots) and 𝑀𝑚𝑖𝑥 (purple dots) of QW20 with RPL fitting (solid \nlines); (b) 𝑀𝑒―1 (blue dots) and 𝑀𝑚𝑖𝑥―1 (purple dots) of QW20 in log plot with RPL \nfitting (solid lines). \nFigure S5.3 (a) 𝑀𝑒 (blue dots) and 𝑀𝑚𝑖𝑥 (purple dots) of QW54 with RPL fitting (solid \nlines); (b) 𝑀𝑒―1 (blue dots) and 𝑀𝑚𝑖𝑥―1 (purple dots) of QW54 in log plot with RPL \nfitting (solid lines). \n",
+      "blocks": [
+        {
+          "bbox": [
+            90.0,
+            73.94400024414062,
+            145.8909912109375,
+            86.12100219726562
+          ],
+          "text": "respectively.\n"
+        },
+        {
+          "bbox": [
+            98.8740005493164,
+            261.03302001953125,
+            498.7370300292969,
+            289.8172607421875
+          ],
+          "text": "Figure S5.1 (a) 𝑀𝑒 (blue dots) and 𝑀𝑚𝑖𝑥 (purple dots) of QW40 with RPL fitting (solid \nlines); (b) 𝑀𝑒―1 (blue dots) and 𝑀𝑚𝑖𝑥―1 (purple dots) of QW40 in log plot with RPL \n"
+        },
+        {
+          "bbox": [
+            255.19900512695312,
+            292.0469970703125,
+            342.4120178222656,
+            304.3529968261719
+          ],
+          "text": "fitting (solid lines). \n"
+        },
+        {
+          "bbox": [
+            98.8740005493164,
+            495.03302001953125,
+            498.7370300292969,
+            523.8171997070312
+          ],
+          "text": "Figure S5.2 (a) 𝑀𝑒 (blue dots) and 𝑀𝑚𝑖𝑥 (purple dots) of QW20 with RPL fitting (solid \nlines); (b) 𝑀𝑒―1 (blue dots) and 𝑀𝑚𝑖𝑥―1 (purple dots) of QW20 in log plot with RPL \n"
+        },
+        {
+          "bbox": [
+            255.19900512695312,
+            526.0470581054688,
+            342.4120178222656,
+            538.35302734375
+          ],
+          "text": "fitting (solid lines). \n"
+        },
+        {
+          "bbox": [
+            98.8740005493164,
+            713.4329833984375,
+            498.7370300292969,
+            742.2172241210938
+          ],
+          "text": "Figure S5.3 (a) 𝑀𝑒 (blue dots) and 𝑀𝑚𝑖𝑥 (purple dots) of QW54 with RPL fitting (solid \nlines); (b) 𝑀𝑒―1 (blue dots) and 𝑀𝑚𝑖𝑥―1 (purple dots) of QW54 in log plot with RPL \n"
+        },
+        {
+          "bbox": [
+            255.19900512695312,
+            744.447021484375,
+            342.4120178222656,
+            756.7529907226562
+          ],
+          "text": "fitting (solid lines). \n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "width": 595.2999877929688,
+      "height": 841.9000244140625,
+      "text": "Figure S5.4 (a) 𝑀𝑒 (blue dots) and 𝑀𝑚𝑖𝑥 (purple dots) of QW63 with RPL fitting (solid \nlines); (b) 𝑀𝑒―1 (blue dots) and 𝑀𝑚𝑖𝑥―1 (purple dots) of QW63 in log plot with RPL \nfitting (solid lines). \n",
+      "blocks": [
+        {
+          "bbox": [
+            98.8740005493164,
+            261.03302001953125,
+            498.7370300292969,
+            289.8172607421875
+          ],
+          "text": "Figure S5.4 (a) 𝑀𝑒 (blue dots) and 𝑀𝑚𝑖𝑥 (purple dots) of QW63 with RPL fitting (solid \nlines); (b) 𝑀𝑒―1 (blue dots) and 𝑀𝑚𝑖𝑥―1 (purple dots) of QW63 in log plot with RPL \n"
+        },
+        {
+          "bbox": [
+            255.19900512695312,
+            292.0469970703125,
+            342.4120178222656,
+            304.3529968261719
+          ],
+          "text": "fitting (solid lines). \n"
+        }
+      ]
+    }
+  ]
+}

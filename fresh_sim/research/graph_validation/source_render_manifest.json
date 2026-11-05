@@ -1,0 +1,141 @@
+[
+  {
+    "id": "gaas",
+    "source": "Full band Monte Carlo modeling of impact ionization,.pdf",
+    "sha256": "6a5803bf011bc34f9ff9b62fc367d716e1b2fa252c8590d4a2063ae7dbac9ba8",
+    "page_count": 8,
+    "figure_pages": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "figure_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "inas",
+    "source": "Impact_Ionization_in_InAs_Electron_Avalanche_Photodiodes.pdf",
+    "sha256": "3779d55afc26a5c9c11d73eda7e52288ce61ec51fc88c7b77b4d01fa9ac55aae",
+    "page_count": 8,
+    "figure_pages": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "figure_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "review",
+    "source": "Nonlocal impact ionization and avalanche multiplication.pdf",
+    "sha256": "4c3cc884ba1b5ab71e6d7cc1479f22249cf1b6d97d086af2c314d7cbf4e91ef3",
+    "page_count": 18,
+    "figure_pages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14
+    ],
+    "figure_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  {
+    "id": "ganI",
+    "source": "Theory of high field carrier transport and impact ionization in wurtzite GaN. Part I- A full band Monte Carlo model.pdf",
+    "sha256": "4fcb9cb28d261c392913e42cc9fa6de1543c4fa2aed1e9366ec7276f736e2e67",
+    "page_count": 13,
+    "figure_pages": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "figure_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "id": "ganII",
+    "source": "Theory of high field carrier transport and impact ionization in wurtzite GaN. Part II- Application to avalanche photodetectors.pdf",
+    "sha256": "df3fe71f4db8ad6cf3859497bcef03ca4ba95aa284997174f62eb9247b93b27d",
+    "page_count": 10,
+    "figure_pages": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "figure_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  }
+]

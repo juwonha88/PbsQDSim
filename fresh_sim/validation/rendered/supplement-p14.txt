@@ -1,0 +1,42 @@
+Supplementary Fig. 6 | Characterization of multiplication properties in each charge carriers.
+
+Current density-voltage characteristics (a) for both hole- (red) and electron-initiated (cyan) devices
+
+under dark conditions (dotted line) and 940 nm light illumination (24 µW, sphere). holes (red) and
+
+electrons (cyan) multiplication (b) in CQD-based IRPDs.
+
+
+
+   Supplementary Fig. 6 describes the measured electron and hole-initiated multiplication properties
+
+in CQD-based IRPDs. A calibrated light source with a wavelength of 940 nm and optical intensity of
+
+24 µW/cm2 was employed for the measurements. We devised electron and hole-initiated devices by
+
+introducing an insulating layer of oleic acid-capped CQDs, which effectively blocked the extraction of
+
+uninitiated charge carriers11,12. Supplementary Fig. 6a exhibits the measured current density-voltage
+
+(J-V) characteristics for both electron-initiated and hole-initiated CQD-based devices. Multiplication
+
+of photogenerated electrons was observed at a reverse bias of 12 V; meanwhile, the multiplication of
+
+photogenerated holes occurred at a higher reverse bias of 17 V. Carrier-initiated multiplication factors
+
+(M) was derived from the J-V characteristics, quantifying the ratio of the multiplied current to the
+
+photocurrent (Supplementary Fig. 6b). The electron-initiated multiplication factor (Mn) rapidly
+
+increased upon applying a reverse bias exceeding 12 V, and reached 39 at 25 V. On the other hand, the
+
+hole-initiated multiplication factor (Mp) attained approximately 3 at 25 V. This significant discrepancy
+
+in multiplication factors between electrons and holes (Mn/Mp ≈ 13) implies that the principal
+
+multiplication mechanism in CQD-based devices is driven by the impact ionization of electrons. We
+
+speculated that oxygen penetration during fabrication enable to create the PbO bonds acting as the
+
+
+                                            13

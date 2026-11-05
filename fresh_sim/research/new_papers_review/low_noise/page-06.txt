@@ -1,0 +1,25 @@
+Research Article
+Vol. 31, No. 20 / 25 Sep 2023 / Optics Express 33146
+Fig. 3.
+a) Impact ionization coefficients for Al0.75Ga0.25AsSb, AlAsSb [24] and
+Al0.85Ga0.15AsSb [30]. b) Multiplication data for P1 and N1 under pure injection conditions
+shown with data simulated by an RPL model, in the form log(M-1).
+Fig. 4. a) Excess noise for P1 compared with a Hamamatsu Silicon device [6] a Hamamatsu
+InGaAs/InP device [39], a HgCdTe [12] device, and an Al0.85Ga0.15As0.56Sb0.44 SACM
+APD [22]. b) Excess noise for N1, shown on a different scale due to the much higher noise.
+Dashed lines in (a) are the excess noise predicted by McIntyre’s local model for k = 0 to 0.1
+in step of 0.01. Long dash and medium dash line in Fig. 4(b) represents McIntyre’s local
+model for k = 15 and 50. Predicted excess noise data for N1 and P1 using a local model and
+an RPL model with a hard ionization threshold energy of 3.6 eV are also shown.
+coefficients with accurate knowledge of the electric field profiles in the structures investigated
+(including the background doping in the intrinsic region and depletion into the doped cladding
+layers). The impact ionization coefficients were assumed to be a function only of the local electric
+field (meaning that dead-space effects are not considered) in the structures. Excellent agreement
+can be seen between the experimental results and the simulation over three orders of magnitude.
+The excess noise measurements were performed using the TIA-based system of Lau et al.
+[40], at a centre frequency of 10 MHz with illumination from the 455 nm LED. The excess noise
+measured under pure electron injection conditions in P1 (Fe) has sub-McIntyre characteristics
+with F remaining below the k = 0 limit of 2 up to M > 60, and then increasing linearly to F = 2.45
+at M = 90. This excess noise is shown in Fig. 4(a) together with measurements on a Hamamatsu
+InGaAs/InP APD at 1550 nm [39]. Figure 4(a) also shows the excess noise obtained in a recently
+reported Al0.85Ga0.15As0.56Sb0.44 SACM-APD [22], in a HgCdTe APD [12] operating at 90 K

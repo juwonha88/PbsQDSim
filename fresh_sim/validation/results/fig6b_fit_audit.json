@@ -1,0 +1,43 @@
+{
+  "review": "independent report/source/core cross-check; optimizer not rerun",
+  "source_sha256": "55457ad3afcfbbbd1cf00b9494c3cdb28ea7976835d8ddb8a5aab63eccc187a7",
+  "rows_verified": 31,
+  "checks": {
+    "calibration": {
+      "Mn": {
+        "MAPE_percent": 0.6032309053021572,
+        "within_vertical_2px": 3
+      },
+      "Mp": {
+        "MAPE_percent": 0.5530336958487605,
+        "within_vertical_2px": 5
+      }
+    },
+    "holdout": {
+      "Mn": {
+        "MAPE_percent": 6.5345724021524,
+        "within_vertical_2px": 0
+      },
+      "Mp": {
+        "MAPE_percent": 13.901096681273653,
+        "within_vertical_2px": 1
+      }
+    }
+  },
+  "electronExponents": [
+    {
+      "voltage_V": 20,
+      "exponential_argument": 2.9217820697350175e-26
+    },
+    {
+      "voltage_V": 22,
+      "exponential_argument": 1.5663307074183867e-26
+    },
+    {
+      "voltage_V": 24.9,
+      "exponential_argument": 6.968046743047327e-27
+    }
+  ],
+  "parameter_condition": 1738563257886292500,
+  "status": "audit_pass__scientific_benchmark_remains_fail"
+}

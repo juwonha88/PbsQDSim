@@ -1,0 +1,35 @@
+demonstrated in Figure 1b, the growth resulted in uniform,
+evenly spaced QWs, with no obvious imperfections up to 40
+periods. TEM results for other samples are shown in the
+Supporting Information.1
+Circular mesa diodes of several radii up to 200 μm were
+fabricated using standard photolithography techniques and wet
+etching, as shown in Figure 1a. Current−voltage (I−V) and
+capacitance−voltage (C−V) measurements were undertaken
+on the diodes and are shown in Figure 2. The dark current
+density in Figure 2a increases as the number of QWs increases,
+approaching the value we might expect in a bulk GaAsBi diode.
+All of the devices show the onset of avalanche breakdown at
+high voltages, which appears to increase as the number of QWs
+increases. C−V measurements in Figure 2b show that the
+background doping in the MQW region is low, and the
+decreasing capacitance with increasing reverse voltage is due to
+the depletion of the doped AlGaAs cladding regions. The
+slightly lower capacitance of QW54 is partly attributed to its
+slightly thicker MQW region, as shown in Table 1.
+Avalanche multiplication measurements were undertaken by
+focusing light onto the optical windows of the different MQW
+p-i-n devices as a function of reverse bias. To extract the α and
+Figure 2. (a) Reverse dark current densities of the MQW p-i-n diodes compared with GaAs-GaAs0.96Bi0.04-GaAs p-i-n 400 and 800 nm samples. (b)
+Capacitance vs reverse bias of QW40 and QW54 p-i-n diodes with 200 μm radius devices. The black lines are a fit to the data.
+Figure 3. (a) Absorption coefficient (dashed lines) of QW40 and QW54, EL intensity (solid lines) of QW40 and QW54. (b) Photo spectrum of
+QW40 at different biases.
+Figure 4. (a) Me (blue dots) and Mmix (purple dots) of QW40 with RPL fitting (solid lines); (b) Me −1 (blue dots) and Mmix −1 (purple dots) of
+QW40 in a log plot with RPL fitting (solid lines).
+ACS Photonics
+pubs.acs.org/journal/apchd5
+Article
+https://doi.org/10.1021/acsphotonics.4c01343
+ACS Photonics 2024, 11, 4846−4853
+4848
+Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026

@@ -1,0 +1,120 @@
+[
+  {
+    "id": "high_gain_fig2e_reference",
+    "title": "High Gain · Fig.2e · McIntyre reference only",
+    "available": true,
+    "scope": "reference-only",
+    "sourceDOI": "10.1364/OPTICA.476963",
+    "validatedPoints": 37,
+    "sourceImage": "high_gain_attempt/fig2e-source.png",
+    "note": "Only the mathematical local McIntyre reference curves are reproduced; measured PIN/SACM low noise, Si/InP comparison data and RPL material physics are not reproduced.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "noise",
+      "gainMin": 1,
+      "gainMax": 40,
+      "points": 401,
+      "branches": [
+        {
+          "name": "McIntyre k=0",
+          "k": 0
+        },
+        {
+          "name": "McIntyre k=0.01",
+          "k": 0.01
+        },
+        {
+          "name": "McIntyre k=0.02",
+          "k": 0.02
+        },
+        {
+          "name": "McIntyre k=0.03",
+          "k": 0.03
+        },
+        {
+          "name": "McIntyre k=0.04",
+          "k": 0.04
+        },
+        {
+          "name": "McIntyre k=0.05",
+          "k": 0.05
+        },
+        {
+          "name": "McIntyre k=0.06",
+          "k": 0.06
+        },
+        {
+          "name": "McIntyre k=0.07",
+          "k": 0.07
+        },
+        {
+          "name": "McIntyre k=0.08",
+          "k": 0.08
+        },
+        {
+          "name": "McIntyre k=0.09",
+          "k": 0.09
+        },
+        {
+          "name": "McIntyre k=0.1",
+          "k": 0.1
+        },
+        {
+          "name": "McIntyre k=0.5",
+          "k": 0.5
+        }
+      ],
+      "plot": {
+        "title": "High Gain Fig.2e: local reference only",
+        "xLabel": "Electron multiplication M",
+        "yLabel": "Excess noise F",
+        "xMin": 1,
+        "xMax": 40,
+        "yMin": 1,
+        "yMax": 8,
+        "legendRight": true
+      }
+    }
+  },
+  {
+    "id": "high_gain_fig3e_reference",
+    "title": "High Gain · Fig.3e · McIntyre reference only",
+    "available": true,
+    "scope": "reference-only",
+    "sourceDOI": "10.1364/OPTICA.476963",
+    "validatedPoints": 17,
+    "sourceImage": "high_gain_attempt/fig3e-source.png",
+    "note": "Only the mathematical local McIntyre reference curves are reproduced; measured PIN/SACM low noise, Si/InP comparison data and RPL material physics are not reproduced.",
+    "input": {
+      "model": "paper_figure",
+      "kind": "noise",
+      "gainMin": 1,
+      "gainMax": 80,
+      "points": 401,
+      "branches": [
+        {
+          "name": "McIntyre k=0",
+          "k": 0
+        },
+        {
+          "name": "McIntyre k=0.01",
+          "k": 0.01
+        },
+        {
+          "name": "McIntyre k=0.5",
+          "k": 0.5
+        }
+      ],
+      "plot": {
+        "title": "High Gain Fig.3e: local reference only",
+        "xLabel": "Electron multiplication M",
+        "yLabel": "Excess noise F",
+        "xMin": 1,
+        "xMax": 80,
+        "yMin": 1,
+        "yMax": 16,
+        "legendRight": true
+      }
+    }
+  }
+]

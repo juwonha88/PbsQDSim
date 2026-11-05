@@ -1,0 +1,72 @@
+Research Article
+Vol. 10, No. 2 / February 2023 / Optica
+151
+Fig. 4.
+(a) Frequency of GaAsSb/AlGaAsSb APDs as a function of the operating bias measured using a vector network analyzer (VNA) method [28].
+(b) 3 dB bandwidth and gain–bandwidth product (GBP) reach 0.7 and 11 GHz at 65 V, respectively. The capacitance of the device limits the bandwidth
+since the bandwidth decreases with increasing device area. (c) Measured gain, M, as a function of reverse bias at three different temperatures: 296, 333, and
+353 K. (d) Cbd versus total depletion width for APDs of various materials: InP [23], Si [24], AlInAs [23], AlAsSb [25,29], and AlGaAsSb [10,30].
+indicates that the bandwidth is limited by the RC time constant of
+thedevices, not by thetransittime.
+One of the crucial performance metrics in APDs is the temper-
+ature coefﬁcient of breakdown (Cbd), deﬁned as the change in the
+breakdown voltage with temperature. In general, the breakdown
+voltage of an APD increases with increasing the temperature due
+to the increased phonon scattering reducing the ionization coef-
+ﬁcients. This can signiﬁcantly alter the multiplication (or gain)
+and hence sensitivity as the temperature changes in APDs made of
+materials such as InP [23] and Si [24]. To determine the Cbd of our
+device, M at various temperatures, 296 (23◦C), 333 (60◦C), and
+353 K (80◦C) were measured as shown in Fig. 4(c). The change
+in voltage with temperature at M = 20 was used rather than at
+breakdown, as this should give similar results without the risk
+of catastrophic damage to the devices. The device junction tem-
+peratures were accurately measured using the method described
+in Ref. [25], and the measured Cbd was ∼11.8 mV/K, which is
+∼10× lower than the Hamamatsu device (Cbd = 100 mV/K)
+[5]. Figure 4(d) compares Cbd for this SACM APD and several
+other APD technologies as a function of total depletion thickness.
+The AlGaAsSb SACM APDs present signiﬁcantly lower Cbd
+than InP-, AlInAs-, and Si-based APDs and are comparable to
+results reported for AlAsSb- [25], AlGaAsSb- [10], and AlInAsSb-
+[26] based APDs. Ong et al. [27] showed that the alloy disorder
+potential was responsible for the large differences seen in the Cbd of
+different semiconductors, and Monte Carlo modeling by Jin et al.
+[25] showed that increased alloy scattering relative to the phonon
+scattering in Sb-based alloys reduces the temperature dependence
+of the ionization coefﬁcients, resulting in a much smaller Cbd.
+This suggests that these SACM APDs will not require signiﬁcant
+temperature stabilization, potentially eliminating the need for a
+cooling subsystem.
+4. DISCUSSION AND CONCLUSION
+Recently, extremely low excess noise (and large α/β ratio) has been
+demonstrated with various As/Sb mixed alloys on InP substrates,
+such as AlGaAsSb [6,7], AlAsSb [31], and AlInAsSb [32]. As
+shown in Fig. 5(a), their noise values (pink ellipse) are signiﬁcantly
+smaller than those of P- and As-bearing materials (blue ellipse).
+This observation, combined with the observed sub-McIntyre
+behavior, suggests that the ionization behavior of large group V
+atom APDs (Sb) seem to be different compared to those of smaller
+group V species (P and As). Adding large Bi atoms into GaAs
+mainly engineers the valence band structure [33] and so, increases
+the spin–orbit splitting energy (1so). Oguzman et al. [34] showed
+that in GaAs, the hole ionization process was largely initiated
+from the split-off band. Increasing 1so makes the transfer of holes
+from the heavy and light hole bands into the split-off band more
+difﬁcult and hence reduces the hole impact ionization as shown
+in the GaAsBi system [35]. To investigate the effect of 1so on
+the α/β ratio for various material systems, we plot the calculated
+α/β ratio (at electric ﬁelds corresponding to M = 1.1 in 1 µm
+p+−i−n+ diodes) as a function of 1so, as shown in Fig. 5(b). It
+is clear that the α/β ratio increases with increasing 1so, and this
+correlates with the increasing size of the group V species in the
+alloys (N →P →As →As/Sb →As/Bi). With only 5.4%
+incorporation of Bi, 1so can reach up to ∼0.6 eV and result in a
+α/β ratio that is even larger than Al0.85GaAsSb. The ionization
+coefﬁcients of InP, InAlAs, and AlAsSb show that the electric ﬁeld
+dependence of α is identical in all three materials, but it is β that
+decreases as 1so increases [36]. Similar behavior is seen in the
+GaAsBi material system with α changing only very slightly with
+increasing Bi but β decreasing dramatically [33]. These ﬁndings
+suggest a means by which to engineer the valence band structure in
+bulksemiconductorsandhenceobtaindeterministicgain.

@@ -1,0 +1,936 @@
+{
+  "id": "high_gain",
+  "file": "새논문\\High gain, low noise 1550 nm GaAsSb_AlGaAsSb avalanche photodiodes.pdf",
+  "sha256": "c0936e16150402ad0626e320336c206c33ba33e9776463c63c952889d6d44449",
+  "pageCount": 8,
+  "pages": [
+    {
+      "pdfPage": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n147\nHigh gain, low noise 1550 nm GaAsSb/AlGaAsSb\navalanche photodiodes\nS. Lee,1,†\nX. Jin,2,† H. Jung,1,† H. Lewis,2 Y. Liu,2 B. Guo,3\nS. H. Kodati,1 M. Schwartz,1\nC. Grein,4 T. J. Ronningen,1\nJ. P. R. David,2 Joe. C. Campbell,3\nAND S. Krishna1,*\n1Department of Electrical and Computer Engineering, The Ohio State University, Columbus, Ohio 43210, USA\n2Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield S1 3JD, UK\n3Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, Virginia 22904, USA\n4Department of Physics, University of Illinois, Chicago, Illinois 60607, USA\n*Corresponding author: krishna.53@osu.edu\nReceived 29 September 2022; revised 27 November 2022; accepted 6 December 2022; published 24 January 2023\nHigh sensitivity avalanche photodiodes (APDs) operating at eye-safe infrared wavelengths (1400–1650 nm) are\nessential components in many communications and sensing systems. We report the demonstration of a room tem-\nperature, ultrahigh gain (M = 278, λ = 1550 nm, V = 69.5 V, T = 296 K) linear mode APD on an InP substrate using\na GaAs0.5Sb0.5/Al0.85Ga0.15As0.56Sb0.44 separate absorption, charge, and multiplication (SACM) heterostructure. This\nrepresents ∼10× gain improvement (M = 278) over commercial, state-of-the-art InGaAs/InP-based APDs (M ∼30)\noperating at 1550 nm. The excess noise factor is extremely low (F < 3) at M = 70, which is even lower than Si APDs.\nThis designgivesaquantumefﬁciencyof5935.3%atmaximumgain.ThisSACMAPDalsoshowsanextremelylowtem-\nperature breakdown sensitivity (Cbd) of ∼11.83 mV/K, which is ∼10× lower than equivalent InGaAs/InP commercial\nAPDs. These major improvements in APD performance are likely to lead to their wide adoption in many photon-starved\napplications.\nPublished by Optica Publishing Group under the terms of the Creative Commons Attribution 4.0 License. Further distribution of this work\nmust maintain attribution to the author(s) and the published article’s title, journal citation, and DOI.\nhttps://doi.org/10.1364/OPTICA.476963\n1. INTRODUCTION\nThere is signiﬁcant interest in lidar systems for applications rang-\ning from space-borne instruments for greenhouse gas emission\n[1,2] to accurate 3D sensing [2] and mapping [2] in urban envi-\nronments for next-generation fully autonomous vehicles. For these\nphoton-starved applications, avalanche photodiodes (APD) can\nprovide high detection sensitivity due to their internal gain (M).\nHowever, this gain often comes at the cost of excess noise due to the\nstochastic nature of the impact ionization process. McIntyre’s local\nﬁeldtheory [3] deﬁnestheexcessnoisefactor(F )as\nF = kM + (1 −k) (2 −1/M) ,\nwhere k = β/α (the ratio of impact ionization coefﬁcient of\nthe hole, β, and electron, α). This F sets a limit on the maxi-\nmum useful gain of a given device, meaning that high sensitivity\nAPDs requiring a large signal-to-noise ratio necessitate the use of\navalanche materials withasmallk.\nCurrently available lidar systems primarily operate at 905 nm\nusing silicon APD receivers due to their high sensitivity, reliability,\nand low cost. However, the wavelength of these lidar systems is\nlimited by the bandgap of silicon to less than 1100 nm. Recently,\nthere is growing interest in developing longer wavelength lidar\nsystems. The wavelength of 1550 nm is relevant for long distance\napplications because higher laser powers can be used (being eye-\nsafe), and because it is less affected by the solar background and\natmosphericturbulence.\nThe best commercially available linear mode APDs at 1550 nm\nconsist of an In0.53Ga0.47As (InGaAs) absorber and InP or InAlAs\nmultiplier in a separate absorption, charge, and multiplication\n(SACM) architecture. These typically exhibit M of 30 and a large\nF > 10 [4,5]. This relatively small gain and large excess noise limit\ntheperformanceoftheseAPDs.\nIn this work, we report a signiﬁcant advancement in the gain\nand excess noise of a room temperature (RT, T = 296 K), 1550 nm\nAPD\nusing\na\nnovel\nGaAs0.5Sb0.5/Al0.85Ga0.15As0.56Sb0.44\n(GaAsSb/AlGaAsSb)\nSACM\narchitecture.\nIn\nthis\ndesign,\nthe AlGaAsSb multiplier experiences a high electric ﬁeld\n(<600 kV/cm)toachievealargeavalanchegain,whiletheGaAsSb\nabsorber has a low electric ﬁeld (<200 kV/cm) region to minimize\nthe tunneling leakage current. The grading from the absorber to\nthe multiplier is accomplished by inserting thin AlGaAsSb layers\nwithtwodifferentAlcompositionsbetween0%and85%.\nFigure 1 shows the heterostructure design (a), a microscope\nimage of the devices (b), the modeled electric ﬁeld proﬁle (c), and\nthe band proﬁle of the device (d). The structure builds on recent\nwork on the AlGaAsSb multiplier [6,7] and our new work on the\nGaAsSb absorber. The structure was grown on semi-insulating InP\n2334-2536/23/020147-08 Journal © 2023 Optica Publishing Group\n",
+      "blocks": [
+        {
+          "bbox": [
+            58.15800094604492,
+            21.43121910095215,
+            557.3553466796875,
+            31.393817901611328
+          ],
+          "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n147\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            110.59935760498047,
+            530.1888427734375,
+            152.44268798828125
+          ],
+          "text": "High gain, low noise 1550 nm GaAsSb/AlGaAsSb\navalanche photodiodes\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            159.4295196533203,
+            548.2744140625,
+            175.72474670410156
+          ],
+          "text": "S. Lee,1,†\nX. Jin,2,† H. Jung,1,† H. Lewis,2 Y. Liu,2 B. Guo,3\nS. H. Kodati,1 M. Schwartz,1\n"
+        },
+        {
+          "bbox": [
+            45.20697021484375,
+            173.3775177001953,
+            523.4345703125,
+            189.6717071533203
+          ],
+          "text": "C. Grein,4 T. J. Ronningen,1\nJ. P. R. David,2 Joe. C. Campbell,3\nAND S. Krishna1,*\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            194.472900390625,
+            423.6614074707031,
+            202.62229919433594
+          ],
+          "text": "1Department of Electrical and Computer Engineering, The Ohio State University, Columbus, Ohio 43210, USA\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            204.4359130859375,
+            383.4681701660156,
+            212.58531188964844
+          ],
+          "text": "2Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield S1 3JD, UK\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            214.39788818359375,
+            428.7940673828125,
+            222.5472869873047
+          ],
+          "text": "3Department of Electrical and Computer Engineering, University of Virginia, Charlottesville, Virginia 22904, USA\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            224.36090087890625,
+            299.9974060058594,
+            242.5522918701172
+          ],
+          "text": "4Department of Physics, University of Illinois, Chicago, Illinois 60607, USA\n*Corresponding author: krishna.53@osu.edu\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            252.5151824951172,
+            456.9978942871094,
+            260.48529052734375
+          ],
+          "text": "Received 29 September 2022; revised 27 November 2022; accepted 6 December 2022; published 24 January 2023\n"
+        },
+        {
+          "bbox": [
+            69.11699676513672,
+            277.71649169921875,
+            544.00732421875,
+            395.2749938964844
+          ],
+          "text": "High sensitivity avalanche photodiodes (APDs) operating at eye-safe infrared wavelengths (1400–1650 nm) are\nessential components in many communications and sensing systems. We report the demonstration of a room tem-\nperature, ultrahigh gain (M = 278, λ = 1550 nm, V = 69.5 V, T = 296 K) linear mode APD on an InP substrate using\na GaAs0.5Sb0.5/Al0.85Ga0.15As0.56Sb0.44 separate absorption, charge, and multiplication (SACM) heterostructure. This\nrepresents ∼10× gain improvement (M = 278) over commercial, state-of-the-art InGaAs/InP-based APDs (M ∼30)\noperating at 1550 nm. The excess noise factor is extremely low (F < 3) at M = 70, which is even lower than Si APDs.\nThis designgivesaquantumefﬁciencyof5935.3%atmaximumgain.ThisSACMAPDalsoshowsanextremelylowtem-\nperature breakdown sensitivity (Cbd) of ∼11.83 mV/K, which is ∼10× lower than equivalent InGaAs/InP commercial\nAPDs. These major improvements in APD performance are likely to lead to their wide adoption in many photon-starved\napplications.\n"
+        },
+        {
+          "bbox": [
+            69.11700439453125,
+            404.5251159667969,
+            544.0072631835938,
+            424.4502258300781
+          ],
+          "text": "Published by Optica Publishing Group under the terms of the Creative Commons Attribution 4.0 License. Further distribution of this work\nmust maintain attribution to the author(s) and the published article’s title, journal citation, and DOI.\n"
+        },
+        {
+          "bbox": [
+            69.11700439453125,
+            431.4241027832031,
+            211.36741638183594,
+            439.39422607421875
+          ],
+          "text": "https://doi.org/10.1364/OPTICA.476963\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            464.06121826171875,
+            138.7657928466797,
+            474.0238342285156
+          ],
+          "text": "1. INTRODUCTION\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            481.0078125,
+            294.61083984375,
+            585.8612670898438
+          ],
+          "text": "There is signiﬁcant interest in lidar systems for applications rang-\ning from space-borne instruments for greenhouse gas emission\n[1,2] to accurate 3D sensing [2] and mapping [2] in urban envi-\nronments for next-generation fully autonomous vehicles. For these\nphoton-starved applications, avalanche photodiodes (APD) can\nprovide high detection sensitivity due to their internal gain (M).\nHowever, this gain often comes at the cost of excess noise due to the\nstochastic nature of the impact ionization process. McIntyre’s local\nﬁeldtheory [3] deﬁnestheexcessnoisefactor(F )as\n"
+        },
+        {
+          "bbox": [
+            107.80300903320312,
+            595.6458740234375,
+            232.70765686035156,
+            607.1383056640625
+          ],
+          "text": "F = kM + (1 −k) (2 −1/M) ,\n"
+        },
+        {
+          "bbox": [
+            45.20701599121094,
+            616.9229125976562,
+            294.6040954589844,
+            675.7423095703125
+          ],
+          "text": "where k = β/α (the ratio of impact ionization coefﬁcient of\nthe hole, β, and electron, α). This F sets a limit on the maxi-\nmum useful gain of a given device, meaning that high sensitivity\nAPDs requiring a large signal-to-noise ratio necessitate the use of\navalanche materials withasmallk.\n"
+        },
+        {
+          "bbox": [
+            45.207008361816406,
+            677.3748168945312,
+            294.6106872558594,
+            746.4954223632812
+          ],
+          "text": "Currently available lidar systems primarily operate at 905 nm\nusing silicon APD receivers due to their high sensitivity, reliability,\nand low cost. However, the wavelength of these lidar systems is\nlimited by the bandgap of silicon to less than 1100 nm. Recently,\nthere is growing interest in developing longer wavelength lidar\nsystems. The wavelength of 1550 nm is relevant for long distance\n"
+        },
+        {
+          "bbox": [
+            318.5159912109375,
+            464.5928039550781,
+            567.9198608398438,
+            498.2024230957031
+          ],
+          "text": "applications because higher laser powers can be used (being eye-\nsafe), and because it is less affected by the solar background and\natmosphericturbulence.\n"
+        },
+        {
+          "bbox": [
+            318.5159912109375,
+            500.0638122558594,
+            567.9197387695312,
+            545.7333374023438
+          ],
+          "text": "The best commercially available linear mode APDs at 1550 nm\nconsist of an In0.53Ga0.47As (InGaAs) absorber and InP or InAlAs\nmultiplier in a separate absorption, charge, and multiplication\n(SACM) architecture. These typically exhibit M of 30 and a large\n"
+        },
+        {
+          "bbox": [
+            318.5159912109375,
+            546.8729248046875,
+            567.9192504882812,
+            569.1434326171875
+          ],
+          "text": "F > 10 [4,5]. This relatively small gain and large excess noise limit\ntheperformanceoftheseAPDs.\n"
+        },
+        {
+          "bbox": [
+            318.5159912109375,
+            571.0048217773438,
+            567.9200439453125,
+            687.37841796875
+          ],
+          "text": "In this work, we report a signiﬁcant advancement in the gain\nand excess noise of a room temperature (RT, T = 296 K), 1550 nm\nAPD\nusing\na\nnovel\nGaAs0.5Sb0.5/Al0.85Ga0.15As0.56Sb0.44\n(GaAsSb/AlGaAsSb)\nSACM\narchitecture.\nIn\nthis\ndesign,\nthe AlGaAsSb multiplier experiences a high electric ﬁeld\n(<600 kV/cm)toachievealargeavalanchegain,whiletheGaAsSb\nabsorber has a low electric ﬁeld (<200 kV/cm) region to minimize\nthe tunneling leakage current. The grading from the absorber to\nthe multiplier is accomplished by inserting thin AlGaAsSb layers\nwithtwodifferentAlcompositionsbetween0%and85%.\n"
+        },
+        {
+          "bbox": [
+            318.51605224609375,
+            689.2398681640625,
+            567.919921875,
+            746.4964599609375
+          ],
+          "text": "Figure 1 shows the heterostructure design (a), a microscope\nimage of the devices (b), the modeled electric ﬁeld proﬁle (c), and\nthe band proﬁle of the device (d). The structure builds on recent\nwork on the AlGaAsSb multiplier [6,7] and our new work on the\nGaAsSb absorber. The structure was grown on semi-insulating InP\n"
+        },
+        {
+          "bbox": [
+            45.372039794921875,
+            763.2202758789062,
+            280.60162353515625,
+            771.1903686523438
+          ],
+          "text": "2334-2536/23/020147-08 Journal © 2023 Optica Publishing Group\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 2,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n148\nFig. 1.\n(a) Heterostructure schematic of the GaAsSb/AlGaAsSb SACM APD grown by solid source molecular beam epitaxy. (b) Microscope image of the\nfabricated devices. Numbers indicate the diameters of the devices in µm. (c) Modeled electric ﬁeld proﬁle of the structure showing the GaAsSb in the low\nﬁeld region below the tunneling threshold and the AlGaAsSb multiplier in the high ﬁeld region to obtain large avalanche gain. (d) Band proﬁle for the device\nat zero bias, punch-through (42 V), and near breakdown voltage (67 V). The graphic shows how the photogenerated carriers travel from the absorber to the\nmultiplier depending on the applied bias voltages. The blue and red circles indicate electrons and holes, respectively.\nsubstrates using solid source molecular beam epitaxy (MBE). More\ndetails of the material growtharegiveninSection5.\n2. TESTING OF ABSORBER AND MULTIPLIER FOR\nGaAsSb/AlGaAsSb SACM APDS\nA. High Performance GaAs0.5Sb0.5 Absorber\nOne of the novelties of this SACM structure is the use of a GaAsSb\nabsorber as opposed to the conventionally used InGaAs. There\nhave been relatively few reports on the use of GaAsSb, lattice-\nmatched to InP, for detector applications [8–10]. For our structure,\nthere were two beneﬁts of using GaAsSb over InGaAs. The ﬁrst is\nthat the conduction and valence bands in AlxGa1−xAsSb can be\nmade to change continuously from the GaAsSb absorber to the\nAlGaAsSb multiplier without any large bandgap discontinuity.\nThis makes it easier to extract the carriers by minimizing trapping\nand improving the speed of the devices. The second beneﬁt is that\nit is easier to grade from GaAsSb to AlGaAsSb while maintaining\nlattice-matched growth, as it is mainly the group III composi-\ntions that need to change. By contrast, InGaAs has a type II band\nalignment, resulting in a larger conduction band offset (∼1 eV)\nbetween the last layer of grading (In0.52Al0.48As) and the AlGaAsSb\nmultiplier [11,12]. Therefore, no comparably simple and efﬁcient\ngrading is possible withanInGaAsabsorber.\nTo examine the performance of the GaAsSb absorber, we grew\ntwo p+−i−n+ structures (PIN1 and PIN2). PIN1 and PIN2\nwere designed with two different unintentionally doped (UID)\nlayer thicknesses, 1000 and 1800 nm, for measuring the back-\nground doping concentration and external quantum efﬁciency\n(QE). The details of the structures can be found in Supplement\n1. Capacitance–voltage (CV) measurements were performed on\nPIN1 and PIN2 as shown in Fig. 2(a). From this, the background\ndoping concentrations in the UID layers of PIN1 and PIN2 were\nfound to be as low as 1 × 1015 cm−3. Figure 2(b) shows the spectra\nof the measured QE for PIN1 and PIN2. The QEs of PIN1 and\nPIN2 were 45% and 52.5%, respectively, at 1550 nm without\nanti-reﬂection (AR) coating, and the 50% cut-off wavelength was\n1675 nm. The absorption coefﬁcient of GaAsSb determined from\nthe measured QE spectra is shown in Fig. 2(c). The absorption\nspectra of PIN1 and PIN2 are very similar, indicating the high\nreproducibility of the growth. The absorption coefﬁcients, while\nbroadly similar to those previously reported [7], are slightly higher\nin the range from 1400 to 1700 nm and are comparable to those of\nInGaAs [13]. In the SACM APD, the next most important design\nparameter for the GaAsSb absorber is its tunneling threshold ﬁeld.\nWe assume the same tunneling threshold ﬁeld (∼200 kV/cm)\nas for an InGaAs absorber in designing our SACM APD because\nof their similar bandgaps and electron-effective masses [14,15]\n[Fig.1(c)].\nB. Extremely Low Excess Noise Al0.85Ga0.15As0.56Sb0.44\nMultiplier\nThe heart of an APD is the multiplier region. The gain and excess\nnoise of three p+−i−n+ AlGaAsSb multipliers with varying UID\nlayer thicknesses, 390 (PIN3), 590 (PIN4), and 1020 nm (PIN5),\nwere investigated to support the SACM APD design. This study\nof the effects of thickness on avalanche characteristics enabled us\nto select the best thickness for the multiplier in an SACM APD,\nmaximizing M and minimizing the excess noise factor (F ). Details\nof the growth and characterization of these structures are given in\nSupplement 1. All measurements on M and F in this paper were\ntaken using pure electron-initiated multiplication, which was\nachieved by using short-wavelength light to ensure that > 99% of\nincident photons were absorbed in the p-type cladding regions.\nFigure 2(d) shows log(M −1) as a function of reverse bias for\nPIN3, PIN4, and PIN5. The black dashed lines indicate the\ntheoretical gain curves when k = 0 (only electron ionization).\n",
+      "blocks": [
+        {
+          "bbox": [
+            55.183998107910156,
+            22.1792049407959,
+            555.975341796875,
+            32.14180374145508
+          ],
+          "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n148\n"
+        },
+        {
+          "bbox": [
+            45.20698547363281,
+            276.2953796386719,
+            567.92138671875,
+            327.3936767578125
+          ],
+          "text": "Fig. 1.\n(a) Heterostructure schematic of the GaAsSb/AlGaAsSb SACM APD grown by solid source molecular beam epitaxy. (b) Microscope image of the\nfabricated devices. Numbers indicate the diameters of the devices in µm. (c) Modeled electric ﬁeld proﬁle of the structure showing the GaAsSb in the low\nﬁeld region below the tunneling threshold and the AlGaAsSb multiplier in the high ﬁeld region to obtain large avalanche gain. (d) Band proﬁle for the device\nat zero bias, punch-through (42 V), and near breakdown voltage (67 V). The graphic shows how the photogenerated carriers travel from the absorber to the\nmultiplier depending on the applied bias voltages. The blue and red circles indicate electrons and holes, respectively.\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            352.976806640625,
+            294.60076904296875,
+            374.4364318847656
+          ],
+          "text": "substrates using solid source molecular beam epitaxy (MBE). More\ndetails of the material growtharegiveninSection5.\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            393.022216796875,
+            294.11260986328125,
+            414.9398193359375
+          ],
+          "text": "2. TESTING OF ABSORBER AND MULTIPLIER FOR\nGaAsSb/AlGaAsSb SACM APDS\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            421.81884765625,
+            241.69964599609375,
+            432.1302490234375
+          ],
+          "text": "A. High Performance GaAs0.5Sb0.5 Absorber\n"
+        },
+        {
+          "bbox": [
+            45.20698547363281,
+            437.6278076171875,
+            294.6074523925781,
+            631.532470703125
+          ],
+          "text": "One of the novelties of this SACM structure is the use of a GaAsSb\nabsorber as opposed to the conventionally used InGaAs. There\nhave been relatively few reports on the use of GaAsSb, lattice-\nmatched to InP, for detector applications [8–10]. For our structure,\nthere were two beneﬁts of using GaAsSb over InGaAs. The ﬁrst is\nthat the conduction and valence bands in AlxGa1−xAsSb can be\nmade to change continuously from the GaAsSb absorber to the\nAlGaAsSb multiplier without any large bandgap discontinuity.\nThis makes it easier to extract the carriers by minimizing trapping\nand improving the speed of the devices. The second beneﬁt is that\nit is easier to grade from GaAsSb to AlGaAsSb while maintaining\nlattice-matched growth, as it is mainly the group III composi-\ntions that need to change. By contrast, InGaAs has a type II band\nalignment, resulting in a larger conduction band offset (∼1 eV)\nbetween the last layer of grading (In0.52Al0.48As) and the AlGaAsSb\nmultiplier [11,12]. Therefore, no comparably simple and efﬁcient\ngrading is possible withanInGaAsabsorber.\n"
+        },
+        {
+          "bbox": [
+            45.20697784423828,
+            633.0658569335938,
+            294.61065673828125,
+            746.4954833984375
+          ],
+          "text": "To examine the performance of the GaAsSb absorber, we grew\ntwo p+−i−n+ structures (PIN1 and PIN2). PIN1 and PIN2\nwere designed with two different unintentionally doped (UID)\nlayer thicknesses, 1000 and 1800 nm, for measuring the back-\nground doping concentration and external quantum efﬁciency\n(QE). The details of the structures can be found in Supplement\n1. Capacitance–voltage (CV) measurements were performed on\nPIN1 and PIN2 as shown in Fig. 2(a). From this, the background\ndoping concentrations in the UID layers of PIN1 and PIN2 were\nfound to be as low as 1 × 1015 cm−3. Figure 2(b) shows the spectra\n"
+        },
+        {
+          "bbox": [
+            318.51593017578125,
+            352.9768371582031,
+            567.919921875,
+            526.7406005859375
+          ],
+          "text": "of the measured QE for PIN1 and PIN2. The QEs of PIN1 and\nPIN2 were 45% and 52.5%, respectively, at 1550 nm without\nanti-reﬂection (AR) coating, and the 50% cut-off wavelength was\n1675 nm. The absorption coefﬁcient of GaAsSb determined from\nthe measured QE spectra is shown in Fig. 2(c). The absorption\nspectra of PIN1 and PIN2 are very similar, indicating the high\nreproducibility of the growth. The absorption coefﬁcients, while\nbroadly similar to those previously reported [7], are slightly higher\nin the range from 1400 to 1700 nm and are comparable to those of\nInGaAs [13]. In the SACM APD, the next most important design\nparameter for the GaAsSb absorber is its tunneling threshold ﬁeld.\nWe assume the same tunneling threshold ﬁeld (∼200 kV/cm)\nas for an InGaAs absorber in designing our SACM APD because\nof their similar bandgaps and electron-effective masses [14,15]\n[Fig.1(c)].\n"
+        },
+        {
+          "bbox": [
+            318.51593017578125,
+            545.7600708007812,
+            561.7144775390625,
+            565.6854248046875
+          ],
+          "text": "B. Extremely Low Excess Noise Al0.85Ga0.15As0.56Sb0.44\nMultiplier\n"
+        },
+        {
+          "bbox": [
+            318.5159606933594,
+            572.7319946289062,
+            567.919921875,
+            746.7324829101562
+          ],
+          "text": "The heart of an APD is the multiplier region. The gain and excess\nnoise of three p+−i−n+ AlGaAsSb multipliers with varying UID\nlayer thicknesses, 390 (PIN3), 590 (PIN4), and 1020 nm (PIN5),\nwere investigated to support the SACM APD design. This study\nof the effects of thickness on avalanche characteristics enabled us\nto select the best thickness for the multiplier in an SACM APD,\nmaximizing M and minimizing the excess noise factor (F ). Details\nof the growth and characterization of these structures are given in\nSupplement 1. All measurements on M and F in this paper were\ntaken using pure electron-initiated multiplication, which was\nachieved by using short-wavelength light to ensure that > 99% of\nincident photons were absorbed in the p-type cladding regions.\nFigure 2(d) shows log(M −1) as a function of reverse bias for\nPIN3, PIN4, and PIN5. The black dashed lines indicate the\ntheoretical gain curves when k = 0 (only electron ionization).\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 3,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n149\nFig. 2.\n(a) Capacitance–voltage results, (b) external spectral quantum efﬁciency (without anti-reﬂection coatings), and (c) absorption coefﬁcients of\ntwo GaAsSb PINs (PIN1 and PIN2) compared with literature [8,13]. (d) M −1 versus reverse bias and (e) F as a function of M for AlGaAsSb p+−i−n+\nstructures with three different multiplier thicknesses. Green dots indicate F of InGaAs/InP Hamamatsu APD [4,5]. Gray dashed lines are the calculated\nMcIntyre’s noise curves with different k increasing from 0 to 0.1 in steps of 0.01 and k = 0.5.\nInterestingly, as the thickness of the multiplier increases, the\nexperimental gain curve approaches that of the theoretical curve,\nindicating that the thicker the multiplier region, the more closely\nthe device approximates single carrier impact ionization behavior.\nFigure 2(e) shows F as a function of M for PIN3, PIN4, and PIN5.\nThe lowest F was achieved with the thickest multiplier, PIN5.\nThese results are in good qualitative agreement with the electric\nﬁeld dependence of the ionization coefﬁcients in AlGaAsSb [16].\nThe thicker multiplier regions operate at lower electric ﬁelds\nwhere k is smaller, giving lower F . However, the measured F for\nthe thickest structure, PIN5, does not follow McIntyre’s curve,\nincreasing more slowly with M at low M. Previous theoretical\nwork by Ong et al. [17] explaining the very low F seen in AlAsSb\nsuggested that the even in thick multiplication regions, non-local\nand dead space effects can act to reduce F . This behavior may\ntherefore be responsible for the F versus M characteristics seen in\nPIN5. While F may well continue to decrease slightly as the multi-\nplication region width increases, the operating voltage would start\nto become very large in these structures. Therefore, the optimum\navalanche multiplier thickness was chosen to be 1020 nm (PIN5),\nwhich provides high gain (M ∼30) at a voltage of ∼56 V and\nhas a minimal excess noise factor (F ∼2.2 at M = 30). This F\nvalue is much lower than obtainable with an InP or even InAlAs\nmultiplier and is similartoaSiAPD[18].\n3. CHARACTERIZATION RESULTS OF\nGaAsSb/AlGaAsSb SACM APDS\nSeveral iterations of the GaAsSb/AlGaAsSb SACM APDs were\ngrown to optimize the thickness and doping of the grading and\ncharge layers. This study found that a charge layer width of 35 nm\nwitha p-typedopingof6 × 1017 cm−3 ensurestheelectricﬁeldsin\ntheabsorberandthemultiplierdifferasshowninFig.1(c).\nA. Results of APD Characterizations\nFigure 3(a) shows the measured CV of the GaAsSb/AlGaAsSb\nSACM APD. Initially, C gradually decreases with reverse bias\nvoltage and then drops again at around 42 V, which indicates the\npunch-through of the electric ﬁeld into the absorption layer. To\nprecisely extract the device characteristics, modeling was carried\nout to ﬁt the experimental CV curve. The actual thicknesses and\ndoping concentrations are slightly different from the designed\nstructure described in Fig. 1(a). The absorber and multiplier thick-\nnesses were found to be 460 and 1100 nm, respectively. Details\nof the layer thicknesses and doping of the modeled structure can\nbe found in Supplement 1. One interesting observation in the\ndoping proﬁle of the SACM APD [inset of Fig. 3(a)] is that the\npeak doping concentration of the charge layer is slightly lower\nthan designed, likely due to Be dopant diffusion during material\ngrowth. However, including the dopant diffusion, the calculated\ntotal doping concentration of the charge layer is almost identical to\nthedesignedvalueof2.1 × 1012 cm−2.\nThe measured dark current for several SACM APDs with dif-\nfering sizes is shown in Fig. 3(b). The dark current scales with the\narea more than the perimeter of the devices after punch-through,\nindicating that the total dark current is mainly limited by carriers\ncrossing the charge barrier, resulting in an increase in the dark\ncurrent. A small deviation of the punch-through voltage between\nthe simulation and experiment may originate from the variation\nof the doping concentration or thickness in the charge layer across\nthe wafer. Beyond punch-through, the photocurrent (Iph) con-\ntinues to increase, driven by the avalanche process until it reaches\n",
+      "blocks": [
+        {
+          "bbox": [
+            55.183998107910156,
+            22.1792049407959,
+            555.975341796875,
+            32.14180374145508
+          ],
+          "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n149\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            314.05535888671875,
+            567.9136962890625,
+            333.98388671875
+          ],
+          "text": "Fig. 2.\n(a) Capacitance–voltage results, (b) external spectral quantum efﬁciency (without anti-reﬂection coatings), and (c) absorption coefﬁcients of\ntwo GaAsSb PINs (PIN1 and PIN2) compared with literature [8,13]. (d) M −1 versus reverse bias and (e) F as a function of M for AlGaAsSb p+−i−n+\n"
+        },
+        {
+          "bbox": [
+            45.20703125,
+            335.2652587890625,
+            567.9192504882812,
+            354.9058837890625
+          ],
+          "text": "structures with three different multiplier thicknesses. Green dots indicate F of InGaAs/InP Hamamatsu APD [4,5]. Gray dashed lines are the calculated\nMcIntyre’s noise curves with different k increasing from 0 to 0.1 in steps of 0.01 and k = 0.5.\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            380.27679443359375,
+            294.61077880859375,
+            662.9114379882812
+          ],
+          "text": "Interestingly, as the thickness of the multiplier increases, the\nexperimental gain curve approaches that of the theoretical curve,\nindicating that the thicker the multiplier region, the more closely\nthe device approximates single carrier impact ionization behavior.\nFigure 2(e) shows F as a function of M for PIN3, PIN4, and PIN5.\nThe lowest F was achieved with the thickest multiplier, PIN5.\nThese results are in good qualitative agreement with the electric\nﬁeld dependence of the ionization coefﬁcients in AlGaAsSb [16].\nThe thicker multiplier regions operate at lower electric ﬁelds\nwhere k is smaller, giving lower F . However, the measured F for\nthe thickest structure, PIN5, does not follow McIntyre’s curve,\nincreasing more slowly with M at low M. Previous theoretical\nwork by Ong et al. [17] explaining the very low F seen in AlAsSb\nsuggested that the even in thick multiplication regions, non-local\nand dead space effects can act to reduce F . This behavior may\ntherefore be responsible for the F versus M characteristics seen in\nPIN5. While F may well continue to decrease slightly as the multi-\nplication region width increases, the operating voltage would start\nto become very large in these structures. Therefore, the optimum\navalanche multiplier thickness was chosen to be 1020 nm (PIN5),\nwhich provides high gain (M ∼30) at a voltage of ∼56 V and\nhas a minimal excess noise factor (F ∼2.2 at M = 30). This F\nvalue is much lower than obtainable with an InP or even InAlAs\nmultiplier and is similartoaSiAPD[18].\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            683.8982543945312,
+            230.18260192871094,
+            705.8158569335938
+          ],
+          "text": "3. CHARACTERIZATION RESULTS OF\nGaAsSb/AlGaAsSb SACM APDS\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            712.8228759765625,
+            294.600830078125,
+            746.4954833984375
+          ],
+          "text": "Several iterations of the GaAsSb/AlGaAsSb SACM APDs were\ngrown to optimize the thickness and doping of the grading and\ncharge layers. This study found that a charge layer width of 35 nm\n"
+        },
+        {
+          "bbox": [
+            318.5159912109375,
+            376.71783447265625,
+            567.9103393554688,
+            401.8544616699219
+          ],
+          "text": "witha p-typedopingof6 × 1017 cm−3 ensurestheelectricﬁeldsin\ntheabsorberandthemultiplierdifferasshowninFig.1(c).\n"
+        },
+        {
+          "bbox": [
+            318.5159912109375,
+            420.1618957519531,
+            482.0362854003906,
+            429.1282958984375
+          ],
+          "text": "A. Results of APD Characterizations\n"
+        },
+        {
+          "bbox": [
+            318.5159606933594,
+            436.0328369140625,
+            567.919921875,
+            630.9185791015625
+          ],
+          "text": "Figure 3(a) shows the measured CV of the GaAsSb/AlGaAsSb\nSACM APD. Initially, C gradually decreases with reverse bias\nvoltage and then drops again at around 42 V, which indicates the\npunch-through of the electric ﬁeld into the absorption layer. To\nprecisely extract the device characteristics, modeling was carried\nout to ﬁt the experimental CV curve. The actual thicknesses and\ndoping concentrations are slightly different from the designed\nstructure described in Fig. 1(a). The absorber and multiplier thick-\nnesses were found to be 460 and 1100 nm, respectively. Details\nof the layer thicknesses and doping of the modeled structure can\nbe found in Supplement 1. One interesting observation in the\ndoping proﬁle of the SACM APD [inset of Fig. 3(a)] is that the\npeak doping concentration of the charge layer is slightly lower\nthan designed, likely due to Be dopant diffusion during material\ngrowth. However, including the dopant diffusion, the calculated\ntotal doping concentration of the charge layer is almost identical to\nthedesignedvalueof2.1 × 1012 cm−2.\n"
+        },
+        {
+          "bbox": [
+            318.51593017578125,
+            632.5139770507812,
+            567.9198608398438,
+            746.4965209960938
+          ],
+          "text": "The measured dark current for several SACM APDs with dif-\nfering sizes is shown in Fig. 3(b). The dark current scales with the\narea more than the perimeter of the devices after punch-through,\nindicating that the total dark current is mainly limited by carriers\ncrossing the charge barrier, resulting in an increase in the dark\ncurrent. A small deviation of the punch-through voltage between\nthe simulation and experiment may originate from the variation\nof the doping concentration or thickness in the charge layer across\nthe wafer. Beyond punch-through, the photocurrent (Iph) con-\ntinues to increase, driven by the avalanche process until it reaches\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 4,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n150\nFig. 3.\n(a) Measured CV result of the SACM APD. The inset shows the calculated doping proﬁle. (b) Bias-dependent dark current for different diode\nsizes and photocurrent (Iph) for 200 µm diameter device at room temperature. Punch-through occurs around 42–45 V, with the photocurrent suddenly\nincreasing by two orders of magnitude higher than the dark current. (c) M obtained with a 1550 nm illumination showing a maximum gain of 278. The\nrandom path length (RPL) model ﬁts the measured M curve well. (d) Measured QE spectra of the SACM APD at various reverse bias voltages. (e) Excess\nnoise factor, F , as a function of the multiplication gain, M. Notice that the commercial infrared multiplier, InP, has very large F . The AlGaAsSb layer has an\nF that is even better than Si.\nbreakdown around 70 V. There is a slight increase in the photocur-\nrent at 53 V, which is probably due to the grading layers’ steps that\nimpede electron transport. This phenomenon can be mitigated\nby linear grading. Accurate determination of the multiplication\nas a function of bias requires knowledge of the gain at a particular\nbias. Since the photocurrent is unreliable below 54 V, all analyses\non M and F used data from 54 V onwards. At 54 V, the device is\nfully depleted, and the electric ﬁeld in the multiplication region is\nhigh enough to give rise to some gain. The M of the SACM APDs\nwas calculated using the electric ﬁeld distribution obtained from\nCV modeling [Fig. 3(a)], and the impact ionization coefﬁcients\nof AlGaAsSb [16], using a random path length (RPL) model\n[19]. This gave an M of 3.6 at 54 V, which was used to convert the\nphotocurrent shown in Fig. 3(b) into a bias-dependent M. The\nmodeled multiplication at voltages ≥54 V agrees well with the\nmeasured photocurrentresultsasshowninFig.3(c).\nThe maximum measured M was 278, an order of magnitude\nimprovement over commercial 1550 nm APDs. Figure 3(d) shows\nthe measured QE spectra of the SACM APD as a function of wave-\nlength at various reverse biases and hence gains. Comparing the\nvalue of the photocurrent at 54 V using 1550 nm in the SACM\nAPD to those in PIN1 and PIN2 at unity gain further corroborated\nthe M value of 3.6.\nThe QE deduced in the SACM APD at unity gain is relatively\nlow at 21.35% (due primarily to the thin 460 nm GaAsSb layer\nused) but nevertheless can still achieve 5935.3% (responsivity of\n7418 A/W) with gain. One interesting feature in the QE spectra\nis that the cut-off tail becomes slightly extended to longer wave-\nlengths (∼1900 nm) as the applied reverse bias voltage increases,\ndue to the Franz–Keldysh effect [20,21]. This could be useful\nfor other applications such as detection of methane (1650 nm),\nhydrogen chloride (1742 nm), nitrogen oxide (1814 nm), and\nwatervapor(1854nm,1877nm)[22].\nThe measured F of the SACM APD structure, shown in\nFig. 3(e), does not follow McIntyre’s curve, increasing more slowly\nwith M at low M and appears to have the same F versus M char-\nacteristic as seen in PIN5 [Fig. 2(e)]. F is approximately 5× lower\nthan that of commercial InP APDs and even lower than that of a\nlownoisecommercialSiAPDfor M > 25.\nB. Results of Bandwidth and Temperature Coefficient\nof Breakdown\nThe frequency response and the −3 dB bandwidth of the 200 µm\ndevices are shown in Fig. 4(a) and 4(b), respectively. Measurements\nwere undertaken using a CW 1.55 µm semiconductor laser\nthat was modulated by a Mach–Zehnder modulator (MZM)\ndriven by a vector network analyzer (VNA). Further details are\nprovided in Section 5. We focus on 200 µm devices because\ncommercial APD technology for lidar systems typically requires\na large optical window to enhance the input signal. The band-\nwidth gradually increases from 0.2 GHz (M ∼8), saturates at\n∼0.7 GHz (M ∼25), and then starts dropping (M ∼100) due\nto the avalanche build-up time. With 65 V reverse bias, the highest\n−3 dB bandwidth and gain–bandwidth product (GBP) were\ndetermined to be 0.7 and 11 GHz, respectively. This bandwidth\nvalue is comparable to commercial InP-based APDs (∼0.9 GHz)\n[5] with a similar diameter and capacitance. The bandwidths of\nthese SACM APDs increase with reducing device diameter, which\n",
+      "blocks": [
+        {
+          "bbox": [
+            55.183998107910156,
+            22.1792049407959,
+            555.975341796875,
+            32.14180374145508
+          ],
+          "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n150\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            318.8553771972656,
+            567.9179077148438,
+            370.1668701171875
+          ],
+          "text": "Fig. 3.\n(a) Measured CV result of the SACM APD. The inset shows the calculated doping proﬁle. (b) Bias-dependent dark current for different diode\nsizes and photocurrent (Iph) for 200 µm diameter device at room temperature. Punch-through occurs around 42–45 V, with the photocurrent suddenly\nincreasing by two orders of magnitude higher than the dark current. (c) M obtained with a 1550 nm illumination showing a maximum gain of 278. The\nrandom path length (RPL) model ﬁts the measured M curve well. (d) Measured QE spectra of the SACM APD at various reverse bias voltages. (e) Excess\nnoise factor, F , as a function of the multiplication gain, M. Notice that the commercial infrared multiplier, InP, has very large F . The AlGaAsSb layer has an\n"
+        },
+        {
+          "bbox": [
+            45.83502197265625,
+            371.447265625,
+            140.25640869140625,
+            380.62689208984375
+          ],
+          "text": "F that is even better than Si.\n"
+        },
+        {
+          "bbox": [
+            45.20699691772461,
+            403.7337951660156,
+            294.6108093261719,
+            591.9813232421875
+          ],
+          "text": "breakdown around 70 V. There is a slight increase in the photocur-\nrent at 53 V, which is probably due to the grading layers’ steps that\nimpede electron transport. This phenomenon can be mitigated\nby linear grading. Accurate determination of the multiplication\nas a function of bias requires knowledge of the gain at a particular\nbias. Since the photocurrent is unreliable below 54 V, all analyses\non M and F used data from 54 V onwards. At 54 V, the device is\nfully depleted, and the electric ﬁeld in the multiplication region is\nhigh enough to give rise to some gain. The M of the SACM APDs\nwas calculated using the electric ﬁeld distribution obtained from\nCV modeling [Fig. 3(a)], and the impact ionization coefﬁcients\nof AlGaAsSb [16], using a random path length (RPL) model\n[19]. This gave an M of 3.6 at 54 V, which was used to convert the\nphotocurrent shown in Fig. 3(b) into a bias-dependent M. The\nmodeled multiplication at voltages ≥54 V agrees well with the\nmeasured photocurrentresultsasshowninFig.3(c).\n"
+        },
+        {
+          "bbox": [
+            45.20703887939453,
+            593.9047241210938,
+            294.60791015625,
+            675.418212890625
+          ],
+          "text": "The maximum measured M was 278, an order of magnitude\nimprovement over commercial 1550 nm APDs. Figure 3(d) shows\nthe measured QE spectra of the SACM APD as a function of wave-\nlength at various reverse biases and hence gains. Comparing the\nvalue of the photocurrent at 54 V using 1550 nm in the SACM\nAPD to those in PIN1 and PIN2 at unity gain further corroborated\nthe M value of 3.6.\n"
+        },
+        {
+          "bbox": [
+            45.20703887939453,
+            677.104736328125,
+            294.6025085449219,
+            746.495361328125
+          ],
+          "text": "The QE deduced in the SACM APD at unity gain is relatively\nlow at 21.35% (due primarily to the thin 460 nm GaAsSb layer\nused) but nevertheless can still achieve 5935.3% (responsivity of\n7418 A/W) with gain. One interesting feature in the QE spectra\nis that the cut-off tail becomes slightly extended to longer wave-\nlengths (∼1900 nm) as the applied reverse bias voltage increases,\n"
+        },
+        {
+          "bbox": [
+            318.51605224609375,
+            403.7337341308594,
+            567.9200439453125,
+            448.4013366699219
+          ],
+          "text": "due to the Franz–Keldysh effect [20,21]. This could be useful\nfor other applications such as detection of methane (1650 nm),\nhydrogen chloride (1742 nm), nitrogen oxide (1814 nm), and\nwatervapor(1854nm,1877nm)[22].\n"
+        },
+        {
+          "bbox": [
+            318.5159912109375,
+            450.0067138671875,
+            567.9199829101562,
+            518.0471801757812
+          ],
+          "text": "The measured F of the SACM APD structure, shown in\nFig. 3(e), does not follow McIntyre’s curve, increasing more slowly\nwith M at low M and appears to have the same F versus M char-\nacteristic as seen in PIN5 [Fig. 2(e)]. F is approximately 5× lower\nthan that of commercial InP APDs and even lower than that of a\nlownoisecommercialSiAPDfor M > 25.\n"
+        },
+        {
+          "bbox": [
+            318.5159912109375,
+            536.1707153320312,
+            559.4879760742188,
+            556.0950927734375
+          ],
+          "text": "B. Results of Bandwidth and Temperature Coefficient\nof Breakdown\n"
+        },
+        {
+          "bbox": [
+            318.5159606933594,
+            561.7167358398438,
+            567.9199829101562,
+            746.4952392578125
+          ],
+          "text": "The frequency response and the −3 dB bandwidth of the 200 µm\ndevices are shown in Fig. 4(a) and 4(b), respectively. Measurements\nwere undertaken using a CW 1.55 µm semiconductor laser\nthat was modulated by a Mach–Zehnder modulator (MZM)\ndriven by a vector network analyzer (VNA). Further details are\nprovided in Section 5. We focus on 200 µm devices because\ncommercial APD technology for lidar systems typically requires\na large optical window to enhance the input signal. The band-\nwidth gradually increases from 0.2 GHz (M ∼8), saturates at\n∼0.7 GHz (M ∼25), and then starts dropping (M ∼100) due\nto the avalanche build-up time. With 65 V reverse bias, the highest\n−3 dB bandwidth and gain–bandwidth product (GBP) were\ndetermined to be 0.7 and 11 GHz, respectively. This bandwidth\nvalue is comparable to commercial InP-based APDs (∼0.9 GHz)\n[5] with a similar diameter and capacitance. The bandwidths of\nthese SACM APDs increase with reducing device diameter, which\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 5,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n151\nFig. 4.\n(a) Frequency of GaAsSb/AlGaAsSb APDs as a function of the operating bias measured using a vector network analyzer (VNA) method [28].\n(b) 3 dB bandwidth and gain–bandwidth product (GBP) reach 0.7 and 11 GHz at 65 V, respectively. The capacitance of the device limits the bandwidth\nsince the bandwidth decreases with increasing device area. (c) Measured gain, M, as a function of reverse bias at three different temperatures: 296, 333, and\n353 K. (d) Cbd versus total depletion width for APDs of various materials: InP [23], Si [24], AlInAs [23], AlAsSb [25,29], and AlGaAsSb [10,30].\nindicates that the bandwidth is limited by the RC time constant of\nthedevices, not by thetransittime.\nOne of the crucial performance metrics in APDs is the temper-\nature coefﬁcient of breakdown (Cbd), deﬁned as the change in the\nbreakdown voltage with temperature. In general, the breakdown\nvoltage of an APD increases with increasing the temperature due\nto the increased phonon scattering reducing the ionization coef-\nﬁcients. This can signiﬁcantly alter the multiplication (or gain)\nand hence sensitivity as the temperature changes in APDs made of\nmaterials such as InP [23] and Si [24]. To determine the Cbd of our\ndevice, M at various temperatures, 296 (23◦C), 333 (60◦C), and\n353 K (80◦C) were measured as shown in Fig. 4(c). The change\nin voltage with temperature at M = 20 was used rather than at\nbreakdown, as this should give similar results without the risk\nof catastrophic damage to the devices. The device junction tem-\nperatures were accurately measured using the method described\nin Ref. [25], and the measured Cbd was ∼11.8 mV/K, which is\n∼10× lower than the Hamamatsu device (Cbd = 100 mV/K)\n[5]. Figure 4(d) compares Cbd for this SACM APD and several\nother APD technologies as a function of total depletion thickness.\nThe AlGaAsSb SACM APDs present signiﬁcantly lower Cbd\nthan InP-, AlInAs-, and Si-based APDs and are comparable to\nresults reported for AlAsSb- [25], AlGaAsSb- [10], and AlInAsSb-\n[26] based APDs. Ong et al. [27] showed that the alloy disorder\npotential was responsible for the large differences seen in the Cbd of\ndifferent semiconductors, and Monte Carlo modeling by Jin et al.\n[25] showed that increased alloy scattering relative to the phonon\nscattering in Sb-based alloys reduces the temperature dependence\nof the ionization coefﬁcients, resulting in a much smaller Cbd.\nThis suggests that these SACM APDs will not require signiﬁcant\ntemperature stabilization, potentially eliminating the need for a\ncooling subsystem.\n4. DISCUSSION AND CONCLUSION\nRecently, extremely low excess noise (and large α/β ratio) has been\ndemonstrated with various As/Sb mixed alloys on InP substrates,\nsuch as AlGaAsSb [6,7], AlAsSb [31], and AlInAsSb [32]. As\nshown in Fig. 5(a), their noise values (pink ellipse) are signiﬁcantly\nsmaller than those of P- and As-bearing materials (blue ellipse).\nThis observation, combined with the observed sub-McIntyre\nbehavior, suggests that the ionization behavior of large group V\natom APDs (Sb) seem to be different compared to those of smaller\ngroup V species (P and As). Adding large Bi atoms into GaAs\nmainly engineers the valence band structure [33] and so, increases\nthe spin–orbit splitting energy (1so). Oguzman et al. [34] showed\nthat in GaAs, the hole ionization process was largely initiated\nfrom the split-off band. Increasing 1so makes the transfer of holes\nfrom the heavy and light hole bands into the split-off band more\ndifﬁcult and hence reduces the hole impact ionization as shown\nin the GaAsBi system [35]. To investigate the effect of 1so on\nthe α/β ratio for various material systems, we plot the calculated\nα/β ratio (at electric ﬁelds corresponding to M = 1.1 in 1 µm\np+−i−n+ diodes) as a function of 1so, as shown in Fig. 5(b). It\nis clear that the α/β ratio increases with increasing 1so, and this\ncorrelates with the increasing size of the group V species in the\nalloys (N →P →As →As/Sb →As/Bi). With only 5.4%\nincorporation of Bi, 1so can reach up to ∼0.6 eV and result in a\nα/β ratio that is even larger than Al0.85GaAsSb. The ionization\ncoefﬁcients of InP, InAlAs, and AlAsSb show that the electric ﬁeld\ndependence of α is identical in all three materials, but it is β that\ndecreases as 1so increases [36]. Similar behavior is seen in the\nGaAsBi material system with α changing only very slightly with\nincreasing Bi but β decreasing dramatically [33]. These ﬁndings\nsuggest a means by which to engineer the valence band structure in\nbulksemiconductorsandhenceobtaindeterministicgain.\n",
+      "blocks": [
+        {
+          "bbox": [
+            55.183998107910156,
+            22.1792049407959,
+            555.975341796875,
+            32.14180374145508
+          ],
+          "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n151\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            304.6153564453125,
+            567.921142578125,
+            346.59765625
+          ],
+          "text": "Fig. 4.\n(a) Frequency of GaAsSb/AlGaAsSb APDs as a function of the operating bias measured using a vector network analyzer (VNA) method [28].\n(b) 3 dB bandwidth and gain–bandwidth product (GBP) reach 0.7 and 11 GHz at 65 V, respectively. The capacitance of the device limits the bandwidth\nsince the bandwidth decreases with increasing device area. (c) Measured gain, M, as a function of reverse bias at three different temperatures: 296, 333, and\n353 K. (d) Cbd versus total depletion width for APDs of various materials: InP [23], Si [24], AlInAs [23], AlAsSb [25,29], and AlGaAsSb [10,30].\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            370.8367919921875,
+            294.600830078125,
+            392.59539794921875
+          ],
+          "text": "indicates that the bandwidth is limited by the RC time constant of\nthedevices, not by thetransittime.\n"
+        },
+        {
+          "bbox": [
+            45.20692443847656,
+            394.4297790527344,
+            294.6107177734375,
+            746.4953002929688
+          ],
+          "text": "One of the crucial performance metrics in APDs is the temper-\nature coefﬁcient of breakdown (Cbd), deﬁned as the change in the\nbreakdown voltage with temperature. In general, the breakdown\nvoltage of an APD increases with increasing the temperature due\nto the increased phonon scattering reducing the ionization coef-\nﬁcients. This can signiﬁcantly alter the multiplication (or gain)\nand hence sensitivity as the temperature changes in APDs made of\nmaterials such as InP [23] and Si [24]. To determine the Cbd of our\ndevice, M at various temperatures, 296 (23◦C), 333 (60◦C), and\n353 K (80◦C) were measured as shown in Fig. 4(c). The change\nin voltage with temperature at M = 20 was used rather than at\nbreakdown, as this should give similar results without the risk\nof catastrophic damage to the devices. The device junction tem-\nperatures were accurately measured using the method described\nin Ref. [25], and the measured Cbd was ∼11.8 mV/K, which is\n∼10× lower than the Hamamatsu device (Cbd = 100 mV/K)\n[5]. Figure 4(d) compares Cbd for this SACM APD and several\nother APD technologies as a function of total depletion thickness.\nThe AlGaAsSb SACM APDs present signiﬁcantly lower Cbd\nthan InP-, AlInAs-, and Si-based APDs and are comparable to\nresults reported for AlAsSb- [25], AlGaAsSb- [10], and AlInAsSb-\n[26] based APDs. Ong et al. [27] showed that the alloy disorder\npotential was responsible for the large differences seen in the Cbd of\ndifferent semiconductors, and Monte Carlo modeling by Jin et al.\n[25] showed that increased alloy scattering relative to the phonon\nscattering in Sb-based alloys reduces the temperature dependence\nof the ionization coefﬁcients, resulting in a much smaller Cbd.\nThis suggests that these SACM APDs will not require signiﬁcant\ntemperature stabilization, potentially eliminating the need for a\ncooling subsystem.\n"
+        },
+        {
+          "bbox": [
+            318.51593017578125,
+            370.30511474609375,
+            493.3496398925781,
+            380.2677307128906
+          ],
+          "text": "4. DISCUSSION AND CONCLUSION\n"
+        },
+        {
+          "bbox": [
+            318.515869140625,
+            386.5827941894531,
+            567.9199829101562,
+            746.4962158203125
+          ],
+          "text": "Recently, extremely low excess noise (and large α/β ratio) has been\ndemonstrated with various As/Sb mixed alloys on InP substrates,\nsuch as AlGaAsSb [6,7], AlAsSb [31], and AlInAsSb [32]. As\nshown in Fig. 5(a), their noise values (pink ellipse) are signiﬁcantly\nsmaller than those of P- and As-bearing materials (blue ellipse).\nThis observation, combined with the observed sub-McIntyre\nbehavior, suggests that the ionization behavior of large group V\natom APDs (Sb) seem to be different compared to those of smaller\ngroup V species (P and As). Adding large Bi atoms into GaAs\nmainly engineers the valence band structure [33] and so, increases\nthe spin–orbit splitting energy (1so). Oguzman et al. [34] showed\nthat in GaAs, the hole ionization process was largely initiated\nfrom the split-off band. Increasing 1so makes the transfer of holes\nfrom the heavy and light hole bands into the split-off band more\ndifﬁcult and hence reduces the hole impact ionization as shown\nin the GaAsBi system [35]. To investigate the effect of 1so on\nthe α/β ratio for various material systems, we plot the calculated\nα/β ratio (at electric ﬁelds corresponding to M = 1.1 in 1 µm\np+−i−n+ diodes) as a function of 1so, as shown in Fig. 5(b). It\nis clear that the α/β ratio increases with increasing 1so, and this\ncorrelates with the increasing size of the group V species in the\nalloys (N →P →As →As/Sb →As/Bi). With only 5.4%\nincorporation of Bi, 1so can reach up to ∼0.6 eV and result in a\nα/β ratio that is even larger than Al0.85GaAsSb. The ionization\ncoefﬁcients of InP, InAlAs, and AlAsSb show that the electric ﬁeld\ndependence of α is identical in all three materials, but it is β that\ndecreases as 1so increases [36]. Similar behavior is seen in the\nGaAsBi material system with α changing only very slightly with\nincreasing Bi but β decreasing dramatically [33]. These ﬁndings\nsuggest a means by which to engineer the valence band structure in\nbulksemiconductorsandhenceobtaindeterministicgain.\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 6,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n152\nFig. 5.\n(a) F at M = 10 as a function of multiplier thickness for various material systems on InP substrates: AlGaAsSb (this work), InP [4], InAlAs\n[37], AlAsSb [31,38], and AlInAsSb [32]. The blue ellipse contains materials without Sb, while the pink ellipse contains Sb bearing materials. (b) α/β\nratio at M = 1.1 versus spin–orbit energy for various material systems: GaN [39,40], GaP [41,42], InGaP [43,44], InP [25,45], AlxGa1−xAs [46–48], and\nGaAs1−xBix [35]. The spin–orbit energy of Al0.85GaAsSb was theoretically calculated using a 14-band k·p method in this work.\nTable 1 compares our non-optimized GaAsSb/AlGaAsSb\nSACM APD to three commercially available, 200 µm diameter\nInGaAs APDs to benchmark the performance of our device. The\nHamamatsu G14858-0020AA is a low dark current design that\nwas recently released [5]. The 200 µm GaAsSb/AlGaAsSb SACM\nAPD (this work) is capable of an M that is ∼10× higher, an F\n(at M = 25) that is 6.5× lower, Cbd that is ∼10× lower, and a\nsimilar bandwidth. However,theQEoftheSACMAPD(21.35%)\nat the unity gain point is less than that of this Hamamatsu APD\n(∼65%), which can be attributed to the thin GaAsSb absorber\n(460 nm) used here and lackof any ARcoating. Therefore, theonly\nperformance limiting factor for the reported device is the bulk dark\ncurrent from the GaAsSb absorption region, which is 24× higher,\nbut even this compares favorably with the Hamamatsu G8931-20\nvariant. Comparison with the Excelitas APD is complicated by the\nfact that its dark current and F are provided only at M = 10, but\non most metrics, GaAsSb/AlGaAsSb compares favorably. Further\noptimization of the GaAsSb growth to reduce the dark currents\nto levels seen in InGaAs together with the use of an AR coating\nand a 2 µm thick GaAsSb absorber will improve the performance\nof this SACM APD signiﬁcantly. This would increase the QE\nat unity gain to 87% giving potentially a maximum multiplied\nQE of 24,186%. The capacitance is also expected to be almost\nhalf, and this should lead to a doubling of the RC-limited device\nbandwidth to 1.4 GHz. Cbd will also double if the total depletion\nwidth doubles, but at <24 mV/K, it is still > 4× better than these\ncommercial InGaAs APDs.\nIn summary, this demonstration of an RT, high gain, and\nextremely low excess noise GaAsSb/AlGaAsSb SACM APD on InP\nshows improved sensitivity over Si and state-of-the-art commercial\nAPDs for 1550 nm detection. The SACM APD growth and design\ncan be improved to reduce the bulk dark currents, increase the\nmultiplied QE with low excess noise, and extend the bandwidth\nfrom this initial demonstration. These characteristics will provide\nsigniﬁcant performance enhancements in lidar systems and other\napplications that require high sensitivity and fast response time\nAPDs.\n5. METHODS\nA. Material Growth\nA total of ﬁve p+−i−n+ samples and one SACM sample were\ngrownonsemi-insulatingInPsubstratesusingarandomalloy (RA)\ngrowth technique in a solid-state MBE reactor. All the materials\nwere grown as RAs. For group V cells, we used RIBER VAC 500\nand Veeco Mark V valved crackers for As and Sb, respectively.\nTo achieve very low background doping concentration for both\np+−i−n+ GaAsSb and AlGaAsSb, calibration runs were per-\nformed at various growth conditions such as growth rate, V/III\nbeam equivalent pressure (BEP) ratio, and growth temperature.\nMoredetailsonthegrowthcanbefoundelsewhere[6,7].\nTable 1.\nComparison of This Work with a Commercial, State-of-the-Art Device by Hamamatsu\na\nParameters\nExcelitas (C30662)\nHamamatsu (G8931-20)\nHamamatsu\n(G14858-0020AA)\nThis Work\n(GaAsSb/AlGaAsSb)\nDevice diameter\n200 µm\n200 µm\n200 µm\n200 µm\nSpectral range\n∼1.7 µm\n∼1.7 µm\n∼1.7 µm\n∼1.7 µm\nCapacitance at max depletion\n2.5 pF\n1.5 pF\n2 pF\n2 pF\nBreakdown voltage\n50 V\n55 V\n65 V\n70 V\nCbd\n140 mV/K\n110 mV/K\n100 mV/K\n11.83 mV/K\nBandwidth\n0.85 GHz\n0.9 GHz\n0.9 GHz\n0.7 GHz\nMax multiplication\n∼20\n∼30\n∼30\n∼278\nExcess noise at M = 25\n3.4 at M = 10\n∼13\n∼13\n∼2\nDark current at M = 25\n4.5 nA at M = 10\n2280 nA\n20 nA\n480 nA\naWhile the device in our work has signiﬁcantly greater gain and lower noise, further work is needed to reduce its dark current.\n",
+      "blocks": [
+        {
+          "bbox": [
+            55.183998107910156,
+            22.1792049407959,
+            555.975341796875,
+            32.14180374145508
+          ],
+          "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n152\n"
+        },
+        {
+          "bbox": [
+            45.207000732421875,
+            178.4606475830078,
+            567.915283203125,
+            221.3177032470703
+          ],
+          "text": "Fig. 5.\n(a) F at M = 10 as a function of multiplier thickness for various material systems on InP substrates: AlGaAsSb (this work), InP [4], InAlAs\n[37], AlAsSb [31,38], and AlInAsSb [32]. The blue ellipse contains materials without Sb, while the pink ellipse contains Sb bearing materials. (b) α/β\nratio at M = 1.1 versus spin–orbit energy for various material systems: GaN [39,40], GaP [41,42], InGaP [43,44], InP [25,45], AlxGa1−xAs [46–48], and\nGaAs1−xBix [35]. The spin–orbit energy of Al0.85GaAsSb was theoretically calculated using a 14-band k·p method in this work.\n"
+        },
+        {
+          "bbox": [
+            45.20698547363281,
+            245.5568084716797,
+            294.6108093261719,
+            569.5824584960938
+          ],
+          "text": "Table 1 compares our non-optimized GaAsSb/AlGaAsSb\nSACM APD to three commercially available, 200 µm diameter\nInGaAs APDs to benchmark the performance of our device. The\nHamamatsu G14858-0020AA is a low dark current design that\nwas recently released [5]. The 200 µm GaAsSb/AlGaAsSb SACM\nAPD (this work) is capable of an M that is ∼10× higher, an F\n(at M = 25) that is 6.5× lower, Cbd that is ∼10× lower, and a\nsimilar bandwidth. However,theQEoftheSACMAPD(21.35%)\nat the unity gain point is less than that of this Hamamatsu APD\n(∼65%), which can be attributed to the thin GaAsSb absorber\n(460 nm) used here and lackof any ARcoating. Therefore, theonly\nperformance limiting factor for the reported device is the bulk dark\ncurrent from the GaAsSb absorption region, which is 24× higher,\nbut even this compares favorably with the Hamamatsu G8931-20\nvariant. Comparison with the Excelitas APD is complicated by the\nfact that its dark current and F are provided only at M = 10, but\non most metrics, GaAsSb/AlGaAsSb compares favorably. Further\noptimization of the GaAsSb growth to reduce the dark currents\nto levels seen in InGaAs together with the use of an AR coating\nand a 2 µm thick GaAsSb absorber will improve the performance\nof this SACM APD signiﬁcantly. This would increase the QE\nat unity gain to 87% giving potentially a maximum multiplied\nQE of 24,186%. The capacitance is also expected to be almost\nhalf, and this should lead to a doubling of the RC-limited device\nbandwidth to 1.4 GHz. Cbd will also double if the total depletion\nwidth doubles, but at <24 mV/K, it is still > 4× better than these\ncommercial InGaAs APDs.\n"
+        },
+        {
+          "bbox": [
+            318.5160217285156,
+            245.55686950683594,
+            567.9199829101562,
+            375.3884582519531
+          ],
+          "text": "In summary, this demonstration of an RT, high gain, and\nextremely low excess noise GaAsSb/AlGaAsSb SACM APD on InP\nshows improved sensitivity over Si and state-of-the-art commercial\nAPDs for 1550 nm detection. The SACM APD growth and design\ncan be improved to reduce the bulk dark currents, increase the\nmultiplied QE with low excess noise, and extend the bandwidth\nfrom this initial demonstration. These characteristics will provide\nsigniﬁcant performance enhancements in lidar systems and other\napplications that require high sensitivity and fast response time\nAPDs.\n"
+        },
+        {
+          "bbox": [
+            318.5160217285156,
+            403.6932678222656,
+            384.7673034667969,
+            413.6558837890625
+          ],
+          "text": "5. METHODS\n"
+        },
+        {
+          "bbox": [
+            318.5160217285156,
+            420.534912109375,
+            404.58447265625,
+            429.5013122558594
+          ],
+          "text": "A. Material Growth\n"
+        },
+        {
+          "bbox": [
+            318.5159912109375,
+            434.54986572265625,
+            567.9201049804688,
+            567.9984741210938
+          ],
+          "text": "A total of ﬁve p+−i−n+ samples and one SACM sample were\ngrownonsemi-insulatingInPsubstratesusingarandomalloy (RA)\ngrowth technique in a solid-state MBE reactor. All the materials\nwere grown as RAs. For group V cells, we used RIBER VAC 500\nand Veeco Mark V valved crackers for As and Sb, respectively.\nTo achieve very low background doping concentration for both\np+−i−n+ GaAsSb and AlGaAsSb, calibration runs were per-\nformed at various growth conditions such as growth rate, V/III\nbeam equivalent pressure (BEP) ratio, and growth temperature.\nMoredetailsonthegrowthcanbefoundelsewhere[6,7].\n"
+        },
+        {
+          "bbox": [
+            55.751983642578125,
+            590.0194091796875,
+            465.49859619140625,
+            598.98583984375
+          ],
+          "text": "Table 1.\nComparison of This Work with a Commercial, State-of-the-Art Device by Hamamatsu\n"
+        },
+        {
+          "bbox": [
+            465.49798583984375,
+            586.938720703125,
+            468.92913818359375,
+            592.9163208007812
+          ],
+          "text": "a\n"
+        },
+        {
+          "bbox": [
+            55.005001068115234,
+            617.720703125,
+            359.45916748046875,
+            626.6871337890625
+          ],
+          "text": "Parameters\nExcelitas (C30662)\nHamamatsu (G8931-20)\n"
+        },
+        {
+          "bbox": [
+            378.5760192871094,
+            606.7616577148438,
+            447.348388671875,
+            626.6871337890625
+          ],
+          "text": "Hamamatsu\n(G14858-0020AA)\n"
+        },
+        {
+          "bbox": [
+            473.96600341796875,
+            606.7616577148438,
+            548.5216064453125,
+            626.6871337890625
+          ],
+          "text": "This Work\n(GaAsSb/AlGaAsSb)\n"
+        },
+        {
+          "bbox": [
+            54.96897506713867,
+            632.328369140625,
+            533.1326904296875,
+            729.4828491210938
+          ],
+          "text": "Device diameter\n200 µm\n200 µm\n200 µm\n200 µm\nSpectral range\n∼1.7 µm\n∼1.7 µm\n∼1.7 µm\n∼1.7 µm\nCapacitance at max depletion\n2.5 pF\n1.5 pF\n2 pF\n2 pF\nBreakdown voltage\n50 V\n55 V\n65 V\n70 V\nCbd\n140 mV/K\n110 mV/K\n100 mV/K\n11.83 mV/K\nBandwidth\n0.85 GHz\n0.9 GHz\n0.9 GHz\n0.7 GHz\nMax multiplication\n∼20\n∼30\n∼30\n∼278\nExcess noise at M = 25\n3.4 at M = 10\n∼13\n∼13\n∼2\nDark current at M = 25\n4.5 nA at M = 10\n2280 nA\n20 nA\n480 nA\n"
+        },
+        {
+          "bbox": [
+            63.472999572753906,
+            735.3012084960938,
+            438.5618896484375,
+            743.9359130859375
+          ],
+          "text": "aWhile the device in our work has signiﬁcantly greater gain and lower noise, further work is needed to reduce its dark current.\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 7,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n153\nB. Device Fabrication\nOptimizing the device fabrication process is important to achieve\nhigh gain and low noise SACM APDs. If the fabrication is not done\nwell, high leakage current and early edge breakdown prevent char-\nacterization of representative gain and noise of the APDs. For us\nto successfully perform the characterizations, iterative fabrication\nruns were carried out with characterization of current and noise\ncharacteristics to guide the optimization. The fabrication for the\nSACM APDs was done with conventional lithography and wet\netching processes to delineate a clear mesa shape of the devices, and\nthe surface was covered by SU-8 for passivation. Last, Ti/Au were\ndeposited on the top and bottom contact layers to make ohmic\ncontacts. The low series resistance for all devices was conﬁrmed by\nforward IV characteristics. More details on the fabrication can be\nfound elsewhere [6,7].\nC. IV and CV Measurements\nThe dark current–voltage measurements were performed with an\nHP4140B picoammeter and a probe station. CV measurements\nwere undertaken using an HP4275A LCR meter as a frequency of\n100 KHz. The depletion width and background doping concen-\ntration were determined with a static dielectric constant of 11.4 for\nAlGaAsSb and 14.1 forGaAsSb.\nD. Multiplication and Excess Noise\nA transimpedance-ampliﬁer-based circuit with a center frequency\nof 10 MHz and bandwidth of 4.2 MHz was used to determine the\nmultiplication and excess noise in these structures as described\nin Ref. [49]. Phase-sensitive detection was used to remove the\neffects of the DC dark leakage current. The measurement setup\nwas calibrated by using a reference device (SFH2701 Silicon PIN\nphotodiode) that operates with shot noise only. The measured\nnoise power of the device under test (DUT) was compared to the\nmeasured noise power of the reference device at a given photocur-\nrent to determine the excess noise factor. A Thorlabs ﬁber-coupled\nLED (M1450F1) with an emission peak at 1550 nm was used to\nilluminate the devices for multiplication and excess noise measure-\nments. The gain value of the GaAsSb/AlGaAsSb SACM at a given\nvoltage was determined by comparing the absolute photocurrent\nvalue to a GaAsSb p+−i−n+ diode of identical optical sensing area\natunity gain, correctingfordifferencesinphotonabsorption.\nE. Quantum Efficiency\nQE measurements are performed to study the optical properties\nof the SACM. A 100 W tungsten bulb source was focused into a\nmonochromator (IHR320). The output light from the monochro-\nmator was focused onto the DUT using optical lenses. The light\nwas modulated at 180 Hz by a mechanical chopper to remove\nany DC dark leakage current, and photocurrent was measured\nusing a lock-in ampliﬁer. The DUT was biased with a Keithley 236\nsource meter unit. A Thorlabs InGaAs photodiode (FD05D), with\nknown responsivity, was used as a reference sample to calculate the\nrelative power of the monochromatorateachwavelength.\nF. Bandwidth Measurements\nA CW optical signal from a 1.55 µm semiconductor laser was\npassed through a polarization controller and then modulated by a\nLiNbO3MZM.Abiaswasappliedtothemodulatoratthequadra-\nture point, and it was driven by a VNA. Then, the modulated\noptical signal was focused onto the SACM device via a lensed ﬁber,\nand a G-S probe collected the photo-response. The VNA using\na bias-tee measured the RF photo-response. More details can be\nfoundinRef.[28].\nFunding.\nDirected Energy-Joint Technology Ofﬁce (N00014-17-1-2440);\nEngineering and Physical Sciences Research Council (EP/R513313/1).\nAcknowledgment.\nThe work of Harry Lewis was supported in part by an\nEPSRC studentship. S.L. and H.J. designed the structures and performed material\ngrowth, fabrication, and preliminary device characterizations for all GaAsSb PINs,\nAlGaAsSb PINs, and SACM structures. X.J. and H.L. undertook IV, CV, QE,\nmultiplication, and excess noise for AlGaAsSb PINs and the SACM structure.\nY.L. carried out the IV, CV, and QE on GaAsSb PINs. B.G. was responsible for\nbandwidth measurement on the SACM structure. C.H.G. calculated spin–orbit\nenergy of AlGaAsSb using the 14-band k · p method. All authors discussed and\nanalyzed the results, and S.L., X.J., H.J., B.G., C.H.G., J.C.C., J.P.R.D., and S.K.\nwrote the manuscript. S.K. helped with the design and data analysis and supervised\nthe entire project. All authors reviewed and approved the manuscript.\nDisclosures.\nThe authors declare no conﬂicts of interest.\nData availability.\nThe data that support the plots within this paper and other\nﬁndings of this study are available from the corresponding author upon reasonable\nrequest.\nSupplemental document.\nSee Supplement 1 for supporting content.\n†These authors contributed equally to this paper.\nREFERENCES\n1. U. N. Singh, T. F. Refaat, S. Ismail, K. J. Davis, S. R. Kawa, R. T. Menzies,\nand M. Petros, “Feasibility study of a space-based high pulse energy\n2 µm CO2 IPDA lidars,” Appl. Opt. 56, 6531–6547 (2017).\n2. P. F. McManamon, Lidar Technologies and Systems (SPIE, 2019).\n3. R. McIntyre, “Multiplication noise in uniform avalanche diodes,” IEEE\nTrans. Electron Devices ED-13, 164–168 (1966).\n4. P. Yuan, C. C. Hansing, K. A. Anselm, C. V. Lenox, H. Nie, A. L. Holmes,\nJr., B. G. Streetman, and J. C. Campbell, “Impact ionization character-\nistics of III-V semiconductors for a wide range of multiplication region\nthicknesses,” IEEE J. Quantum Electron. 36, 198–204 (2000).\n5. “Hamamatsu product datasheet: InGaAs APD (G14858-0020AA),” 2019,\nhttps://www.hamamatsu.com/content/dam/hamamatsu-photonics/sit\nes/documents/99_SALES_LIBRARY/ssd/g14858-0020aa_kapd1068e.\npdf.\n6. S. Lee, S. H. Kodati, B. Guo, A. H. Jones, M. Schwartz, M. Winslow, C.\nH. Grein, T. J. Ronningen, J. C. Campbell, and S. Krishna, “Low noise\nAl0.85Ga0.15As0.56Sb0.44 avalanche photodiodes on InP substrates,”\nAppl. Phys. Lett. 118, 081106 (2021).\n7. S. Lee, B. Guo, S. H. Kodati, H. Jung, M. Schwartz, A. H. Jones,\nM. Winslow, C. H. Grein, T. J. Ronningen, J. C. Campbell, and S.\nKrishna, “Random alloy thick AlGaAsSb avalanche photodiodes on\nInP substrates,” Appl. Phys. Lett. 120, 071101 (2022).\n8. M. S. Park and J. H. Jang, “GaAs0.5Sb0.5 lattice matched to InP for\n1.55 µm photo-detection,” Electron. Lett. 44, 549 (2008).\n9. H. Inada, K. Miura, H. Mori, Y. Nagai, Y. Iguchi, and Y. Kawamura,\n“Uncooled SWIR InGaAs/GaAsSb type-II quantum well focal plane\narray,” Proc. SPIE 7660, 76603N (2010).\n10. Y. Cao, T. Osman, E. Clarke, P. K. Patil, J. S. Ng, and C. H. Tan, “A\nGaAsSb/AlGaAsSb avalanche photodiode with a very small temper-\nature coefficient of breakdown voltage,” J. Lightwave Technol. 40,\n4709–4713 (2022).\n11. Y. Xiao, Z. Li, and Z. S. Li, “Modeling of InGaAs/AlGaAsSb APDs with\nhigh gain-bandwidth product,” Proc. SPIE 11498, 114980R (2020).\n12. S. Xie, X. Zhou, S. Zhang, D. J. Thomson, X. Chen, G. T. Reed, J. S. Ng,\nand C. H. Tan, “InGaAs/AlGaAsSb avalanche photodiode with high gain-\nbandwidth product,” Opt. Express 24, 24242–24247 (2016).\n13. D. Hahn, O. Jaschinski, H.-H. Wehmann, A. Schlachetzki, and M. V.\nOrtenberg, “Electron-concentration dependence of absorption and\n",
+      "blocks": [
+        {
+          "bbox": [
+            55.183998107910156,
+            22.1792049407959,
+            555.975341796875,
+            32.14180374145508
+          ],
+          "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n153\n"
+        },
+        {
+          "bbox": [
+            45.20703125,
+            47.38885498046875,
+            143.05735778808594,
+            56.355255126953125
+          ],
+          "text": "B. Device Fabrication\n"
+        },
+        {
+          "bbox": [
+            45.20703125,
+            63.25480651855469,
+            294.6108703613281,
+            223.41650390625
+          ],
+          "text": "Optimizing the device fabrication process is important to achieve\nhigh gain and low noise SACM APDs. If the fabrication is not done\nwell, high leakage current and early edge breakdown prevent char-\nacterization of representative gain and noise of the APDs. For us\nto successfully perform the characterizations, iterative fabrication\nruns were carried out with characterization of current and noise\ncharacteristics to guide the optimization. The fabrication for the\nSACM APDs was done with conventional lithography and wet\netching processes to delineate a clear mesa shape of the devices, and\nthe surface was covered by SU-8 for passivation. Last, Ti/Au were\ndeposited on the top and bottom contact layers to make ohmic\ncontacts. The low series resistance for all devices was conﬁrmed by\nforward IV characteristics. More details on the fabrication can be\nfound elsewhere [6,7].\n"
+        },
+        {
+          "bbox": [
+            45.20703125,
+            241.70391845703125,
+            172.03677368164062,
+            250.67031860351562
+          ],
+          "text": "C. IV and CV Measurements\n"
+        },
+        {
+          "bbox": [
+            45.20703125,
+            257.5708923339844,
+            294.6008605957031,
+            325.30145263671875
+          ],
+          "text": "The dark current–voltage measurements were performed with an\nHP4140B picoammeter and a probe station. CV measurements\nwere undertaken using an HP4275A LCR meter as a frequency of\n100 KHz. The depletion width and background doping concen-\ntration were determined with a static dielectric constant of 11.4 for\nAlGaAsSb and 14.1 forGaAsSb.\n"
+        },
+        {
+          "bbox": [
+            45.20703125,
+            343.5898742675781,
+            202.58531188964844,
+            352.5562744140625
+          ],
+          "text": "D. Multiplication and Excess Noise\n"
+        },
+        {
+          "bbox": [
+            45.20703125,
+            359.455810546875,
+            294.60357666015625,
+            542.7243041992188
+          ],
+          "text": "A transimpedance-ampliﬁer-based circuit with a center frequency\nof 10 MHz and bandwidth of 4.2 MHz was used to determine the\nmultiplication and excess noise in these structures as described\nin Ref. [49]. Phase-sensitive detection was used to remove the\neffects of the DC dark leakage current. The measurement setup\nwas calibrated by using a reference device (SFH2701 Silicon PIN\nphotodiode) that operates with shot noise only. The measured\nnoise power of the device under test (DUT) was compared to the\nmeasured noise power of the reference device at a given photocur-\nrent to determine the excess noise factor. A Thorlabs ﬁber-coupled\nLED (M1450F1) with an emission peak at 1550 nm was used to\nilluminate the devices for multiplication and excess noise measure-\nments. The gain value of the GaAsSb/AlGaAsSb SACM at a given\nvoltage was determined by comparing the absolute photocurrent\nvalue to a GaAsSb p+−i−n+ diode of identical optical sensing area\natunity gain, correctingfordifferencesinphotonabsorption.\n"
+        },
+        {
+          "bbox": [
+            45.20703125,
+            561.0127563476562,
+            146.88601684570312,
+            569.9791259765625
+          ],
+          "text": "E. Quantum Efficiency\n"
+        },
+        {
+          "bbox": [
+            45.20703125,
+            576.8787231445312,
+            294.60089111328125,
+            690.8253173828125
+          ],
+          "text": "QE measurements are performed to study the optical properties\nof the SACM. A 100 W tungsten bulb source was focused into a\nmonochromator (IHR320). The output light from the monochro-\nmator was focused onto the DUT using optical lenses. The light\nwas modulated at 180 Hz by a mechanical chopper to remove\nany DC dark leakage current, and photocurrent was measured\nusing a lock-in ampliﬁer. The DUT was biased with a Keithley 236\nsource meter unit. A Thorlabs InGaAs photodiode (FD05D), with\nknown responsivity, was used as a reference sample to calculate the\nrelative power of the monochromatorateachwavelength.\n"
+        },
+        {
+          "bbox": [
+            45.20703125,
+            709.1127319335938,
+            174.30528259277344,
+            718.0791015625
+          ],
+          "text": "F. Bandwidth Measurements\n"
+        },
+        {
+          "bbox": [
+            45.20703125,
+            724.6420288085938,
+            294.6108093261719,
+            746.4953002929688
+          ],
+          "text": "A CW optical signal from a 1.55 µm semiconductor laser was\npassed through a polarization controller and then modulated by a\n"
+        },
+        {
+          "bbox": [
+            318.5160217285156,
+            47.11869812011719,
+            567.9199829101562,
+            115.0443115234375
+          ],
+          "text": "LiNbO3MZM.Abiaswasappliedtothemodulatoratthequadra-\nture point, and it was driven by a VNA. Then, the modulated\noptical signal was focused onto the SACM device via a lensed ﬁber,\nand a G-S probe collected the photo-response. The VNA using\na bias-tee measured the RF photo-response. More details can be\nfoundinRef.[28].\n"
+        },
+        {
+          "bbox": [
+            318.5160217285156,
+            123.35047912597656,
+            567.9169311523438,
+            141.70782470703125
+          ],
+          "text": "Funding.\nDirected Energy-Joint Technology Ofﬁce (N00014-17-1-2440);\nEngineering and Physical Sciences Research Council (EP/R513313/1).\n"
+        },
+        {
+          "bbox": [
+            318.5160217285156,
+            150.5094757080078,
+            567.917724609375,
+            258.5318603515625
+          ],
+          "text": "Acknowledgment.\nThe work of Harry Lewis was supported in part by an\nEPSRC studentship. S.L. and H.J. designed the structures and performed material\ngrowth, fabrication, and preliminary device characterizations for all GaAsSb PINs,\nAlGaAsSb PINs, and SACM structures. X.J. and H.L. undertook IV, CV, QE,\nmultiplication, and excess noise for AlGaAsSb PINs and the SACM structure.\nY.L. carried out the IV, CV, and QE on GaAsSb PINs. B.G. was responsible for\nbandwidth measurement on the SACM structure. C.H.G. calculated spin–orbit\nenergy of AlGaAsSb using the 14-band k · p method. All authors discussed and\nanalyzed the results, and S.L., X.J., H.J., B.G., C.H.G., J.C.C., J.P.R.D., and S.K.\nwrote the manuscript. S.K. helped with the design and data analysis and supervised\nthe entire project. All authors reviewed and approved the manuscript.\n"
+        },
+        {
+          "bbox": [
+            318.5160827636719,
+            267.33245849609375,
+            505.6305847167969,
+            275.72784423828125
+          ],
+          "text": "Disclosures.\nThe authors declare no conﬂicts of interest.\n"
+        },
+        {
+          "bbox": [
+            318.5160827636719,
+            284.5294494628906,
+            567.9164428710938,
+            312.849853515625
+          ],
+          "text": "Data availability.\nThe data that support the plots within this paper and other\nﬁndings of this study are available from the corresponding author upon reasonable\nrequest.\n"
+        },
+        {
+          "bbox": [
+            318.5160827636719,
+            321.6514587402344,
+            552.5508422851562,
+            330.0468444824219
+          ],
+          "text": "Supplemental document.\nSee Supplement 1 for supporting content.\n"
+        },
+        {
+          "bbox": [
+            318.5160827636719,
+            341.2305603027344,
+            465.4010009765625,
+            349.4738464355469
+          ],
+          "text": "†These authors contributed equally to this paper.\n"
+        },
+        {
+          "bbox": [
+            318.5160827636719,
+            369.64312744140625,
+            387.87567138671875,
+            379.6057434082031
+          ],
+          "text": "REFERENCES\n"
+        },
+        {
+          "bbox": [
+            318.51617431640625,
+            385.9477844238281,
+            567.9169921875,
+            745.6746826171875
+          ],
+          "text": "1. U. N. Singh, T. F. Refaat, S. Ismail, K. J. Davis, S. R. Kawa, R. T. Menzies,\nand M. Petros, “Feasibility study of a space-based high pulse energy\n2 µm CO2 IPDA lidars,” Appl. Opt. 56, 6531–6547 (2017).\n2. P. F. McManamon, Lidar Technologies and Systems (SPIE, 2019).\n3. R. McIntyre, “Multiplication noise in uniform avalanche diodes,” IEEE\nTrans. Electron Devices ED-13, 164–168 (1966).\n4. P. Yuan, C. C. Hansing, K. A. Anselm, C. V. Lenox, H. Nie, A. L. Holmes,\nJr., B. G. Streetman, and J. C. Campbell, “Impact ionization character-\nistics of III-V semiconductors for a wide range of multiplication region\nthicknesses,” IEEE J. Quantum Electron. 36, 198–204 (2000).\n5. “Hamamatsu product datasheet: InGaAs APD (G14858-0020AA),” 2019,\nhttps://www.hamamatsu.com/content/dam/hamamatsu-photonics/sit\nes/documents/99_SALES_LIBRARY/ssd/g14858-0020aa_kapd1068e.\npdf.\n6. S. Lee, S. H. Kodati, B. Guo, A. H. Jones, M. Schwartz, M. Winslow, C.\nH. Grein, T. J. Ronningen, J. C. Campbell, and S. Krishna, “Low noise\nAl0.85Ga0.15As0.56Sb0.44 avalanche photodiodes on InP substrates,”\nAppl. Phys. Lett. 118, 081106 (2021).\n7. S. Lee, B. Guo, S. H. Kodati, H. Jung, M. Schwartz, A. H. Jones,\nM. Winslow, C. H. Grein, T. J. Ronningen, J. C. Campbell, and S.\nKrishna, “Random alloy thick AlGaAsSb avalanche photodiodes on\nInP substrates,” Appl. Phys. Lett. 120, 071101 (2022).\n8. M. S. Park and J. H. Jang, “GaAs0.5Sb0.5 lattice matched to InP for\n1.55 µm photo-detection,” Electron. Lett. 44, 549 (2008).\n9. H. Inada, K. Miura, H. Mori, Y. Nagai, Y. Iguchi, and Y. Kawamura,\n“Uncooled SWIR InGaAs/GaAsSb type-II quantum well focal plane\narray,” Proc. SPIE 7660, 76603N (2010).\n10. Y. Cao, T. Osman, E. Clarke, P. K. Patil, J. S. Ng, and C. H. Tan, “A\nGaAsSb/AlGaAsSb avalanche photodiode with a very small temper-\nature coefficient of breakdown voltage,” J. Lightwave Technol. 40,\n4709–4713 (2022).\n11. Y. Xiao, Z. Li, and Z. S. Li, “Modeling of InGaAs/AlGaAsSb APDs with\nhigh gain-bandwidth product,” Proc. SPIE 11498, 114980R (2020).\n12. S. Xie, X. Zhou, S. Zhang, D. J. Thomson, X. Chen, G. T. Reed, J. S. Ng,\nand C. H. Tan, “InGaAs/AlGaAsSb avalanche photodiode with high gain-\nbandwidth product,” Opt. Express 24, 24242–24247 (2016).\n13. D. Hahn, O. Jaschinski, H.-H. Wehmann, A. Schlachetzki, and M. V.\nOrtenberg, “Electron-concentration dependence of absorption and\n"
+        }
+      ]
+    },
+    {
+      "pdfPage": 8,
+      "width": 612.0,
+      "height": 792.0,
+      "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n154\nrefraction in n-In0.53Ga0.47As near the band-edge,” J. Electron. Mater. 24,\n1357–1361 (1995).\n14. I. Vurgaftman and J. R. Meyer, “Band parameters for III–V compound\nsemiconductors and their alloys,” J. Appl. Phys. 89, 5815–5875 (2001).\n15. P. Delvin, H. M. Heravi, and J. C. Woolley, “Electron effective mass val-\nues in GaAsxSb1−x alloys,” Can. J. Phys. 59, 939–944 (1981).\n16. B. Guo, X. Jin, S. Lee, S. Z. Ahmed, A. H. Jones, X. Xue, B. Liang, H. I. J.\nLewis, S. H. Kodati, D. Chen, T. J. Ronningen, C. H. Grein, A. W. Ghosh,\nS. Krishna, J. P. R. David, and J. C. Campbell, “Impact ionization coeffi-\ncients of digital alloy and random alloy Al0.85Ga0.15As0.56Sb0.44 in a\nwide electric field range,” J. Lightwave Technol. 40, 4758–4764 (2022).\n17. D. S. Ong, A. H. Tan, K. Y. Choo, K. H. Yeoh, and J. P. R. David, “Weibull-\nFréchet random path length model for avalanche gain and noise in pho-\ntodiodes,” J. Phys. D 55, 065105 (2021).\n18. “Hamamatsu product datasheet: Si APD (S10341 series),” 2017,\nhttps://www.hamamatsu.com/resources/pdf/ssd/s10341_series_\nkapd1030e.pdf.\n19. D. S. Ong, K. F. Li, G. J. Rees, J. P. R. David, and P. N. Robson, “A simple\nmodel to determine multiplication and noise in avalanche photodiodes,”\nJ. Appl. Phys. 83, 3426–3428 (1998).\n20. M. J. Sun, K. H. Nichols, W. S. C. Chang, R. O. Gregory, F. J.\nRosenbaum, and C. M. Wolfe, “Gallium arsenide electroabsorption\navalanche photodiode waveguide detectors,” Appl. Opt. 17, 1568–1578\n(1978).\n21. T. E. V. Eck, L. M. Walpita, W. S. C. Chang, and H. H. Wieder, “Franz–\nKeldysh electrorefraction and electroabsorption in bulk InP and GaAs,”\nAppl. Phys. Lett. 48, 451–453 (1986).\n22. W. Weng, J. Larsson, J. Bood, M. Alden, and Z. Li, “Quantitative hydro-\ngen chloride detection in combustion environments using tunable diode\nlaser absorption spectroscopy with comprehensive investigation of hot\nwater interference,” Appl. Spectrosc. 76, 207–215 (2022).\n23. L. J. J. Tan, D. S. G. Ong, J. S. Ng, C. H. Tan, S. K. Jones, Y. Qian, and\nJ. P. R. David, “Temperature dependence of avalanche breakdown in InP\nand InAlAs,” IEEE J. Quantum Electron. 46, 1153–1157 (2010).\n24. D. J. Massey, J. P. R. David, and G. J. Rees, “Temperature dependence\nof impact ionization in submicrometer silicon devices,” IEEE Trans.\nElectron Devices 53, 2328–2334 (2006).\n25. X. Jin, S. Xie, B. Liang, X. Yi, H. Lewis, L. W. Lim, Y. Liu, B. K. Ng, D. L.\nHuffaker, C. H. Tan, D. S. Ong, and J. P. R. David, “Temperature depend-\nence of the impact ionization coefficients in AlAsSb lattice matched to\nInP,” IEEE J. Sel. Top. Quantum Electron. 28, 3801208 (2021).\n26. A. H. Jones, S. D. March, S. R. Bank, and J. C. Campbell, “Low-noise\nhigh-temperature AlInAsSb/GaSb avalanche photodiodes for 2-µm\napplications,” Nat. Photonics 14, 559–563 (2020).\n27. J. S. L. Ong, J. S. Ng, A. B. Krysa, and J. P. R. David, “Temperature\ndependence of avalanche multiplication and breakdown voltage in\nAl0.52In0.48P,” J. Appl. Phys. 115, 064507 (2014).\n28. D. Chen, K. Sun, Y. Shen, A. H. Jones, A. A. Dadey, B. Guo, J. A.\nMcArthur, S. R. Bank, and J. C. Campbell, “Frequency behavior of\nAlInAsSb nBn photodetectors and the development of an equivalent\ncircuit model,” Opt. Express 30, 25262–25276 (2022).\n29. S. Xie and C. H. Tan, “AlAsSb avalanche photodiodes with a sub-\nmV/K temperature coefficient of breakdown voltage,” IEEE J. Quantum\nElectron. 47, 1391–1395 (2011).\n30. B. Guo, S. Z. Ahmed, X. Xue, A.-K. Rockwell, J. Ha, S. Lee, B. Liang,\nA. H. Jones, J. A. McArthur, S. H. Kodati, T. J. Ronningen, S. Krishna,\nJ. S. Kim, S. R. Bank, A. W. Ghosh, and J. C. Campbell, “Temperature\ndependence of avalanche breakdown of AlGaAsSb and AlInAsSb\navalanche photodiodes,” J. Lightwave Technol. 40, 5934–5942 (2022).\n31. X. Yi, S. Xie, B. Liang, L. W. Lim, J. S. Cheong, M. C. Debnath, D. L.\nHuffaker, C. H. Tan, and J. P. R. David, “Extremely low excess noise\nand high sensitivity AlAs0.56Sb0.44 avalanche photodiodes,” Nat.\nPhotonics 13, 683–686 (2019).\n32. S. H. Kodati, S. Lee, B. Guo, A. H. Jones, M. Schwartz, M. Winslow, N.\nA. Pfiester, C. H. Grein, T. J. Ronningen, J. C. Campbell, and S. Krishna,\n“AlInAsSb avalanche photodiodes on InP substrates,” Appl. Phys. Lett.\n118, 091101 (2021).\n33. K. Alberi, O. D. Dubon, W. Walukiewicz, K. M. Yu, K. Bertulis, and A.\nKrotkus, “Valence band anticrossing in GaBixAs1−x,” Appl. Phys. Lett.\n91, 051909 (2007).\n34. I. H. O ˘guzman, Y. Wang, J. Kolník, and K. F. Brennan, “Theoretical study\nof hole initiated impact ionization in bulk silicon and GaAs using a wave-\nvector-dependent numerical transition rate formulation within an ensem-\nble Monte Carlo calculation,” J. Appl. Phys. 77, 225–232 (1995).\n35. Y. Liu, X. Yi, N. J. Bailey, Z. Zhou, T. B. O. Rockett, L. W. Lim, C. H. Tan, R.\nD. Richards, and J. P. R. David, “Valence band engineering of GaAsBi for\nlow noise avalanche photodiodes,” Nat. Commun. 12, 1–8 (2021).\n36. X. Yi, S. Xie, B. Liang, L. W. Lim, X. Zhou, M. C. Debnath, D. L. Huffaker,\nC. H. Tan, and J. P. R. David, “Demonstration of large ionization coeffi-\ncient ratio in AlAs0.56Sb0.44 lattice matched to InP,” Sci. Rep. 8, 9107\n(2018).\n37. Y. L. Goh, A. R. J. Marshall, D. J. Massey, J. S. Ng, C. H. Tan, M.\nHopkinson, J. P. R. David, S. K. Jones, C. C. Button, and S. M. Pinches,\n“Excess avalanche noise in In0.52Al0.48As,” IEEE J. Quantum Electron.\n43, 503–507 (2007).\n38. J. Xie, S. Xie, R. C. Tozer, and C. H. Tan, “Excess noise characteristics of\nthin AlAsSb APDs,” IEEE Trans. Electron Devices 59, 1475–1479 (2012).\n39. L. Cao, J. Wang, G. Harden, H. Ye, R. Stillwell, A. J. Hoffman, and P. Fay,\n“Experimental characterization of impact ionization coefficients for elec-\ntrons and holes in GaN grown on bulk GaN substrates,” Appl. Phys. Lett.\n112, 262103 (2018).\n40. A. Wolos, Z. Wilamowski, C. Skierbiszewski, A. Drabinska, B. Lucznik, I.\nGrzegory, and S. Porowski, “Electron spin resonance and Rashba field in\nGaN-based materials,” Physica B 406, 2548–2554 (2011).\n41. R. A. Logan and A. G. Chynoweth, “Charge multiplication in GaP p-n\njunctions,” J. Appl. Phys. 33, 1649–1654 (1962).\n42. S. E. Stokowski and D. D. Sell, “Reflectivity and (dR/dE)/R of GaP\nbetween 2.5 and 6.0 eV,” Phys. Rev. B. 5, 1636 (1972).\n43. C. H. Tan, R. Ghin, J. P. R. David, G. J. Rees, and M. Hopkinson, “The\neffect of dead space on gain and excess noise in In0.48Ga0.52P p+in+\ndiodes,” Semicond. Sci. Technol. 18, 803 (2003).\n44. R. G. Alonso, A. Mascarenhas, S. Froyen, G. S. Horner, K. Bertness,\nand J. M. Olson, “Polarized piezomodulated reflectance study of spon-\ntaneous ordering in GaInP2,” Solid State Commun. 85, 1021–1024\n(1993).\n45. J. Peretti, H.-J. Drouhin, D. Paget, and A. Mircéa, “Band structure of\nindium phosphide from near-band-gap photoemission,” Phys. Rev. B\n44, 7999 (1991).\n46. M. Levinshtein, Handbook Series on Semiconductor Parameters (World\nScientific, 1997), Vol. 1.\n47. S. A. Plimmer, J. P. R. David, G. J. Rees, and P. N. Robson, “Ionization\ncoefficients in AlxGa1−xAs (x = 0-0.60),” Semicond. Sci. Technol. 15, 692\n(2000).\n48. B. K. Ng, J. P. R. David, S. A. Plimmer, G. J. Rees, R. C. Tozer, M.\nHopkinson, and G. Hill, “Avalanche multiplication characteristics of\nAl0.8Ga0.2As diodes,” IEEE Trans. Electron Devices 48, 2198–2204\n(2001).\n49. K. S. Lau, C. H. Tan, B. K. Ng, K. F. Li, R. C. Tozer, J. P. R. David, and G.\nJ. Rees, “Excess noise measurement in avalanche photodiodes using\na transimpedance amplifier front-end,” Meas. Sci. Technol. 17, 1941\n(2006).\n",
+      "blocks": [
+        {
+          "bbox": [
+            55.183998107910156,
+            22.1792049407959,
+            555.975341796875,
+            32.14180374145508
+          ],
+          "text": "Research Article\nVol. 10, No. 2 / February 2023 / Optica\n154\n"
+        },
+        {
+          "bbox": [
+            45.20702362060547,
+            48.74932098388672,
+            294.6087951660156,
+            624.130859375
+          ],
+          "text": "refraction in n-In0.53Ga0.47As near the band-edge,” J. Electron. Mater. 24,\n1357–1361 (1995).\n14. I. Vurgaftman and J. R. Meyer, “Band parameters for III–V compound\nsemiconductors and their alloys,” J. Appl. Phys. 89, 5815–5875 (2001).\n15. P. Delvin, H. M. Heravi, and J. C. Woolley, “Electron effective mass val-\nues in GaAsxSb1−x alloys,” Can. J. Phys. 59, 939–944 (1981).\n16. B. Guo, X. Jin, S. Lee, S. Z. Ahmed, A. H. Jones, X. Xue, B. Liang, H. I. J.\nLewis, S. H. Kodati, D. Chen, T. J. Ronningen, C. H. Grein, A. W. Ghosh,\nS. Krishna, J. P. R. David, and J. C. Campbell, “Impact ionization coeffi-\ncients of digital alloy and random alloy Al0.85Ga0.15As0.56Sb0.44 in a\nwide electric field range,” J. Lightwave Technol. 40, 4758–4764 (2022).\n17. D. S. Ong, A. H. Tan, K. Y. Choo, K. H. Yeoh, and J. P. R. David, “Weibull-\nFréchet random path length model for avalanche gain and noise in pho-\ntodiodes,” J. Phys. D 55, 065105 (2021).\n18. “Hamamatsu product datasheet: Si APD (S10341 series),” 2017,\nhttps://www.hamamatsu.com/resources/pdf/ssd/s10341_series_\nkapd1030e.pdf.\n19. D. S. Ong, K. F. Li, G. J. Rees, J. P. R. David, and P. N. Robson, “A simple\nmodel to determine multiplication and noise in avalanche photodiodes,”\nJ. Appl. Phys. 83, 3426–3428 (1998).\n20. M. J. Sun, K. H. Nichols, W. S. C. Chang, R. O. Gregory, F. J.\nRosenbaum, and C. M. Wolfe, “Gallium arsenide electroabsorption\navalanche photodiode waveguide detectors,” Appl. Opt. 17, 1568–1578\n(1978).\n21. T. E. V. Eck, L. M. Walpita, W. S. C. Chang, and H. H. Wieder, “Franz–\nKeldysh electrorefraction and electroabsorption in bulk InP and GaAs,”\nAppl. Phys. Lett. 48, 451–453 (1986).\n22. W. Weng, J. Larsson, J. Bood, M. Alden, and Z. Li, “Quantitative hydro-\ngen chloride detection in combustion environments using tunable diode\nlaser absorption spectroscopy with comprehensive investigation of hot\nwater interference,” Appl. Spectrosc. 76, 207–215 (2022).\n23. L. J. J. Tan, D. S. G. Ong, J. S. Ng, C. H. Tan, S. K. Jones, Y. Qian, and\nJ. P. R. David, “Temperature dependence of avalanche breakdown in InP\nand InAlAs,” IEEE J. Quantum Electron. 46, 1153–1157 (2010).\n24. D. J. Massey, J. P. R. David, and G. J. Rees, “Temperature dependence\nof impact ionization in submicrometer silicon devices,” IEEE Trans.\nElectron Devices 53, 2328–2334 (2006).\n25. X. Jin, S. Xie, B. Liang, X. Yi, H. Lewis, L. W. Lim, Y. Liu, B. K. Ng, D. L.\nHuffaker, C. H. Tan, D. S. Ong, and J. P. R. David, “Temperature depend-\nence of the impact ionization coefficients in AlAsSb lattice matched to\nInP,” IEEE J. Sel. Top. Quantum Electron. 28, 3801208 (2021).\n26. A. H. Jones, S. D. March, S. R. Bank, and J. C. Campbell, “Low-noise\nhigh-temperature AlInAsSb/GaSb avalanche photodiodes for 2-µm\napplications,” Nat. Photonics 14, 559–563 (2020).\n27. J. S. L. Ong, J. S. Ng, A. B. Krysa, and J. P. R. David, “Temperature\ndependence of avalanche multiplication and breakdown voltage in\nAl0.52In0.48P,” J. Appl. Phys. 115, 064507 (2014).\n28. D. Chen, K. Sun, Y. Shen, A. H. Jones, A. A. Dadey, B. Guo, J. A.\nMcArthur, S. R. Bank, and J. C. Campbell, “Frequency behavior of\nAlInAsSb nBn photodetectors and the development of an equivalent\ncircuit model,” Opt. Express 30, 25262–25276 (2022).\n29. S. Xie and C. H. Tan, “AlAsSb avalanche photodiodes with a sub-\nmV/K temperature coefficient of breakdown voltage,” IEEE J. Quantum\nElectron. 47, 1391–1395 (2011).\n30. B. Guo, S. Z. Ahmed, X. Xue, A.-K. Rockwell, J. Ha, S. Lee, B. Liang,\nA. H. Jones, J. A. McArthur, S. H. Kodati, T. J. Ronningen, S. Krishna,\nJ. S. Kim, S. R. Bank, A. W. Ghosh, and J. C. Campbell, “Temperature\ndependence of avalanche breakdown of AlGaAsSb and AlInAsSb\navalanche photodiodes,” J. Lightwave Technol. 40, 5934–5942 (2022).\n31. X. Yi, S. Xie, B. Liang, L. W. Lim, J. S. Cheong, M. C. Debnath, D. L.\nHuffaker, C. H. Tan, and J. P. R. David, “Extremely low excess noise\n"
+        },
+        {
+          "bbox": [
+            318.5159912109375,
+            48.78887176513672,
+            567.9193725585938,
+            614.6668701171875
+          ],
+          "text": "and high sensitivity AlAs0.56Sb0.44 avalanche photodiodes,” Nat.\nPhotonics 13, 683–686 (2019).\n32. S. H. Kodati, S. Lee, B. Guo, A. H. Jones, M. Schwartz, M. Winslow, N.\nA. Pfiester, C. H. Grein, T. J. Ronningen, J. C. Campbell, and S. Krishna,\n“AlInAsSb avalanche photodiodes on InP substrates,” Appl. Phys. Lett.\n118, 091101 (2021).\n33. K. Alberi, O. D. Dubon, W. Walukiewicz, K. M. Yu, K. Bertulis, and A.\nKrotkus, “Valence band anticrossing in GaBixAs1−x,” Appl. Phys. Lett.\n91, 051909 (2007).\n34. I. H. O ˘guzman, Y. Wang, J. Kolník, and K. F. Brennan, “Theoretical study\nof hole initiated impact ionization in bulk silicon and GaAs using a wave-\nvector-dependent numerical transition rate formulation within an ensem-\nble Monte Carlo calculation,” J. Appl. Phys. 77, 225–232 (1995).\n35. Y. Liu, X. Yi, N. J. Bailey, Z. Zhou, T. B. O. Rockett, L. W. Lim, C. H. Tan, R.\nD. Richards, and J. P. R. David, “Valence band engineering of GaAsBi for\nlow noise avalanche photodiodes,” Nat. Commun. 12, 1–8 (2021).\n36. X. Yi, S. Xie, B. Liang, L. W. Lim, X. Zhou, M. C. Debnath, D. L. Huffaker,\nC. H. Tan, and J. P. R. David, “Demonstration of large ionization coeffi-\ncient ratio in AlAs0.56Sb0.44 lattice matched to InP,” Sci. Rep. 8, 9107\n(2018).\n37. Y. L. Goh, A. R. J. Marshall, D. J. Massey, J. S. Ng, C. H. Tan, M.\nHopkinson, J. P. R. David, S. K. Jones, C. C. Button, and S. M. Pinches,\n“Excess avalanche noise in In0.52Al0.48As,” IEEE J. Quantum Electron.\n43, 503–507 (2007).\n38. J. Xie, S. Xie, R. C. Tozer, and C. H. Tan, “Excess noise characteristics of\nthin AlAsSb APDs,” IEEE Trans. Electron Devices 59, 1475–1479 (2012).\n39. L. Cao, J. Wang, G. Harden, H. Ye, R. Stillwell, A. J. Hoffman, and P. Fay,\n“Experimental characterization of impact ionization coefficients for elec-\ntrons and holes in GaN grown on bulk GaN substrates,” Appl. Phys. Lett.\n112, 262103 (2018).\n40. A. Wolos, Z. Wilamowski, C. Skierbiszewski, A. Drabinska, B. Lucznik, I.\nGrzegory, and S. Porowski, “Electron spin resonance and Rashba field in\nGaN-based materials,” Physica B 406, 2548–2554 (2011).\n41. R. A. Logan and A. G. Chynoweth, “Charge multiplication in GaP p-n\njunctions,” J. Appl. Phys. 33, 1649–1654 (1962).\n42. S. E. Stokowski and D. D. Sell, “Reflectivity and (dR/dE)/R of GaP\nbetween 2.5 and 6.0 eV,” Phys. Rev. B. 5, 1636 (1972).\n43. C. H. Tan, R. Ghin, J. P. R. David, G. J. Rees, and M. Hopkinson, “The\neffect of dead space on gain and excess noise in In0.48Ga0.52P p+in+\ndiodes,” Semicond. Sci. Technol. 18, 803 (2003).\n44. R. G. Alonso, A. Mascarenhas, S. Froyen, G. S. Horner, K. Bertness,\nand J. M. Olson, “Polarized piezomodulated reflectance study of spon-\ntaneous ordering in GaInP2,” Solid State Commun. 85, 1021–1024\n(1993).\n45. J. Peretti, H.-J. Drouhin, D. Paget, and A. Mircéa, “Band structure of\nindium phosphide from near-band-gap photoemission,” Phys. Rev. B\n44, 7999 (1991).\n46. M. Levinshtein, Handbook Series on Semiconductor Parameters (World\nScientific, 1997), Vol. 1.\n47. S. A. Plimmer, J. P. R. David, G. J. Rees, and P. N. Robson, “Ionization\ncoefficients in AlxGa1−xAs (x = 0-0.60),” Semicond. Sci. Technol. 15, 692\n(2000).\n48. B. K. Ng, J. P. R. David, S. A. Plimmer, G. J. Rees, R. C. Tozer, M.\nHopkinson, and G. Hill, “Avalanche multiplication characteristics of\nAl0.8Ga0.2As diodes,” IEEE Trans. Electron Devices 48, 2198–2204\n(2001).\n49. K. S. Lau, C. H. Tan, B. K. Ng, K. F. Li, R. C. Tozer, J. P. R. David, and G.\nJ. Rees, “Excess noise measurement in avalanche photodiodes using\na transimpedance amplifier front-end,” Meas. Sci. Technol. 17, 1941\n(2006).\n"
+        }
+      ]
+    }
+  ]
+}

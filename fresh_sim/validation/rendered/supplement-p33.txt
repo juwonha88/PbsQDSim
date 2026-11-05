@@ -1,0 +1,56 @@
+hopped across the CQD layer. To assess the relative contributions of charge multiplication and charge
+
+hopping in the entire CQD layer, a simplified model is formulated. The phenomenon of avalanche is
+
+driven by impact ionization, whose coefficients are proportional to the event of charged defect
+
+generation (∝exp (−𝐸𝑡ℎ)) as illustrated in Figure 3b and thus often empirically modeled in an
+
+exponential function36,37. We addressed the intrinsic resistivity of CQD as an effective particle
+
+coefficient (𝑎𝑖) extracted from the DFT calculation. Because the intrinsic resistance of CQDs affects
+
+electron collisions at CQD surfaces, this 𝑎𝑖 should be incorporated into the multiplication factor M
+
+using the following empirical model38:
+
+                                                      𝑉𝐵𝑅         ,              𝑀= [𝑎𝑖exp(−𝐸𝑡ℎ) ] ∙                                                      (1−(1/𝑉𝐵𝑅)𝑚)
+
+where 𝐸𝑡ℎ  is the threshold energy for charge multiplication, 𝑉𝐵𝑅  is the breakdown voltage, and 𝑚
+
+is an empirical exponent that reflects the electrostatic interactions between adjacent CQDs
+
+(Supplementary Fig. 16a)39. Therefore, both 𝑎𝑖 and 𝑚 elucidate the comprehensive resistance
+
+characteristics of the CQDs.
+
+
+  The hopping process between neighboring CQDs can be described using the variable-range
+
+hopping, which describes the carrier transport in disordered semiconductors, and the hopping
+
+probability (P) is given by
+
+                                    𝑊    ,                𝑃= exp(−𝑎𝑛𝑑𝐷𝑡𝑜𝐷) ∙exp (−                                                       𝑘𝑇)
+
+where 𝑎𝑛  is a localization coefficient, which indicates the localization strength of electrons at CQD
+
+surfaces. The localization coefficient is calculated using the inverse participation ratio with the
+
+normalized volume charge (Supplementary Fig. 14) relative to the center of mass (COM) of the
+
+ligands (𝑥0, 𝑦0, 𝑧0). The charge density in the interface region is first normalized, 𝜌𝑛𝑜𝑟𝑚(𝑥, 𝑦, 𝑧) =
+
+  𝜌(𝑥,𝑦,𝑧)
+                 , where 𝜌(𝑖, 𝑗, 𝑘) is the charge density at grid point  (𝑖, 𝑗, 𝑘). In the supercell used in
+∑ 𝑖,𝑗,𝑘 𝜌(𝑖,𝑗,𝑘)
+
+Supplementary Fig. 14, there are two ligands, so the net charge density sums up to 0.5 for each ligand.
+
+Then the measure of localization is calculated as an inverse participation ratio considering the
+
+distance from COM:
+
+
+
+                                            32

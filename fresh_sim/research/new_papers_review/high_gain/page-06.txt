@@ -1,0 +1,113 @@
+Research Article
+Vol. 10, No. 2 / February 2023 / Optica
+152
+Fig. 5.
+(a) F at M = 10 as a function of multiplier thickness for various material systems on InP substrates: AlGaAsSb (this work), InP [4], InAlAs
+[37], AlAsSb [31,38], and AlInAsSb [32]. The blue ellipse contains materials without Sb, while the pink ellipse contains Sb bearing materials. (b) α/β
+ratio at M = 1.1 versus spin–orbit energy for various material systems: GaN [39,40], GaP [41,42], InGaP [43,44], InP [25,45], AlxGa1−xAs [46–48], and
+GaAs1−xBix [35]. The spin–orbit energy of Al0.85GaAsSb was theoretically calculated using a 14-band k·p method in this work.
+Table 1 compares our non-optimized GaAsSb/AlGaAsSb
+SACM APD to three commercially available, 200 µm diameter
+InGaAs APDs to benchmark the performance of our device. The
+Hamamatsu G14858-0020AA is a low dark current design that
+was recently released [5]. The 200 µm GaAsSb/AlGaAsSb SACM
+APD (this work) is capable of an M that is ∼10× higher, an F
+(at M = 25) that is 6.5× lower, Cbd that is ∼10× lower, and a
+similar bandwidth. However,theQEoftheSACMAPD(21.35%)
+at the unity gain point is less than that of this Hamamatsu APD
+(∼65%), which can be attributed to the thin GaAsSb absorber
+(460 nm) used here and lackof any ARcoating. Therefore, theonly
+performance limiting factor for the reported device is the bulk dark
+current from the GaAsSb absorption region, which is 24× higher,
+but even this compares favorably with the Hamamatsu G8931-20
+variant. Comparison with the Excelitas APD is complicated by the
+fact that its dark current and F are provided only at M = 10, but
+on most metrics, GaAsSb/AlGaAsSb compares favorably. Further
+optimization of the GaAsSb growth to reduce the dark currents
+to levels seen in InGaAs together with the use of an AR coating
+and a 2 µm thick GaAsSb absorber will improve the performance
+of this SACM APD signiﬁcantly. This would increase the QE
+at unity gain to 87% giving potentially a maximum multiplied
+QE of 24,186%. The capacitance is also expected to be almost
+half, and this should lead to a doubling of the RC-limited device
+bandwidth to 1.4 GHz. Cbd will also double if the total depletion
+width doubles, but at <24 mV/K, it is still > 4× better than these
+commercial InGaAs APDs.
+In summary, this demonstration of an RT, high gain, and
+extremely low excess noise GaAsSb/AlGaAsSb SACM APD on InP
+shows improved sensitivity over Si and state-of-the-art commercial
+APDs for 1550 nm detection. The SACM APD growth and design
+can be improved to reduce the bulk dark currents, increase the
+multiplied QE with low excess noise, and extend the bandwidth
+from this initial demonstration. These characteristics will provide
+signiﬁcant performance enhancements in lidar systems and other
+applications that require high sensitivity and fast response time
+APDs.
+5. METHODS
+A. Material Growth
+A total of ﬁve p+−i−n+ samples and one SACM sample were
+grownonsemi-insulatingInPsubstratesusingarandomalloy (RA)
+growth technique in a solid-state MBE reactor. All the materials
+were grown as RAs. For group V cells, we used RIBER VAC 500
+and Veeco Mark V valved crackers for As and Sb, respectively.
+To achieve very low background doping concentration for both
+p+−i−n+ GaAsSb and AlGaAsSb, calibration runs were per-
+formed at various growth conditions such as growth rate, V/III
+beam equivalent pressure (BEP) ratio, and growth temperature.
+Moredetailsonthegrowthcanbefoundelsewhere[6,7].
+Table 1.
+Comparison of This Work with a Commercial, State-of-the-Art Device by Hamamatsu
+a
+Parameters
+Excelitas (C30662)
+Hamamatsu (G8931-20)
+Hamamatsu
+(G14858-0020AA)
+This Work
+(GaAsSb/AlGaAsSb)
+Device diameter
+200 µm
+200 µm
+200 µm
+200 µm
+Spectral range
+∼1.7 µm
+∼1.7 µm
+∼1.7 µm
+∼1.7 µm
+Capacitance at max depletion
+2.5 pF
+1.5 pF
+2 pF
+2 pF
+Breakdown voltage
+50 V
+55 V
+65 V
+70 V
+Cbd
+140 mV/K
+110 mV/K
+100 mV/K
+11.83 mV/K
+Bandwidth
+0.85 GHz
+0.9 GHz
+0.9 GHz
+0.7 GHz
+Max multiplication
+∼20
+∼30
+∼30
+∼278
+Excess noise at M = 25
+3.4 at M = 10
+∼13
+∼13
+∼2
+Dark current at M = 25
+4.5 nA at M = 10
+2280 nA
+20 nA
+480 nA
+aWhile the device in our work has signiﬁcantly greater gain and lower noise, further work is needed to reduce its dark current.

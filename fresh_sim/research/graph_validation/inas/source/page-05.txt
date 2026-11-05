@@ -1,0 +1,66 @@
+MARSHALL et al.: IMPACT IONIZATION IN InAs ELECTRON AVALANCHE PHOTODIODES                                                          2635
+
+
+
+Carriers moving in the wider bandgap materials currently used
+in APDs experience much higher scattering rates, which means
+that higher electric ﬁelds are required to initiate avalanche
+multiplication. Hence, the presence of avalanche multiplication
+at low electric ﬁelds  is a further clear distinction between
+the emerging narrow bandgap e-APDs and established wider
+bandgap APDs.
+   It is clear that impact ionization of electrons from within the
+Γ valley does occur in InAs and aided by the low scattering
+rates  it does so even at very low electric ﬁelds. Although
+it would be simple to consider that all impact ionization of
+electrons was initiated from within the Γ valley, this appears
+unlikely. The ionization threshold appears to be soft and the
+ionization rate limited at the lower energies in excess of  it.
+It is considered inevitable that some electrons will leave the    Fig. 7.  Comparison between the excess noise approaching Fe measured
+                                                                  on P3 diodes with radii of 50-μm (▲) and 100-μm (■) and excess noise
+conﬁnes of the Γ valley in the practical devices characterized.    characteristics measured on InAlAs (▽) [20] and HgCdTe (◦) [5] diodes. Also
+Hence, a multivalley Monte Carlo model will be needed to   shown are the excess noise characteristics modeled by Saleh et al. [24] for ﬁxed
+faithfully model the nonlocal nature of impact ionization in    ratios of αd (dashed black lines) and reference lines from the local model [2]
+                                                                                     for k = 0, 0.1, 0.2, and 1.
+InAs; however, it is likely that only the ﬁrst conduction band
+needs to be considered.
+  Due to β being approximately zero,  it is noted that the   ionization deadspace neglected by the local model. Deadspace
+impulse response duration for InAs e-APDs should be no    is described by various authors as either the distance travelled
+greater than the sum of one transit time for electrons and one  by a carrier while it attains the ionization threshold energy or
+transit time for holes. This should make operation at high bit   the distance travelled by a carrier while its energy rises into
+rates possible, even with wide depletion regions such as those   equilibrium with the electric ﬁeld. Both descriptions attempt
+characterized in this paper. Based on the saturated electron drift   to address the reality that a carrier’s ionization probability
+velocity modeled by Satyanadh et al. [21] and the saturated   does not become a nonzero function, described by its nonlocal
+hole drift velocity of In0.53Ga0.47As, the maximum bit rate   ionization coefﬁcient, until it has travelled some distance. It
+achievable without intersymbol interference can be estimated.    is simplest to consider that  it travels this distance with an
+It is concluded that an InAs p-i-n diode with a 2.5-μm-wide   ionization probability of zero, leading to the ﬁrst description.
+intrinsic region could support bit rates up to ∼20 Gb/s. Fur-   However, more accurately, its ionization probability is only zero
+thermore, with β ∼0, the impulse response duration should   for part of the distance, before rising over the remainder of
+be independent of gain. The resulting absence of a classical   the distance, to reach that described by the nonlocal ionization
+gain-bandwidth product limit should make it possible to exploit   coefﬁcient. The effect of this deadspace  is to increase the
+much higher gains in thicker devices at bit rates only limited by   degree of determinism in the spatial distribution of impact
+the same double transit time constraint.                           ionization events, which, in turn, reduces the ﬂuctuations in the
+                                                                  multiplication experienced by individual carriers and, hence,
+                                                                 the noise. In the limiting case where carriers traverse zero
+B. Excess Noise Characteristics
+                                                                  ionization probability deadspaces between delta function ion-
+  The multiplication dependence of an e-APDs excess noise   ization probability functions, the increased order reduces the
+factor is also fundamentally different from that of conventional   excess noise factor to a value of unity. The nonlocal nature of
+APDs. The excess noise characteristic of an InAlAs APD   impact ionization is usually only found to become signiﬁcant
+shown in Fig. 7 is representative of the current state of the art  when an APD’s multiplication region width is in the order
+telecommunication APDs. In such APDs, the excess noise fac-   of hundreds of nanometers or less [23]. However, there is no
+tor continues to rise as multiplication increases, as is expected   theoretical reason why deadspace cannot be signiﬁcant in APDs
+whenever k > 0. Besides the new results for InAs APDs, the   with thicker multiplication regions.
+only published excess noise results less than or equal to the    The parameters αd or βd give a measure of the proportion
+local model’s prediction for k = 0 come from HgCdTe. One   of the respective overall ionization path lengths α−1 and β−1
+such result from an APD with a cutoff wavelength of 2.2-μm is   occupied by the deadspace. The value of these parameters
+shown in Fig. 7. It is noted that the excess noise characteristic   can range between zero and unity; the higher their value, the
+modeled by Satyanadh et al. for InAs APDs lies above the  more deterministic the ionization path lengths of the individual
+prediction for k = 0. However, for their mixed injection case,   carriers. Saleh et al. [24] modeled the excess noise character-
+F > Fe would be expected; hence, the excess noise modeled    istics for two constant values of αd, when β = 0, as shown in
+is actually very low given the mixed primary photocurrent and   Fig. 7. This shows that even when αd = 0.1, the increased de-
+broadly supportive of the new experimental results.             terminism suppresses the excess noise signiﬁcantly. In reality, a
+  To explain excess noise factors tending toward values below   constant value of αd is not expected since α and d have different
+2, such as those measured on InAs p-i-n diodes under the purest   dependencies on electric ﬁeld. These dependencies will lead
+electron injection, it is necessary to consider the inﬂuence of   to αd increasing with increasing electric ﬁeld and increasing
+          Authorized licensed use limited to: POSTECH Library. Downloaded on November 03,2026 at 05:13:04 UTC from IEEE Xplore. Restrictions apply.

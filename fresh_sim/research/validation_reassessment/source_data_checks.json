@@ -1,0 +1,147 @@
+{
+  "sourceWorkbooksUnchanged": [
+    {
+      "file": "C:\\Users\\juwon\\Desktop\\dft\\검증용 논문과 데이터\\41565_2024_1831_MOESM2_ESM (1) (1).xlsx",
+      "sha256": "95cb8a143e6ced84f2d2914dbd16f0de5d5ee95be9a9c0d6fb5dcb3d3acccff9",
+      "sheets": 3,
+      "formulaCells": 0
+    },
+    {
+      "file": "C:\\Users\\juwon\\Desktop\\dft\\검증용 논문과 데이터\\41565_2024_1831_MOESM3_ESM (1).xlsx",
+      "sha256": "7f18cde9099a6110e4e2944d41f66dcdbcec3b553c63422a1a38404a0efb4974",
+      "sheets": 7,
+      "formulaCells": 0
+    },
+    {
+      "file": "C:\\Users\\juwon\\Desktop\\dft\\검증용 논문과 데이터\\41565_2024_1831_MOESM4_ESM (1).xlsx",
+      "sha256": "aeea73c376a252237409681a8f3ad332477b4f7135d7b7f94338b4cfe5d5be62",
+      "sheets": 3,
+      "formulaCells": 0
+    },
+    {
+      "file": "C:\\Users\\juwon\\Desktop\\dft\\검증용 논문과 데이터\\41565_2024_1831_MOESM5_ESM (1) (1).xlsx",
+      "sha256": "89f47fae389df84165d90af6c54d3b1defed7c779f2e96fd2cda24dbfb01799e",
+      "sheets": 6,
+      "formulaCells": 0
+    }
+  ],
+  "sourceMComparison": [
+    {
+      "sample": "EthaneDT",
+      "worksheet": "Fig.3d",
+      "sourceMCell": "C5",
+      "workbookM": 1.364,
+      "literalPrintedM": 1.066586719806489,
+      "relativeDifference": -0.2180449268280874,
+      "worksheetEthCell": "C5",
+      "workbookEthMeV": 437,
+      "note": "Literal numerical substitution only; units/normalization in exp(-Eth) remain ambiguous. This is not an implemented material law."
+    },
+    {
+      "sample": "PropaneDT",
+      "worksheet": "Fig.3d",
+      "sourceMCell": "C6",
+      "workbookM": 2.366,
+      "literalPrintedM": 2.2133305250038218,
+      "relativeDifference": -0.06452640532382858,
+      "worksheetEthCell": "C6",
+      "workbookEthMeV": 224,
+      "note": "Literal numerical substitution only; units/normalization in exp(-Eth) remain ambiguous. This is not an implemented material law."
+    },
+    {
+      "sample": "PentaneDT",
+      "worksheet": "Fig.3d",
+      "sourceMCell": "C7",
+      "workbookM": 3.629,
+      "literalPrintedM": 2.711846300407662,
+      "relativeDifference": -0.25272904370138827,
+      "worksheetEthCell": "C7",
+      "workbookEthMeV": 189,
+      "note": "Literal numerical substitution only; units/normalization in exp(-Eth) remain ambiguous. This is not an implemented material law."
+    }
+  ],
+  "signalIntegrity": {
+    "sheet": "Fig4a",
+    "timeRange": "H3:H3127",
+    "samples": 3125,
+    "distinctTimestamps": 1427,
+    "repeatedTimestamps": 1698,
+    "nonIncreasingPairs": 1698,
+    "firstCells": [
+      {
+        "cell": "H3",
+        "value": -0.002
+      },
+      {
+        "cell": "H4",
+        "value": -0.002
+      },
+      {
+        "cell": "H5",
+        "value": -0.00199
+      },
+      {
+        "cell": "H6",
+        "value": -0.00199
+      },
+      {
+        "cell": "H7",
+        "value": -0.00199
+      },
+      {
+        "cell": "H8",
+        "value": -0.00198
+      },
+      {
+        "cell": "H9",
+        "value": -0.00198
+      },
+      {
+        "cell": "H10",
+        "value": -0.00198
+      }
+    ],
+    "policy": "Do not silently deduplicate, interpolate or replace measured timestamps. Existing circuit/transient solvers require explicit strictly increasing time grids."
+  },
+  "temperatureHeader": {
+    "sheet": "Fig1c",
+    "headerCell": "C1",
+    "header": "VB/VB@300K",
+    "referenceTemperatureCell": "B3",
+    "referenceTemperatureK": 303,
+    "values": [
+      {
+        "cell": "C3",
+        "value": 0
+      },
+      {
+        "cell": "C4",
+        "value": -0.5
+      },
+      {
+        "cell": "C5",
+        "value": -1
+      },
+      {
+        "cell": "C6",
+        "value": -2
+      }
+    ],
+    "issue": "A literal positive-breakdown-voltage ratio cannot be zero at reference and negative thereafter. Source plot definition must take precedence only after confirmation; do not silently rewrite the data/header."
+  },
+  "geometrySources": {
+    "simulationDotSpacingNm": [
+      3.86,
+      4.06,
+      4.3
+    ],
+    "deviceDotSpacingNm": [
+      3.75,
+      4.03,
+      4.18,
+      5.48
+    ],
+    "issue": "These are distinct simulation/experimental coordinate sets; no nearest-ligand merge or spacing substitution."
+  },
+  "sourceEquationPolicy": "Ambiguity is recorded, not repaired by guessed units/constants or fitted curves. No raw observations are used as simulated outputs."
+}

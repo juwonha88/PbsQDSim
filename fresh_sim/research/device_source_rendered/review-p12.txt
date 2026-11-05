@@ -1,0 +1,64 @@
+J. Phys. D: Appl. Phys. 43 (2010) 243001                                                                                              Topical Review
+
+   Ng [59] et al studied the mechanisms responsible for
+this reduction of APD speed from the effects of dead space
+using the RPL technique.  Again assuming constant carrier
+                                                      25velocities they concluded that the avalanche response time
+is determined by competition between two processes.  The
+                                                      20narrowing of the ionization path length pdf and the associated
+increased determinism in the multiplication process actually
+                                                       15narrows the multiplication distribution, exempliﬁed in ﬁgure 3,           (x,t)
+by reducing the probability of generating higher values of   h
+                                                       10
+multiplication. This both reduces noise and also speeds up the
+avalanche process, on average, since the shorter multiplication                                                0.25
+                                                       5                                   0.20
+chains take correspondingly shorter to complete. However, the                                                                                                    0.15
+postponement of individual ionization events noted by Hayat         0                                                                                                  0.10  (µm)
+et al [17] has the result that any given value of multiplication              3                                                                 2                  0.05
+M, which may be produced in a variety of ways by successive                        1                                                   Time                                                                      (ps)       0   0.00 Positionionization of either electrons or holes, or their combination,
+must rely more on processes in which electrons and holes travel
+                                                             Figure 10. Ionization event pdf, h(x, t), calculated [52] by
+sequentially back and forth across the device, delaying the exit                                                              Fokker–Planck at 500 kV cm−1.
+of the ﬁnal carrier in the chain.  It turns out that this latter
+effect wins and dead space effects are predicted to slow down
+the avalanche process, at least according to the assumptions of   time at (x, t). The structure shows a ridge in the x–t plane
+this model.                                               whoseamplitudedecaysroughlyexponentiallywithincreasing
+   So far we have discussed models which have assumed,  x and t and which also decays away rapidly on either side of
+quite reasonably,  that,  at the high  electric ﬁelds needed   the ridge. The line of this ridge intersects the position axis
+for avalanche multiplication, carriers travel always at their   at a distance which represents the dead space and the decay
+saturated drift velocities and that the effects of carrier diffusion  on either side of the ridge corresponds to carrier diffusion.
+can be ignored.  However, Monte Carlo simulations of the   However, perhaps the most interesting aspect is the fact that
+spatial and temporal statistics of the ionization process by   the‘deadtime’toionizationisnegligiblysmallonthisdiagram.
+Plimmer [60] et al suggest that this may not be such a   This suggests that carriers arrive at the dead space extremely
+good approximation.  Not only does diffusion appear to be   fast and then travel downstream to their ionization events at a
+signiﬁcant but those carriers which ionize at short distances   constant velocity, given by the gradient of the ridge projected
+down the ﬁeld, rather than further downstream, appear to arrive   onto the x–t plane.  Figure 11 shows a contour plot of the
+at these ‘spatially early’ ionization events with unusually high  same quantity, calculated [62] using the simple Monte Carlo
+average velocities.                                           technique and showing similar behaviour.
+    Plimmer [60]  et  al used a moderately sophisticated         If this effect, of velocity enhancement to early ionization,
+model for the band structure in their Monte Carlo simulation,   isrealthenitsconsequencesonAPDspeedarequitepromising.
+involving three analytically described conduction subbands,  By modelling  the  distribution  of  exit times  of  the  last
+at Γ, X and L.   Hence,  it  is tempting to ascribe  this   avalanching carrier from a multiplication region [63, 64], also
+velocity enhancement to the conventional velocity overshoot  known as the ‘avalanche duration’, and also by modelling the
+mechanism which leads to intervalley transfer and Gunn  mean current impulse response [65] Hambleton et al have
+oscillation.  However, the effect is also seen in the simple  shown that the effect is to speed up the avalanche process
+Monte Carlo model [53], which uses only a single parabolic   signiﬁcantlyinshortdevices. MonteCarlosimulationssuggest
+conduction band valley and has no intervalley transfer, so this   that this speed enhancement more than compensates for the
+cannot provide the explanation. Moreover, it is also predicted   reduction in APD speed due to the effects of dead space
+by the Fokker–Planck technique [52], in which momentum   alone [53, 54].
+scattering is supposed fast enough that the carrier distribution      The integral equation technique has been extended [62] to
+in the bands depends only on energy. This would therefore also   calculate the current impulse response, and also its standard
+appear to rule out ballistic transport as a general explanation,   deviation, using arbitrary two-dimensional pdfs, h(x, t) such
+although this process is likely to operate at the earliest times   as  illustrated in ﬁgures 10 and 11.   Results, shown in
+during a carrier’s trajectory. The effect is also predicted by the   ﬁgure 12, conﬁrm that diffusion, though apparent in h(x, t),
+most sophisticated Monte Carlo simulation available to us [61],   has  little  effect on  the mean  current impulse  response,
+and we believe that it is real.                                   since the values of diffusion coefﬁcient needed to make an
+    Figure 10 shows the effect most clearly in terms of the   appreciable difference are unrealistically large. The results
+quantity h(x, t), the pdf of ionization events in both space and   also support the improvements in APD speed predicted by
+time, calculated [52] using the Fokker–Planck technique for a  Monte Carlo [53, 60–62, 64, 65].
+model semiconductor. This h(x, t) represents the probability,      Hayat and Dong  [66]  derived an  integral  equation
+per unit time and per unit distance, that a carrier, injected cold   approach to calculate avalanche duration, which they termed
+at position x = 0 at time t = 0, will ionize for the ﬁrst   the  ‘random  response  time’,  also  studied  numerically
+
+                                                 11

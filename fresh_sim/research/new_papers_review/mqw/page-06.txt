@@ -1,0 +1,94 @@
+the values for QW40 are higher, suggesting that the hole
+ionization behavior has been disproportionally affected.
+■DISCUSSION
+The MQWBi% varies from 0.15 to 2.38% for the QW5 to
+QW63 structures respectively as shown in Table 1. The
+multiplication behavior of these MQW p-i-n’s is qualitatively
+similar to the bulk p-i-n/n-i-p structures studied by Liu et al.12
+with the breakdown fields increasing as MQWBi% increases due
+to the reduction in β. The onset of Me occurs at almost the
+same electric field for all of the devices (Figure 5a), but the
+onset of Mmix (Figure 5b) requires a slightly increasing electric
+field as the holes are also initiating the multiplication process.
+As in bulk GaAsBi structures, the α hardly reduces as N
+increases in Figure 6a compared to the β (Figure 6b), which
+shows a significant reduction. A comparison with the α and β
+of bulk GaAsBi in Figure 6a,b however shows that the MQW
+structure has reduced ionization coefficients, especially for β.
+The Fe for QW40 with MQWBi% of 1.43% in Figure 7 is also
+equivalent to that of a bulk GaAsBi of 4.0%, albeit with a
+thinner 400 nm avalanche width. To explain the mechanism,
+we look at the band edge energies in GaAsBi as a function of Bi
+%, taken from Usman et al.,13 as shown in Figure 8a. At low Bi
+%, the band gap (Eg) of GaAsBi reduces because the
+conduction (EC) band edge reduces and valence (EV) band
+edges increase in energy. The split-off band energy level (ESO),
+however, also reduces slightly, resulting in an increase in the
+spin−orbit splitting energy, ΔSO. A consequence of this is to
+give rise to the band structure for the QW40 as shown in
+Figure 8b. The band offsets at a GaAs to GaAsBi interface are
+typically 40:60 for ΔEC:ΔEV.13 A simplistic analysis of the hole
+transport considering the valence band energies (shown by the
+black lines in Figure 8b) might expect holes to ionize more
+readily in the GaAsBi quantum “well”, gaining energy from
+ΔEV. However, the holes that initiate ionization will most likely
+have to do so from the spin split-off band14 as in GaAs.
+Looking at the energy of holes in the blue split-off band in
+Figure 8b, we can see that instead of gaining energy by falling
+into a GaAsBi “well”, the holes actually see a small barrier due
+to the large increase in ΔSO for the GaAsBi layer. This is similar
+to the observation by Czajkowski et al.34 that ionization by
+electrons in a AlGaAs/GaAs quantum well was determined by
+the band offsets in the satellite valleys rather than ΔEC. This
+may cause β to be reduced below that which may be expected
+from the MQWBi% only and explain the lower measured Fe for
+QW40. Introducing even a few bismuth-containing QWs
+appears to have a beneficial advantage in reducing β, and this
+may be applied to other alloys as a way to reduce excess noise
+in APD structures.
+■CONCLUSIONS
+A series of GaAsBi/GaAs MQW devices with a common i-
+region thickness and different numbers of QWs were
+interrogated to investigate the effect of thin layers of GaAsBi
+on the impact ionization properties of GaAs. Throughout the
+series, the electron ionization properties α remained
+comparable to those of GaAs, while the hole ionization rate
+β was significantly reduced. This led to a reduction in overall
+excess noise of 3 for a device with an average Bi content of
+1.43%, which is lower than what would be expected for a bulk
+GaAsBi layer of that Bi content. Consideration of the interfaces
+between the GaAsBi and GaAs band structures at energies
+away from the conduction and valence band edges indicates
+that this may be due to potential barriers experienced by highly
+energetic holes as they traverse the GaAsBi QWs.
+■METHODS
+Epitaxial Growth. The samples were grown on n+ GaAs
+(001) substrates by an Omicron STM-MBE system with
+standard Ga and Bi effusion cells and a valved cracking cell
+capable of producing As2 and As4. Upon loading, the samples
+underwent standard thermal outgas (∼350 °C) and oxide
+removal (∼600 °C) processes. A 200 nm n+ GaAs buffer was
+deposited, followed by a 200 nm n+ Al0.3Ga0.7As cladding
+layer. The GaAsBi/GaAs i-region was always ∼620 nm thick
+and contained varying numbers of GaAsBi QWs throughout
+the series. The QWs were evenly spaced with the GaAs barriers
+designed to accommodate the QWs. A p+ Al0.3Ga0.7As
+cladding layer was grown on top of the i-region, and this
+was capped with a thin p++ GaAs layer for electrical
+contacting.
+The GaAs and GaAsBi layers were grown at ∼0.55 μm h−1,
+and the AlGaAs layers were grown at 0.79 μm h−1. Growth was
+halted for 60 s at each QW/barrier interface with the intention
+of preventing excess Bi buildup on the growing surface. For
+most of the layer, As2 was used at an atomic As:III ratio of
+∼1.6; however, for the i-region, As4 was used at a
+Figure 8. (a) Conduction band edge EC, bandgap energy Eg, valence band edge EV, spin split-off band energy ESO, and spin−orbit splitting energy
+ΔSO plotted as a function of Bi content in GaAs1−xBix.13 Colored circles represent the five MQW structures in Table 1. (b) Diagram of the
+conduction, valence, and split-off band energy levels of QW40.
+ACS Photonics
+pubs.acs.org/journal/apchd5
+Article
+https://doi.org/10.1021/acsphotonics.4c01343
+ACS Photonics 2024, 11, 4846−4853
+4851
+Downloaded from pubs.​acs.​org/​apchd5/​article-pdf/​11/​11/​4846/​3037901/​ph4c01343.​pdf by POHANG UNIV OF SCIENCE & TECHNOLOGY user on 03 November 2026

@@ -1,0 +1,293 @@
+{
+  "source": "low_noise/embedded-p03-01.png, Fig.1(c)",
+  "method": "Fixed source axis, color and manually visually selected measured-C ROI; no predicted M or gain imported. Foreground read nearest fixed voltage column; retain actual voltage. Raster read, not measurement uncertainty.",
+  "sourceValues": {
+    "diameterM": 0.00024,
+    "areaM2": 4.523893421169302e-08,
+    "relativePermittivity": 11.7,
+    "backgroundPerM3": 1.5e+22,
+    "claddingPerM3": 2e+24
+  },
+  "axes": {
+    "x0": 173,
+    "x50V": 643,
+    "y16pF": 729,
+    "y2pF": 1180
+  },
+  "formula": "D=eps*A/C; r=Nbg/Nclad; U=q*Nbg*D^2/[2*eps*(1+r)]; Vbi=U-Vreverse. Valid only before complete i-layer depletion, abrupt uniform ionized charge, no parasitic/diffusion capacitance.",
+  "rows": [
+    {
+      "sample": "P1",
+      "requestedV": 0,
+      "reverseBiasV": 0,
+      "sourcePixel": {
+        "x": 171,
+        "y": 804.5,
+        "roiY": [
+          790,
+          820
+        ],
+        "allForegroundY": [
+          803,
+          804,
+          805,
+          806
+        ],
+        "halfStrokePixels": 2.0
+      },
+      "capacitanceF": 1.3656319290465631e-11,
+      "totalDepletionWidthM": 3.431731445249943e-07,
+      "inferredBuiltInV": 1.3558717091934036
+    },
+    {
+      "sample": "P1",
+      "requestedV": 2,
+      "reverseBiasV": 1.9148936170212765,
+      "sourcePixel": {
+        "x": 191,
+        "y": 986.0,
+        "roiY": [
+          970,
+          1000
+        ],
+        "allForegroundY": [
+          984,
+          985,
+          986,
+          987,
+          988
+        ],
+        "halfStrokePixels": 2.5
+      },
+      "capacitanceF": 8.022172949002219e-12,
+      "totalDepletionWidthM": 5.841910992618682e-07,
+      "inferredBuiltInV": 2.0142859981379586
+    },
+    {
+      "sample": "P1",
+      "requestedV": 5,
+      "reverseBiasV": 5.0,
+      "sourcePixel": {
+        "x": 220,
+        "y": 1049.5,
+        "roiY": [
+          1038,
+          1060
+        ],
+        "allForegroundY": [
+          1047,
+          1048,
+          1049,
+          1050,
+          1051,
+          1052
+        ],
+        "halfStrokePixels": 3.0
+      },
+      "capacitanceF": 6.0509977827051e-12,
+      "totalDepletionWidthM": 7.744973972625283e-07,
+      "inferredBuiltInV": 1.9060852640233943
+    },
+    {
+      "sample": "P1",
+      "requestedV": 10,
+      "reverseBiasV": 10.0,
+      "sourcePixel": {
+        "x": 267,
+        "y": 1091.0,
+        "roiY": [
+          1080,
+          1100
+        ],
+        "allForegroundY": [
+          1091
+        ],
+        "halfStrokePixels": 0.5
+      },
+      "capacitanceF": 4.762749445676276e-12,
+      "totalDepletionWidthM": 9.83986683952253e-07,
+      "inferredBuiltInV": 1.1473196115011568
+    },
+    {
+      "sample": "P1",
+      "requestedV": 15,
+      "reverseBiasV": 15.0,
+      "sourcePixel": {
+        "x": 314,
+        "y": 1112.0,
+        "roiY": [
+          1105,
+          1120
+        ],
+        "allForegroundY": [
+          1112
+        ],
+        "halfStrokePixels": 0.5
+      },
+      "capacitanceF": 4.110864745011087e-12,
+      "totalDepletionWidthM": 1.1400234072974322e-06,
+      "inferredBuiltInV": -0.03696996587347812
+    },
+    {
+      "sample": "N1",
+      "requestedV": 0,
+      "reverseBiasV": 0,
+      "sourcePixel": {
+        "x": 173,
+        "y": 823.5,
+        "roiY": [
+          790,
+          825
+        ],
+        "allForegroundY": [
+          822,
+          823,
+          824,
+          825
+        ],
+        "halfStrokePixels": 2.0
+      },
+      "capacitanceF": 1.3066518847006652e-11,
+      "totalDepletionWidthM": 3.5866339676386214e-07,
+      "inferredBuiltInV": 1.481037738901687
+    },
+    {
+      "sample": "N1",
+      "requestedV": 2,
+      "reverseBiasV": 2.021276595744681,
+      "sourcePixel": {
+        "x": 192,
+        "y": 968.0,
+        "roiY": [
+          950,
+          1005
+        ],
+        "allForegroundY": [
+          950,
+          951,
+          952,
+          953,
+          954,
+          955,
+          956,
+          957,
+          968,
+          969,
+          970,
+          971,
+          972,
+          973,
+          974,
+          975,
+          976,
+          977,
+          978,
+          979,
+          980,
+          981,
+          982,
+          983,
+          984,
+          985,
+          986
+        ],
+        "halfStrokePixels": 18.5
+      },
+      "capacitanceF": 8.580931263858093e-12,
+      "totalDepletionWidthM": 5.461507486122583e-07,
+      "inferredBuiltInV": 1.412856138318019
+    },
+    {
+      "sample": "N1",
+      "requestedV": 5,
+      "reverseBiasV": 5.0,
+      "sourcePixel": {
+        "x": 220,
+        "y": 1035.0,
+        "roiY": [
+          1020,
+          1050
+        ],
+        "allForegroundY": [
+          1026,
+          1027,
+          1028,
+          1029,
+          1030,
+          1031,
+          1032,
+          1033,
+          1040,
+          1041,
+          1042,
+          1043,
+          1044
+        ],
+        "halfStrokePixels": 9.5
+      },
+      "capacitanceF": 6.501108647450111e-12,
+      "totalDepletionWidthM": 7.208742827863027e-07,
+      "inferredBuiltInV": 0.9828907888473033
+    },
+    {
+      "sample": "N1",
+      "requestedV": 10,
+      "reverseBiasV": 10.0,
+      "sourcePixel": {
+        "x": 267,
+        "y": 1081.5,
+        "roiY": [
+          1070,
+          1095
+        ],
+        "allForegroundY": [
+          1077,
+          1078,
+          1079,
+          1080,
+          1081,
+          1082,
+          1083,
+          1084,
+          1085,
+          1086
+        ],
+        "halfStrokePixels": 5.0
+      },
+      "capacitanceF": 5.057649667405764e-12,
+      "totalDepletionWidthM": 9.266126247827444e-07,
+      "inferredBuiltInV": -0.1147322563471711
+    },
+    {
+      "sample": "N1",
+      "requestedV": 15,
+      "reverseBiasV": 15.0,
+      "sourcePixel": {
+        "x": 314,
+        "y": 1106.0,
+        "roiY": [
+          1100,
+          1120
+        ],
+        "allForegroundY": [
+          1101,
+          1102,
+          1103,
+          1104,
+          1105,
+          1106,
+          1107,
+          1108,
+          1109,
+          1110,
+          1111
+        ],
+        "halfStrokePixels": 5.5
+      },
+      "capacitanceF": 4.297117516629712e-12,
+      "totalDepletionWidthM": 1.0906106280337665e-06,
+      "inferredBuiltInV": -1.3059641069267922
+    }
+  ],
+  "conclusion": "C0 gives roughly 1.4V, but source points do not yield one stable inferred Vbi with published uniform N and ideal area capacitance. Conditional anchor only; not independent validation of full field profile."
+}

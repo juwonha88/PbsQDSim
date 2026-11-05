@@ -1,0 +1,43 @@
+import {chromium,expect} from '../frontend/node_modules/@playwright/test/index.mjs'
+import {mkdir,readFile,writeFile} from 'node:fs/promises'
+import {fileURLToPath} from 'node:url'
+import assert from 'node:assert/strict'
+const out=new URL('../tmp/calculation-verification/',import.meta.url);await mkdir(out,{recursive:true})
+const browser=await chromium.launch({channel:'msedge',headless:true})
+try{
+ const context=await browser.newContext({offline:true,viewport:{width:1536,height:1050},acceptDownloads:true}),page=await context.newPage(),errors=[],requests=[]
+ page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(/^https?:/.test(r.url()))requests.push(r.url())})
+ await page.goto(new URL('../output/presentation/QD-Device-Simulator.html',import.meta.url).href)
+ await page.getByRole('button',{name:'계산 실행',exact:true}).click()
+ const panel=page.locator('.sim-shell .calc-trace'),card=id=>panel.locator(`[data-calculation="${id}"]`)
+ await expect(panel.getByText('입력값이 결과가 되는 과정',{exact:true})).toBeVisible({timeout:30000})
+ await expect(card('width-si').locator('.calc-value strong')).toContainText('5.850000e-7')
+ const original=await card('field').locator('.calc-value strong').innerText()
+ await page.getByLabel('수식 계산 전압',{exact:true}).selectOption('20.5')
+ assert.notEqual(await card('field').locator('.calc-value strong').innerText(),original)
+ await panel.scrollIntoViewIfNeeded();await page.screenshot({path:fileURLToPath(new URL('paper-formulas.png',out))})
+ assert.ok(await panel.locator('math').count()>10)
+ assert.equal(await panel.locator('math').first().evaluate(e=>e.namespaceURI),'http://www.w3.org/1998/Math/MathML')
+ assert.equal(await panel.locator('mfrac').first().evaluate(e=>e.namespaceURI),'http://www.w3.org/1998/Math/MathML')
+ let event=page.waitForEvent('download');await panel.getByRole('button',{name:'계산 과정 저장',exact:true}).click();const paper=JSON.parse(await readFile(await(await event).path(),'utf8'));assert.equal(paper.selection.voltage,20.5)
+ assert.ok(paper.groups.some(g=>g.id==='mc'));assert.ok(!paper.groups.some(g=>g.id==='sg'))
+ await page.getByLabel('활성층 두께',{exact:true}).fill('600');await expect(panel).toContainText('이전 실행');await expect(card('width-si').locator('.calc-value strong')).toContainText('5.850000e-7')
+ await page.getByRole('button',{name:'내 실측 분석',exact:true}).click();await page.getByRole('button',{name:'계산 실행',exact:true}).click()
+ await expect(panel.getByLabel('수식 내부 지점',{exact:true})).toBeVisible({timeout:30000})
+ const ratioGroup=panel.locator('.calc-group').filter({has:page.locator('summary').filter({hasText:'EQE 정규화와 조건부 예측'})})
+ await ratioGroup.locator('summary').click();await expect(card('eqe-normalization').locator('.calc-value strong')).toContainText('2.7988306')
+ const mcGroup=panel.locator('.calc-group').filter({has:page.locator('summary').filter({hasText:'실제 MC 시행의 평균과 잡음'})});await mcGroup.locator('summary').click();const mean=await card('mc-mean').locator('.calc-value strong').innerText()
+ await panel.getByLabel('수식 생성 모델',{exact:true}).selectOption('noii');const giiGroup=panel.locator('.calc-group').filter({has:page.locator('summary').filter({hasText:'충격이온화 생성과 전류 증폭'})});await giiGroup.locator('summary').click();await expect(card('gii').locator('.calc-value strong')).toHaveText('0');assert.equal(await card('mc-mean').locator('.calc-value strong').innerText(),mean)
+ await panel.getByLabel('수식 조명 상태',{exact:true}).selectOption('dark');await panel.locator('.calc-group').filter({has:page.locator('summary').filter({hasText:'전하가 전기장을 바꾸는 계산'})}).locator('summary').click();await expect(card('generation').locator('.calc-value strong')).toHaveText('0')
+ await panel.getByLabel('수식 조명 상태',{exact:true}).selectOption('light');await panel.getByLabel('수식 생성 모델',{exact:true}).selectOption('ii')
+ await panel.locator('.calc-group').filter({has:page.locator('summary').filter({hasText:'전하 이동 · Scharfetter'})}).locator('summary').click();await card('sg-electron').scrollIntoViewIfNeeded();await page.screenshot({path:fileURLToPath(new URL('pdd-formulas.png',out))})
+ event=page.waitForEvent('download');await panel.getByRole('button',{name:'계산 과정 저장',exact:true}).click();const measured=JSON.parse(await readFile(await(await event).path(),'utf8'));assert.ok(measured.groups.some(g=>g.id==='sg'));assert.ok(measured.groups.find(g=>g.id==='mc-path').steps[0].values.u>=0)
+ await page.getByRole('button',{name:'시료 설정 편집',exact:true}).click();await page.getByLabel('MC 시행 수',{exact:true}).fill('100');await page.getByText('시간 응답 · 측정 회로',{exact:true}).click();await page.getByLabel('전체 계산에 시간 응답 포함',{exact:true}).check();await page.getByRole('button',{name:'설정 저장 · 적용',exact:true}).click();await page.getByLabel('끝 전압',{exact:true}).fill('5');await page.getByRole('button',{name:'계산 실행',exact:true}).click()
+ await expect(panel.getByLabel('수식 시간 단계',{exact:true})).toBeVisible({timeout:30000});const opts=await panel.getByLabel('수식 시간 단계',{exact:true}).locator('option').allTextContents(),on=opts.findIndex(s=>s.includes('G=ON'));await panel.getByLabel('수식 시간 단계',{exact:true}).selectOption(String(on))
+ await panel.locator('.calc-group').filter({has:page.locator('summary').filter({hasText:'실제 과도응답 시간 단계'})}).locator('summary').click();await expect(card('transient-ft')).toBeVisible();await card('transient-ft').scrollIntoViewIfNeeded();await page.screenshot({path:fileURLToPath(new URL('time-formulas.png',out))})
+ await page.getByRole('button',{name:'α · β · k 도구',exact:true}).click();await page.getByRole('button',{name:'합성 검증 예제',exact:true}).click();await page.getByRole('button',{name:'계수 추정 실행',exact:true}).click();await page.getByText('중간 계산 과정 · 역산과 fit 수치',{exact:true}).click();await expect(page.locator('.calc-legacy [data-calculation="fit-alpha"]')).toBeVisible();await page.locator('.calc-legacy').scrollIntoViewIfNeeded();await page.screenshot({path:fileURLToPath(new URL('legacy-formulas.png',out))})
+ await page.getByRole('button',{name:'메인 시뮬레이터',exact:false}).click();await page.setViewportSize({width:390,height:844});await panel.scrollIntoViewIfNeeded();await page.screenshot({path:fileURLToPath(new URL('mobile.png',out))});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+ assert.deepEqual(errors,[]);assert.deepEqual(requests,[])
+ await writeFile(new URL('check.json',out),JSON.stringify({ok:true,offline:true,nativeMathML:true,paper:true,physicalState:true,normalization:true,mcPaths:true,transient:true,legacy:true,staleResult:true,errors,requests},null,2))
+ console.log('Equation and numeric calculation UI checks passed')
+}finally{await browser.close()}

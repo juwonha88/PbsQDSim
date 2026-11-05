@@ -1,0 +1,15 @@
+import{readFile,writeFile}from'node:fs/promises';import{coefficient}from'../../core/local.mjs';import{runAvalanche}from'../../core/path.mjs';import{bulkToEnabled}from'../../core/nonlocal.mjs';import{chart}from'../graph_validation/svg.mjs';
+const h=new URL('./',import.meta.url),c=JSON.parse(await readFile(new URL('cases.json',h))),ref=JSON.parse(await readFile(new URL('mqw_next_reference.json',h))).noise,q=c.mqw.QW40;
+const output={thresholdEv:{electron:2.5,hole:3},widthM:q.widthM,sourceReference:ref,policy:'No fit of material values/thresholds. Same uniform hard-threshold/equal-reset law as existing core. Statistical errors estimated across independent seed batches; these do not include model error.',rows:[]};
+for(const E of [3.94e7,3.95e7,3.96e7,3.97e7])for(const mode of ['bulk_to_enabled','direct_enabled_sensitivity']){
+ const a=coefficient(E,q.electron),b=coefficient(E,q.hole),de=2.5/E,dh=3/E,rateElectron=mode==='bulk_to_enabled'?bulkToEnabled(a,de):a,rateHole=mode==='bulk_to_enabled'?bulkToEnabled(b,dh):b,batches=[];
+ for(let i=0;i<24;i++)batches.push(runAvalanche({rateElectron,rateHole,deadElectron:de,deadHole:dh,width:q.widthM,trials:8000,seed:202611040+i,maxEvents:10000},'electron'));
+ const M=batches.reduce((s,r)=>s+r.mean,0)/batches.length,F=batches.reduce((s,r)=>s+r.F,0)/batches.length,sem=key=>Math.sqrt(batches.reduce((s,r)=>s+(r[key]-(key==='mean'?M:F))**2,0)/(batches.length-1)/batches.length);
+ let referenceF=null,sourceTolerance=null;for(let i=1;i<ref.length;i++)if(M>=ref[i-1].M&&M<=ref[i].M){const t=(M-ref[i-1].M)/(ref[i].M-ref[i-1].M);referenceF=ref[i-1].F+(ref[i].F-ref[i-1].F)*t;sourceTolerance=Math.max(ref[i-1].halfWidthPixels,ref[i].halfWidthPixels)*5/473+3*5/473;}
+ const censored=batches.reduce((s,r)=>s+r.censored,0);if(censored)throw Error('Censored batches: unconditional noise statistics unavailable.');
+ output.rows.push({fieldV_m:E,mode,M,F,M_SE:sem('mean'),F_SE:sem('F'),referenceF,sourceTolerance,batches,censored,inputForExistingPath:{model:'path',rateElectron,rateHole,deadElectron:de,deadHole:dh,width:q.widthM,probeDistance:de,pathMax:q.widthM,points:301,trials:2000,seed:202611040,maxEvents:1000}});
+}
+output.assessment='Not established as reproduced: compare source black QW40 line only in unoccluded M~11-13; outside this source ROI no quantitative verdict. Direct-enabled interpretation has no overlapping mean gain in this field interval. Do not tune thresholds to erase differences.';
+await writeFile(new URL('mqw_noise_followup.json',h),JSON.stringify(output,null,2));
+await writeFile(new URL('../graph_validation/new-papers/mqw_fig7-check.svg',h),chart({title:'MQW Fig.7: existing RPL check, NOT validated',xLabel:'M',yLabel:'F',xMin:1,xMax:15,yMin:1,yMax:6,series:[...['bulk_to_enabled','direct_enabled_sensitivity'].map(mode=>({label:mode,rows:output.rows.filter(r=>r.mode===mode).map(r=>({x:r.M,y:r.F}))})),{label:'Source QW40 black line',dots:true,rows:ref.map(r=>({x:r.M,y:r.F}))}]}));
+console.log(JSON.stringify(output.rows.map(({batches,inputForExistingPath,...r})=>r),null,2));

@@ -1,0 +1,2013 @@
+{
+  "thresholdEv": {
+    "electron": 2.5,
+    "hole": 3
+  },
+  "widthM": 6.05e-7,
+  "sourceReference": [
+    {
+      "M": 11.012658227848101,
+      "F": 4.049682875264271,
+      "xPixel": 423,
+      "yPixel": 196.5,
+      "halfWidthPixels": 4,
+      "allRuns": [
+        [
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200
+        ]
+      ]
+    },
+    {
+      "M": 11.987341772151899,
+      "F": 4.335095137420719,
+      "xPixel": 456,
+      "yPixel": 169.5,
+      "halfWidthPixels": 4,
+      "allRuns": [
+        [
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173
+        ]
+      ]
+    },
+    {
+      "M": 12.9915611814346,
+      "F": 4.6257928118393234,
+      "xPixel": 490,
+      "yPixel": 142,
+      "halfWidthPixels": 3.5,
+      "allRuns": [
+        [
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145
+        ]
+      ]
+    }
+  ],
+  "policy": "No fit of material values/thresholds. Same uniform hard-threshold/equal-reset law as existing core. Statistical errors estimated across independent seed batches; these do not include model error.",
+  "rows": [
+    {
+      "fieldV_m": 39400000,
+      "mode": "bulk_to_enabled",
+      "M": 10.783078125000001,
+      "F": 4.347785386376965,
+      "M_SE": 0.03754484095357685,
+      "F_SE": 0.03731353944292012,
+      "referenceF": null,
+      "sourceTolerance": null,
+      "batches": [
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.48049999999999,
+          "standardError": 0.20805893343887658,
+          "F": 4.152422567644162,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.94274999999999,
+          "standardError": 0.2244852072091155,
+          "F": 4.366341705957161,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.892750000000014,
+          "standardError": 0.2305714804147187,
+          "F": 4.584031354325406,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.416875000000053,
+          "standardError": 0.20090512471796013,
+          "F": 3.9753826151052123,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.807000000000016,
+          "standardError": 0.22778269138438043,
+          "F": 4.553586031090392,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.91349999999998,
+          "standardError": 0.22348013365849237,
+          "F": 4.354172825431196,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.815125000000009,
+          "standardError": 0.2188074418669846,
+          "F": 4.274136546764851,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.844125000000009,
+          "standardError": 0.21898766620015442,
+          "F": 4.262015175974246,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.076500000000033,
+          "standardError": 0.2346059695827679,
+          "F": 4.588464963816616,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.892875000000032,
+          "standardError": 0.22483492555042545,
+          "F": 4.407832234453804,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.842000000000006,
+          "standardError": 0.2256832594959182,
+          "F": 4.465896441248079,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.839374999999976,
+          "standardError": 0.22792467897001067,
+          "F": 4.536795240425348,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.702000000000004,
+          "standardError": 0.21609767589146062,
+          "F": 4.26141448523342,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.060750000000017,
+          "standardError": 0.2215272651861169,
+          "F": 4.208639431021314,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.89187499999998,
+          "standardError": 0.21564240817629632,
+          "F": 4.1354418157380515,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.931624999999997,
+          "standardError": 0.22795693513897855,
+          "F": 4.4783386700945425,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.655124999999998,
+          "standardError": 0.21186156197969822,
+          "F": 4.162444689566573,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.604249999999997,
+          "standardError": 0.21838457298972025,
+          "F": 4.392498723082431,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.8435,
+          "standardError": 0.2290067416687034,
+          "F": 4.56774054932102,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.414875000000004,
+          "standardError": 0.21759124513762484,
+          "F": 4.491486826592199,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.928250000000004,
+          "standardError": 0.22108453708650627,
+          "F": 4.27379281157491,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.770749999999953,
+          "standardError": 0.2139278381713812,
+          "F": 4.155574301182725,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.658874999999977,
+          "standardError": 0.22632684677694181,
+          "F": 4.606493087611758,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 10.568625000000011,
+          "standardError": 0.2077848090983391,
+          "F": 4.091906179791783,
+          "status": "ok"
+        }
+      ],
+      "censored": 0,
+      "inputForExistingPath": {
+        "model": "path",
+        "rateElectron": 3057072.7280144086,
+        "rateHole": 1292492.2817453784,
+        "deadElectron": 6.345177664974619e-8,
+        "deadHole": 7.614213197969543e-8,
+        "width": 6.05e-7,
+        "probeDistance": 6.345177664974619e-8,
+        "pathMax": 6.05e-7,
+        "points": 301,
+        "trials": 2000,
+        "seed": 202611040,
+        "maxEvents": 1000
+      }
+    },
+    {
+      "fieldV_m": 39400000,
+      "mode": "direct_enabled_sensitivity",
+      "M": 5.941874999999997,
+      "F": 2.9644580367173297,
+      "M_SE": 0.017156703305037324,
+      "F_SE": 0.013670282347454918,
+      "referenceF": null,
+      "sourceTolerance": null,
+      "batches": [
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.933500000000015,
+          "standardError": 0.09126585972253727,
+          "F": 2.8924765281993285,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.901374999999989,
+          "standardError": 0.09227381980225763,
+          "F": 2.955628105314775,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.959124999999968,
+          "standardError": 0.09557234714335118,
+          "F": 3.0574780458970934,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.921000000000018,
+          "standardError": 0.09263189223173794,
+          "F": 2.9577924345947544,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.9632499999999995,
+          "standardError": 0.09568049317538187,
+          "F": 3.05928508237833,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.9896250000000055,
+          "standardError": 0.0957807987808555,
+          "F": 3.045471064754242,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.012124999999974,
+          "standardError": 0.0925680809147915,
+          "F": 2.8962789061362235,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.965749999999994,
+          "standardError": 0.09450728051555751,
+          "F": 3.007410214388022,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.050999999999996,
+          "standardError": 0.09600853909912119,
+          "F": 3.0137294135746555,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.057124999999976,
+          "standardError": 0.09423673135773006,
+          "F": 2.9361680637769334,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.043499999999999,
+          "standardError": 0.09406892865961317,
+          "F": 2.9379878044076744,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.007874999999992,
+          "standardError": 0.09503919943489396,
+          "F": 3.00170216646759,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.917999999999996,
+          "standardError": 0.09126102986459479,
+          "F": 2.902201439271253,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.9638749999999945,
+          "standardError": 0.0915829251392912,
+          "F": 2.886286487313512,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.9862500000000045,
+          "standardError": 0.09503393629813758,
+          "F": 3.0159670655427937,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.013625000000006,
+          "standardError": 0.09271160580074732,
+          "F": 2.9012149381737284,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.876375,
+          "standardError": 0.09223041683005372,
+          "F": 2.970448255807721,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.700625000000005,
+          "standardError": 0.08581292404651848,
+          "F": 2.812575694044858,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.896750000000001,
+          "standardError": 0.09374058401687067,
+          "F": 3.0214619693286924,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.8129999999999935,
+          "standardError": 0.08965598780627368,
+          "F": 2.902802225056055,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.98037499999999,
+          "standardError": 0.0949995162931573,
+          "F": 3.0184669844605474,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.960499999999998,
+          "standardError": 0.09245792165714994,
+          "F": 2.924680143213614,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.877499999999985,
+          "standardError": 0.09448357720813294,
+          "F": 3.067107564932053,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.812875000000007,
+          "standardError": 0.09104662179463006,
+          "F": 2.9623722841814564,
+          "status": "ok"
+        }
+      ],
+      "censored": 0,
+      "inputForExistingPath": {
+        "model": "path",
+        "rateElectron": 2560412.3919752217,
+        "rateHole": 1176690.5007627197,
+        "deadElectron": 6.345177664974619e-8,
+        "deadHole": 7.614213197969543e-8,
+        "width": 6.05e-7,
+        "probeDistance": 6.345177664974619e-8,
+        "pathMax": 6.05e-7,
+        "points": 301,
+        "trials": 2000,
+        "seed": 202611040,
+        "maxEvents": 1000
+      }
+    },
+    {
+      "fieldV_m": 39500000,
+      "mode": "bulk_to_enabled",
+      "M": 11.656786458333341,
+      "F": 4.587068516085511,
+      "M_SE": 0.04856763810365375,
+      "F_SE": 0.03476037750355612,
+      "referenceF": 4.2383000900064545,
+      "sourceTolerance": 0.07399577167019028,
+      "batches": [
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.380749999999985,
+          "standardError": 0.22834518030792536,
+          "F": 4.22016131863051,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.798249999999987,
+          "standardError": 0.2498560147779169,
+          "F": 4.587402654989456,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.833375000000046,
+          "standardError": 0.2513596881965723,
+          "F": 4.609189619813577,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.56237500000003,
+          "standardError": 0.23919639532058948,
+          "F": 4.423346479436111,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.78437499999999,
+          "standardError": 0.25707111526231397,
+          "F": 4.806529080216309,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.826250000000007,
+          "standardError": 0.25639393489007994,
+          "F": 4.759733663040567,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.745625000000055,
+          "standardError": 0.2465958809185235,
+          "F": 4.525778868365147,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.648375000000039,
+          "standardError": 0.24950325316834956,
+          "F": 4.6699270775475235,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.035749999999997,
+          "standardError": 0.2644370551032919,
+          "F": 4.861304083651229,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.852124999999946,
+          "standardError": 0.25576256627844435,
+          "F": 4.724922250829968,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.930375000000021,
+          "standardError": 0.2505721113128771,
+          "F": 4.5285231565399435,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.665250000000016,
+          "standardError": 0.24154535976662986,
+          "F": 4.429612024136575,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.37837499999998,
+          "standardError": 0.24161050344375304,
+          "F": 4.60667352349242,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.780874999999945,
+          "standardError": 0.259220720288763,
+          "F": 4.8727550323006525,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.961250000000012,
+          "standardError": 0.24731619784680958,
+          "F": 4.41969744564237,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.417250000000008,
+          "standardError": 0.24298062989259125,
+          "F": 4.622896960792113,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.337500000000038,
+          "standardError": 0.22784877353565053,
+          "F": 4.230684046294325,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.320749999999977,
+          "standardError": 0.23819224246967868,
+          "F": 4.541119014820634,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.615875000000015,
+          "standardError": 0.2441807596914063,
+          "F": 4.53471756614674,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.14237499999996,
+          "standardError": 0.23357116416846774,
+          "F": 4.514945585539597,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.971875000000072,
+          "standardError": 0.25278059459078744,
+          "F": 4.566143471893676,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.70012500000002,
+          "standardError": 0.24720311976358494,
+          "F": 4.570775844906366,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.504875,
+          "standardError": 0.24983398068824633,
+          "F": 4.772027961849146,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 11.568875000000004,
+          "standardError": 0.24850333502336844,
+          "F": 4.6907776551772855,
+          "status": "ok"
+        }
+      ],
+      "censored": 0,
+      "inputForExistingPath": {
+        "model": "path",
+        "rateElectron": 3092101.6196119166,
+        "rateHole": 1312417.1416694561,
+        "deadElectron": 6.329113924050633e-8,
+        "deadHole": 7.59493670886076e-8,
+        "width": 6.05e-7,
+        "probeDistance": 6.329113924050633e-8,
+        "pathMax": 6.05e-7,
+        "points": 301,
+        "trials": 2000,
+        "seed": 202611040,
+        "maxEvents": 1000
+      }
+    },
+    {
+      "fieldV_m": 39500000,
+      "mode": "direct_enabled_sensitivity",
+      "M": 6.182588541666671,
+      "F": 3.054850269883289,
+      "M_SE": 0.01674229131094367,
+      "F_SE": 0.014159714711238813,
+      "referenceF": null,
+      "sourceTolerance": null,
+      "batches": [
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.188249999999977,
+          "standardError": 0.09671198551992102,
+          "F": 2.953712228794,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.168875000000024,
+          "standardError": 0.09984993505500231,
+          "F": 3.095652789597686,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.177125000000007,
+          "standardError": 0.09889674685051114,
+          "F": 3.0503449323468415,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.173625000000004,
+          "standardError": 0.09898817986199636,
+          "F": 3.056467651990526,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.252374999999997,
+          "standardError": 0.1002052412237898,
+          "F": 3.054596465602402,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.197750000000001,
+          "standardError": 0.09974958954684669,
+          "F": 3.0720003448912854,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.217625000000022,
+          "standardError": 0.09775100358696938,
+          "F": 2.9771020949090006,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.181375000000021,
+          "standardError": 0.10237779869375999,
+          "F": 3.1942044348243837,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.307875000000002,
+          "standardError": 0.10321472839700069,
+          "F": 3.141671650233673,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.338125000000002,
+          "standardError": 0.10000518581651481,
+          "F": 2.9914029169286955,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.274874999999999,
+          "standardError": 0.10037252075225654,
+          "F": 3.0467047690164124,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.220000000000011,
+          "standardError": 0.09840114505516957,
+          "F": 3.0019592435975566,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.185374999999997,
+          "standardError": 0.10239567616840146,
+          "F": 3.1921328178782242,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.157750000000023,
+          "standardError": 0.09752491735897936,
+          "F": 3.006424272136963,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.2605,
+          "standardError": 0.10063813130684682,
+          "F": 3.067010986752707,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.254499999999997,
+          "standardError": 0.09833450527722228,
+          "F": 2.977253611391335,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.128374999999975,
+          "standardError": 0.09639497967443719,
+          "F": 2.9790367750834443,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 5.974500000000002,
+          "standardError": 0.09445420275616269,
+          "F": 2.9992869869904384,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.139124999999991,
+          "standardError": 0.09928344929901443,
+          "F": 3.0920711874275106,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.128250000000015,
+          "standardError": 0.09934011676828977,
+          "F": 3.1019001505755144,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.168750000000006,
+          "standardError": 0.09838584960050265,
+          "F": 3.034729292350712,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.186624999999992,
+          "standardError": 0.09800950334796696,
+          "F": 3.007541303439955,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.043874999999999,
+          "standardError": 0.09980381429692663,
+          "F": 3.1812177763014313,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.056625000000015,
+          "standardError": 0.09676956065651837,
+          "F": 3.041981794138239,
+          "status": "ok"
+        }
+      ],
+      "censored": 0,
+      "inputForExistingPath": {
+        "model": "path",
+        "rateElectron": 2586012.2168277786,
+        "rateHole": 1193456.662087443,
+        "deadElectron": 6.329113924050633e-8,
+        "deadHole": 7.59493670886076e-8,
+        "width": 6.05e-7,
+        "probeDistance": 6.329113924050633e-8,
+        "pathMax": 6.05e-7,
+        "points": 301,
+        "trials": 2000,
+        "seed": 202611040,
+        "maxEvents": 1000
+      }
+    },
+    {
+      "fieldV_m": 39600000,
+      "mode": "bulk_to_enabled",
+      "M": 12.746364583333337,
+      "F": 4.90085993754366,
+      "M_SE": 0.05265682339959158,
+      "F_SE": 0.04890396542613867,
+      "referenceF": 4.554814218730569,
+      "sourceTolerance": 0.07399577167019028,
+      "batches": [
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.644375000000007,
+          "standardError": 0.2732310288598522,
+          "F": 4.73508936295695,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.099375000000027,
+          "standardError": 0.2821163521593377,
+          "F": 4.710146563778796,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.859125000000033,
+          "standardError": 0.2933035556829635,
+          "F": 5.16147717186398,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.349000000000022,
+          "standardError": 0.2623261958023365,
+          "F": 4.609569747172946,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.84124999999998,
+          "standardError": 0.301859014546146,
+          "F": 5.420072514844897,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.988374999999966,
+          "standardError": 0.29059947477458475,
+          "F": 5.0041995149867455,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.951749999999985,
+          "standardError": 0.29579261426042863,
+          "F": 5.172087829815268,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.994625000000006,
+          "standardError": 0.2831816528215303,
+          "F": 4.798729934141944,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.267749999999966,
+          "standardError": 0.30325964047888115,
+          "F": 5.178980734691657,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.85687500000003,
+          "standardError": 0.2819523202922113,
+          "F": 4.8469469694521,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.675999999999965,
+          "standardError": 0.27390658736570195,
+          "F": 4.734876019174791,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.814625000000026,
+          "standardError": 0.29593841011517064,
+          "F": 5.266056135393499,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.386625000000041,
+          "standardError": 0.2755105606366113,
+          "F": 4.95736600205891,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.951749999999969,
+          "standardError": 0.2884197479127612,
+          "F": 4.966694708497714,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.024124999999998,
+          "standardError": 0.27478686076740144,
+          "F": 4.560660039142284,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.635874999999983,
+          "standardError": 0.2856779545830653,
+          "F": 5.088636583158268,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.521499999999996,
+          "standardError": 0.27021167676940466,
+          "F": 4.725042276005494,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.44275000000002,
+          "standardError": 0.2712259864884921,
+          "F": 4.8007170665682715,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.500374999999988,
+          "standardError": 0.27535722740243673,
+          "F": 4.881347914731912,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.417000000000048,
+          "standardError": 0.28065707041494087,
+          "F": 5.086526407780605,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.999500000000054,
+          "standardError": 0.27023219765385253,
+          "F": 4.45665938140702,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.675624999999982,
+          "standardError": 0.27068712967685293,
+          "F": 4.647809464830392,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.550500000000026,
+          "standardError": 0.2760868689627445,
+          "F": 4.8708393184161585,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 12.463999999999988,
+          "standardError": 0.27662637847674304,
+          "F": 4.9401068401772354,
+          "status": "ok"
+        }
+      ],
+      "censored": 0,
+      "inputForExistingPath": {
+        "model": "path",
+        "rateElectron": 3127311.963805617,
+        "rateHole": 1332509.5445625307,
+        "deadElectron": 6.313131313131313e-8,
+        "deadHole": 7.575757575757576e-8,
+        "width": 6.05e-7,
+        "probeDistance": 6.313131313131313e-8,
+        "pathMax": 6.05e-7,
+        "points": 301,
+        "trials": 2000,
+        "seed": 202611040,
+        "maxEvents": 1000
+      }
+    },
+    {
+      "fieldV_m": 39600000,
+      "mode": "direct_enabled_sensitivity",
+      "M": 6.446651041666667,
+      "F": 3.1459150874808395,
+      "M_SE": 0.016959003174586876,
+      "F_SE": 0.014989812517127289,
+      "referenceF": null,
+      "sourceTolerance": null,
+      "batches": [
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.475625000000007,
+          "standardError": 0.10433587100882089,
+          "F": 3.0765366784511086,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.524749999999995,
+          "standardError": 0.10791332327546514,
+          "F": 3.188054217116721,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.425749999999975,
+          "standardError": 0.10664579824340413,
+          "F": 3.203309695552042,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.462374999999994,
+          "standardError": 0.10706061153262462,
+          "F": 3.1953856685769852,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.5436250000000005,
+          "standardError": 0.10618063688063814,
+          "F": 3.1061511850104946,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.455749999999975,
+          "standardError": 0.10443026837228044,
+          "F": 3.0931245770822446,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.450625000000009,
+          "standardError": 0.10195032857896547,
+          "F": 2.9980638648872118,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.338749999999993,
+          "standardError": 0.10449785777695414,
+          "F": 3.173918330521049,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.576625000000015,
+          "standardError": 0.11028842422592068,
+          "F": 3.2495176345308243,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.564499999999995,
+          "standardError": 0.10579344970507414,
+          "F": 3.0775426541460744,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.542750000000013,
+          "standardError": 0.10672720080472199,
+          "F": 3.1284589697810143,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.382250000000016,
+          "standardError": 0.10470798602532522,
+          "F": 3.1530181230415613,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.405749999999997,
+          "standardError": 0.10436564875842821,
+          "F": 3.1232976569438557,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.396500000000011,
+          "standardError": 0.10630489080929573,
+          "F": 3.209313670369631,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.485374999999997,
+          "standardError": 0.10699677823416426,
+          "F": 3.1772430473818294,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.570750000000009,
+          "standardError": 0.10763891058335483,
+          "F": 3.1465667432289077,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.44837499999998,
+          "standardError": 0.10487646538449821,
+          "F": 3.115880858713508,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.323625000000021,
+          "standardError": 0.10517705552566145,
+          "F": 3.2128169941441906,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.369375000000007,
+          "standardError": 0.10401818163876839,
+          "F": 3.1333424439828623,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.274124999999998,
+          "standardError": 0.10185673472995319,
+          "F": 3.1081856957055516,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.5035,
+          "standardError": 0.10570206400322485,
+          "F": 3.113043039217481,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.425500000000011,
+          "standardError": 0.10690160645627764,
+          "F": 3.2140646812132005,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.425374999999991,
+          "standardError": 0.10923075486509243,
+          "F": 3.31168475170609,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.348000000000006,
+          "standardError": 0.10021223633638225,
+          "F": 2.9934409182357067,
+          "status": "ok"
+        }
+      ],
+      "censored": 0,
+      "inputForExistingPath": {
+        "model": "path",
+        "rateElectron": 2611683.806393297,
+        "rateHole": 1210329.5672567808,
+        "deadElectron": 6.313131313131313e-8,
+        "deadHole": 7.575757575757576e-8,
+        "width": 6.05e-7,
+        "probeDistance": 6.313131313131313e-8,
+        "pathMax": 6.05e-7,
+        "points": 301,
+        "trials": 2000,
+        "seed": 202611040,
+        "maxEvents": 1000
+      }
+    },
+    {
+      "fieldV_m": 39700000,
+      "mode": "bulk_to_enabled",
+      "M": 14.036546875000004,
+      "F": 5.368291568041802,
+      "M_SE": 0.044376258410216314,
+      "F_SE": 0.051822248641796735,
+      "referenceF": null,
+      "sourceTolerance": null,
+      "batches": [
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.135625000000058,
+          "standardError": 0.31922149113503057,
+          "F": 5.0793400563306195,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.179500000000031,
+          "standardError": 0.32657324596386095,
+          "F": 5.243019900848824,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.98512500000001,
+          "standardError": 0.34043080186456953,
+          "F": 5.739807320034369,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.698124999999996,
+          "standardError": 0.3079012219135447,
+          "F": 5.041441266563234,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.995375000000049,
+          "standardError": 0.35466549226362193,
+          "F": 6.1369399359628565,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.327625000000001,
+          "standardError": 0.33583842363295835,
+          "F": 5.394890409797251,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.9635,
+          "standardError": 0.3150192761749589,
+          "F": 5.071190051734309,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.020250000000008,
+          "standardError": 0.3324114237831189,
+          "F": 5.496515163202625,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.48349999999995,
+          "standardError": 0.33597365150494046,
+          "F": 5.30426586029859,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.194250000000032,
+          "standardError": 0.3305361688031251,
+          "F": 5.337592751548107,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.22262500000002,
+          "standardError": 0.3263614895578294,
+          "F": 5.211860623160059,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.978500000000025,
+          "standardError": 0.31524363917096726,
+          "F": 5.068246129454886,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.746124999999935,
+          "standardError": 0.3240656648426949,
+          "F": 5.445710290153028,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.982999999999981,
+          "standardError": 0.32920417038401145,
+          "F": 5.433693202178099,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.150999999999987,
+          "standardError": 0.331934176324428,
+          "F": 5.401141941000281,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.747125000000054,
+          "standardError": 0.32757136287993627,
+          "F": 5.541755896962739,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.716249999999983,
+          "standardError": 0.3104298637852493,
+          "F": 5.097244689705005,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.061625000000003,
+          "standardError": 0.33556038542482175,
+          "F": 5.555185236112011,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.245124999999977,
+          "standardError": 0.33274356812275535,
+          "F": 5.364379493939603,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.995749999999955,
+          "standardError": 0.3246388132017905,
+          "F": 5.3037221792900935,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.369625000000022,
+          "standardError": 0.3347811469407518,
+          "F": 5.341769998363017,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 14.11150000000003,
+          "standardError": 0.3298027038195433,
+          "F": 5.369158100482148,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.722374999999996,
+          "standardError": 0.3330932678103155,
+          "F": 5.713123722372408,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 13.84362500000001,
+          "standardError": 0.3152094103194987,
+          "F": 5.147003413509083,
+          "status": "ok"
+        }
+      ],
+      "censored": 0,
+      "inputForExistingPath": {
+        "model": "path",
+        "rateElectron": 3162702.7505839234,
+        "rateHole": 1352769.2148587327,
+        "deadElectron": 6.297229219143576e-8,
+        "deadHole": 7.556675062972292e-8,
+        "width": 6.05e-7,
+        "probeDistance": 6.297229219143576e-8,
+        "pathMax": 6.05e-7,
+        "points": 301,
+        "trials": 2000,
+        "seed": 202611040,
+        "maxEvents": 1000
+      }
+    },
+    {
+      "fieldV_m": 39700000,
+      "mode": "direct_enabled_sensitivity",
+      "M": 6.7210937500000005,
+      "F": 3.235163058827148,
+      "M_SE": 0.022199119546227986,
+      "F_SE": 0.02001422481815087,
+      "referenceF": null,
+      "sourceTolerance": null,
+      "batches": [
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.828375000000008,
+          "standardError": 0.11318484917904129,
+          "F": 3.1977463247792564,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.685999999999999,
+          "standardError": 0.10843959329126147,
+          "F": 3.1041597673656462,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.726499999999992,
+          "standardError": 0.11761179802906452,
+          "F": 3.445452224244744,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.704875000000007,
+          "standardError": 0.11088920295147411,
+          "F": 3.187927108455319,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.796750000000004,
+          "standardError": 0.11261611886611103,
+          "F": 3.1960095125996157,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.778749999999996,
+          "standardError": 0.113059625262715,
+          "F": 3.2251103057850203,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.6178750000000015,
+          "standardError": 0.11043298359652412,
+          "F": 3.2273896056277644,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.656750000000012,
+          "standardError": 0.11021645016930803,
+          "F": 3.1928253407638314,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.955750000000003,
+          "standardError": 0.11767879494426756,
+          "F": 3.289518688662019,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.7703750000000005,
+          "standardError": 0.11173776929068127,
+          "F": 3.178764258370373,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.834375000000007,
+          "standardError": 0.11541488419765719,
+          "F": 3.2811914106070805,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.619250000000005,
+          "standardError": 0.10914436651188245,
+          "F": 3.1748072774626848,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.699625000000002,
+          "standardError": 0.11111227193493822,
+          "F": 3.2001827905657514,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.70050000000002,
+          "standardError": 0.11263477279577268,
+          "F": 3.260300850283519,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.767374999999992,
+          "standardError": 0.11688117460606755,
+          "F": 3.386076405561557,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.973499999999998,
+          "standardError": 0.11275056010881114,
+          "F": 3.091084112076797,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.649624999999979,
+          "standardError": 0.11075345857351422,
+          "F": 3.2189932562879866,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.530749999999994,
+          "standardError": 0.10422881564346208,
+          "F": 3.0374416710311336,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.618749999999983,
+          "standardError": 0.11052113110052754,
+          "F": 3.2303570011440397,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.649000000000016,
+          "standardError": 0.11363027261630973,
+          "F": 3.3362059630980347,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.729249999999987,
+          "standardError": 0.11103998396722896,
+          "F": 3.1780164283631818,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.715749999999987,
+          "standardError": 0.1154904162548494,
+          "F": 3.365584950341157,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.748250000000018,
+          "standardError": 0.11675575673399902,
+          "F": 3.39447317493954,
+          "status": "ok"
+        },
+        {
+          "trials": 8000,
+          "completed": 8000,
+          "censored": 0,
+          "mean": 6.548250000000012,
+          "standardError": 0.1096850335871381,
+          "F": 3.244294983435497,
+          "status": "ok"
+        }
+      ],
+      "censored": 0,
+      "inputForExistingPath": {
+        "model": "path",
+        "rateElectron": 2637426.0175716206,
+        "rateHole": 1227308.3837269554,
+        "deadElectron": 6.297229219143576e-8,
+        "deadHole": 7.556675062972292e-8,
+        "width": 6.05e-7,
+        "probeDistance": 6.297229219143576e-8,
+        "pathMax": 6.05e-7,
+        "points": 301,
+        "trials": 2000,
+        "seed": 202611040,
+        "maxEvents": 1000
+      }
+    }
+  ],
+  "assessment": "Not established as reproduced: compare source black QW40 line only in unoccluded M~11-13; outside this source ROI no quantitative verdict. Direct-enabled interpretation has no overlapping mean gain in this field interval. Do not tune thresholds to erase differences."
+}
