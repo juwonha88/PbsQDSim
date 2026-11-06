@@ -12,7 +12,7 @@ async function workspace(kind,callback){
  try{
   let helper=await readFile(new URL('../web/native-figures.mjs',import.meta.url),'utf8');helper=helper.replace("'./figure-chart.mjs'",JSON.stringify(new URL('../research/graph_validation/svg.mjs',import.meta.url).href));helper+='\n// test instance '+serial++;
   const helperURL='data:text/javascript;base64,'+Buffer.from(helper).toString('base64');
-  let source=await readFile(new URL('../web/'+(kind==='local'?'app':kind)+'.mjs',import.meta.url),'utf8');source=source.replace("'./native-figures.mjs'",JSON.stringify(helperURL)).replace("'./paper-examples.mjs'",JSON.stringify(new URL('../web/paper-examples.mjs',import.meta.url).href)).replace("'./structured-inputs.mjs'",JSON.stringify(new URL('../web/structured-inputs.mjs',import.meta.url).href)).replace("'./input-errors.mjs'",JSON.stringify(new URL('../web/input-errors.mjs',import.meta.url).href));
+  let source=await readFile(new URL('../web/'+(kind==='local'?'app':kind)+'.mjs',import.meta.url),'utf8');source=source.replace("'./branching-presets.mjs'",JSON.stringify(new URL('../web/branching-presets.mjs',import.meta.url).href)).replace("'./native-figures.mjs'",JSON.stringify(helperURL)).replace("'./paper-examples.mjs'",JSON.stringify(new URL('../web/paper-examples.mjs',import.meta.url).href)).replace("'./structured-inputs.mjs'",JSON.stringify(new URL('../web/structured-inputs.mjs',import.meta.url).href)).replace("'./input-errors.mjs'",JSON.stringify(new URL('../web/input-errors.mjs',import.meta.url).href));
   await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));await new Promise(resolve=>setTimeout(resolve,0));
   await callback({...env,requests,$:s=>env.document.querySelector(s),helpers:await import(helperURL)});
  }finally{Object.assign(globalThis,previous);}
@@ -106,4 +106,14 @@ test('conditional paper attempts use common fields, editable boundaries and an e
 });
 test('the page loads only the existing workspaces, without a separate Figure calculator',async()=>{
  const html=await readFile(new URL('../web/index.html',import.meta.url),'utf8');assert.ok(!html.includes('src="/figures.mjs"'));assert.ok(html.includes('src="/app.mjs"'));assert.ok(html.includes('src="/path.mjs"'));assert.ok(html.includes('src="/advanced.mjs"'));
+});
+
+test('separate fourth workspace fills, edits and runs branching without mutating the third workspace',async()=>{
+ await workspace('advanced',async({$,requests})=>{
+  assert.ok($('#branching-workbench'));assert.ok($('#advanced-workbench'));assert.ok(!$('#advanced-model').options.some(o=>o.value==='branching'));assert.equal($('#advanced-branching-fixture'),null);const thirdModel=$('#advanced-model');thirdModel.value='nonlocal';await thirdModel.fire('change');const oldDraft=$('#advanced-input').value,oldStatus=$('#advanced-status').textContent;const ids=[$('#advanced-workbench'),$('#branching-workbench')].flatMap(n=>n.all()).map(n=>n.id).filter(Boolean);assert.equal(new Set(ids).size,ids.length,'workspaces have unique DOM IDs');await $('#branching-branching-fixture').fire('click');assert.equal($('#advanced-input').value,oldDraft);assert.equal(requests.length,0);assert.equal($('#branching-model').value,'branching');assert.equal(JSON.parse($('#branching-input').value).gridPoints,201);
+  const grid=$('#branching-fields').all().find(n=>n.dataset.path==='gridPoints'&&n.tag==='input');grid.value=5;await grid.fire('input');
+  await $('#branching-run').fire('click');assert.equal(requests.length,1);assert.equal(requests[0].gridPoints,5);assert.equal(requests[0].model,'branching');assert.ok($('#branching-chart svg'));assert.equal($('#branching-x').value,'step');assert.match($('#branching-status').textContent,/격자/);
+  const backend=$('#branching-fields').all().find(n=>n.dataset.path==='backend');backend.value='effective_mc';await backend.fire('change');const payload=JSON.parse($('#branching-input').value);assert.equal(payload.electron,undefined);assert.equal(payload.refine,undefined);assert.equal(payload.transport.electron.massKg,'');
+  await $('#branching-run').fire('click');assert.equal(requests.length,1,'missing MC material blocks dispatch');assert.ok($('#branching-fields').all().some(n=>n.getAttribute('aria-invalid')==='true'));assert.equal($('#advanced-input').value,oldDraft);assert.equal($('#advanced-model').value,'nonlocal');assert.equal($('#advanced-status').textContent,oldStatus);assert.equal($('#advanced-error').hidden,true);
+ });
 });

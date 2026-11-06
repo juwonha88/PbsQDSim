@@ -3,7 +3,7 @@ const N=(label='',extra={})=>({type:'number',label,...extra}),S=(label='',extra=
 const E=(values,label='',extra={})=>({type:'enum',values,label,...extra}),B=(label='')=>({type:'boolean',label});
 const O=(fields,label='',extra={})=>({type:'object',fields,label,...extra}),A=(item,label='',min=1)=>({type:'array',item,label,min});
 const V=(label='',min=1)=>({type:'vector',label,min}),opt=s=>({...s,optional:true}),nullable=s=>({type:'nullable',inner:s});
-const modelKeys=['local','path','coefficients','nonlocal','device','coupled','dd','optics','photodiode','transient','circuit','contacts','conditions','energy','inverse','sweep','fit','compare','paper_figure','depletion_apd'];
+const modelKeys=['local','path','coefficients','nonlocal','branching','device','coupled','dd','optics','photodiode','transient','circuit','contacts','conditions','energy','inverse','sweep','fit','compare','paper_figure','depletion_apd'];
 const cp=(v={})=>v.kind==='zero'?O({kind:E(['zero'],'명시적 영 계수 법칙')},'이온화 계수'):O({A:N('A [m⁻¹]'),Ecrit:N('특성 전계 [V/m]'),exponent:N('전계 의존성 지수 m (>0)')},'이온화 계수');
 const carrier=()=>O({...cp().fields,thresholdEv:N('문턱 에너지 [eV]')});
 const profile=()=>A(O({x:N('좌표 [m]'),field:N('전계 [V/m]')}),'전계 분포',2);
@@ -45,6 +45,15 @@ function depletion(v={}){
 export function modelSchema(model,v={}){
  let s;
  switch(model){
+ case'branching':{
+  const rate=A(O({energyEv:N('에너지 [eV]'),elastic:N('탄성 산란율 [s⁻¹]'),emission:N('포논 방출률 [s⁻¹]'),absorption:N('포논 흡수율 [s⁻¹]'),ionization:N('이온화율 [s⁻¹]')}),'에너지별 산란율 · 외삽 금지',2);
+  const material=()=>O({massKg:N('유효질량 [kg]'),thresholdEv:N('이온화 문턱 [eV]'),rates:rate});
+  const birth=()=>O({energyEv:N('출생 운동 에너지 [eV]'),mu:N('초기 방향 cosθ [-1..1]')});
+  const isMc=v.backend==='effective_mc';
+  s=O({backend:E(['law','effective_mc'],'계산 경로 · 원문 법칙 / 유효 수송 MC'),fieldProfile:profile(),injection:O({kind:E(isMc?['electron','hole','pair']:['electron','hole','pair','generation'],'주입 방식'),...(v.injection?.kind==='pair'?{position:N('출생 위치 [m]')}:{})}),gridPoints:N('공간 격자 수'),maxIterations:N('허용 분기 깊이'),iterationTolerance:N('반복 변화량 허용차'),residualTolerance:N('방정식 잔차 허용차'),
+   ...(isMc?{transport:O({source:S('물성·산란율 출처 / 가정'),temperatureK:N('산란율 표의 온도 [K]'),bandgapEv:N('밴드갭 [eV]'),phononEnergyEv:N('포논 에너지 [eV]'),daughterMode:E(['equal_split'],'자손 에너지 분배 · 유효 근사'),electron:material(),hole:material()}),birth:O({electron:birth(),hole:birth()}),energyNodesEv:V('출생 에너지 격자 [eV] · 0부터',2),directionCosines:V('방향 격자 · -1..1',2),samplesPerState:N('상태별 첫 사건 시행 수'),directTrials:N('독립 전체 분기 MC 시행 수'),seed:N('난수 seed [정수]'),maxFlightTimeS:N('한 비행 시간 한도 [s]'),maxFlightSteps:N('한 비행 사건 한도'),maxParticles:N('독립 MC 시행당 누적 입자 한도')}:
+   {electron:carrier(),hole:carrier(),...(v.injection?.kind==='generation'?{generationProfile:A(O({x:N('좌표 [m]'),weight:N('광쌍 생성 가중치')}),'생성 분포',2)}:{}),refine:opt(B('공간 격자 세분화 검사')),relativeTolerance:opt(N('격자 변화량 허용차')),provenance:opt(S('파라미터 출처'))})});break;
+ }
  case'coefficients':s=O({electron:{type:'law',label:'전자 계수 법칙'},hole:{type:'law',label:'정공 계수 법칙'},fieldMin:N('최소 전계 [V/m]'),fieldMax:N('최대 전계 [V/m]'),probeField:N('상세 전계 [V/m]'),points:N('지점 수')});break;
  case'nonlocal':s=nonlocal(v);break;case'device':s=device();break;case'dd':s=dd(v);break;case'optics':s=optics(v);break;
  case'coupled':s=O({device:{type:'model',models:['device']},avalanche:{type:'model',models:['nonlocal'],deriveField:true,deriveVelocity:v.transportLink==='device-mobility'},fieldInterpolation:E(['cell-centre-linear'],'전계 보간'),transportLink:opt(E(['device-mobility','independent'],'MC 속도 연결'))});break;
@@ -82,6 +91,13 @@ export function validateDependencies(input,{partial=false}={}){
   if(depth>24)throw Error('입력 중첩은 24단계 이하로 지정하세요.');
   if(!o||typeof o!=='object')return;if(Array.isArray(o)){o.forEach((v,i)=>visit(v,path+'['+i+']',depth+1,derivedVelocity));return;}
   for(const k of Object.keys(o))if(!safeKey(k))throw Error(path+': 안전하지 않은 필드 이름');
+  if(o.model==='branching'){
+   const inactive=o.backend==='effective_mc'?['electron','hole','refine','relativeTolerance','generationProfile','provenance']:['transport','birth','energyNodesEv','directionCosines','samplesPerState','directTrials','seed','maxFlightTimeS','maxFlightSteps','maxParticles'];
+   for(const k of inactive)if(Object.hasOwn(o,k))throw Error(path+'.'+k+': 선택한 계산 경로와 중복 작성 불가합니다.');
+   if(o.injection?.kind!=='pair'&&o.injection?.position!==undefined)throw Error(path+'.injection.position: pair에서만 사용합니다.');
+   if(o.injection?.kind!=='generation'&&o.generationProfile!==undefined)throw Error(path+'.generationProfile: generation에서만 사용합니다.');
+   if(o.refine===true&&!(o.relativeTolerance>0))throw Error(path+'.relativeTolerance: 격자 검사 시 필수입니다.');
+  }
   if(o.model==='dd'){exclusive(o,[['mobilityElectron','mobilityHole'],['mobilityTables']],path+' 이동도',!partial);exclusive(o,[['alpha','beta'],['ionizationLaws'],['ionizationTables']],path+' 이온화 계수',!partial);}
   if(o.model==='sweep')exclusive(o,[['axis'],['cases']],path+' 탐색 조건',!partial);
   if(o.model==='depletion_apd'&&!partial){
@@ -237,6 +253,7 @@ export class StructuredInputEditor{
    if(schema.type==='array'){value.forEach((v,i)=>prune(schema.item,v,[...path,i]));return;}
    if(schema.type!=='object')return;
    const fields={...schema.fields};for(const group of schema.groups??[])for(const option of group.options)if(Object.keys(option.fields).some(k=>Object.hasOwn(value,k)))Object.assign(fields,option.fields);
+   if(value.model==='branching')for(const key of ['electron','hole','refine','relativeTolerance','generationProfile','provenance','transport','birth','energyNodesEv','directionCosines','samplesPerState','directTrials','seed','maxFlightTimeS','maxFlightSteps','maxParticles'])if(!fields[key])delete value[key];
    // Known conditional leaves must not survive a mode switch as a second source.
    const conditional=['position','generationProfile','bandwidthHz','initialCurrentA','efficiency','values','origin','electron_m_s','hole_m_s','electron_A_m2_K2','hole_A_m2_K2','appliedVoltageV','primaryCurrentA','maxParticles'];
    const objectKey=path.at(-1);

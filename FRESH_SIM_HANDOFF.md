@@ -1,5 +1,9 @@
 # fresh_sim 인수인계 — GitHub 작업자용
 
+> **화면 분리 반영:** 수송 MC·재귀 증배는 별도 **4번** 화면이다. 3번 모델 목록·GaN 검산 버튼에서 분리하고, 4번에 독립 입력·결과·내보내기·실행·중단 상태를 둔다. `web/advanced.mjs`의 공통 렌더러가 서로 다른 DOM ID와 독립 상태로 3번 및 4번을 만든다. 계산 코어와 JSON 계약은 그대로이며, 기존 branching JSON은 4번에서 불러온다.
+
+> **2026-11-06 추가:** 신규 `branching` 모듈의 코드와 설명서는 `fresh_sim/`에 있다. [BRANCHING_GUIDE.md](fresh_sim/BRANCHING_GUIDE.md)가 실행법·계산 순서·현 한계의 진입점이다. `core/branching.mjs`는 GaN 원문법칙 재귀, `core/branching-transport.mjs`는 균일전계 유효 수송 MC→커널→전하 재귀→독립 직접 MC, `core/branching-kernel.mjs`는 공통 대수다. full-band는 미구현이며 MC 상태 격자·커널 통계의 동등성 인증 및 실험 재현을 주장하지 않는다. 근거 계획은 로컬 `FBMC/FBMC_통합계획_근거검토.md`이고, `FBMC/`는 현재 Git 제외 대상이므로 GitHub에 업로드되었다고 가정하면 안 된다. 이번 변경은 로컬 작업이며 ZIP·commit·push를 새로 수행하지 않았다. 아래 과거 상태와 구별한다.
+
 > 저장소 정리 후 상태: GitHub에는 `fresh_sim/`, `검증용 논문과 데이터/`, `로직참고용/`과 아래에 설명한 요구사항·시각 참고·인수인계 개별 파일만 남긴다. 구형 최상위 코드와 기타 파일은 Git 추적에서 제거했으며 원래 PC에는 보존한다. 원격은 `https://github.com/juwonha88/PbsQDSim.git`, 기본 브랜치는 `main`이다. 아래 최초 작성 시점의 Git 미연결 설명은 역사 기록이다. 제외된 파일은 과거 커밋에는 남아 있다.
 
 작성 기준: 2026-11-05, `dft` 로컬 작업 상태. 이 문서는 대화의 주요 요구사항, 현재 코드 진입점, 검증 수준과 남은 문제를 함께 전달한다. 이후 코드 변경 시 관련 절도 갱신한다.

@@ -13,6 +13,7 @@ export const PAPER_EXAMPLE_INFO={
  path:{available:true,title:'GaN Part II · uniform 4 MV/cm hard-threshold path',sources:[{file:partII,pages:'PDF8',location:'Fig.6; Table II; Eqs.(2)–(4)'}],physicalParameters:{material:'wurtzite GaN',fieldV_m:4e8,enabledLaw:enabled,thresholdEv:3.5,deadSpaceM:3.5/4e8,pathWindowM:400e-9,derivation:'lambda=A exp[-(Ecrit/E)^m]; d=Eth[eV]/E[V/m]'},numericalSettings:{points:401,probeDistanceM:100e-9},scope:'원문 표·식 평가와 Fig.6 점선의 peak/threshold가 불일치하여 그래프 재현 완료로 판정하지 않습니다. 0.4 µm는 경로 관찰 범위이며 소자 증배 폭이 아닙니다. MC 속도나 유한 소자 폭을 임의로 추가하지 않습니다.'}
 };
 const missing={
+ branching:'GaN 100 nm는 승인된 수치검산 fixture이며 실제 논문 소자 Figure 기본 예제가 아닙니다. 확장 계산의 검산 입력 버튼을 사용하세요. 유효 MC의 재료 산란율은 별도 확보가 필요합니다.',
  depletion_apd:'공핍 접합의 C0 추정·확산 경계·광전류 보정은 조건부 시도입니다. 원문 전체 재현을 검증한 기본 예제가 아니며, 별도 Figure 목록에서 미재현 상태를 명시합니다.',
  paper_figure:'논문 Figure 목록에서 원문 입력을 선택하세요.',
  local:'원문의 bulk 계수와 다른 소자의 폭·평균 전기장을 조합하지 않습니다. 같은 조건의 실제 geometry/field 입력이 미확정입니다.',

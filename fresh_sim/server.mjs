@@ -13,6 +13,8 @@ const server=http.createServer(async(req,res)=>{
   const json=(status,body)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8'});res.end(JSON.stringify(body));};
   try {
     const url=new URL(req.url,'http://127.0.0.1');
+    if(req.method==='GET'&&url.pathname==='/branching-guide'){res.writeHead(200,{'Content-Type':'text/plain; charset=utf-8'});return res.end(await readFile(new URL('./BRANCHING_GUIDE.md',import.meta.url)));}
+    if(req.method==='GET'&&url.pathname==='/branching-presets.mjs'){res.writeHead(200,{'Content-Type':'text/javascript; charset=utf-8'});return res.end(await readFile(new URL('./web/branching-presets.mjs',import.meta.url)));}
     if(req.method==='POST'&&(url.pathname==='/api/run'||url.pathname==='/api/jobs'||/^\/api\/jobs\/[^/]+\/cancel$/.test(url.pathname))) {
       if(req.headers.origin&&req.headers.origin!==`http://127.0.0.1:${boundPort}`&&req.headers.origin!==`http://localhost:${boundPort}`)return json(403,{error:'허용되지 않은 origin'});
       if(!(req.headers['content-type']||'').startsWith('application/json'))return json(415,{error:'application/json 필요'});

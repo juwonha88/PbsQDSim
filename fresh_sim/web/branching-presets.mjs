@@ -1,0 +1,3 @@
+// Table II, GaN Part II (DOI:10.1063/1.3213364). W and field are the
+// explicitly approved worked numerical example, NOT a source device Figure.
+export function ganBranchingFixture(){return {model:'branching',backend:'law',fieldProfile:[{x:0,field:4e8},{x:1e-7,field:4e8}],electron:{A:6.138e7,Ecrit:6.656e8,exponent:1.562,thresholdEv:3.5},hole:{A:4.181e8,Ecrit:1.181e9,exponent:1.244,thresholdEv:3.5},injection:{kind:'electron'},gridPoints:201,maxIterations:2000,iterationTolerance:1e-10,residualTolerance:1e-10,refine:false,relativeTolerance:1e-3,provenance:'GaN Part II Table II, DOI 10.1063/1.3213364. 100 nm / 4 MV cm^-1 approved numerical fixture; not Figure 7 reproduction.'};}

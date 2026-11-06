@@ -27,6 +27,7 @@ const appVersion=JSON.parse(await readFile(path.join(root,'package.json'),'utf8'
 const manifest={name,version:appVersion+'-portable.2-native-figures',builtAt:new Date().toISOString(),platform:'win32-x64',runtime:{version,source:upstream+'win-x64/node.exe',sha256:expected,officialChecksumURL:upstream+'SHASUMS256.txt'},files:[]};
 const entries=[
   ['portable/START.cmd','START.cmd'],['portable/launcher.mjs','launcher.mjs'],['portable/사용안내.txt','사용안내.txt'],['portable/VERIFY.cmd','원문비교_다시계산.cmd'],
+  ['BRANCHING_GUIDE.md','app/BRANCHING_GUIDE.md'],
   ...['server.mjs','service.mjs','worker.mjs','jobs.mjs','examples.mjs','paper-figures.mjs','mcp.mjs','package.json'].map(n=>[n,'app/'+n]),
   ...['equations.md','nonlocal_contract.md','device_contract.md','energy_contract.md','dd_contract.md','optics_contract.md','contact_contract.md','paper-examples.mjs','paper_example_manifest.json','paper_example_manifest.md'].map(n=>['research/'+n,'app/research/'+n]),
   ['GUIDE-current.md','app/GUIDE-current.md']

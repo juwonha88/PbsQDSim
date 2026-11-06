@@ -11,6 +11,11 @@
       "before": null,
       "after": "b299fe15864f99312c2af9b83c425cb2b27e7389662e0ae227cef17b32633480",
       "reason": "MQW Eqs.3-7 exact uniform local generation average; tested against existing nonlocal zero-dead-space solver."
+    },
+    "nonlocal.mjs": {
+      "before": "e1e84723184867eb7df6257bf012a42237f5273ea75b9f284b40b187d71e660e",
+      "after": "05775bb8471b071bfde5d78c833c0b0aef1370a4bded760d07a13967625fcd24",
+      "reason": "2026-11-06 user-authorized branching module: export existing solveLinear and a shared first-event kernel adapter. Original nonlocal solver and physical laws unchanged; finite-depth selection uses current iterate rather than applying the recurrence again. See BRANCHING_GUIDE.md and tests/branching.test.mjs."
     }
   }
 }

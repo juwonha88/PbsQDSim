@@ -7,7 +7,7 @@ async function workspace(kind,callback){
  try{
   let helper=await readFile(new URL('../web/native-figures.mjs',import.meta.url),'utf8');helper=helper.replace("'./figure-chart.mjs'",JSON.stringify(new URL('../research/graph_validation/svg.mjs',import.meta.url).href));helper+='\n// error interaction '+serial++;
   const url='data:text/javascript;base64,'+Buffer.from(helper).toString('base64');let source=await readFile(new URL('../web/'+(kind==='local'?'app':kind)+'.mjs',import.meta.url),'utf8');
-  for(const[from,to]of [["'./native-figures.mjs'",url],["'./paper-examples.mjs'",new URL('../web/paper-examples.mjs',import.meta.url).href],["'./structured-inputs.mjs'",new URL('../web/structured-inputs.mjs',import.meta.url).href],["'./input-errors.mjs'",new URL('../web/input-errors.mjs',import.meta.url).href]])source=source.replace(from,JSON.stringify(to));
+  for(const[from,to]of [["'./branching-presets.mjs'",new URL('../web/branching-presets.mjs',import.meta.url).href],["'./native-figures.mjs'",url],["'./paper-examples.mjs'",new URL('../web/paper-examples.mjs',import.meta.url).href],["'./structured-inputs.mjs'",new URL('../web/structured-inputs.mjs',import.meta.url).href],["'./input-errors.mjs'",new URL('../web/input-errors.mjs',import.meta.url).href]])source=source.replace(from,JSON.stringify(to));
   await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));await new Promise(r=>setTimeout(r,0));await callback({...env,$:s=>env.document.querySelector(s),requests,helpers:await import(url)});
  }finally{Object.assign(globalThis,prior);}
 }

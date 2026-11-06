@@ -1,6 +1,7 @@
 import {runLocal,VERSION} from './core/local.mjs';
 import {runPath} from './core/path.mjs';
 import {runNonlocal,runNonlocalMc} from './core/nonlocal.mjs';
+import {runBranching} from './core/branching.mjs';
 import {runDevice} from './core/device.mjs';
 import {runEnergy} from './core/energy.mjs';
 import {runInverse,runSweep,runFit,runCompare} from './core/analysis.mjs';
@@ -22,6 +23,7 @@ export const ROOT=fileURLToPath(new URL('.',import.meta.url));
 export const ENGINE_VERSION='fresh-0.2.0';
 const SOURCE_ROOT=path.resolve(ROOT,'..');
 export const modelDescriptions={
+  branching:{title:'수송 MC → 분기 재귀 · 평균 gain',required:['backend','fieldProfile','injection','gridPoints','maxIterations','iterationTolerance','residualTolerance'],constraints:'law: source-law fixture; effective_mc: explicit masses/rates and uniform prescribed field, not full-band; numerical agreement is not material validation',evidence:'BRANCHING_GUIDE.md'},
   local:{title:'일반화 전계 의존 계수·국소 증배',formula:'α=Ae exp[−(Ee/E)^me], β=Ah exp[−(Eh/E)^mh]',units:'SI: m, V/m, m⁻¹, m/s',required:['electron.A','electron.Ecrit','electron.exponent','hole.A','hole.Ecrit','hole.exponent','width','fieldMin','fieldMax','points','probeField','voltageMin','voltageMax'],constraints:'uniform field, local stationary pure injection; exponents independently specified',evidence:'research/equations.md'},
   path:{title:'비국소 hard-dead-space 경로·RPL',formula:'h(z)=λ exp[−λ(z−d)] Θ(z−d)',units:'SI: m, m⁻¹',required:['rateElectron','rateHole','deadElectron','deadHole','pathMax','points','probeDistance'],constraints:'uniform field, independent reset shifted exponential; optional seeded MC',evidence:'research/equations.md'}
   ,nonlocal:{title:'비균일 전계·비국소 recurrence / RPL',formula:'q∫F dx=Eth; first-event hazard + branching recurrence',units:'m,V/m,eV,s,m/s',required:['fieldProfile','electron','hole','injection','gridPoints'],constraints:'fixed field; enabled coefficients; hard threshold; explicit grid/residual status',evidence:'research/nonlocal_contract.md'},
@@ -47,6 +49,7 @@ modelDescriptions.paper_figure={title:'논문 Figure 입력·계산',required:['
 modelDescriptions.depletion_apd={title:'조건부 공핍 접합·증배·광전류',required:['observable','branches','coefficientRegions','voltageMin','voltageMax','points','gridCells','gridTolerance','plot'],constraints:'explicit C0 or built-in boundary; photocurrent additionally requires collectionIntervals/collectionTolerance, diffusion/contact limits and zero-bias current; uniform ionized background; not full TCAD reproduction',evidence:'research/new_papers_review/low_noise_attempt_audit.md'};
 export function computeLeaf(input){
   switch(input?.model){
+    case 'branching':return runBranching(input);
     case 'paper_figure':return runPaperFigure(input);
     case 'coefficients':return runCoefficients(input);
     case 'dd':return runDd(input);

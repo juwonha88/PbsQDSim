@@ -86,7 +86,7 @@ function kernel(model,grid,start,direction,param,includePath=false){
   const mass=weights.reduce((s,x)=>s+x,0);
   return {weights,survival,eventProbability:mass,conditionalMeanFirstEventDistance:mass>0?firstEventDistanceMoment/mass:null,meanDistanceToEventOrExit:firstEventDistanceMoment+survival*(direction===1?model.width-start:start),normalizationError:Math.abs(survival+mass-1),deadSpace:dead===null?null:Math.abs(dead-start),deadEnd:dead,path};
 }
-function solveLinear(matrix,rhs){
+export function solveLinear(matrix,rhs){
   const n=rhs.length,a=matrix.map((r,i)=>Float64Array.from([...r,rhs[i]]));let minPivot=Infinity;
   for(let k=0;k<n;k++){
     let pivot=k;for(let i=k+1;i<n;i++)if(Math.abs(a[i][k])>Math.abs(a[pivot][k]))pivot=i;
@@ -121,6 +121,24 @@ function recurrence(model,params,n){
   const valid=[...z,...y].every(v=>Number.isFinite(v)&&v>=1-1e-8);
   const normalizationError=Math.max(...electron.map(k=>k.normalizationError),...hole.map(k=>k.normalizationError));
   return {grid,n,z,y,status:valid?'solved':'nonphysical_or_supercritical_discrete_solution',diagnostics:{residual,absoluteResidual,normalizationError,minPivot:solved.minPivot},electron,hole};
+}
+/** Shared first-event quadrature for the additive branching module.
+ * Does not change the original solver or replace enabled coefficients.
+ * Caller validates injection via runNonlocal before using select(). */
+export function nonlocalRecurrenceKernel(input){
+  const model=fieldModel(input.fieldProfile),params={electron:carrier(input.electron,'electron'),hole:carrier(input.hole,'hole')},n=input.gridPoints;
+  if(!Number.isInteger(n)||n<5||n>MAX_POINTS)throw Error('gridPoints: 5–1601 정수가 필요합니다.');
+  const grid=Array.from({length:n},(_,i)=>model.width*i/(n-1));
+  return {grid,width:model.width,totalVoltage:model.totalVoltage,
+    electron:grid.map(x=>kernel(model,grid,x,1,params.electron)),hole:grid.map(x=>kernel(model,grid,x,-1,params.hole)),
+    select:(z,y)=>{
+      const kind=input.injection.kind;
+      if(kind==='electron')return {M:(z[0]+1)/2};
+      if(kind==='hole')return {M:(y.at(-1)+1)/2};
+      if(kind==='generation')return {M:generationAverage(input.generationProfile,{grid,z,y}).M};
+      const x=input.injection.position,step=model.width/(n-1),i=Math.min(n-2,Math.floor(x/step)),t=x/step-i;
+      return {M:((z[i]+y[i])*(1-t)+(z[i+1]+y[i+1])*t)/2};
+    }};
 }
 function expectation(kernel,z,y,primary){let value=kernel.survival;for(let j=0;j<z.length;j++)value+=kernel.weights[j]*(primary==='electron'?2*z[j]+y[j]:2*y[j]+z[j]);return value;}
 function evaluateAt(model,params,solution,position){
