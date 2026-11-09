@@ -1,0 +1,41 @@
+{
+  "coefficient_check_S02": {
+    "field_V_per_m": 400000000.0,
+    "alpha_enabled_per_m": 6697527.573519899,
+    "beta_enabled_per_m": 8940079.280717585,
+    "dead_space_nm": 8.75,
+    "worked_example_width_nm_not_paper_geometry": 100.0,
+    "electron_first_II_probability": 0.45727329479682066,
+    "hole_first_II_probability": 0.5577067849439055
+  },
+  "absorption_check_S02": {
+    "assumptions": "single pass; constant absorption; no reflection/interference",
+    "absorption_per_m": 20000000.0,
+    "e_folding_length_nm": 50.0,
+    "fraction_in_first_50nm": 0.6321205588285577,
+    "fraction_in_first_100nm": 0.8646647167633873,
+    "depth_for_95pct_nm": 149.78661367769953
+  },
+  "current_unit_check_S06_S10": {
+    "assumptions": "illustrative 1nA primary current, complete collection, planar weighting",
+    "primary_A_not_measurement": 1e-09,
+    "pairs_per_second": 6241509074.460763,
+    "pair_charge_in_units_of_q": 1.0
+  },
+  "identifiability_counterexample_own_derivation": {
+    "scope": "local uniform field, zero dead space; illustration, NOT material constants",
+    "width_m": 1e-07,
+    "case_A": {
+      "alpha_per_m": 6931471.805599453,
+      "beta_per_m": 0.0,
+      "Me": 2.0,
+      "Mh": 1.0
+    },
+    "case_B": {
+      "alpha_per_m": 5000000.0,
+      "beta_per_m": 5000000.0,
+      "Me": 2.0,
+      "Mh": 2.0
+    }
+  }
+}

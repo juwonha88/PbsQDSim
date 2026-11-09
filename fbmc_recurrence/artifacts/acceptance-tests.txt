@@ -1,0 +1,48 @@
+✔ GaN 201-node recurrence reproduces fixed fixture, depth and direct equation (392.0949ms)
+✔ five-node first two depths match hand fixture, not one-step-ahead evaluation (1.7788ms)
+✔ II-off produces one for electron/hole/pair/generation; no hidden unity coefficient (4.3019ms)
+✔ unconverged recurrence withholds final gain and retains trace (149.8321ms)
+✔ 201 to 401 refinement checks profiles separately from fixed-201 fixture (1098.2861ms)
+✔ effective zero-II transport kernel and independent cascade give unit pair charge (12.0233ms)
+✔ time/rate censoring never becomes a renormalized gain (1.5427ms)
+✔ MC rejects unknown full-band mode, missing rates, nonuniform field and law duplicates (5.0116ms)
+✔ first flight conserves field work and equal-split daughter energy; preserves species (0.6726ms)
+✔ seed reproducibility, blank model and shared structured editor round trip (13.6541ms)
+✔ nonzero II kernel retains three daughters, hot state and independent continuous cascade (35.8895ms)
+✔ truncated direct avalanche withholds entire average, not just incomplete trials (24.832ms)
+✔ projection range censoring is distinct from successful II and blocks reachable solve (8.6228ms)
+✔ nonfinite physical integration and acceleration are rejected before sampling (3.1069ms)
+✔ transport, portable JSON kernel and independent recurrence run in separate phases (7.5961ms)
+✔ integrated bridge agrees with separately saved kernel and never marks material validated (6.1963ms)
+✔ kernel rejects probability loss, wrong offspring totals, foreign calibration and reachable censoring (2.9414ms)
+✔ nonconvergent supercritical kernel withholds a final mean (0.724ms)
+✔ zero signed charge cannot disguise a non-extinguishing offspring cascade (0.466ms)
+✔ public source examples remain shared-core law calculations with explicit categories (1888.1502ms)
+✔ source components preserve energy and refuse negative near-threshold daughter extrapolation (0.582ms)
+✔ full-band cannot silently execute a parabolic model; provenance records exact inputs (21.901ms)
+✔ full-band velocity agrees with finite differences of the same periodic E(k) (34.4313ms)
+✔ DOS shell samples stay on the requested band energy; RKA children conserve energy and charge species (529.7267ms)
+✔ all phonon channels are finite, conserve elastic shell energy, and have emission/absorption signs (38.2196ms)
+✔ boundary injection uses explicit inward flux and carrier-selective II retains hole transport (35.942ms)
+✔ independent II-off direct full-band pair baseline collects one charge and obeys field work (120.6339ms)
+✔ a high-energy carrier actually triggers II; a censored cascade never produces an average (482.5179ms)
+✔ full-band cannot import masses or an unregistered material as a fallback (0.9034ms)
+✔ full-band exports a probability-conserving phase kernel; projection discrepancy stays visible (138.5161ms)
+✔ launcher announces its own fresh server before opening a browser (660.4067ms)
+✔ real HTTP worker serves local docs, records inputs, rejects duplicate/origin errors and fullband substitution (363.9216ms)
+✔ running MC can be cancelled and server remains responsive (206.2027ms)
+✔ app copied outside repository runs without fresh_sim or original PDF directories (784.3392ms)
+✔ MCP uses shared worker and exposes honest capabilities without stdout logs (176.6367ms)
+✔ source selection fills ordinary fields, only Run computes, and saved record keeps executed input (85.5325ms)
+✔ missing exponent focuses error and model drafts/outputs survive mode switches (69.1004ms)
+✔ source component example is separate from transport and refuses near-threshold daughters (70.5049ms)
+✔ imported transport inputs and portable kernel use separate operations without typing JSON (61.2031ms)
+✔ full-band preset edits ordinary fields and uses the worker request contract without precomputed output (105.7681ms)
+ℹ tests 40
+ℹ suites 0
+ℹ pass 40
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2341.8479

@@ -2,6 +2,10 @@
 
 현재 개발 대상은 `fresh_sim/`이다. 작업 전 [FRESH_SIM_HANDOFF.md](FRESH_SIM_HANDOFF.md)와 [fresh_sim/AGENTS.md](fresh_sim/AGENTS.md)를 읽는다.
 
+- 독립 수송·재귀 앱은 `fbmc_recurrence/`에 구현되어 있다. 관련 작업은 그 폴더의 `AGENTS.md`, `GUIDE.md`, `TEST_GUIDE.md`, `FULLBAND_GUIDE.md`를 먼저 읽는다. 6번은 local-EPM full-band 연구 엔진이다. 엔진 구현을 원문 보정 모델 재현 또는 PbS 검증으로 확대 해석하지 않는다. 기존 fresh_sim과 실행을 섞지 않는다.
+
+- **2026-11-09 후속 사용자 지시:** FBMC·재귀의 최종 결과물은 기존 `fresh_sim`과 분리하여 실행한다. 독립 프로그램 안의 수송·재귀 엔진도 구분하고 데이터로 연결한다. 최신 문헌 감사·분리 계획은 `FBMC/FBMC_통합계획_근거검토.md`의 최신 절을 따른다. 기존 4번은 검산용으로 보존하며, 독립판 검증 전 삭제하지 않는다. 추가 문헌은 연구 후보로 조사할 수 있지만 기존 물성·예제에 근거 확인 없이 섞지 않는다.
+
 - 최상위 `backend/`, `frontend/`, `scripts/`, `start-dev.cmd`, `start-dft.cmd` 등은 이전 구현이다. 새 시뮬레이터의 근거 또는 재사용 대상으로 취급하지 않는다.
 - 과학적 근거는 사용자가 허용한 논문·데이터와 그 출처를 기록한 fresh_sim 자료로 제한한다. 새논문 폴더는 후속 대화에서 추가로 허용되었다.
 - Figure 프리셋은 일반 입력 폼을 채우고 같은 계산 파이프라인을 사용해야 한다. 별도 계산이나 결과 데이터 재생으로 재현 성공을 주장하지 않는다.

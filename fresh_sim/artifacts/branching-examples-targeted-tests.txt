@@ -1,0 +1,19 @@
+✔ six example payloads round-trip through ordinary manual fields; unavailable models have no fake payload (41.7222ms)
+✔ source-field example inputs match extraction from FBMC GaN PDF and satisfy numerical/stroke criteria (1278.229ms)
+✔ original local input form fills every registered Figure, selects tabs/axes, and only runs on its original submit (359.9507ms)
+✔ original path form fills physical values and signed Figure settings then submits the original path model (151.7928ms)
+✔ manual modes expose the same Figure parameters, preserve drafts and reject duplicates before dispatch (153.5234ms)
+✔ original extended workspace loads the source-field Figure, chooses graph settings, and uses its existing run button (10550.8576ms)
+✔ extended manual fields generate the execution input and JSON preview cannot override them (125.1665ms)
+✔ conditional paper attempts use common fields, editable boundaries and an explicit warning badge (443.0928ms)
+✔ the page loads only the existing workspaces, without a separate Figure calculator (1.3968ms)
+✔ separate fourth workspace fills, edits and runs branching without mutating the third workspace (80.9647ms)
+✔ fourth example selector fills source conditions without executing and ordinary Run uses edits (384.2832ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12462.0589

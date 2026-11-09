@@ -1,0 +1,74 @@
+{
+  "scope": "source formula transcription and algebra tests only; not FBMC or experimental reproduction",
+  "doi": "10.1063/1.3699313",
+  "sourceSHA256": "da012be6cc7ffa5886c640cb39312db95233c2c42de35aa7ba21d1b00dfb106b",
+  "sourceLocations": {
+    "rate": "PDF pp.4-5 Eqs.(9)-(12), Tables I-II",
+    "daughters": "PDF pp.6-7 Eqs.(15)-(17), Table III"
+  },
+  "gapEv": 1.42,
+  "rateCheckpoints": [
+    {
+      "energyEv": 3,
+      "electronRateS": 1089824457549.5686,
+      "holeRateS": 97065599994309.86
+    },
+    {
+      "energyEv": 4,
+      "electronRateS": 59292791164614.14,
+      "holeRateS": 2481694139112110
+    },
+    {
+      "energyEv": 5,
+      "electronRateS": 471307337408497.7,
+      "holeRateS": 15286855344378508
+    }
+  ],
+  "boundaryJumps": [
+    {
+      "species": "electron",
+      "energyEv": 1.82,
+      "leftRatePs": 0.000014956896800959437,
+      "rightRatePs": 0.000014965465174353638,
+      "relativeJump": 0.0005728710646484281
+    },
+    {
+      "species": "electron",
+      "energyEv": 4.5,
+      "leftRatePs": 251.18264585026992,
+      "rightRatePs": 251.69145287169462,
+      "relativeJump": 0.0020256456002458734
+    },
+    {
+      "species": "hole",
+      "energyEv": 1.82,
+      "leftRatePs": 0.010972910047499626,
+      "rightRatePs": 0.011054994766365563,
+      "relativeJump": 0.007480669987323996
+    },
+    {
+      "species": "hole",
+      "energyEv": 4.5,
+      "leftRatePs": 8003.173549373335,
+      "rightRatePs": 8053.83104729062,
+      "relativeJump": 0.0063296762971298826
+    }
+  ],
+  "daughterAt4Ev": [
+    0.44949999999999996,
+    0.44949999999999996,
+    1.681
+  ],
+  "meanFitSumAtThresholdEv": -0.004000000000000059,
+  "minimumAlgebraicEnergyEv": 1.4314285714285715,
+  "nearThresholdRejected": true,
+  "maxEnergyErrorEv": 0,
+  "trials": 1000,
+  "limits": [
+    "Rounded table coefficients can leave small jumps; no continuity correction invented.",
+    "Algebraic nonnegative energy is necessary but not evidence of fit accuracy.",
+    "Author discussion highlights primary energies above 3 eV; below-threshold behavior requires an explicit consistent model.",
+    "These means are not the full RKA joint daughter distribution; DOS is still needed for that.",
+    "Kii is calibration dependent and must not be combined blindly with unrelated phonon scattering."
+  ]
+}

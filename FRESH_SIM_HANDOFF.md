@@ -1,5 +1,13 @@
 # fresh_sim 인수인계 — GitHub 작업자용
 
+> **2026-11-09 full-band 후속 구현:** 독립 앱 `fbmc_recurrence/start.cmd`의 **6번**에 3D E(k) local-EPM 수송·포논 산란·II 직접 분기·선택적 커널 재귀를 추가했다. `FULLBAND_GUIDE.md`가 최신 계산 설명이다. GaAs no-SOC 혼합 물성의 수치/기전 검사이며 **논문 그래프 재현 및 PbS 검증은 미완료**다. `FBMC/` 근거·계획도 이제 Git 범위에 포함하며 새 논문은 `FBMC/research_questions/sources/S18_Dolgos_2012_random_k.pdf`에 있다. 아래의 full-band 미구현·FBMC Git 제외 설명은 이전 시점 기록이다. ZIP은 만들지 않았다.
+
+> **독립 앱 구현:** `fbmc_recurrence/start.cmd`가 별도 서버/포트에서 실행하는 연구 앱이다. 원문 재귀, 균일전계 유효 MC, 커널 파일 재귀, 연결 비교, Dolgos 2012 물성식을 제공한다. 실제 full-band 엔진과 검증된 PbS 모델은 미구현으로 명시한다. 기존 fresh_sim 4번은 보존했다. 독립 앱 개발 절차·완료 범위는 `fbmc_recurrence/AGENTS.md`, 쉬운 사용법은 `GUIDE.md`, 직접 검사 절차는 `TEST_GUIDE.md`, 검사 로그는 `artifacts/acceptance-tests.txt`에 있다. 이 폴더를 별도 위치로 복사해 기존 앱 없이 실행하는 검사를 포함한다.
+
+> **2026-11-09 최신 요구:** 사용자는 최종 FBMC·재귀를 `fresh_sim`과 분리해 실행하도록 지시했다. 기존 4번은 검산용으로 유지하고, 새 독립 프로그램의 수송/재귀/데이터 연결을 분리한다. 아직 독립 앱을 완성·이동한 것은 아니다. 누락 입력 감사, 새 Dolgos 2012 자료, 기준 연구와 분리 설계는 [로컬 통합 계획](FBMC/FBMC_통합계획_근거검토.md)의 맨 위 최신 절에 있다. 추가 근거 후보를 연구했을 뿐 기존 앱 예제의 물성·계산 코어는 이번 조사에서 변경하지 않았다. 해당 FBMC 연구 파일은 기존 Git 제외 규칙 때문에 원격에 있다고 가정하지 않는다.
+
+> **4번 예제 목록 추가:** `web/branching-presets.mjs`의 `branchingExamples()`가 검산 4종과 GaN Part II Fig.1/7의 80·88 V 원문 전계 조건 2종을 제공한다. 예제 선택은 일반 필드만 채우며 기존 Run·worker·core로 다시 계산한다. 물리 출처는 사용자 재확인에 따라 `FBMC/` PDF만 사용했다. `research/branching_examples/README.md`, 원본 SHA-256·추출 좌표의 `source_extraction.json`, `validation.json`을 확인한다. 모두 law 경로이고 full-band/유효 MC 재료 예제로 오인하지 않는다. Part I·SPAD 및 GaN 96 V 제외 이유는 UI/문서에 표시한다.
+
 > **화면 분리 반영:** 수송 MC·재귀 증배는 별도 **4번** 화면이다. 3번 모델 목록·GaN 검산 버튼에서 분리하고, 4번에 독립 입력·결과·내보내기·실행·중단 상태를 둔다. `web/advanced.mjs`의 공통 렌더러가 서로 다른 DOM ID와 독립 상태로 3번 및 4번을 만든다. 계산 코어와 JSON 계약은 그대로이며, 기존 branching JSON은 4번에서 불러온다.
 
 > **2026-11-06 추가:** 신규 `branching` 모듈의 코드와 설명서는 `fresh_sim/`에 있다. [BRANCHING_GUIDE.md](fresh_sim/BRANCHING_GUIDE.md)가 실행법·계산 순서·현 한계의 진입점이다. `core/branching.mjs`는 GaN 원문법칙 재귀, `core/branching-transport.mjs`는 균일전계 유효 수송 MC→커널→전하 재귀→독립 직접 MC, `core/branching-kernel.mjs`는 공통 대수다. full-band는 미구현이며 MC 상태 격자·커널 통계의 동등성 인증 및 실험 재현을 주장하지 않는다. 근거 계획은 로컬 `FBMC/FBMC_통합계획_근거검토.md`이고, `FBMC/`는 현재 Git 제외 대상이므로 GitHub에 업로드되었다고 가정하면 안 된다. 이번 변경은 로컬 작업이며 ZIP·commit·push를 새로 수행하지 않았다. 아래 과거 상태와 구별한다.

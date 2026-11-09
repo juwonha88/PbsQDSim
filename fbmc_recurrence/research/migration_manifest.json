@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-09",
+  "copies": [
+    {
+      "source": "fresh_sim/core/local.mjs",
+      "destination": "core/local.mjs",
+      "sourceSHA256": "5b7e21b71ef0f8a61a8cabc25c73550229582988e288f89a06b87fa2311c8e73",
+      "policy": "audited current implementation; independently retested, no legacy root code",
+      "destinationSHA256": "5b7e21b71ef0f8a61a8cabc25c73550229582988e288f89a06b87fa2311c8e73",
+      "modifiedForStandalone": false
+    },
+    {
+      "source": "fresh_sim/core/nonlocal.mjs",
+      "destination": "core/nonlocal.mjs",
+      "sourceSHA256": "05775bb8471b071bfde5d78c833c0b0aef1370a4bded760d07a13967625fcd24",
+      "policy": "audited current implementation; independently retested, no legacy root code",
+      "destinationSHA256": "551e042e9f2a9eedd136f117f9f35e526f3ac8f8804995522cce3f2fb2ef29a8",
+      "modifiedForStandalone": true
+    },
+    {
+      "source": "fresh_sim/core/energy.mjs",
+      "destination": "core/energy.mjs",
+      "sourceSHA256": "72ac3eba0490705863e45b1c3a8772b40bbd3bc916e60c64be9542ad7e2ff4fd",
+      "policy": "audited current implementation; independently retested, no legacy root code",
+      "destinationSHA256": "72ac3eba0490705863e45b1c3a8772b40bbd3bc916e60c64be9542ad7e2ff4fd",
+      "modifiedForStandalone": false
+    },
+    {
+      "source": "fresh_sim/core/branching-kernel.mjs",
+      "destination": "core/branching-kernel.mjs",
+      "sourceSHA256": "c1c33027618bad1bad703d6531f123865552578cc04888e701526de7e2016be0",
+      "policy": "audited current implementation; independently retested, no legacy root code",
+      "destinationSHA256": "c1c33027618bad1bad703d6531f123865552578cc04888e701526de7e2016be0",
+      "modifiedForStandalone": false
+    },
+    {
+      "source": "fresh_sim/core/branching.mjs",
+      "destination": "core/branching.mjs",
+      "sourceSHA256": "98a418661a3495ce14b55ef92cd9e7fda6ea383d41a12589cce7877e05365078",
+      "policy": "audited current implementation; independently retested, no legacy root code",
+      "destinationSHA256": "98a418661a3495ce14b55ef92cd9e7fda6ea383d41a12589cce7877e05365078",
+      "modifiedForStandalone": false
+    },
+    {
+      "source": "fresh_sim/core/branching-transport.mjs",
+      "destination": "core/branching-transport.mjs",
+      "sourceSHA256": "e5a5f29a8b764863260e41bb662e261556f93e21454d20839e52c750254bc623",
+      "policy": "audited current implementation; independently retested, no legacy root code",
+      "destinationSHA256": "271852d8fb459eeda5c0eacf144e5a8cd454dd72d50242dc399afc7876f5a7a6",
+      "modifiedForStandalone": true
+    },
+    {
+      "source": "fresh_sim/web/structured-inputs.mjs",
+      "destination": "web/structured-inputs.mjs",
+      "sourceSHA256": "a318bbdcee5a1f8ddcf516213190bc891788f9ea74ae405bf545797aec3debe5",
+      "policy": "audited current implementation; independently retested, no legacy root code",
+      "destinationSHA256": "65cc6be80e346e293075c96646d5b48fe2ff02b090691e7d86d33d55d1e3e695",
+      "modifiedForStandalone": true
+    },
+    {
+      "source": "fresh_sim/web/input-errors.mjs",
+      "destination": "web/input-errors.mjs",
+      "sourceSHA256": "df5ff6010ce36d0e4dcdedd514514cb0031562437c0d99b64645da4ca324153a",
+      "policy": "audited current implementation; independently retested, no legacy root code",
+      "destinationSHA256": "df5ff6010ce36d0e4dcdedd514514cb0031562437c0d99b64645da4ca324153a",
+      "modifiedForStandalone": false
+    },
+    {
+      "source": "fresh_sim/web/branching-presets.mjs",
+      "destination": "web/branching-presets.mjs",
+      "sourceSHA256": "e42a72a7b0b102b50bce627fb0935ecc7f8f16b0ecd28c1a165f0c4ecb920989",
+      "policy": "audited current implementation; independently retested, no legacy root code",
+      "destinationSHA256": "e42a72a7b0b102b50bce627fb0935ecc7f8f16b0ecd28c1a165f0c4ecb920989",
+      "modifiedForStandalone": false
+    },
+    {
+      "source": "fresh_sim/tests/fixtures/dom.mjs",
+      "destination": "tests/fixtures/dom.mjs",
+      "sourceSHA256": "d942b62c0a2e23aec035b5d1d345705aaf327b7bc878aa9c2d30075cc7e5c763",
+      "policy": "audited current implementation; independently retested, no legacy root code",
+      "destinationSHA256": "d942b62c0a2e23aec035b5d1d345705aaf327b7bc878aa9c2d30075cc7e5c763",
+      "modifiedForStandalone": false
+    },
+    {
+      "source": "fresh_sim/launcher.mjs",
+      "destination": "launcher.mjs",
+      "sourceSHA256": "6fe8846872d7d73d50f975022405dfd2c684addadd30df4a8125e64ffafeef14",
+      "policy": "runtime copy; no dependency on original folder",
+      "destinationSHA256": "6fe8846872d7d73d50f975022405dfd2c684addadd30df4a8125e64ffafeef14",
+      "modifiedForStandalone": false
+    },
+    {
+      "source": "fresh_sim/jobs.mjs",
+      "destination": "jobs.mjs",
+      "sourceSHA256": "f9f31b072312149b8acbe778b76f5c70454a7beda7bdb65cdf6c931f0e62aa70",
+      "policy": "runtime copy; no dependency on original folder",
+      "destinationSHA256": "f9f31b072312149b8acbe778b76f5c70454a7beda7bdb65cdf6c931f0e62aa70",
+      "modifiedForStandalone": false
+    },
+    {
+      "source": "fresh_sim/worker.mjs",
+      "destination": "worker.mjs",
+      "sourceSHA256": "93dd81c51330ef770a07187cb2e36eeefcfb0391dc59d18a49990c04fbb21986",
+      "policy": "runtime copy; no dependency on original folder",
+      "destinationSHA256": "93dd81c51330ef770a07187cb2e36eeefcfb0391dc59d18a49990c04fbb21986",
+      "modifiedForStandalone": false
+    },
+    {
+      "source": "fresh_sim/tests/branching.test.mjs",
+      "destination": "tests/branching.test.mjs",
+      "sourceSHA256": "90a06cb9171420c272cc1636a27dda1e6f72c5f914f1fe2cd199edca4f7850ab",
+      "policy": "existing numerical regression; imports redirected to standalone core",
+      "destinationSHA256": "66b96a9c6d6c52d131b6cf2fef74d849a5569fba0b4dc8e59f84231099fd7a32",
+      "modifiedForStandalone": true
+    }
+  ],
+  "review": "Transport phase separated from recurrence; file schema audited; source formulas isolated; existing numerical fixtures retained.",
+  "newModules": [
+    {
+      "file": "core/kernel.mjs",
+      "sha256": "0322a40473119f6efce5026121c28b5bf7f864d5f0ad628437934beab10890bf"
+    },
+    {
+      "file": "core/source-components.mjs",
+      "sha256": "8dbbd9326d7895e451d0b4b31b90b5671d4bd3aae95a037fcc361f0cebdb7e77"
+    },
+    {
+      "file": "web/app.mjs",
+      "sha256": "b5a78d83d4ae2d7a9808f813533515dcad1159252307038b960bd80e3039aaf4"
+    },
+    {
+      "file": "service.mjs",
+      "sha256": "bd2899122878b224059c983c10e308507547f23ce4e9024ff6e2e322613b203d"
+    },
+    {
+      "file": "server.mjs",
+      "sha256": "2eb68457dd6913789fddfd20d1f6e580e8af02c0206f645808b0ec5c3be80916"
+    },
+    {
+      "file": "mcp.mjs",
+      "sha256": "18dbea2ecf2697ec624e70704203b53023fdcc70b69517509aad51f0733c1b2e"
+    }
+  ]
+}

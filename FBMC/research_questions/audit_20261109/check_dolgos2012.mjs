@@ -1,0 +1,15 @@
+// Independent input audit only. NOT an MC run, material validation or app preset.
+import {readFile,writeFile} from 'node:fs/promises';import {createHash} from 'node:crypto';
+const gap=1.42,bounds=[1.82,4.5],tables={electron:[{K:5.53e-4,c:3.94},{K:2.62e-2,c:8.15},{K:2.31,c:4.17}],hole:[{K:.402,c:3.93},{K:4.72,c:6.61},{K:66.8,c:4.26}]};
+// Tables I/II: E in eV, W in ps^-1; multiply by 1e12 for s^-1.
+function piece(species,E,i){return tables[species][i].K*(E-gap)**tables[species][i].c;}
+function rate(species,E){if(E<gap)return 0;return piece(species,E,E<=bounds[0]?0:E<=bounds[1]?1:2)*1e12;}
+// Table III, Eq.(15): SUM for the two indistinguishable daughters, not each one.
+function daughters(E,r){const sum=.350*E-.501,other=E-gap-sum;if(sum<0||other<0)throw Error('outside physical domain of linear fit; no silent clipping');return [sum*r,sum*(1-r),other];}
+const minimumAlgebraicEnergy=Math.max(gap,.501/.350,(gap-.501)/(1-.350));
+let state=7;const random=()=>{state=(Math.imul(state,1664525)+1013904223)>>>0;return(state+.5)/4294967296;};let maxEnergyError=0;
+for(let i=0;i<1000;i++){const E=3+3*random(),d=daughters(E,random());if(d.some(x=>x<0))throw Error('negative daughter');maxEnergyError=Math.max(maxEnergyError,Math.abs(d.reduce((s,x)=>s+x,0)+gap-E));}
+let nearThresholdRejected=false;try{daughters(gap,0.5);}catch{nearThresholdRejected=true;}
+const output={scope:'source formula transcription and algebra tests only; not FBMC or experimental reproduction',doi:'10.1063/1.3699313',sourceSHA256:createHash('sha256').update(await readFile(new URL('./Dolgos2012_random_k.pdf',import.meta.url))).digest('hex'),sourceLocations:{rate:'PDF pp.4-5 Eqs.(9)-(12), Tables I-II',daughters:'PDF pp.6-7 Eqs.(15)-(17), Table III'},gapEv:gap,rateCheckpoints:[3,4,5].map(E=>({energyEv:E,electronRateS:rate('electron',E),holeRateS:rate('hole',E)})),boundaryJumps:['electron','hole'].flatMap(species=>bounds.map((E,i)=>({species,energyEv:E,leftRatePs:piece(species,E,i),rightRatePs:piece(species,E,i+1),relativeJump:piece(species,E,i+1)/piece(species,E,i)-1}))),daughterAt4Ev:daughters(4,.5),meanFitSumAtThresholdEv:.350*gap-.501,minimumAlgebraicEnergyEv:minimumAlgebraicEnergy,nearThresholdRejected,maxEnergyErrorEv:maxEnergyError,trials:1000,limits:['Rounded table coefficients can leave small jumps; no continuity correction invented.','Algebraic nonnegative energy is necessary but not evidence of fit accuracy.','Author discussion highlights primary energies above 3 eV; below-threshold behavior requires an explicit consistent model.','These means are not the full RKA joint daughter distribution; DOS is still needed for that.','Kii is calibration dependent and must not be combined blindly with unrelated phonon scattering.']};
+if(!nearThresholdRejected||maxEnergyError>1e-12||Object.values(tables).flat().some(r=>r.K<0||r.c<=0))throw Error('audit failed');
+await writeFile(new URL('./dolgos2012_checks.json',import.meta.url),JSON.stringify(output,null,2)+'\n');console.log(JSON.stringify(output,null,2));

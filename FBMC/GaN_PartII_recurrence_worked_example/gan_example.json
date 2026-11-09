@@ -1,0 +1,25 @@
+{
+  "fieldProfile": [
+    {
+      "x": 0,
+      "field": 400000000
+    },
+    {
+      "x": 1e-7,
+      "field": 400000000
+    }
+  ],
+  "electron": {
+    "A": 61380000,
+    "Ecrit": 665600000,
+    "exponent": 1.562,
+    "thresholdEv": 3.5
+  },
+  "hole": {
+    "A": 418100000,
+    "Ecrit": 1181000000,
+    "exponent": 1.244,
+    "thresholdEv": 3.5
+  },
+  "gridPoints": 5
+}

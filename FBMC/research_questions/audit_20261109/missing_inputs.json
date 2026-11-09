@@ -1,0 +1,116 @@
+{
+  "date": "2026-11-09",
+  "scope": "research and independent-app design only",
+  "benchmarkResearch": [
+    "S16",
+    "S15"
+  ],
+  "firstDeviceCandidate": {
+    "material": "GaAs",
+    "nominalIntrinsicWidthM": 1e-7,
+    "biasesV": [
+      5.5,
+      6.6
+    ],
+    "source": "S16 Figs.6 and 8; gain Fig.4",
+    "readyForExactReproduction": false
+  },
+  "records": [
+    {
+      "input": "band_structure_and_velocity",
+      "status": "method_documented_numeric_data_not_acquired",
+      "sources": [
+        "S01",
+        "S14",
+        "S16"
+      ],
+      "nextAction": "obtain E_n(k), velocities and symmetry metadata or reconstruct and validate EPM with a distinct model ID"
+    },
+    {
+      "input": "phonon_scattering_and_final_state_sampling",
+      "status": "partially_documented_reconstruction_required",
+      "sources": [
+        "S01",
+        "S14",
+        "S16"
+      ],
+      "nextAction": "complete DOS, calibrated prefactors, transition model, temperature and conditional final-state rules as one calibration set"
+    },
+    {
+      "input": "gaas_impact_ionization_rate",
+      "status": "candidate_formula_and_tables_available",
+      "sources": [
+        "S18"
+      ],
+      "nextAction": "resolve fit boundaries and calibration consistency before coupling; no standalone validated transport claimed"
+    },
+    {
+      "input": "gaas_daughter_energy",
+      "status": "candidate_approximation_available_full_joint_sampler_missing",
+      "sources": [
+        "S14",
+        "S18"
+      ],
+      "nextAction": "preserve same-species sum semantics; do not clip invalid threshold extrapolation or replace RKA joint law with means without labeling"
+    },
+    {
+      "input": "benchmark_device_field",
+      "status": "raw_table_not_acquired",
+      "sources": [
+        "S15",
+        "S16"
+      ],
+      "nextAction": "obtain TCAD E(s,V) with geometry and potential convention; vector digitization only conditional, never V/W substitution"
+    },
+    {
+      "input": "reference_gain_and_first_event_profiles",
+      "status": "figures_available_raw_samples_and_uncertainty_not_acquired",
+      "sources": [
+        "S15",
+        "S16"
+      ],
+      "nextAction": "obtain output arrays and confidence information or document image-reading uncertainty"
+    },
+    {
+      "input": "fullband_source_code",
+      "status": "not_located_in_reviewed_sources",
+      "sources": [
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "nextAction": "verify author repository/supplement or reconstruct; not evidence no code exists anywhere"
+    },
+    {
+      "input": "pseudopotential_tool",
+      "status": "public_candidate_not_built_or_validated",
+      "url": "https://github.com/RemiHelleboid/UltimateEPM",
+      "nextAction": "verify supported Hamiltonian and source parameters against chosen calibration model; not an APD simulator"
+    },
+    {
+      "input": "independent_app_separation",
+      "status": "architecture_decided_not_migrated",
+      "nextAction": "independent runtime containing separate transport and recurrence engines, versioned dataset bridge, no fresh_sim runtime dependency"
+    }
+  ],
+  "newSource": "S18",
+  "pdfAcquired": [
+    "S01",
+    "S02",
+    "S14",
+    "S16",
+    "S17",
+    "S18"
+  ],
+  "pdfNotAcquired": [
+    "S15"
+  ],
+  "authorContactSent": false,
+  "applicationPhysicsModified": false,
+  "standaloneApplicationBuilt": false,
+  "publicBandParameterCandidate": {
+    "manifest": "ultimate_epm_candidate.json",
+    "status": "parameter files acquired, Hamiltonian/units not verified, not built or adopted"
+  }
+}

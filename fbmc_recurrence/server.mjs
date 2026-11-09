@@ -1,0 +1,28 @@
+import {fullbandExamples} from './web/fullband-presets.mjs';import http from 'node:http';import {readFile} from 'node:fs/promises';import {capabilities} from './service.mjs';import {submitJob,waitJob,cancelJob,getJob} from './jobs.mjs';import {branchingExamples} from './web/branching-presets.mjs';import {parseUniqueJson} from './web/structured-inputs.mjs';
+const assets=new Map([['/','web/index.html'],['/app.mjs','web/app.mjs'],['/style.css','web/style.css'],['/structured-inputs.mjs','web/structured-inputs.mjs'],['/input-errors.mjs','web/input-errors.mjs'],['/fullband-guide','FULLBAND_GUIDE.md'],['/guide','GUIDE.md'],['/test-guide','TEST_GUIDE.md']]);
+let port=Number(process.env.PORT||0);
+const server=http.createServer(async(req,res)=>{
+ res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' blob: data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'");
+ const json=(status,value)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8'});res.end(JSON.stringify(value));};
+ try{
+  const u=new URL(req.url,'http://127.0.0.1');
+  if(req.method==='GET'&&u.pathname==='/api/capabilities')return json(200,capabilities);
+  if(req.method==='GET'&&u.pathname==='/api/examples')return json(200,[...branchingExamples(),...fullbandExamples()]);
+  if(req.method==='GET'&&u.pathname==='/api/health')return json(200,{app:'transport-recurrence-lab',version:capabilities.version});
+  if(req.method==='POST'){
+   if(req.headers.origin&&![`http://127.0.0.1:${port}`,`http://localhost:${port}`].includes(req.headers.origin))return json(403,{error:'허용되지 않은 origin'});
+   if(!(req.headers['content-type']||'').startsWith('application/json'))return json(415,{error:'application/json 필요'});
+   if(!['/api/run','/api/jobs'].includes(u.pathname)&&!/^\/api\/jobs\/[\w-]+\/cancel$/.test(u.pathname))return json(404,{error:'Not found'});
+   const chunks=[];let size=0;for await(const c of req){size+=c.length;if(size>4e6)return json(413,{error:'파일/입력은 4 MB 이하여야 합니다.'});chunks.push(c);}
+   const body=parseUniqueJson(Buffer.concat(chunks).toString('utf8')||'{}');
+   if(u.pathname.endsWith('/cancel'))return json(200,cancelJob(u.pathname.split('/')[3]));
+   const job=submitJob(body);if(u.pathname==='/api/jobs')return json(202,job);
+   const close=()=>{if(!res.writableEnded)try{cancelJob(job.id);}catch{}};res.once('close',close);const done=await waitJob(job.id);res.off('close',close);if(res.destroyed)return;
+   return done.status==='completed'?json(200,done.result):json(400,{error:done.error,status:done.status});
+  }
+  if(req.method==='GET'&&/^\/api\/jobs\/[\w-]+$/.test(u.pathname))return json(200,getJob(u.pathname.split('/')[3],u.searchParams.get('result')==='1'));
+  if(req.method==='GET'&&assets.has(u.pathname)){const file=assets.get(u.pathname),mime=file.endsWith('.mjs')?'text/javascript':file.endsWith('.css')?'text/css':file.endsWith('.html')?'text/html':'text/plain';const data=await readFile(new URL('./'+file,import.meta.url));res.writeHead(200,{'Content-Type':mime+'; charset=utf-8'});return res.end(data);}
+  return json(404,{error:'Not found'});
+ }catch(e){if(!res.headersSent)json(400,{error:e.message});else res.end();}
+});
+server.listen(port,'127.0.0.1',()=>{port=server.address().port;console.log('READY http://127.0.0.1:'+port);process.send?.({type:'ready',port});});

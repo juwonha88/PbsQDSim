@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "file": "materials/gaas_n7.json",
+      "sha256": "9fe06f6681e775ba8f5c80b5e48f16881a9bf57a3596592e86f4b4d679d9ef33",
+      "bytes": 36064
+    },
+    {
+      "file": "materials/gaas_n9.json",
+      "sha256": "2ced73be60ac6dd959a3b18544fb8fc0e4a6d6e3705d1ed58b809737f05243cb",
+      "bytes": 73578
+    },
+    {
+      "file": "scripts/build_gaas.py",
+      "sha256": "91ae316291b230aad4770c5b0bf290641274b5036eef5c9993a38b9627635438",
+      "bytes": 4906
+    },
+    {
+      "file": "core/fullband.mjs",
+      "sha256": "216af0e3527f03645eabfea079d00adbef54d6f202fc0e90a75bb078d78c0837",
+      "bytes": 16827
+    },
+    {
+      "file": "core/fullband-table.mjs",
+      "sha256": "11ac0ad4e96a52bf40c204d32c5614c1c3f6f7b50abaff162abd28e3d3b20d54",
+      "bytes": 8443
+    },
+    {
+      "file": "web/fullband-presets.mjs",
+      "sha256": "1918318d415e524870d385b7cf13bc2b6ba7eb4ac0f5cfdb0390f90b96033240",
+      "bytes": 1128
+    }
+  ]
+}

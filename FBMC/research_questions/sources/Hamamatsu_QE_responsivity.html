@@ -1,0 +1,3617 @@
+
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8"/>
+<title>The WITS$ guide to selecting a photodetector | Hamamatsu Photonics</title>
+
+<meta name="description" content="The process of selecting an appropriate photodetector among a photomultiplier tube (PMT), photodiode (PD), avalanche photodiode (APD), and silicon photomultiplier (SiPM) can be confusing. This article provides qualitative and quantitative guidance to the selection process based on WITS$: Wavelength, intensity, time characteristics, spatial characteristics, and cost."/>
+<meta name="template" content="lower-level-page"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+
+
+
+
+
+<meta name="referrer" content="no-referrer-when-downgrade"/>
+<meta name="format-detection" content="telephone=no"/>
+<meta property="og:title" content="The WITS$ guide to selecting a photodetector | Hamamatsu Photonics"/>
+<meta property="og:description" content="The process of selecting an appropriate photodetector among a photomultiplier tube (PMT), photodiode (PD), avalanche photodiode (APD), and silicon photomultiplier (SiPM) can be confusing. This article provides qualitative and quantitative guidance to the selection process based on WITS$: Wavelength, intensity, time characteristics, spatial characteristics, and cost."/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html"/>
+<meta property="og:image" content="https://www.hamamatsu.com/etc.clientlibs/hpk-global-web/clientlibs/clientlib-site-resources/resources/og-image.png"/>
+
+
+  
+    
+<script defer="defer" type="text/javascript" src="https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js" data-routing="env=prod,tier=publish,ams=Hamamatsu Photonics" integrity="" crossorigin="anonymous" data-enhancer-version="" data-enhancer-hash="" data-post-path=""></script>
+<link rel="stylesheet" href="/etc.clientlibs/hpk-global-web/clientlibs/clientlib-base.min.4f2c6796c31316ad8ae36a56d3e6d53f.css" type="text/css">
+
+
+
+  
+    
+    
+
+
+
+  
+  
+    
+    
+
+
+
+  
+    
+    
+<link rel="stylesheet" href="/etc.clientlibs/hpk-global-web/clientlibs/intrix/clientlib-site-common-en.min.1ec879df39390f5edec04c46f5b34b50.css" type="text/css">
+
+
+
+  
+    
+    
+
+
+
+  
+    
+    
+
+
+
+  
+
+
+
+
+  <script type="text/javascript" src="//webfont.fontplus.jp/accessor/script/fontplus.js?Aixy0NKRSbY%3D&box=bRdF7xYDoQY%3D&aa=1" charset="utf-8">
+  </script>
+
+
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WZRN7KT');</script>
+<!-- End Google Tag Manager -->
+
+<script src="//assets.adobedtm.com/3451f060cc26/3c65ce7a5a99/launch-4928d11ad023.min.js" async></script>
+
+<script type="text/javascript">
+  window.adobeDataLayer = window.adobeDataLayer || {"page":{"title":"The WITS$ guide to selecting a photodetector | Hamamatsu Photonics","region":"us","lang":"en","pageId":"the-wits-guide-to-selecting-a-photodetector","Category":"technical-notes","subCategory1":"detector-selection","subCategory2":"the-wits-guide-to-selecting-a-photodetector","subCategory3":"","subCategory4":"","subCategory5":""},"product":{"productId":"","productName":"","productCategory1":"","secondlyProductCategory1":"","productCategory2":"","secondlyProductCategory2":"","productCategory3":"","secondlyProductCategory3":"","productCategory4":"","secondlyProductCategory4":"","productCategory5":"","secondlyProductCategory5":"","industrialSegment":""},"inquiry":{"regpm":"","lngpm":"","office":"","productType":"","partNumber":"","selectedInquiryTypeList":[]}};
+</script>
+
+
+    
+    
+
+    
+
+    
+    
+<script src="/etc.clientlibs/hpk-global-web/clientlibs/intrix/clientlib-site-core.min.d75c6b2430b0beb76e8e3117bf898821.js"></script>
+
+
+
+    
+    
+<link rel="stylesheet" href="/etc.clientlibs/hpk-global-web-clientlibs/clientlib-site.min.ae9303c4949dbd8f53a34e9c1d6421a5.css" type="text/css">
+
+
+
+    
+
+
+  <link rel="shortcut icon" href="/etc.clientlibs/hpk-global-web/clientlibs/clientlib-site-resources/resources/favicon.ico"/>
+
+</head>
+
+<body class="page basicpage">
+  <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WZRN7KT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
+  
+  
+    
+
+
+
+    
+<div id="Container" class="Container Container--Community">
+  <noscript>
+    <div id="JS__Off">
+      <p>To use all available functions on this site, JavaScript must be enabled on your browser.</p>
+    </div>
+  </noscript>
+
+  <div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <header class="hpk-global-web-experiencefragment">
+<div class="cmp-experiencefragment cmp-experiencefragment--header">
+
+
+    
+    
+    <div class="cmp-container Section">
+        <div class="Inner">
+            
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="site-header hpk-site-header aem-GridColumn aem-GridColumn--default--12">
+  
+
+<header id="JS__GlobalHeader" class="Header JS__Header">
+  <div style="display:none">
+    <!-- INTRIX Requirements -->
+    <svg id="modal_close" viewBox="0 0 41.72 41.72">
+      <g>
+        <g>
+          <path transform="rotate(-45 20.86 20.86)" d="M20.36-8.14h1v58h-1z"></path>
+          <path transform="rotate(-45 20.86 20.86)" d="M-8.14 20.36h58v1h-58z"></path>
+        </g>
+      </g>
+    </svg>
+    <svg id="search" viewBox="0 0 23.3 27.2">
+      <g>
+        <path d="M8.6 1.2a7.4 7.4 0 0 1 4.5 13.3A7.4 7.4 0 0 1 1.3 7.7a7.4 7.4 0 0 1 7.3-6.5m0-1.2a8.6 8.6 0 1 0 6.8 3.4A8.6 8.6 0 0 0 8.6 0zM13.824 17.365l1.978-1.529 7.552 9.772-1.978 1.529z">
+        </path>
+      </g>
+    </svg>
+  </div>
+  <div class="Wrapper__Header">
+    <div class="Inner">
+      <p class="Logo hpk-site-header__logo">
+        <a href="https://hub.hamamatsu.com/us/en.html">
+          <img src="/content/dam/hamamatsu-photonics/system/images/logo.svg" width="180" height="26" alt="Hamamatsu Photonics Logo"/>
+        </a>
+      </p>
+      <p class="Site-Name">Resources</p>
+      <div class="Item__Controllable"></div>
+      <div class="Corporate-Link"><a href="https://www.hamamatsu.com/us/en.html" target="_blank">Corporate Site</a></div>
+
+      <div id="JS__GlobalNavi--CountrySelector" class="Module Module__CountrySelector">
+        <p>
+          <a class="JS__Item hpk-site-header__country-selector-toggle" data-label="CountrySelector">
+            <span class="hpk-site-header__country-selector-toggle__icon--close"></span>
+            <span class="Country" data-slot="country-alpha3">USA</span>
+          </a>
+        </p>
+      </div>
+
+      <div id="JS__GlobalNavi--Search" class="Module Module__Search Type--Site">
+        <div class="Button Button__Search JS__Item" data-label="Search">
+          <svg class="Icon Icon__Search">
+            <use xlink:href="#search"/>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <nav id="JS__GlobalNavi--Navi" class="Navi Navi__Header Navi__Header--Lower JS__Navi__Header">
+    <div class="Inner">
+      <div class="Cols Cols__Col">
+        <div class="Col Col__Head">
+          <h3><span>Menu</span></h3>
+        </div>
+        <div class="Col Col__Body">
+          <ul class="List List__Row">
+            
+              <li class="hpk-site-header-item">
+
+<div class="Wrapper__Navi Navi__Item hpk-site-header__menuitem hpk-site-header__menuitem--card" data-label="item_1631843009009">
+  <div class="JS__Item Navi__Item--Inner">
+    <span>Application notes</span>
+  </div>
+</div>
+
+    
+
+
+
+    
+
+</li>
+
+            
+              <li class="hpk-site-header-item">
+
+<div class="Wrapper__Navi Navi__Item hpk-site-header__menuitem hpk-site-header__menuitem--card" data-label="item_1631843014386">
+  <div class="JS__Item Navi__Item--Inner">
+    <span>Technical notes</span>
+  </div>
+</div>
+
+    
+
+
+
+    
+
+</li>
+
+            
+              <li class="hpk-site-header-item">
+
+<div class="Wrapper__Navi Navi__Item hpk-site-header__menuitem hpk-site-header__menuitem--card" data-label="item_1631843019154">
+  <div class="JS__Item Navi__Item--Inner">
+    <span>Ask an engineer</span>
+  </div>
+</div>
+
+    
+
+
+
+    
+
+</li>
+
+            
+              <li class="hpk-site-header-item">
+
+<div class="Wrapper__Navi Navi__Item hpk-site-header__menuitem hpk-site-header__menuitem--card" data-label="item_1631843024258">
+  <div class="JS__Item Navi__Item--Inner">
+    <span>Publications</span>
+  </div>
+</div>
+
+    
+
+
+
+    
+
+</li>
+
+            
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="MegaMenu__Wrapper">
+    <div id="JS__MegaMenuContainer" class="MegaMenu__Container MegaMenu__Container--Community">
+      
+      <div class="Inner">
+        
+
+
+
+
+
+
+
+  
+  <h2 class="Tab Tab__Head"><span>Application notes</span></h2>
+  <div class="Module Module__Float Type--Applications hpk-site-header__menucontent " data-label="item_1631843009009">
+    <div class="Inner">
+      <div class="Navi__Link">
+        <p>
+          <a href="https://hub.hamamatsu.com/us/en/application-notes.html" class="Icon Icon__Link">Application notes</a>
+        </p>
+        <svg class="Icon Icon__Close">
+          <use xlink:href="#modal_close"/>
+        </svg>
+      </div>
+      <div class="Cols Cols__Row Type--Eq4 Col__Upper">
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/application-notes/automotive.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/static/hc/resources/home/resources-home-automotive491-x-328.jpg" data-src="/content/dam/hamamatsu-photonics/sites/static/hc/resources/home/resources-home-automotive491-x-328.jpg" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/application-notes/automotive.html" class="Icon Icon__Link">Automotive</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/application-notes/spectroscopy.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/static/hc/resources/home/resources-home-spectroscopy_491 x 328.jpg" data-src="/content/dam/hamamatsu-photonics/sites/static/hc/resources/home/resources-home-spectroscopy_491 x 328.jpg" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/application-notes/spectroscopy.html" class="Icon Icon__Link">Spectroscopy</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/application-notes/flow-cytometry.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/static/hc/resources/home/flow-cytometry_491 x 328.jpg" data-src="/content/dam/hamamatsu-photonics/sites/static/hc/resources/home/flow-cytometry_491 x 328.jpg" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/application-notes/flow-cytometry.html" class="Icon Icon__Link">Flow cytometry</a>
+            </h3>
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+  </div>
+
+
+
+      
+        
+
+
+
+
+
+
+
+  
+  <h2 class="Tab Tab__Head"><span>Technical notes</span></h2>
+  <div class="Module Module__Float Type--Applications hpk-site-header__menucontent " data-label="item_1631843014386">
+    <div class="Inner">
+      <div class="Navi__Link">
+        <p>
+          <a href="https://hub.hamamatsu.com/us/en/technical-notes.html" class="Icon Icon__Link">Technical notes</a>
+        </p>
+        <svg class="Icon Icon__Close">
+          <use xlink:href="#modal_close"/>
+        </svg>
+      </div>
+      <div class="Cols Cols__Row Type--Eq4 Col__Upper">
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/images/03_SSD/03_12_new_Product_thumbnail/k_thumbnail_optical_sensors.jpg" data-src="/content/dam/hamamatsu-photonics/sites/images/03_SSD/03_12_new_Product_thumbnail/k_thumbnail_optical_sensors.jpg" alt="Optical Sensors" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection.html" class="Icon Icon__Link">Detector Selection</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/technical-notes/image-sensors.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/images/thumbnail/mega-menu/k_thumb_image_sensor.jpg" data-src="/content/dam/hamamatsu-photonics/sites/images/thumbnail/mega-menu/k_thumb_image_sensor.jpg" alt="image sensors" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/technical-notes/image-sensors.html" class="Icon Icon__Link">Image Sensors</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/technical-notes/pmts.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/images/02_ETD/02_new_thumbnail/e_tn_pmt_xx,0.jpg" data-src="/content/dam/hamamatsu-photonics/sites/images/02_ETD/02_new_thumbnail/e_tn_pmt_xx,0.jpg" alt="pmt" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/technical-notes/pmts.html" class="Icon Icon__Link">PMTs</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/technical-notes/mppc-sipms.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/images/11_HC/FeaturedProductsandTechnologies/mppc,0.jpg" data-src="/content/dam/hamamatsu-photonics/sites/images/11_HC/FeaturedProductsandTechnologies/mppc,0.jpg" alt="MPPC" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/technical-notes/mppc-sipms.html" class="Icon Icon__Link">MPPC SiPMs</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/technical-notes/spectrometers.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/images/03_SSD/03_12_new_Product_thumbnail/k_thumb_mini-spectrometers_c.jpg" data-src="/content/dam/hamamatsu-photonics/sites/images/03_SSD/03_12_new_Product_thumbnail/k_thumb_mini-spectrometers_c.jpg" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/technical-notes/spectrometers.html" class="Icon Icon__Link">Spectrometers</a>
+            </h3>
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+  </div>
+
+
+
+      
+        
+
+
+
+
+
+
+
+  
+  <h2 class="Tab Tab__Head"><span>Ask an engineer</span></h2>
+  <div class="Module Module__Float Type--Applications hpk-site-header__menucontent " data-label="item_1631843019154">
+    <div class="Inner">
+      <div class="Navi__Link">
+        <p>
+          <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer.html" class="Icon Icon__Link">Ask an engineer</a>
+        </p>
+        <svg class="Icon Icon__Close">
+          <use xlink:href="#modal_close"/>
+        </svg>
+      </div>
+      <div class="Cols Cols__Row Type--Eq4 Col__Upper">
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/detectors.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/images/03_SSD/03_12_new_Product_thumbnail/k_thumbnail_optical_sensors.jpg" data-src="/content/dam/hamamatsu-photonics/sites/images/03_SSD/03_12_new_Product_thumbnail/k_thumbnail_optical_sensors.jpg" alt="Optical Sensors" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/detectors.html" class="Icon Icon__Link">Detectors</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/distance-measurement-and-lidar.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/images/11_HC/Events/LiDAR-768x461.jpg" data-src="/content/dam/hamamatsu-photonics/sites/images/11_HC/Events/LiDAR-768x461.jpg" alt="LiDAR" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/distance-measurement-and-lidar.html" class="Icon Icon__Link">Distance measurement &amp; LiDAR</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/imaging.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/images/11_HC/［NEW］HC KV/pw-high-speed-imaging_768x461.jpg" data-src="/content/dam/hamamatsu-photonics/sites/images/11_HC/［NEW］HC KV/pw-high-speed-imaging_768x461.jpg" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/imaging.html" class="Icon Icon__Link">Imaging</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/infrared-products.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/images/thumbnail/mega-menu/k_thumb_IR_detectors.jpg" data-src="/content/dam/hamamatsu-photonics/sites/images/thumbnail/mega-menu/k_thumb_IR_detectors.jpg" alt="infrared detectors" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/infrared-products.html" class="Icon Icon__Link">Infrared Products</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/light-sources.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/images/03_SSD/03_12_new_Product_thumbnail/k_thumbnail_light_sources.jpg" data-src="/content/dam/hamamatsu-photonics/sites/images/03_SSD/03_12_new_Product_thumbnail/k_thumbnail_light_sources.jpg" alt="Light sources" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/light-sources.html" class="Icon Icon__Link">Light sources</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/quantum-technologies.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/images/thumbnail/mega-menu/applications_us/quantum_technologies_768x461.jpg" data-src="/content/dam/hamamatsu-photonics/sites/images/thumbnail/mega-menu/applications_us/quantum_technologies_768x461.jpg" alt="Quantum technology" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/quantum-technologies.html" class="Icon Icon__Link">Quantum technologies</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/spectroscopy.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/static/hc/resources/resources-home-spectroscopy_768x462.jpg" data-src="/content/dam/hamamatsu-photonics/sites/static/hc/resources/resources-home-spectroscopy_768x462.jpg" alt="Spectroscopy - Ask an Engineer" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/spectroscopy.html" class="Icon Icon__Link">Spectroscopy</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/software-drivers.html">
+                <img src="/content/dam/hamamatsu-photonics/sites/static/hc/resources/software-drivers-768x461.jpg" data-src="/content/dam/hamamatsu-photonics/sites/static/hc/resources/software-drivers-768x461.jpg" loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/software-drivers.html" class="Icon Icon__Link">Drivers / Software</a>
+            </h3>
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+  </div>
+
+
+
+      
+        
+
+
+
+
+
+
+
+  
+  <h2 class="Tab Tab__Head"><span>Publications</span></h2>
+  <div class="Module Module__Float Type--Applications hpk-site-header__menucontent " data-label="item_1631843024258">
+    <div class="Inner">
+      <div class="Navi__Link">
+        <p>
+          <a href="https://hub.hamamatsu.com/us/en/publications.html" class="Icon Icon__Link">Publications</a>
+        </p>
+        <svg class="Icon Icon__Close">
+          <use xlink:href="#modal_close"/>
+        </svg>
+      </div>
+      <div class="Cols Cols__Row Type--Eq4 Col__Upper">
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/publications/brochures.html">
+                <img loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/publications/brochures.html" class="Icon Icon__Link">Brochures</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/publications/research-papers.html">
+                <img loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/publications/research-papers.html" class="Icon Icon__Link">Research papers</a>
+            </h3>
+          </div>
+        </div>
+      
+        <div class="Col">
+          <div class="Module Module__FigureWithTextLink">
+            <p class="Figure Figure__Image">
+              <a href="https://hub.hamamatsu.com/us/en/publications/newsletter-archives.html">
+                <img loading="lazy"/></a>
+            </p>
+            <h3 class="Figure Figure__Caption">
+              <a href="https://hub.hamamatsu.com/us/en/publications/newsletter-archives.html" class="Icon Icon__Link">Newsletter archives</a>
+            </h3>
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+  </div>
+
+
+
+      </div>
+    </div>
+
+    <div id="JS__IgnitebarContainer" class="MegaMenu__Container MegaMenu__Container--Community Type--Ignitebar">
+      <div class="Inner">
+        <ul>
+          <li>
+            
+              
+              
+                <a href="https://www.hamamatsu.com/us/en/support/inquiry.html">
+                  <svg class="Icon Icon__Contact">
+                    <use xlink:href="#contact"/>
+                  </svg>
+                  <span>Contact</span>
+                </a>
+              
+            
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="JS__GlobalSelectorContainer" class="MegaMenu__Container MegaMenu__Container--Community Type--CountrySelector">
+      <div class="Inner">
+        <!-- Global Selector -->
+        <h2 class="Tab Tab__Head Type--CountrySelector JS__SelectedCountry">
+          <span><span class="Country">United States</span> (<span class="Lng">EN</span>)</span>
+        </h2>
+        <div class="Module Module__Float Type--CountrySelector" data-label="CountrySelector">
+          <div class="Inner">
+            <h3>Select your region or country.</h3>
+            <div class="CountrySelector__Form">
+              <form class="Form Form__Selector hpk-global-country-selector">
+
+                <div class="Cols Cols__Row Type--Eq3">
+                  <label class="Input Input--Select Col">
+                    <select name="hpk-global-country-selector__area-dropdown" class="Select hpk-global-country-selector__area-dropdown">
+                      <option value="america">Americas</option>
+                    </select>
+                  </label>
+
+                  <label class="Input Input--Select Col">
+                    <select name="hpk-global-country-selector__country-dropdown" class="Select hpk-global-country-selector__country-dropdown">
+                      
+                        <option value="AG" data-country-alpha3="ATG" data-area="america">Antigua and Barbuda
+                        </option>
+                      
+                        <option value="AR" data-country-alpha3="ARG" data-area="america">Argentina
+                        </option>
+                      
+                        <option value="BS" data-country-alpha3="BHS" data-area="america">Bahamas
+                        </option>
+                      
+                        <option value="BB" data-country-alpha3="BRB" data-area="america">Barbados
+                        </option>
+                      
+                        <option value="BZ" data-country-alpha3="BLZ" data-area="america">Belize
+                        </option>
+                      
+                        <option value="BO" data-country-alpha3="BOL" data-area="america">Bolivia
+                        </option>
+                      
+                        <option value="BR" data-country-alpha3="BRA" data-area="america">Brazil
+                        </option>
+                      
+                        <option value="CA" data-country-alpha3="CAN" data-area="america">Canada
+                        </option>
+                      
+                        <option value="CL" data-country-alpha3="CHL" data-area="america">Chile
+                        </option>
+                      
+                        <option value="CO" data-country-alpha3="COL" data-area="america">Colombia
+                        </option>
+                      
+                        <option value="CR" data-country-alpha3="CRI" data-area="america">Costa Rica
+                        </option>
+                      
+                        <option value="CU" data-country-alpha3="CUB" data-area="america">Cuba
+                        </option>
+                      
+                        <option value="DM" data-country-alpha3="DMA" data-area="america">Dominica
+                        </option>
+                      
+                        <option value="DO" data-country-alpha3="DOM" data-area="america">Dominican Republic
+                        </option>
+                      
+                        <option value="EC" data-country-alpha3="ECU" data-area="america">Ecuador
+                        </option>
+                      
+                        <option value="SV" data-country-alpha3="SLV" data-area="america">El Salvador
+                        </option>
+                      
+                        <option value="GD" data-country-alpha3="GRD" data-area="america">Grenada
+                        </option>
+                      
+                        <option value="GT" data-country-alpha3="GTM" data-area="america">Guatemala
+                        </option>
+                      
+                        <option value="GY" data-country-alpha3="GUY" data-area="america">Guyana
+                        </option>
+                      
+                        <option value="HT" data-country-alpha3="HTI" data-area="america">Haiti
+                        </option>
+                      
+                        <option value="HN" data-country-alpha3="HND" data-area="america">Honduras
+                        </option>
+                      
+                        <option value="JM" data-country-alpha3="JAM" data-area="america">Jamaica
+                        </option>
+                      
+                        <option value="MX" data-country-alpha3="MEX" data-area="america">Mexico
+                        </option>
+                      
+                        <option value="NI" data-country-alpha3="NIC" data-area="america">Nicaragua
+                        </option>
+                      
+                        <option value="PA" data-country-alpha3="PAN" data-area="america">Panama
+                        </option>
+                      
+                        <option value="PY" data-country-alpha3="PRY" data-area="america">Paraguay
+                        </option>
+                      
+                        <option value="PE" data-country-alpha3="PER" data-area="america">Peru
+                        </option>
+                      
+                        <option value="KN" data-country-alpha3="KNA" data-area="america">Saint Kitts and Nevis
+                        </option>
+                      
+                        <option value="LC" data-country-alpha3="LCA" data-area="america">Saint Lucia
+                        </option>
+                      
+                        <option value="VC" data-country-alpha3="VCT" data-area="america">Saint Vincent and the Grenadines
+                        </option>
+                      
+                        <option value="SR" data-country-alpha3="SUR" data-area="america">Suriname
+                        </option>
+                      
+                        <option value="TT" data-country-alpha3="TTO" data-area="america">Trinidad and Tobago
+                        </option>
+                      
+                        <option value="US" data-country-alpha3="USA" data-area="america">United States
+                        </option>
+                      
+                        <option value="UY" data-country-alpha3="URY" data-area="america">Uruguay
+                        </option>
+                      
+                        <option value="VE" data-country-alpha3="VEN" data-area="america">Venezuela
+                        </option>
+                      
+                    </select>
+                  </label>
+
+                  <label class="Input Input--Select Col">
+                    <select name="hpk-global-country-selector__language-dropdown" class="Select hpk-global-country-selector__language-dropdown">
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="AG" data-country-alpha3="ATG" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="AR" data-country-alpha3="ARG" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="BS" data-country-alpha3="BHS" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="BB" data-country-alpha3="BRB" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="BZ" data-country-alpha3="BLZ" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="BO" data-country-alpha3="BOL" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="BR" data-country-alpha3="BRA" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="CA" data-country-alpha3="CAN" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="CL" data-country-alpha3="CHL" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="CO" data-country-alpha3="COL" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="CR" data-country-alpha3="CRI" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="CU" data-country-alpha3="CUB" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="DM" data-country-alpha3="DMA" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="DO" data-country-alpha3="DOM" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="EC" data-country-alpha3="ECU" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="SV" data-country-alpha3="SLV" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="GD" data-country-alpha3="GRD" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="GT" data-country-alpha3="GTM" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="GY" data-country-alpha3="GUY" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="HT" data-country-alpha3="HTI" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="HN" data-country-alpha3="HND" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="JM" data-country-alpha3="JAM" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="MX" data-country-alpha3="MEX" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="NI" data-country-alpha3="NIC" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="PA" data-country-alpha3="PAN" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="PY" data-country-alpha3="PRY" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="PE" data-country-alpha3="PER" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="KN" data-country-alpha3="KNA" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="LC" data-country-alpha3="LCA" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="VC" data-country-alpha3="VCT" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="SR" data-country-alpha3="SUR" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="TT" data-country-alpha3="TTO" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="US" data-country-alpha3="USA" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="UY" data-country-alpha3="URY" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="VE" data-country-alpha3="VEN" data-area="america">
+                            English</option>
+                        
+                      
+                    </select>
+                  </label>
+                </div>
+
+                <button type="button" class="Button Button__Continue hpk-global-country-selector__select-button">
+                  Continue
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div id="JS__SearchContainer" class="MegaMenu__Container MegaMenu__Container--Community Type--Search">
+    <div class="Inner">
+
+      <!-- Search -->
+      <div class="Module Module__Float Type--Search Type--Visible" data-label="Search">
+        <div class="Inner">
+          <div class="mf_finder_header en">
+            <mf-search-box submit-text="" ajax-url="https://finder.api.mf.marsflag.com/api/v1/finder_service/documents/bb735067/search" serp-url="https://www.hamamatsu.com/us/en/site-search/search-result.html" doctype-hidden options-hidden use-std-serp disable-pagelog placeholder="Enter keyword to search">
+            </mf-search-box>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</header>
+<div id="JS__Header--Overlay" class="Header__Overlay"></div>
+
+    
+
+
+
+
+
+
+
+</div>
+
+    
+</div>
+
+        </div>
+    </div>
+    
+
+    
+</div>
+
+    
+</header>
+<div class="breadcrumb View__PC">
+  
+    <!-- marsfinderoff: index -->
+    <div class="Navi Navi__Breadcrumb Type--Common Type--WidthHeroArea">
+      <div class="Inner">
+        <dl class="List List__Row">
+          
+            <dt><a href="https://hub.hamamatsu.com/us/en.html">Home</a></dt>
+          
+          
+          
+        
+          
+          
+            <dd><a href="https://hub.hamamatsu.com/us/en/technical-notes.html">Technical notes</a></dd>
+          
+          
+        
+          
+          
+            <dd><a href="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection.html">Detector Selection</a></dd>
+          
+          
+        
+          
+          
+          
+            <dd>
+              <em><svg class="Icon Icon__Breadcrumb" aria-label="The WITS$ guide to selecting a photodetector "><use xlink:href="#breadcrumb"></use></svg></em>
+            </dd>
+          
+        </dl>
+      </div>
+    </div>
+    <!-- marsfinderon: index -->
+  
+
+
+
+
+
+    
+
+</div>
+<div class="container hpk-container--main">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="key-visual">
+
+  
+  
+
+  
+  <div class="Section Section__HeroArea Type--TxtNarrow">
+      <div class="Inner">
+          <div class="Cols Col__Single">
+              <div class="Col">
+                  <!-- marsfinderoff: index -->
+                  <h1 class="Title">The WITS$ guide to selecting a photodetector</h1>
+                  <!-- marsfinderon: index -->
+                  
+              </div>
+          </div>
+      </div>
+  </div>
+
+
+
+
+    
+
+
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p><i>Earl Hergert, Hamamatsu Corporation</i><br />
+<i>Slawomir Piatek, PhD, Hamamatsu Corporation &amp; New Jersey Institute of Technology</i><br />
+<i>May 9, 2017</i></p>
+<p> </p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p><a href="#1"><b>An overview of photodetector types</b></a><br />
+    <a href="#1_1">Photomultiplier tubes (PMT)</a><br />
+    <a href="#1_2">Photodiodes (PD)</a><br />
+    <a href="#1_3">Avalanche photodiodes (APD)</a><br />
+    <a href="#1_4">Silicon photomultipliers (SiPM)</a><br />
+<a href="#2"><b>Selecting a photodetector using the WITS$ approach</b></a><br />
+    <a href="#2_1">Selection based on wavelength</a><br />
+    <a href="#2_2">Selection based on intensity</a><br />
+    <a href="#2_3">Selection based on temporal characteristic of incident light</a><br />
+    <a href="#2_4">Selection based on spatial characteristic of incident light</a><br />
+    <a href="#2_5">Selection based on price</a><br />
+<a href="#3"><b>Products referenced in this article</b></a><br />
+<a href="#4"><b>Notes</b></a></p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>The process of selecting an appropriate photodetector among a photomultiplier tube, photodiode, avalanche photodiode, and silicon photomultiplier may seem taxing and confusing. It involves technical tradeoffs and compromises, calculations of signal and noise, and, sometimes, budgetary considerations. The purpose of this article is to provide a qualitative and quantitative guidance to this process based on the WITS$ approach, and to illustrate it with several case studies.</p>
+<p> </p>
+<p>Light is a versatile probe for investigating physical and chemical processes in nature. A system under investigation may infuse information about itself into the light it emits or reflects. Electrical signal is an effective medium for processing, transporting, and storing information; the role of a photodetector is to convert information propagating in the form of light into electrical signal with a minimal loss of information quality. Information carried by light may be encoded in any combination of light's four basic attributes: spectral composition (W), intensity (I), and temporal (T) and spatial (S) characteristics. The choice of the appropriate photodetector will be contingent on its performance with regard to these four aspects of light and, in addition, cost ($). The ratio of the signal and noise (S/N) at the output of a photodetector is the measure of the detector's performance and the figure of merit when choosing from an available pool of detectors. This guide is for a set of four point detectors: photomultiplier tube (PMT), photodiode (PD), avalanche photodiode (APD), and silicon photomultiplier (SiPM). What follows is their brief description.</p>
+<p> </p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="container grid-desktop--2-columns">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="image mb0"><div data-cmp-is="image" data-cmp-lazy data-cmp-src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_copy/container_1049569944/container/image.coreimg.85{.width}.gif/1645150144005/osh-01a-002-figure01.gif" data-cmp-widths="320,480,600,800,1024,1200,1600" data-asset="/content/dam/hamamatsu-photonics/sites/static/hc/resources/TN0017/osh_01a_002_figure01.gif" class="Gen-Media cmp-image" itemscope itemtype="http://schema.org/ImageObject">
+    
+    <p class="Figure Figure__Image">
+        
+            
+            
+            
+              
+              
+                <img src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_copy/container_1049569944/container/image.coreimg.gif/1645150144005/osh-01a-002-figure01.gif" itemprop="contentUrl" data-cmp-hook-image="image" loading="lazy"/>
+              
+            
+            
+          
+    </p>
+    
+    
+</div>
+
+    
+
+</div>
+<div class="Gen-Gr-Txt Gen-Txt__Caption">
+<div class="Gen-Txt">
+    <p><b>Figure 1.</b> Light from the system under investigation may contain information about the system in the form of spectral composition, intensity (light power transferred per unit area), temporal characteristics (constant intensity, pulses, exponential decay, etc.), and spatial characteristics (directional or collimated light vs. diffuse light).</p>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html"> <!-- mp_heading2_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header__02">
+        <h2 id="1">An overview of photodetector types</h2>
+    </div>
+</div>
+<!-- / mp_heading2_01 -->
+ </div>
+
+    
+</div>
+<div class="Gen-Gr-Txt Type--Scroll JS__Scroll">
+<div class="Gen-Txt">
+    <p>The following four sections describe the four photodetectors, emphasizing their typical physical, optoelectronic, and operational characteristics. Table 1 compares them; the text below discusses the entries in greater detail.</p>
+<p> </p>
+<table class="striped">
+<tbody><tr><td width="20%" style="text-align: center;">Characteristic</td>
+<td width="20%" style="text-align: center;">PMT</td>
+<td width="20%" style="text-align: center;">PD</td>
+<td width="20%" style="text-align: center;">APD</td>
+<td width="20%" style="text-align: center;">SiPM</td>
+</tr><tr></tr><tr><td style="text-align: center;">Spectral coverage [nm]</td>
+<td style="text-align: center;">115-1,700</td>
+<td style="text-align: center;">190-13,000</td>
+<td style="text-align: center;">190-1,700</td>
+<td style="text-align: center;">320-900</td>
+</tr><tr><td style="text-align: center;">Peak QE (η) [%]</td>
+<td style="text-align: center;">&lt; 40</td>
+<td style="text-align: center;">&lt; 90</td>
+<td style="text-align: center;">&lt; 90</td>
+<td style="text-align: center;">&lt; 40 (<i>PDE</i>)</td>
+</tr><tr><td style="text-align: center;">Active area [mm<sup>2</sup>]</td>
+<td style="text-align: center;">&lt; 12,000</td>
+<td style="text-align: center;">&lt; 100</td>
+<td style="text-align: center;">&lt; 100</td>
+<td style="text-align: center;">&lt; 10</td>
+</tr><tr><td style="text-align: center;">Gain (μ)</td>
+<td style="text-align: center;">10<sup>5</sup>-10<sup>6</sup></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">&lt; 100</td>
+<td style="text-align: center;">10<sup>5</sup>-10<sup>6</sup></td>
+</tr><tr><td style="text-align: center;">NEP [W/√Hz]</td>
+<td style="text-align: center;">&gt; 2x10<sup>-17</sup></td>
+<td style="text-align: center;">&gt; 6x10<sup>-16</sup></td>
+<td style="text-align: center;">&gt; 1x10<sup>-15</sup></td>
+<td style="text-align: center;">&gt; 6x10<sup>-16</sup></td>
+</tr><tr><td style="text-align: center;">Rise time [ns]</td>
+<td style="text-align: center;">&gt; 0.15</td>
+<td style="text-align: center;">&gt; 0.23</td>
+<td style="text-align: center;">&gt; 0.35</td>
+<td style="text-align: center;">&gt; 1</td>
+</tr><tr><td style="text-align: center;">Bandwidth [Hz]</td>
+<td style="text-align: center;">&lt; 2x10<sup>9</sup></td>
+<td style="text-align: center;">&lt; 1.5x10<sup>9</sup></td>
+<td style="text-align: center;">&lt; 1x10<sup>9</sup></td>
+<td style="text-align: center;">NA</td>
+</tr><tr><td style="text-align: center;">Time jitter [ns]</td>
+<td style="text-align: center;">&gt; 0.05</td>
+<td style="text-align: center;">NA</td>
+<td style="text-align: center;">&gt; 0.2</td>
+<td style="text-align: center;">&gt; 0.2</td>
+</tr></tbody></table>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html">    <!-- mp_heading3_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header__03">
+        <h3 id="1_1">Photomultiplier tubes (PMT)</h3>
+    </div>
+</div>
+<!-- / mp_heading3_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>A PMT, depicted in Figure 2, is a vacuum tube that has the following components: a light-sensitive cathode (photocathode) where the conversion of light signal to electrical signal occurs through the process of extrinsic photoelectric effect; a sequence of dynodes (electron multipliers) where the electrical signal is amplified through the process of secondary electron emission; and an anode where the signal is received and transferred to outside detection electronics. To operate a PMT, a high voltage (around 1000 V) must be applied to it; the internal gain μ of a PMT depends on this voltage and can be on the order of 105 - 106. From the electrical standpoint, a PMT is essentially a current source in parallel with a capacitor. The output current depends on the intensity and temporal characteristics of the incident light. The capacitor represents the capacitance between the anode and the dynodes (terminal capacitance). In a typical application, a load resistor or transimpedance amplifier converts the output signal current to voltage. A PMT is capable of detecting individual photons.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="container grid-desktop--2-columns">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="image mb0"><div data-cmp-is="image" data-cmp-lazy data-cmp-src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944/container/image.coreimg.85{.width}.gif/1645150144276/osh-01a-002-figure02.gif" data-cmp-widths="320,480,600,800,1024,1200,1600" data-asset="/content/dam/hamamatsu-photonics/sites/static/hc/resources/TN0017/osh_01a_002_figure02.gif" class="Gen-Media cmp-image" itemscope itemtype="http://schema.org/ImageObject">
+    
+    <p class="Figure Figure__Image">
+        
+            
+            
+            
+              
+              
+                <img src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944/container/image.coreimg.gif/1645150144276/osh-01a-002-figure02.gif" itemprop="contentUrl" data-cmp-hook-image="image" loading="lazy"/>
+              
+            
+            
+          
+    </p>
+    
+    
+</div>
+
+    
+
+</div>
+<div class="Gen-Gr-Txt Gen-Txt__Caption mt0">
+<div class="Gen-Txt">
+    <p><b>Figure 2</b>. Structure of a photomultiplier tube (head-on type).</p>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>Hamamatsu manufactures a wide variety of PMTs. They differ in physical size, dynode structure, spectral responsivity, maximum gain, amount of dark current, time characteristics, magnetic immunity, ruggedness, and more. The multeity of designs allows a selection where a particular feature is critical (e.g., magnetic immunity, ruggedness, or time jitter).</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html">    <!-- mp_heading3_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header__03">
+        <h3 id="1_2">Photodiodes (PD)</h3>
+    </div>
+</div>
+<!-- / mp_heading3_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>A photodiode, illustrated in Figure 3, is a solid-state device with a p-n junction. The conversion of light energy to electricity (current) occurs in the depletion layer and its close proximity by means of the intrinsic photoelectric effect. A PD is, therefore, a photovoltaic device with no internal gain (μ = 1). It has two prongs: an anode on the p side and a cathode on the n side of the junction. Small active area, magnetic immunity, ruggedness, wide spectral coverage, and high temperature sensitivity are some of the features of PDs (desirable and not).</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="container grid-desktop--2-columns">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="image mb0"><div data-cmp-is="image" data-cmp-lazy data-cmp-src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944_739940584/container/image.coreimg.85{.width}.gif/1645150144532/osh-01a-002-figure03.gif" data-cmp-widths="320,480,600,800,1024,1200,1600" data-asset="/content/dam/hamamatsu-photonics/sites/static/hc/resources/TN0017/osh_01a_002_figure03.gif" class="Gen-Media cmp-image" itemscope itemtype="http://schema.org/ImageObject">
+    
+    <p class="Figure Figure__Image">
+        
+            
+            
+            
+              
+              
+                <img src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944_739940584/container/image.coreimg.gif/1645150144532/osh-01a-002-figure03.gif" itemprop="contentUrl" data-cmp-hook-image="image" loading="lazy"/>
+              
+            
+            
+          
+    </p>
+    
+    
+</div>
+
+    
+
+</div>
+<div class="Gen-Gr-Txt Gen-Txt__Caption mt0">
+<div class="Gen-Txt">
+    <p><b>Figure 3.</b> Structure of a photodiode.</p>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>An electrical equivalent circuit of a PD consists of a parallel combination of a current source (producing photocurrent that is linearly proportional to the power of the incident light), ideal diode (described by the Shockley equation), resistor (representing the resistance of the depletion region, also known as shunt resistance or junction resistance), and a capacitor (representing the capacitance of the depletion region, also known as junction capacitance). This parallel combination is in series with a resistor (representing the combined resistance of the undepleted regions of the PD, also known as series resistance).</p>
+<p> </p>
+<p>A PD can be operated in three distinct modes. In the first, known as open circuit operation, an unbiased PD produces a voltage across its terminals. This open-circuit voltage is logarithmically proportional to the photocurrent. In the second mode, known as short circuit operation, the anode and cathode of a PD are connected together either with an electrical short (no bias) or with a voltage source that applies a reverse bias. In both cases, there is no load resistor to convert the output current to voltage. In this mode, the current in the electrical short is approximately equal to the photocurrent. In the third mode of operation, a PD is in series with a load resistor and voltage source. In the majority of cases, the voltage source reverse-biases the PD and the resistor converts a current signal to a voltage signal.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html">    <!-- mp_heading3_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header__03">
+        <h3 id="1_3">Avalanche photodiodes (APD)</h3>
+    </div>
+</div>
+<!-- / mp_heading3_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>An APD, portrayed in Figure 4, is a type of a PD that has an internal gain due to impact ionization of lattice atoms by charge carriers in the high-field section of the depletion region. A photo-generated charge carrier diffuses into the high-field region (or avalanche region) where it gains enough energy from the applied electric field to impact-ionize a lattice atom, creating additional charge carriers. The resulting charge carriers, while drifting through the avalanche region, can ionize more atoms, leading to the generation of even more charge carriers. In a typical operation, an APD is reverse-biased so that the operating point is in the breakdown region of its I-V characteristic. A gain up to about 100 is possible. If the reverse voltage is less than the breakdown voltage, an avalanche triggered by a single charge carrier ends by itself; otherwise, the avalanche must be externally ended or quenched. The latter mode of operation is known as Geiger mode.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="container grid-desktop--2-columns">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="image mb0"><div data-cmp-is="image" data-cmp-lazy data-cmp-src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944_2022828140/container/image.coreimg.85{.width}.gif/1645150144791/osh-01a-002-figure04.gif" data-cmp-widths="320,480,600,800,1024,1200,1600" data-asset="/content/dam/hamamatsu-photonics/sites/static/hc/resources/TN0017/osh_01a_002_figure04.gif" class="Gen-Media cmp-image" itemscope itemtype="http://schema.org/ImageObject">
+    
+    <p class="Figure Figure__Image">
+        
+            
+            
+            
+              
+              
+                <img src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944_2022828140/container/image.coreimg.gif/1645150144791/osh-01a-002-figure04.gif" itemprop="contentUrl" data-cmp-hook-image="image" loading="lazy"/>
+              
+            
+            
+          
+    </p>
+    
+    
+</div>
+
+    
+
+</div>
+<div class="Gen-Gr-Txt Gen-Txt__Caption mt0">
+<div class="Gen-Txt">
+    <p><b>Figure 4.</b> Structure of an avalanche photodiode (APD).</p>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="Gen-Gr-Txt linkType02">
+<div class="Gen-Txt">
+    <p>The gain of an APD is sensitive to fluctuations in biasing voltage and temperature. A user needs to stabilize both influences in an experimental setup where gain stability is vital. A possible approach is using an APD module, which contains, among others, circuitry for stabilizing temperature and voltage.</p>
+<p> </p>
+<p>In a photon counting setup, an APD operates in Geiger mode — the reverse bias is greater than its breakdown voltage. In this application, an avalanche in an APD must be quenched by either a resistor connected in series with the APD (this is passive quenching) or by a more complex circuitry (this is active quenching).</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html">    <!-- mp_heading3_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header__03">
+        <h3 id="1_4">Silicon photomultipliers (SiPM)</h3>
+    </div>
+</div>
+<!-- / mp_heading3_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>A SiPM is a rectangular array of square cells (pixels) where each cell is a series combination of an APD and a quenching resistor (see Figure 5). All of the cells are in a parallel combination. In a typical operation, a SiPM is reverse-biased so that the APDs operate in Geiger mode, giving the device a gain that is comparable to that of a PMT. One may think of a SiPM as a solid-state analog of a PMT, albeit with higher internal noise.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="container grid-desktop--2-columns">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="image mb0"><div data-cmp-is="image" data-cmp-lazy data-cmp-src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944_1048414744/container/image.coreimg.85{.width}.gif/1645150145058/osh-01a-002-figure05.gif" data-cmp-widths="320,480,600,800,1024,1200,1600" data-asset="/content/dam/hamamatsu-photonics/sites/static/hc/resources/TN0017/osh_01a_002_figure05.gif" class="Gen-Media cmp-image" itemscope itemtype="http://schema.org/ImageObject">
+    
+    <p class="Figure Figure__Image">
+        
+            
+            
+            
+              
+              
+                <img src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944_1048414744/container/image.coreimg.gif/1645150145058/osh-01a-002-figure05.gif" itemprop="contentUrl" data-cmp-hook-image="image" loading="lazy"/>
+              
+            
+            
+          
+    </p>
+    
+    
+</div>
+
+    
+
+</div>
+<div class="Gen-Gr-Txt Gen-Txt__Caption mt0">
+<div class="Gen-Txt">
+    <p><b>Figure 5. </b>Structure of a silicon photomultiplier (SiPM).</p>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>A SiPM can be operated in both analog and digital modes, though the latter is more common. As a photon counter, a SiPM competes with a PMT. Its immunity to magnetic fields, lower operating voltage, ruggedness, and lower price are some of the advantages over a PMT; smaller active area, higher noise, and temperature sensitivity are some of the disadvantages.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html"> <!-- mp_heading2_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header__02">
+        <h2 id="2">Selecting a photodetector using the WITS$ approach</h2>
+    </div>
+</div>
+<!-- / mp_heading2_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>In the majority of cases, four traits of the light to be detected constrain the selection of an appropriate photodetector. They are spectral composition (what wavelengths of light are present?), intensity (how much light is there?), temporal behavior (is it a DC, AC, or pulsed light?), and spatial distribution (is the light collimated or diffuse?). The signal-to-noise ratio (S/N) at the output of a photodetector is a figure of merit that determines which photodetector performs best for the given input light. If the selection process yields more than one outstanding performer, the cost can be the additional selection criterion.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html">    <!-- mp_heading3_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header__03">
+        <h3 id="2_1">Selection based on wavelength</h3>
+    </div>
+</div>
+<!-- / mp_heading3_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p><b>Key points</b></p>
+<ul>
+<li>Matching the spectrum of the observed light with the spectral responsivity of a photodetector is the first step in the selection process.</li>
+<li>Spectral responsivity σ(λ) expresses the efficacy with which a PMT, PD, or APD converts the incident radiant power to photocurrent.</li>
+<li>Quantum efficiency η(λ) and spectral responsivity are related to each other.</li>
+<li>Photon detection efficiency of a SiPM expresses the detected fraction of the incident photons. It is a function of wavelength and overvoltage.<br />
+ </li>
+</ul>
+<p>The first step in the selection process is matching the spectrum of the observed light with the spectral sensitivity of a potential photodetector. The pertinent characteristic to be inspected is the detector's quantum efficiency as a function of wavelength η(λ) or, alternatively, responsivity σ(λ). The latter is also known as spectral sensitivity or, simply, photosensitivity. Quantum efficiency is a ratio of the number of photo-generated charge carriers per unit time contributing to the output signal to the number of incident photons on the light-sensitive section of the photodetector per unit time. Responsivity is a quotient of the electric current I (photocurrent, in Amperes) resulting from the photo-conversion and the incident optical power (in Watts). For a given wavelength, the two quantities are related by:</p>
+<p> </p>
+<p><b>Equation 1</b></p>
+<p> </p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html"><script type="text/javascript" async src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script type="text/javascript" src="/asset/js/headerfunc.js"></script>
+<link type="text/html" rel="start contents" href="/jp/en/index.html" title="Home"/>
+
+<link type="text/html" rel="help" href="#" title="Help"/>
+
+<link type="text/html" rel="index" href="#" title="Site map"/>
+<!--[if IE 7.0]>
+<link rel="stylesheet" href="/asset/css/jp/layout_ie7.css" type="text/css" media="screen,print" />
+<link rel="stylesheet" href="/asset/css/jp/print_layout_ie7.css" type="text/css" media="print" />
+<![endif]-->
+<!--[if IE 6.0]>
+<link rel="stylesheet" href="/asset/css/jp/layout_ie6.css" type="text/css" media="screen,print" />
+<link rel="stylesheet" href="/asset/css/jp/print_layout_ie6.css" type="text/css" media="print" />
+<script type="text/javascript">
+//<![CDATA[
+(function($) {
+	$(function() {
+	    $('#container, #top_visual, .ui-slideshow, .indicator_area ul li a').fixPng();
+	});
+})(jQuery);
+//]]>
+</script>  
+<![endif]-->
+
+
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>η</mi><mo>=</mo><mfrac><mrow><mn>1240</mn><mi>σ</mi><mfenced open='[' close=']'><mrow><mfrac><mi>A</mi><mi>W</mi></mfrac></mrow></mfenced></mrow><mrow><mi>λ</mi><mfenced open='[' close=']'><mrow><mi>n</mi><mi>m</mi></mrow></mfenced></mrow></mfrac></math></div>
+
+</div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>Hamamatsu provides at least one of these two quantities in the form of a plot as a function of wavelength (see Figure 6). Based on the &quot;W&quot; criterion only, the responsivity of the optimal photodetector would be higher than that of a competing photodetector at the wavelength of observed light. Ideally, this responsivity would also be close to or equal to the peak responsivity of the optimal detector. If a photodetector has zero responsivity at the wavelength of interest, the detector must not be selected no matter what its other characteristics are.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="container grid-desktop--2-columns">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="image mb0"><div data-cmp-is="image" data-cmp-lazy data-cmp-src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944_2045980181/container/image.coreimg.85{.width}.gif/1645150145337/osh-01a-002-figure06.gif" data-cmp-widths="320,480,600,800,1024,1200,1600" data-asset="/content/dam/hamamatsu-photonics/sites/static/hc/resources/TN0017/osh_01a_002_figure06.gif" class="Gen-Media cmp-image" itemscope itemtype="http://schema.org/ImageObject">
+    
+    <p class="Figure Figure__Image">
+        
+            
+            
+            
+              
+              
+                <img src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944_2045980181/container/image.coreimg.gif/1645150145337/osh-01a-002-figure06.gif" itemprop="contentUrl" data-cmp-hook-image="image" loading="lazy"/>
+              
+            
+            
+          
+    </p>
+    
+    
+</div>
+
+    
+
+</div>
+<div class="Gen-Gr-Txt Gen-Txt__Caption mt0">
+<div class="Gen-Txt">
+    <p><b>Figure 6</b>. Example plot of spectral sensitivity as a function of wavelength provided by Hamamatsu for S1223 PIN PD. Note the maximum photosensitivity for λ ≈ 975 nm.</p>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>Photon detection efficiency (PDE) is an attribute of a SiPM that expresses the fraction of the incoming photons contributing to the output signal. It is a product of η(λ), fill factor (ratio of the light‐sensitive area to the total area), and the probability of avalanche. Hamamatsu provides plots of PDE as a function of wavelength and overvoltage (bias voltage minus breakdown voltage). If the PDE were zero at the wavelength of interest, a SiPM would not be an appropriate selection.</p>
+<p> </p>
+<p>The first row in Table 1 gives the spectral coverage for the four families of photodetectors. None has photosensitivity for λ &lt; 115 nm, but using scintillation techniques could make the detection of such radiation possible. PDs have the widest spectral coverage: their photosensitivity extends into far infrared; operating in this spectral region almost always requires cooling, in some cases, to a temperature of liquid nitrogen or lower.</p>
+<p> </p>
+<p>The second row in Table 1 lists the peak quantum efficiency. The physical structure of the device and the type of light-sensitive material used in making the device control the wavelength of maximum quantum efficiency. The values show that solid-state devices have higher peak quantum efficiency when compared to PMTs.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="container box">
+
+    
+    
+    
+    
+        <div class="cmp-container Section" style="background-color:#f2f2f2;">
+            
+            <div class="Inner">
+                <div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p><b>Example</b></p>
+<p>The typical cathode photosensitivity of Hamamatsu R374 PMT is σ = 64 mA/W at λ= 420 nm. What is the corresponding quantum efficiency at this wavelength?</p>
+<p> </p>
+<p>Using Equation 1, one gets:</p>
+<p> </p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html"><script type="text/javascript" async src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script type="text/javascript" src="/asset/js/headerfunc.js"></script>
+<link type="text/html" rel="start contents" href="/jp/en/index.html" title="Home"/>
+
+<link type="text/html" rel="help" href="#" title="Help"/>
+
+<link type="text/html" rel="index" href="#" title="Site map"/>
+<!--[if IE 7.0]>
+<link rel="stylesheet" href="/asset/css/jp/layout_ie7.css" type="text/css" media="screen,print" />
+<link rel="stylesheet" href="/asset/css/jp/print_layout_ie7.css" type="text/css" media="print" />
+<![endif]-->
+<!--[if IE 6.0]>
+<link rel="stylesheet" href="/asset/css/jp/layout_ie6.css" type="text/css" media="screen,print" />
+<link rel="stylesheet" href="/asset/css/jp/print_layout_ie6.css" type="text/css" media="print" />
+<script type="text/javascript">
+//<![CDATA[
+(function($) {
+	$(function() {
+	    $('#container, #top_visual, .ui-slideshow, .indicator_area ul li a').fixPng();
+	});
+})(jQuery);
+//]]>
+</script>  
+<![endif]-->
+
+
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>η</mi><mo>=</mo><mfrac><mrow><mn>1240</mn><mi>σ</mi></mrow><mi>λ</mi></mfrac><mo>&#xd7;</mo><mn>100</mn><mo>%</mo><mo>=</mo><mfrac><mrow><mn>1240</mn><mo>&#xd7;</mo><mn>0.064</mn></mrow><mn>420</mn></mfrac><mo>&#xd7;</mo><mn>100</mn><mo>%</mo><mo>=</mo><mn>19</mn><mo>%</mo></math></div>
+&nbsp;
+
+<p class="text_normal txtleft">Quantum efficiency is 19% at &lambda; = 420 nm.</p>
+
+&nbsp;
+
+</div>
+
+    
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="container box">
+
+    
+    
+    
+    
+        <div class="cmp-container Section" style="background-color:#f2f2f2;">
+            
+            <div class="Inner">
+                <div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p><b>Example</b></p>
+<p>An experimenter needs to detect monochromatic radiation with λ = 2,000 nm = 2 μm. What photodetectors may be considered for this detection?</p>
+<p> </p>
+<p>Table 1 implies that only PDs have photosensitivity at the observed wavelength. After inspecting a Hamamatsu catalog, an InGaAs PD G12183 is a possible choice (σ = 1.24 A/W, η = 77%) based on wavelength alone. Several other PDs similar to G12183 are also feasible.</p>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html">    <!-- mp_heading3_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header__03">
+        <h3 id="2_2">Selection based on intensity</h3>
+    </div>
+</div>
+<!-- / mp_heading3_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p><b>Key points</b></p>
+<ul>
+<li>Estimate the S/N at the photodetector's output for the given input light intensity, and determine which photodetector gives the highest S/N possible.</li>
+<li>The incident light power must be greater than the minimum detectable power for the detector to be a viable selection.<br />
+ </li>
+</ul>
+<p>The second step in the selection process is estimating the S/N at the output of the photodetector for the given intensity of incident light, which the potential user needs to know, at least approximately. The desired outcome is the highest possible S/N.</p>
+<p> </p>
+<p>There are two definitions of radiant intensity used in literature, which are not equivalent. In the first definition, it is the radiant power per unit solid angle, and, in the second, it is the radiant power passing a unit area. The latter is more appropriately known as irradiance I (in W⋅m-2). Suppose that a monochromatic light with constant irradiance illuminates a photodetector with active area A. The rate nγ with which the photons arrive at the surface is:</p>
+<p> </p>
+<p><b>Equation 2</b></p>
+<p> </p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html"><script type="text/javascript" async src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script type="text/javascript" src="/asset/js/headerfunc.js"></script>
+<link type="text/html" rel="start contents" href="/jp/en/index.html" title="Home"/>
+
+<link type="text/html" rel="help" href="#" title="Help"/>
+
+<link type="text/html" rel="index" href="#" title="Site map"/>
+<!--[if IE 7.0]>
+<link rel="stylesheet" href="/asset/css/jp/layout_ie7.css" type="text/css" media="screen,print" />
+<link rel="stylesheet" href="/asset/css/jp/print_layout_ie7.css" type="text/css" media="print" />
+<![endif]-->
+<!--[if IE 6.0]>
+<link rel="stylesheet" href="/asset/css/jp/layout_ie6.css" type="text/css" media="screen,print" />
+<link rel="stylesheet" href="/asset/css/jp/print_layout_ie6.css" type="text/css" media="print" />
+<script type="text/javascript">
+//<![CDATA[
+(function($) {
+	$(function() {
+	    $('#container, #top_visual, .ui-slideshow, .indicator_area ul li a').fixPng();
+	});
+})(jQuery);
+//]]>
+</script>  
+<![endif]-->
+
+
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>n</mi><mi>γ</mi></msub><mo>=</mo><mfrac><mrow><mi>I</mi><mi>A</mi></mrow><mrow><msub><mi>E</mi><mi>γ</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>I</mi><mi>A</mi><mi>λ</mi></mrow><mrow><mi>h</mi><mi>c</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>P</mi><mi>λ</mi></mrow><mrow><mi>h</mi><mi>c</mi></mrow></mfrac></math></div>
+&nbsp;
+
+<p class="text_normal txtleft">where E<sub>&gamma;</sub> = hc/&lambda; is the energy of a single photon, P = IA is power of the incident light, h is Planck&#39;s constant, and c is the speed of light. The resulting rate of charge carrier photogeneration in the detector is given by:</p>
+
+&nbsp;
+<p class="text_normal txtleft"><strong>Equation 3</strong></p>
+&nbsp;
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>n</mi><mi>e</mi></msub><mo>=</mo><mi>η</mi><msub><mi>n</mi><mi>γ</mi></msub></math></div>
+
+</div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>The output signal from a photodetector can be viewed as a chronological sequence of current pulses, each originating from a single photo-generated charge carrier. Equations 2 and 3 imply that ne depends linearly on the product of I and A, thus, P. Maximizing S/N may comprise of maximizing the signal S and/or of minimizing the noise N. For a given I, increasing S may be possible by increasing P with light-collection optics or by selecting a photodetector with a larger active area. Decreasing N may be possible by selecting a detector with lower inherent noise and/or by limiting the detection bandwidth. Hamamatsu provides written guides and personal assistance on how to estimate the minimum detectable power — an input optical power yielding S/N = 1 at the output of the detector. A datasheet for a photodetector is likely to list noise equivalent power (NEP, in units of W/√Hz), which is the incident optical power that generates a photocurrent equal to the rms noise current for 1 Hz bandwidth. NEP is a function of wavelength and is given by:</p>
+<p> </p>
+<p><b>Equation 4</b></p>
+<p> </p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html"><script type="text/javascript" async src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
+<script type="text/javascript" src="/asset/js/headerfunc.js"></script>
+<link type="text/html" rel="start contents" href="/jp/en/index.html" title="Home"/>
+
+<link type="text/html" rel="help" href="#" title="Help"/>
+
+<link type="text/html" rel="index" href="#" title="Site map"/>
+<!--[if IE 7.0]>
+<link rel="stylesheet" href="/asset/css/jp/layout_ie7.css" type="text/css" media="screen,print" />
+<link rel="stylesheet" href="/asset/css/jp/print_layout_ie7.css" type="text/css" media="print" />
+<![endif]-->
+<!--[if IE 6.0]>
+<link rel="stylesheet" href="/asset/css/jp/layout_ie6.css" type="text/css" media="screen,print" />
+<link rel="stylesheet" href="/asset/css/jp/print_layout_ie6.css" type="text/css" media="print" />
+<script type="text/javascript">
+//<![CDATA[
+(function($) {
+	$(function() {
+	    $('#container, #top_visual, .ui-slideshow, .indicator_area ul li a').fixPng();
+	});
+})(jQuery);
+//]]>
+</script>  
+<![endif]-->
+
+
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>N</mi><mi>E</mi><mi>P</mi><mfenced><mrow><mi>λ</mi></mrow></mfenced><mo>=</mo><mfrac><mrow><mi>r</mi><mi>m</mi><mi>s</mi><mo>&#xa0;</mo><mi>n</mi><mi>o</mi><mi>i</mi><mi>s</mi><mi>e</mi></mrow><mrow><mi>σ</mi><mfenced><mrow><mi>λ</mi></mrow></mfenced></mrow></mfrac></math></div>
+&nbsp;
+
+<p class="text_normal txtleft">A datasheet gives NEP for the peak wavelength; however, knowing &sigma;(&lambda;), NEP for other wavelengths can be calculated. NEP is useful for comparing photodetectors: all else being equal, a photodetector with a lower NEP yields a higher output S/N for the given power of the incident light.</p>
+
+&nbsp;
+
+</div>
+
+    
+</div>
+<div class="container box">
+
+    
+    
+    
+    
+        <div class="cmp-container Section" style="background-color:#f2f2f2;">
+            
+            <div class="Inner">
+                <div class="hpk-free-html"><div class="cmp-free-html">
+<p class="text_normal txtleft"><strong>Example</strong></p>
+
+<p class="text_normal txtleft">The datasheet for Hamamatsu S1223 PD states that NEP = 9.4 x 10<sup>-15</sup> W/Hz<sup>1/2</sup> for the peak wavelength &lambda;<sub>p</sub> = 960 nm.</p>
+&nbsp;
+
+<p class="text_normal txtleft">a. What is the value of NEP for &lambda; = 600 nm?<br />
+From the datasheet, &sigma;(&lambda; = 600 nm) = 0.4 A/W, thus:</p>
+&nbsp;
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>N</mi><mi>E</mi><mi>P</mi><mfenced><mrow><mn>600</mn></mrow></mfenced><mo>=</mo><mi>N</mi><mi>E</mi><mi>P</mi><mfenced><mrow><mn>960</mn></mrow></mfenced><mfrac><mrow><mi>σ</mi><mfenced><mrow><msub><mi>λ</mi><mi>p</mi></msub></mrow></mfenced></mrow><mrow><mi>σ</mi><mfenced><mrow><mi>λ</mi></mrow></mfenced></mrow></mfrac><mo>=</mo><mn>9.4</mn><mo>&#xd7;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>15</mn></mrow></msup><mo>&#xd7;</mo><mfrac><mn>0.6</mn><mn>0.4</mn></mfrac><mo>=</mo><mn>14</mn><mo>&#xd7;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>15</mn><mspace width="0.4em" height="0.5em" depth="0.1em"/></mrow></msup><mi>W</mi><mo>/</mo><mi>H</mi><msup><mi>z</mi><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow></msup></math></div>
+
+<p>&nbsp;</p>
+&nbsp;
+
+<p class="text_normal txtleft">b. If the detection bandwidth B = 100 kHz, what is the minimum detectable power (ignoring photon shot noise) for &lambda; = 600 nm?</p>
+&nbsp;
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mrow><msub><mi>P</mi><mrow><mi>m</mi><mi>i</mi><mi>n</mi></mrow></msub><mo>=</mo><mi>N</mi><mi>E</mi><mi>P</mi><mo>&#xd7;</mo><msqrt><mi>B</mi></msqrt><mo>=</mo><mn>14</mn><mo>&#xd7;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>15</mn></mrow></msup><mo>&#xd7;</mo><msqrt><mn>100,000</mn></msqrt><mo>=</mo><mn>4.4</mn><mo>&#xd7;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>12</mn></mrow></msup><mi>W</mi></mrow></msub></math></div>
+
+<p>&nbsp;</p>
+&nbsp;
+
+<p class="text_normal txtleft">c. What irradiance does the answer to the above question imply?<br />
+From the datasheet, the active area A = 2.4 x 2.8 mm<sup>2</sup>. Thus, the implied irradiance is:</p>
+&nbsp;
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>I</mi><mo>=</mo><mfrac><mrow><msub><mi>P</mi><mrow><mi>m</mi><mi>i</mi><mi>n</mi></mrow></msub></mrow><mi>A</mi></mfrac><mo>=</mo><mfrac><mrow><mn>4.4</mn><mo>&#xd7;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>12</mn></mrow></msup></mrow><mrow><mn>2.4</mn><mo>&#xd7;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup><mo>&#xd7;</mo><mn>2.8</mn><mo>&#xd7;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>0.7</mn><mo>&#xa0;</mo><mi>μ</mi><mi>W</mi><mo>/</mo><msup><mi>m</mi><mn>2</mn></msup></math></div>
+
+<p>&nbsp;</p>
+
+
+
+</div>
+
+    
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html"><p class="text_normal txtleft">NEP is proportional to the square root of both electrical bandwidth and the photodetector area. A figure of merit known as specific detectivity D<sup>*</sup>, defined as</p>
+&nbsp;
+<p class="text_normal txtleft"><strong>Equation 5</strong></p>
+&nbsp;
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>D</mi><mo>*</mo><mo>=</mo><mfrac><mrow><msqrt><mi>A</mi></msqrt><msqrt><mi>B</mi></msqrt></mrow><mrow><mi>N</mi><mi>E</mi><mi>P</mi></mrow></mfrac></math></div>
+&nbsp;
+<p class="text_normal txtleft">factors out these dependencies, making D<sup>*</sup> very useful in comparing photoresponse of detectors in the same family. It is commonly given in the form of a plot as a function of wavelength (see Figure 7) for IR photodetectors.</p></div>
+
+    
+</div>
+<div class="container grid-desktop--2-columns">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="image mb0"><div data-cmp-is="image" data-cmp-lazy data-cmp-src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944_893123346/container/image.coreimg.85{.width}.gif/1645150145808/osh-01a-002-figure07.gif" data-cmp-widths="320,480,600,800,1024,1200,1600" data-asset="/content/dam/hamamatsu-photonics/sites/static/hc/resources/TN0017/osh_01a_002_figure07.gif" class="Gen-Media cmp-image" itemscope itemtype="http://schema.org/ImageObject">
+    
+    <p class="Figure Figure__Image">
+        
+            
+            
+            
+              
+              
+                <img src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1049569944_893123346/container/image.coreimg.gif/1645150145808/osh-01a-002-figure07.gif" itemprop="contentUrl" data-cmp-hook-image="image" loading="lazy"/>
+              
+            
+            
+          
+    </p>
+    
+    
+</div>
+
+    
+
+</div>
+<div class="Gen-Gr-Txt Gen-Txt__Caption mt0">
+<div class="Gen-Txt">
+    <p><b>Figure 7.</b> Specific detectivity as a function of wavelength for InAs photovoltaic IR detectors.</p>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="container box">
+
+    
+    
+    
+    
+        <div class="cmp-container Section" style="background-color:#f2f2f2;">
+            
+            <div class="Inner">
+                <div class="hpk-free-html"><div class="cmp-free-html"><p class="text_normal txtleft"><strong>Example</strong></p>
+
+<p class="text_normal txtleft">Figure 7 shows D<sup>*</sup>(&lambda;) for, among others, P7163 InAs PD. The figure is from the datasheet for this detector.<br />
+<br />
+What is the minimum detectable power (ignoring photon shot noise) at &lambda; = 2,000 nm = 2 &mu;m for B = 1 Hz? What would it be for B = 1 kHz? Assume that the detector is cooled to -196&deg;C.<br />
+<br />
+From Figure 7, D<sup>*</sup> = 4.5 x 10<sup>11</sup> cm&sdot;Hz<sup>1/2</sup>/W at 2 &mu;m. From the datasheet, the diameter of the active area is 1 mm, which implies an area of 7.9 x 10<sup>-3</sup> cm<sup>2</sup>. Using Equation 5, NEP is</p>
+&nbsp;
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mrow><mi>m</mi><mi>i</mi><mi>n</mi></mrow></msub><mo>=</mo><mi>N</mi><mi>E</mi><mi>P</mi><mo>=</mo><mfrac><mrow><msqrt><mi>A</mi></msqrt><msqrt><mi>B</mi></msqrt></mrow><mrow><mi>D</mi><mo>*</mo></mrow></mfrac><mo>=</mo><mfrac><mrow><mo>(</mo><msqrt><mrow><mn>7.9</mn><mo>&#xd7;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>3</mn></mrow></msup></mrow></msqrt><mo>)</mo><mo>(</mo><msqrt><mn>1</mn></msqrt><mo>)</mo></mrow><mrow><mn>4.5</mn><mo>&#xd7;</mo><msup><mn>10</mn><mn>11</mn></msup></mrow></mfrac><mo>=</mo><mn>0.2</mn><mi>p</mi><mi>W</mi></math></div>
+
+<p>&nbsp;</p>
+&nbsp;
+
+<p class="text_normal txtleft">The value of P<sub>min</sub> increases as &radic;<em>B</em>; thus for 1 kHz bandwidth, <em>P</em><sub>min</sub> &asymp; 6 pW.</p></div>
+
+    
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="container box">
+
+    
+    
+    
+    
+        <div class="cmp-container Section" style="background-color:#f2f2f2;">
+            
+            <div class="Inner">
+                <div class="hpk-free-html"><div class="cmp-free-html"><p class="text_normal txtleft"><strong>Example</strong></p>
+
+<p class="text_normal txtleft">Suppose that the incident power (monochromatic light, &lambda; = 2 &mu;m) on P7163 is 70 pW. What is the resulting S/N for 1 kHz detection bandwidth? Assume that the detector is cooled to ‐196<sup>&deg;</sup>C.<br />
+<br />
+From the datasheet, D<sup>*</sup> = 6 x 10<sup>11</sup> cm&sdot;Hz<sup>1/2</sup>/W and &sigma; = 1.3 A/W at peak wavelength (&lambda;<sub>p</sub> = 3 &mu;m). D<sup>*</sup> = 4.5 x 10<sup>11</sup> cm&sdot;Hz<sup>1/2</sup>/W for &lambda; = 2 &mu;m. Thus, &sigma; at &lambda; = 2 &mu;m is given by</p>
+&nbsp;
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>σ</mi><mfenced><mrow><mn>2</mn></mrow></mfenced><mo>=</mo><mi>σ</mi><mfenced><mrow><msub><mi>λ</mi><mi>p</mi></msub></mrow></mfenced><mfrac><mrow><mi>D</mi><mo>*</mo><mfenced><mrow><mn>2</mn></mrow></mfenced></mrow><mrow><mi>D</mi><mo>*</mo><mfenced><mrow><msub><mi>λ</mi><mi>p</mi></msub></mrow></mfenced></mrow></mfrac><mo>=</mo><mn>1.3</mn><mo>&#xd7;</mo><mfrac><mrow><mn>4.5</mn><mo>&#xd7;</mo><msup><mn>10</mn><mn>11</mn></msup></mrow><mrow><mn>6.0</mn><mo>&#xd7;</mo><msup><mn>10</mn><mn>11</mn></msup></mrow></mfrac><mo>=</mo><mn>0.98</mn><mo>&#xa0;</mo><mi>A</mi><mo>/</mo><mi>W</mi></math></div>
+&nbsp;
+
+<p class="text_normal txtleft">One can show that for a PD, S/N can be given by the following relationship</p>
+&nbsp;
+
+<p class="text_normal txtleft"><strong>Equation 6</strong></p>
+&nbsp;
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>S</mi><mi>N</mi></mfrac><mo>=</mo><mo>&#xa0;</mo><mfrac><mrow><mi>σ</mi><mi>P</mi></mrow><msqrt><mfenced><mrow><mn>2</mn><mi>q</mi><mi>σ</mi><mi>P</mi><mi>B</mi><mo>+</mo><mi>N</mi><mi>E</mi><msup><mi>P</mi><mn>2</mn></msup><msup><mi>σ</mi><mn>2</mn></msup><mi>B</mi></mrow></mfenced></msqrt></mfrac></math></div>
+&nbsp;
+
+<p class="text_normal txttleft">and after substituting the relevant quantities, Equation 6 yields</p>
+&nbsp;
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mi>S</mi><mi>N</mi></mfrac><mo>=</mo><mo>&#xa0;</mo><mfrac><mrow><mn>0.98</mn><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><mn>70</mn><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>12</mn></mrow></msup></mrow><msqrt><mrow><mn>2</mn><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><mn>1.6</mn><mo>&#xa0;</mo><mo>&#xd7;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>19</mn></mrow></msup><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><mn>0.98</mn><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><mn>70</mn><mo>&#xa0;</mo><mo>&#xd7;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>12</mn></mrow></msup><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><mn>1,000</mn><mo>&#xa0;</mo><mo>+</mo><mo>&#xa0;</mo><msup><mfenced><mrow><mn>2</mn><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>13</mn></mrow></msup><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><mn>0.98</mn></mrow></mfenced><mn>2</mn></msup><mo>&#xd7;</mo><mn>1,000</mn></mrow></msqrt></mfrac><mo>=</mo><mo>&#xa0;</mo><mn>11</mn></math></div>
+&nbsp;
+<p class="text_normal txtleft">The signal is detectable.</p></div>
+
+    
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>Figure 8 depicts the suitability of selecting a photodetector depending on the input light level. The scaling for the top axis corresponds to the photon irradiance [number of photons ⋅ mm<sup>-2</sup> ⋅ s<sup>-1</sup>]. The axis below gives the corresponding irradiance (in W ⋅ mm<sup>-2</sup>) assuming monochromatic light with λ = 550 nm. The bottom axis gives a distance <i>R</i> (in m) from a 1 W point source producing the above irradiances. Suppose that each photodetector has an active area equal to or larger than 1 mm<sup>2</sup> and that it is spot illuminated with an effective beam size of 1 mm<sup>2</sup>. In this case, the rate of the photon arrival n<sub>γ</sub> is equal to 1 mm<sup>2</sup> times the photon irradiance. If n<sub>γ</sub> is less than about 10<sup>8</sup> s<sup>-1</sup>, the current pulses are distinguishable in time and detecting them individually is known as photon counting. The horizontal red line in the figure depicts this regime. A blue arrow indicates the range of irradiances that a given photodetector can detect.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="container grid-desktop--2-columns">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="container">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="image mb0"><div data-cmp-is="image" data-cmp-lazy data-cmp-src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1719949292/container/image.coreimg.85{.width}.gif/1645150146365/osh-01a-002-figure08.gif" data-cmp-widths="320,480,600,800,1024,1200,1600" data-asset="/content/dam/hamamatsu-photonics/sites/static/hc/resources/TN0017/osh_01a_002_figure08.gif" class="Gen-Media cmp-image" itemscope itemtype="http://schema.org/ImageObject">
+    
+    <p class="Figure Figure__Image">
+        
+            
+            
+            
+              
+              
+                <img src="/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector/_jcr_content/root/container/container_1719949292/container/image.coreimg.gif/1645150146365/osh-01a-002-figure08.gif" itemprop="contentUrl" data-cmp-hook-image="image" loading="lazy"/>
+              
+            
+            
+          
+    </p>
+    
+    
+</div>
+
+    
+
+</div>
+<div class="Gen-Gr-Txt Gen-Txt__Caption mb0">
+<div class="Gen-Txt">
+    <p><b>Figure 8.</b> Photodetector sensitivity to light levels.</p>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>A PMT is the best choice — perhaps the only choice — for situations where the incident light level is extremely low. As the light level increases, a SiPM, an APD, and finally, a PD become viable choices. Where the detectors overlap, other characteristics of light and the detector should be considered in making the selection. For high light levels, a PD and an APD are the possible choices; however, in a vast number of cases, a PD will be the better choice when ease of use and device cost are taken into consideration.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="container box">
+
+    
+    
+    
+    
+        <div class="cmp-container Section" style="background-color:#f2f2f2;">
+            
+            <div class="Inner">
+                <div class="hpk-free-html"><div class="cmp-free-html"><p class="text_normal txtleft"><strong>Example</strong></p>
+
+<p class="text_normal txtleft">A collimated beam of monochromatic light (&lambda; = 450 nm) has an irradiance I = 1 pW/m<sup>2</sup>.</p>
+<p class="text_normal txtleft">&nbsp;</p>
+<p class="text_normal txtleft">a. Which photodetector will produce a larger photocurrent: a PMT with a circular photocathode with 15‐mm diameter and quantum efficiency &eta;<sub>PMT</sub> = 18%, or a 10 x 10 mm<sup>2</sup> PD with quantum efficiency &eta; = 60%? Assume that the incident beam is wider than the area of either photodetector.</p>
+<p class="text_normal txtleft">&nbsp;</p>
+<p class="text_normal txtleft">Combining Equations 2 and 3, the ratio of the rate at which photoelectrons are produced in a PMT to the rate at which charge carriers are produced in a PD is</p>
+&nbsp;
+<div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><mfrac><mrow><msubsup><mi>n</mi><mi>e</mi><mrow><mi>P</mi><mi>M</mi><mi>T</mi></mrow></msubsup></mrow><mrow><msubsup><mi>n</mi><mi>e</mi><mrow><mi>P</mi><mi>D</mi></mrow></msubsup></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>η</mi><mrow><mi>P</mi><mi>M</mi><mi>T</mi></mrow></msub><msub><mi>A</mi><mrow><mi>P</mi><mi>M</mi><mi>T</mi></mrow></msub></mrow><mrow><msub><mi>η</mi><mrow><mi>P</mi><mi>D</mi></mrow></msub><msub><mi>A</mi><mrow><mi>P</mi><mi>D</mi></mrow></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>0.18</mn><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><mi>π</mi><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><msup><mn>15</mn><mn>2</mn></msup><mo>/</mo><mn>4</mn></mrow><mrow><mn>0.6</mn><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><mn>10</mn><mo>&#xa0;</mo><mo>&#xd7;</mo><mo>&#xa0;</mo><mn>10</mn></mrow></mfrac><mo>=</mo><mo>&#xa0;</mo><mn>0.53</mn></math></div>
+
+<p>&nbsp;</p>
+<p class="text_normal txtleft">The rate of charge generation in a PD is larger than that in a PMT, and the result is independent of the irradiance.</p>
+&nbsp;
+
+<p class="text_normal txtleft">b. How many photons per second strike each photodetector?</p>
+
+<p class="text_normal txtleft">Using Equation 2, n<sup>PMT</sup><sub style="left:-.5em; position:relative">&gamma;</sub> = 1.1 x 10<sup>3</sup> photons/s and n<sup>PD</sup><sub style="left:-.7em; position:relative">&gamma;</sub> = 0.6 x 10<sup>3</sup> photons/s. This is a photon counting regime.</p>
+&nbsp;
+
+<p class="text_normal txtleft">c. Which of the two detectors would be a better choice?</p>
+
+<p class="text_normal txtleft">The PMT. Despite the smaller photocurrent, the lower internal noise of the PMT makes it a better choice.</p></div>
+
+    
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>Before moving on to the next selection criterion, it is important to note several points.</p>
+<p> </p>
+<ol>
+<li>A complete estimate of S/N should include contribution to noise from the detection circuit (e.g., a resistor or transimpedance amplifier). This contribution becomes less significant for a photodetector with internal gain, and this fact alone is the reason for a gain in a photodetector.</li>
+<li>The minimum detectable power is a function of detection bandwidth. Higher bandwidth increases noise and, therefore, increases the minimum detectable power. Alternatively, higher bandwidth lowers S/N for a given power of input light.</li>
+<li>Large bandwidth is desirable if high fidelity is required: the output electrical signal accurately reproduces the input light signal.</li>
+<li>The minimum detectable power for a given bandwidth is always larger than NEP for the same bandwidth because NEP does not include signal photon shot noise.</li>
+<li>Terminal capacitance of the photodetector affects the detection bandwidth: the higher the capacitance, the smaller the bandwidth.</li>
+<li>For the solid-state photodetectors (but not for PMTs), a larger active area causes a larger terminal capacitance, which decreases the detection bandwidth. Consequently, there is a tradeoff between sensitivity and bandwidth, or sensitivity and signal fidelity.</li>
+</ol>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html">    <!-- mp_heading3_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header__03">
+        <h3 id="2_3">Selection based on temporal characteristic of incident light</h3>
+    </div>
+</div>
+<!-- / mp_heading3_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p><b>Key points</b></p>
+<ul>
+<li>DC input light has a constant intensity. The intensity of an AC input light varies with time. A pulsed input light arrives as discrete packets of photons.</li>
+<li>For AC and pulsed light, the capacitance of a photodetector affects the rise time, time jitter, and detection bandwidth.</li>
+<li>Dynamic range and linearity should also be taken into account in pulsed and AC light.</li>
+</ul>
+<p> </p>
+<p>The intensity of the incident light can be a function of time. It is a DC light if the intensity is constant, AC light if the intensity varies with time, and pulsed light if it arrives as discrete packets of photons. A DC light poses no additional restrictions on the photodetector but the other two do. For AC and pulsed light, capacitances — junction, parasitic, or terminal — matter: their values affect the output signal rise time, time jitter, and detection bandwidth. Table 1 lists these parameters: the rise time and bandwidth are for a 50 Ω resistive load (current-to-voltage conversion), whereas time jitter is for a single-photon illumination. Increasing the load resistance increases the output voltage but reduces the bandwidth. Because the quantity of noise in the output increases with bandwidth, a well-designed system has just enough bandwidth for the purpose of the observation.</p>
+<p> </p>
+<p>A detector's rise time t<sub>r</sub> and its bandwidth B are related by a well-known approximate equation</p>
+<p> </p>
+<p><b>Equation 7</b></p>
+<p> </p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html"><div class="mSpacing"><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>B</mi><mo>&#xa0;</mo><mo>=</mo><mo>&#xa0;</mo><mfrac><mn>0.35</mn><mrow><msub><mi>t</mi><mi>r</mi></msub></mrow></mfrac></math></div></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>where B is in GHz and t<sub>r</sub> is in ns. The rise time of a photodetector is measured using monochromatic δ‐like illumination. The measured value of t<sub>r</sub> depends on the operating conditions of a detector. In the case of a PMT, t<sub>r</sub> decreases with increasing bias voltage, and in the case of PD, APD, and SiPM, it decreases as the reverse voltage increases. Detection electronics (a load resistor, transimpedance amplifier, or charge amplifier) also affect t<sub>r</sub> and, thus B. For the simplest case of a load resistor R<sub>L</sub>, B ∝ (R<sub>L</sub>C<sub>t</sub>)<sup>-1</sup>, where C<sub>t</sub> is terminal capacitance. The higher the values of R<sub>L</sub> and C<sub>t</sub>, the smaller the bandwidth.</p>
+<p> </p>
+<p>Dynamic range and a related concept, linearity, of a photodetector should also be examined in pulsed and AC detection. Is there enough dynamic range to detect the full variation of the incident intensity? Are the input and output signals linearly related — if not, what is the deviation and is it acceptable? Several factors can influence the dynamic range of a photodetector. A few among them are an intrinsic noise floor, biasing level, output load, and, in the case of a SiPM, number of cells. Hamamatsu provides information on dynamic range and linearity most commonly in the form of graphs, for example, linearity versus the power of incident light or linearity versus the load resistance.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="container box">
+
+    
+    
+    
+    
+        <div class="cmp-container Section" style="background-color:#f2f2f2;">
+            
+            <div class="Inner">
+                <div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p><b>Example</b></p>
+<p>An experimenter narrowed a choice of detectors to two Hamamatsu photodetectors for high-frequency detection: R9880U-20 PMT and S3399 PD. The experimental conditions are monochromatic light (λ = 800 nm), sinusoidally modulated (frequency of modulation ƒ<sub>m</sub> = 50 MHz), and adjustable maximum and minimum irradiance to meet detectability and linearity constraints of a detector. A 50 Ω load resistor will be used to perform current-to-voltage conversion at the output. Which detector should the experimenter select?</p>
+<p> </p>
+<p>Since the irradiance of the input light can be adjusted to satisfy linearity and detectability requirements of a detector, the higher quantum efficiency of S3399 is not an advantage nor is the larger photosensitive area of R9880U‐20. The crucial comparison is the bandwidth. At the recommended biasing, t<sub>r</sub> = 0.57 ns for the PMT, implying B = 610 MHz. While reverse-biased to 10 V, B = 100 MHz for the PD. In both cases, the values of B are for a 50 Ω termination. The PD, which is easier to operate and less expensive than the PMT, has enough bandwidth for the required detection and would be an appropriate selection.</p>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="container box">
+
+    
+    
+    
+    
+        <div class="cmp-container Section" style="background-color:#f2f2f2;">
+            
+            <div class="Inner">
+                <div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p><b>Example</b></p>
+<p>Suppose that the incident light from the previous example is now modulated with a square wave having 50% duty cycle and a modulation frequency ƒ<sub>m</sub> = 50 MHz. It is important in the experimental setup that the output has the highest possible signal fidelity. Which of the two photodetectors is a better choice in this case?</p>
+<p> </p>
+<p>The Fourier representation of the 50 MHz square wave contains odd-integer harmonic frequencies (in addition to the fundamental frequency of 50 MHz): 150 MHz, 250 MHz, 350 MHz, etc. Given that the output signal fidelity is the primary requirement, the PMT is a better choice because of its larger bandwidth.</p>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html">    <!-- mp_heading3_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header__03">
+        <h3 id="2_4">Selection based on spatial characteristic of incident light</h3>
+    </div>
+</div>
+<!-- / mp_heading3_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p>If the level of incoming light is low but the light is nearly collimated, employing focusing optics can increase the incident light power on the detector, and, thus, improve the S/N. If, however, the incoming light is diffuse, focusing optics will not increase the incident power (diffuse light cannot be focused); the only other option is to use a detector with a larger active area. The tradeoff is a higher dark current in the photodetector, which increases noise and, therefore, NEP. As discussed above, in the case of a PD, APD, and SiPM (but not PMT), a larger active area reduces the detection bandwidth due to a larger junction capacitance.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html">    <!-- mp_heading3_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header__03">
+        <h3 id="2_5">Selection based on price</h3>
+    </div>
+</div>
+<!-- / mp_heading3_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p><b>Key points</b></p>
+<ul>
+<li>Price may be the tiebreaker if the selection based on wavelength, light intensity, time characteristics, and spatial characteristics did not point to only one detector.</li>
+<li>Typical costs of stand-alone detectors: PD &lt; APD &lt; SiPM &lt; PMT.</li>
+</ul>
+<p> </p>
+<p>If the selection process based on WITS did not yet produce a unique and outstanding choice (unlikely but possible), the price may be able to break the tie. The prices can vary greatly among the different models of a photodetector in a given family; however, when the typical representatives of the families are compared, the highest to lowest prices are for a PMT, SiPM, APD, and PD. This is a price for a stand-alone photodetector. If the potential user needs to design the detection setup from the ground up, the cost of auxiliary equipment such as power supplies, amplifiers, etc. should also be considered. All of the detectors described in this article are also offered as part of a module. Together with the photodetector, a module may or may not contain, for example, a power supply, amplifier, temperature and/or voltage control system, or an A-to-D converter.</p>
+<p> </p>
+<p>Although in most cases the selection process would end here, there are applications and situations where additional criteria need to be considered. Examples are ruggedness, immunity to an external magnetic field, ease of use, physical size, and ease of customization. If the device may be customized, how much does it cost? How long is the lead time?</p>
+<p> </p>
+<p>The selection process can be taxing, confusing, and potentially costly. Establishing a partnership with the device manufacturer can make the process much quicker and results in the optimal selection.</p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="container bordered-top--thin">
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="hpk-free-html"><div class="cmp-free-html"> <!-- mp_heading2_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header">
+        <h2 id="3">Products referenced in this article</h2>
+    </div>
+</div>
+<!-- / mp_heading2_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <p><a href="https://www.hamamatsu.com/us/en/product/optical-sensors/photodiodes/si-photodiodes.html" target="_blank">Silicon photodiodes </a><br />
+<a href="https://www.hamamatsu.com/us/en/product/optical-sensors/photodiodes/ingaas-photodiode.html" target="_blank">InGaAs photodiodes </a><br />
+<a href="https://www.hamamatsu.com/us/en/product/optical-sensors/apd.html" target="_blank">Avalanche photodiodes (APD) </a><br />
+<a href="https://www.hamamatsu.com/us/en/product/optical-sensors/mppc.html" target="_blank">Silicon photomultipliers (SiPM), also known as Multi-Pixel Photon Counters (MPPC)</a><br />
+<a href="https://www.hamamatsu.com/us/en/product/optical-sensors/pmt.html" target="_blank">Photomultiplier tubes </a></p>
+</p>
+</div>
+
+    
+
+</div>
+<div class="hpk-free-html"><div class="cmp-free-html"> <!-- mp_heading2_01 -->
+<div class="Gen-Parts">
+    <div class="Gen-Header">
+        <h2 id="4">Notes</h2>
+    </div>
+</div>
+<!-- / mp_heading2_01 --></div>
+
+    
+</div>
+<div class="Gen-Gr-Txt">
+<div class="Gen-Txt">
+    <ul>
+<li>An abridged version of this article was published in the July 2015 issue of <i>Industrial Photonics.</i></li>
+</ul>
+</p>
+</div>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+<div class="local-navigation mt65">
+
+
+
+<!-- marsfinderoff: index -->
+<div class="Navi Navi__LocalNavgation Type--Highlight">
+	<div class="Inner">
+		<dl class="List List__Row">
+			<dt><a href="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection.html" class="Icon Icon__Link">Detector Selection</a></dt>
+      
+			<dd><a href="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/guide-to-detector-selection.html" class="Icon Icon__Link">Guide to detector selection</a></dd>
+			
+      
+			
+			<dd class="State--Active"><span>The WITS$ guide to selecting a photodetector </span></dd>
+      
+		</dl>
+	</div>
+</div>
+<!-- marsfinderon: index -->
+
+</div>
+<div class="breadcrumb mobile-only View__SP">
+  
+    <!-- marsfinderoff: index -->
+    <div class="Navi Navi__Breadcrumb Type--Common Type--WidthHeroArea">
+      <div class="Inner">
+        <dl class="List List__Row">
+          
+            <dt><a href="https://hub.hamamatsu.com/us/en.html">Home</a></dt>
+          
+          
+          
+        
+          
+          
+            <dd><a href="https://hub.hamamatsu.com/us/en/technical-notes.html">Technical notes</a></dd>
+          
+          
+        
+          
+          
+            <dd><a href="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection.html">Detector Selection</a></dd>
+          
+          
+        
+          
+          
+          
+            <dd>
+              <em><svg class="Icon Icon__Breadcrumb" aria-label="The WITS$ guide to selecting a photodetector "><use xlink:href="#breadcrumb"></use></svg></em>
+            </dd>
+          
+        </dl>
+      </div>
+    </div>
+    <!-- marsfinderon: index -->
+  
+
+
+
+
+
+    
+
+</div>
+<div class="sticky-side-navigation">
+<!-- marsfinderoff: index -->
+<div class="Module Module__Ignitebar">
+  <div class="Inner">
+    <div class="Button__Wrapper">
+      <ul>
+        <li>
+          
+            
+
+            
+              <a href="https://www.hamamatsu.com/us/en/support/inquiry.html" class="GTM__Contact--float Ignitebar__Button">
+              <span class="Ignitebar__Icon">
+                <svg class="Icon Icon__Contact">
+                  <use xlink:href="#contact"/>
+                </svg>
+              </span>
+              <span class="Ignitebar__Txt">Contact</span>
+            </a>
+            
+
+          
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!-- marsfinderon: index -->
+
+    
+
+</div>
+<footer class="hpk-global-web-experiencefragment">
+<div class="cmp-experiencefragment cmp-experiencefragment--footer">
+
+
+    
+    
+    
+    
+        <div class="cmp-container Section">
+            
+            <div class="Inner">
+                <div class="site-footer">
+<footer class="Footer Footer__Community">
+  <div class="Inner">
+    <div class="Wrapper Wrapper__Footer">
+      <nav class="Navi Navi__Footer Sns">
+        <ul class="List List__Row">
+          
+            <li>
+              
+
+              
+                
+                  <a href="https://www.hamamatsu.com/us/en/corporate-site.html" target="_blank">Corporate site</a>
+                
+                
+              
+            </li>
+
+          
+        
+          
+            <li>
+              
+                
+                
+                  
+                    <a href="https://www.hamamatsu.com/us/en/support/inquiry.html" target="_blank">Contact us</a>
+                  
+                  
+                
+              
+
+              
+            </li>
+
+          
+        
+          
+            <li>
+              
+
+              
+                
+                  <a href="https://www.hamamatsu.com/us/en/website/privacy-policy.html" target="_blank">Group Privacy Notice</a>
+                
+                
+              
+            </li>
+
+          
+        
+          
+            <li>
+              
+
+              
+                
+                  <a href="https://www.hamamatsu.com/us/en/website/cookies-policy.html" target="_blank">Cookies Policy</a>
+                
+                
+              
+            </li>
+
+          
+        
+          
+            <li>
+              
+
+              
+                
+                  <a href="https://www.hamamatsu.com/us/en/website/terms-of-use.html" target="_blank"> Terms of Use</a>
+                
+                
+              
+            </li>
+
+          
+        
+          
+            <li>
+              
+
+              
+                
+                  <a href="https://www.hamamatsu.com/us/en/website/help.html" target="_blank">Help</a>
+                
+                
+              
+            </li>
+
+          
+        </ul>
+        
+      </nav>
+      <small class="Copyright"><p>Copyright © Hamamatsu Photonics K.K. and its affiliates. All Rights Reserved.</p>
+</small>
+    </div>
+    <p class="Logo">
+      <a href="https://www.hamamatsu.com/us/en.html">
+        
+          <img class="Icon Icon__Logo" src="/content/dam/hamamatsu-photonics/system/images/logo_inverted.svg" loading="lazy"/>
+        
+      </a>
+    </p>
+  </div>
+</footer>
+
+    
+
+</div>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+    
+</footer>
+
+                
+            </div>
+        </div>
+    
+    
+
+</div>
+
+
+  <div class="JS__Pagetop Navi__Pagetop">
+    <a href="#Container">
+      <svg class="Icon Icon__PageTop">
+        <use xlink:href="#arrow_linkup"/>
+      </svg>
+    </a>
+  </div>
+  
+<div id="Modal__CountrySelector" class="CountrySelector white-popup country-selector-modal">
+
+  <div class="CountrySelector__Wrapper">
+    <div class="CountrySelector__Body">
+      <dl class="CountrySelector__Inner">
+        <dt class="Title__Main">Confirmation</dt>
+        <dd>
+          <div class="CountrySelector__Select">
+            <p class="Lead" data-country-selector-message-type="geolocation-based">
+              It looks like you're in the <span data-slot="country-code"></span>.
+              If this is not your location, please select the correct region or country below.</p>
+            <p class="Lead" data-country-selector-message-type="current-page-based">
+              You're headed to Hamamatsu Photonics website for US (English).
+              If you want to view an other country's site,
+              the optimized information will be provided by selecting options below.
+            </p>
+
+            <div class="CountrySelector__Form hpk-global-country-selector">
+              <form class="" onsubmit="return false;">
+                <div class="Cols Cols__Row Type--Eq3">
+
+                  <label class="Input Input--Select Col">
+                    <select name="hpk-global-country-selector__area-dropdown" class="Select hpk-global-country-selector__area-dropdown">
+                      <option value="america">Americas</option>
+                    </select>
+                  </label>
+
+                  <label class="Input Input--Select Col">
+                    <select name="hpk-global-country-selector__country-dropdown" class="Select hpk-global-country-selector__country-dropdown">
+                      
+                        <option value="AG" data-country-alpha3="ATG" data-area="america">Antigua and Barbuda
+                        </option>
+                      
+                        <option value="AR" data-country-alpha3="ARG" data-area="america">Argentina
+                        </option>
+                      
+                        <option value="BS" data-country-alpha3="BHS" data-area="america">Bahamas
+                        </option>
+                      
+                        <option value="BB" data-country-alpha3="BRB" data-area="america">Barbados
+                        </option>
+                      
+                        <option value="BZ" data-country-alpha3="BLZ" data-area="america">Belize
+                        </option>
+                      
+                        <option value="BO" data-country-alpha3="BOL" data-area="america">Bolivia
+                        </option>
+                      
+                        <option value="BR" data-country-alpha3="BRA" data-area="america">Brazil
+                        </option>
+                      
+                        <option value="CA" data-country-alpha3="CAN" data-area="america">Canada
+                        </option>
+                      
+                        <option value="CL" data-country-alpha3="CHL" data-area="america">Chile
+                        </option>
+                      
+                        <option value="CO" data-country-alpha3="COL" data-area="america">Colombia
+                        </option>
+                      
+                        <option value="CR" data-country-alpha3="CRI" data-area="america">Costa Rica
+                        </option>
+                      
+                        <option value="CU" data-country-alpha3="CUB" data-area="america">Cuba
+                        </option>
+                      
+                        <option value="DM" data-country-alpha3="DMA" data-area="america">Dominica
+                        </option>
+                      
+                        <option value="DO" data-country-alpha3="DOM" data-area="america">Dominican Republic
+                        </option>
+                      
+                        <option value="EC" data-country-alpha3="ECU" data-area="america">Ecuador
+                        </option>
+                      
+                        <option value="SV" data-country-alpha3="SLV" data-area="america">El Salvador
+                        </option>
+                      
+                        <option value="GD" data-country-alpha3="GRD" data-area="america">Grenada
+                        </option>
+                      
+                        <option value="GT" data-country-alpha3="GTM" data-area="america">Guatemala
+                        </option>
+                      
+                        <option value="GY" data-country-alpha3="GUY" data-area="america">Guyana
+                        </option>
+                      
+                        <option value="HT" data-country-alpha3="HTI" data-area="america">Haiti
+                        </option>
+                      
+                        <option value="HN" data-country-alpha3="HND" data-area="america">Honduras
+                        </option>
+                      
+                        <option value="JM" data-country-alpha3="JAM" data-area="america">Jamaica
+                        </option>
+                      
+                        <option value="MX" data-country-alpha3="MEX" data-area="america">Mexico
+                        </option>
+                      
+                        <option value="NI" data-country-alpha3="NIC" data-area="america">Nicaragua
+                        </option>
+                      
+                        <option value="PA" data-country-alpha3="PAN" data-area="america">Panama
+                        </option>
+                      
+                        <option value="PY" data-country-alpha3="PRY" data-area="america">Paraguay
+                        </option>
+                      
+                        <option value="PE" data-country-alpha3="PER" data-area="america">Peru
+                        </option>
+                      
+                        <option value="KN" data-country-alpha3="KNA" data-area="america">Saint Kitts and Nevis
+                        </option>
+                      
+                        <option value="LC" data-country-alpha3="LCA" data-area="america">Saint Lucia
+                        </option>
+                      
+                        <option value="VC" data-country-alpha3="VCT" data-area="america">Saint Vincent and the Grenadines
+                        </option>
+                      
+                        <option value="SR" data-country-alpha3="SUR" data-area="america">Suriname
+                        </option>
+                      
+                        <option value="TT" data-country-alpha3="TTO" data-area="america">Trinidad and Tobago
+                        </option>
+                      
+                        <option value="US" data-country-alpha3="USA" data-area="america">United States
+                        </option>
+                      
+                        <option value="UY" data-country-alpha3="URY" data-area="america">Uruguay
+                        </option>
+                      
+                        <option value="VE" data-country-alpha3="VEN" data-area="america">Venezuela
+                        </option>
+                      
+                    </select>
+                  </label>
+
+                  <label class="Input Input--Select Col">
+                    <select name="hpk-global-country-selector__language-dropdown" class="Select hpk-global-country-selector__language-dropdown">
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="AG" data-country-alpha3="ATG" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="AR" data-country-alpha3="ARG" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="BS" data-country-alpha3="BHS" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="BB" data-country-alpha3="BRB" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="BZ" data-country-alpha3="BLZ" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="BO" data-country-alpha3="BOL" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="BR" data-country-alpha3="BRA" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="CA" data-country-alpha3="CAN" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="CL" data-country-alpha3="CHL" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="CO" data-country-alpha3="COL" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="CR" data-country-alpha3="CRI" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="CU" data-country-alpha3="CUB" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="DM" data-country-alpha3="DMA" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="DO" data-country-alpha3="DOM" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="EC" data-country-alpha3="ECU" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="SV" data-country-alpha3="SLV" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="GD" data-country-alpha3="GRD" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="GT" data-country-alpha3="GTM" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="GY" data-country-alpha3="GUY" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="HT" data-country-alpha3="HTI" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="HN" data-country-alpha3="HND" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="JM" data-country-alpha3="JAM" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="MX" data-country-alpha3="MEX" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="NI" data-country-alpha3="NIC" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="PA" data-country-alpha3="PAN" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="PY" data-country-alpha3="PRY" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="PE" data-country-alpha3="PER" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="KN" data-country-alpha3="KNA" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="LC" data-country-alpha3="LCA" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="VC" data-country-alpha3="VCT" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="SR" data-country-alpha3="SUR" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="TT" data-country-alpha3="TTO" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="US" data-country-alpha3="USA" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="UY" data-country-alpha3="URY" data-area="america">
+                            English</option>
+                        
+                      
+                        
+                          <option value="https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html" data-country="VE" data-country-alpha3="VEN" data-area="america">
+                            English</option>
+                        
+                      
+                    </select>
+                  </label>
+                </div>
+
+                <button class="Button Button__Continue hpk-global-country-selector__select-button">Continue</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="CountrySelector__Explanation">
+            <p class="Lead">In order to use this website comfortably, we use cookies. For cookie details please see our
+              cookie policy.</p>
+
+            <dl class="JS__AccdModal">
+              <dt><a href="#">Cookie Policy</a></dt>
+              <dd>
+                <div class="JS__AccdModal__Content">
+                  <div class="Gen-Gr-Txt">
+                    <p class="Gen-Txt">This website or its third-party tools use cookies, which are necessary to its
+                      functioning and required to achieve the purposes illustrated in this cookie policy. By closing the
+                      cookie warning banner, scrolling the page, clicking a link or continuing to browse otherwise, you
+                      agree to the use of cookies.</p>
+                    <p class="Gen-Txt">Hamamatsu uses cookies in order to enhance your experience on our website and
+                      ensure that our website functions.</p>
+                    <p class="Gen-Txt">You can visit this page at any time to learn more about cookies, get the most up
+                      to date information on how we use cookies and manage your cookie settings. We will not use cookies
+                      for any purpose other than the ones stated, but please note that we reserve the right to update
+                      our cookies.</p>
+                  </div>
+                  <!-- / m_txt-l_1c -->
+
+                  <!-- m_heading3_01 -->
+                  <div class="Gen-Gr-Header">
+                    <div class="Gen-Header__03">
+                      <h3>1. What are cookies?</h3>
+                    </div>
+                  </div>
+                  <!-- / m_heading3_01 -->
+
+                  <!-- m_txt-l_1c -->
+                  <div class="Gen-Gr-Txt">
+                    <p class="Gen-Txt">For modern websites to work according to visitor’s expectations, they need to
+                      collect certain basic information about visitors. To do this, a site will create small text files
+                      which are placed on visitor’s devices (computer or mobile) - these files are known as cookies when
+                      you access a website. Cookies are used in order to make websites function and work efficiently.
+                      Cookies are uniquely assigned to each visitor and can only be read by a web server in the domain
+                      that issued the cookie to the visitor. Cookies cannot be used to run programs or deliver viruses
+                      to a visitor’s device.</p>
+                    <p class="Gen-Txt">Cookies do various jobs which make the visitor’s experience of the internet much
+                      smoother and more interactive. For instance, cookies are used to remember the visitor’s
+                      preferences on sites they visit often, to remember language preference and to help navigate
+                      between pages more efficiently. Much, though not all, of the data collected is anonymous, though
+                      some of it is designed to detect browsing patterns and approximate geographical location to
+                      improve the visitor experience.</p>
+                    <p class="Gen-Txt">Certain type of cookies may require the data subject’s consent before storing
+                      them on the computer.</p>
+                  </div>
+                  <!-- / m_txt-l_1c -->
+
+
+                  <!-- m_heading3_01 -->
+                  <div class="Gen-Gr-Header">
+                    <div class="Gen-Header__03">
+                      <h3>2. What are the different types of cookies?</h3>
+                    </div>
+                  </div>
+                  <!-- / m_heading3_01 -->
+
+                  <!-- m_txt-l_1c -->
+                  <div class="Gen-Gr-Txt">
+                    <p class="Gen-Txt">This website uses two types of cookies:</p>
+                  </div>
+                  <!-- / m_txt-l_1c -->
+
+                  <!-- m_numbertxt_1c_01 -->
+                  <div class="Gen-Gr-Txt">
+                    <ol class="Gen-List List__Counter">
+                      <li><u>First party cookies.</u> For our website, the first party cookies are controlled and
+                        maintained by Hamamatsu. No other parties have access to these cookies.</li>
+                      <li><u>Third party cookies.</u> These cookies are implemented by organizations outside Hamamatsu.
+                        We do not have access to the data in these cookies, but we use these cookies to improve the
+                        overall website experience.</li>
+                    </ol>
+                  </div>
+                  <!-- / m_numbertxt_1c_01 -->
+
+                  <!-- m_heading3_01 -->
+                  <div class="Gen-Gr-Header">
+                    <div class="Gen-Header__03">
+                      <h3>3. How do we use cookies?</h3>
+                    </div>
+                  </div>
+                  <!-- / m_heading3_01 -->
+
+                  <!-- m_txt-l_1c -->
+                  <div class="Gen-Gr-Txt">
+                    <p class="Gen-Txt">This website uses cookies for following purposes:</p>
+                  </div>
+                  <!-- / m_txt-l_1c -->
+
+                  <!-- m_numbertxt_1c_01 -->
+                  <div class="Gen-Gr-Txt">
+                    <ol class="Gen-List List__Counter">
+                      <li>Certain cookies are necessary for our website to function. These are strictly necessary
+                        cookies and are required to enable website access, support navigation or provide relevant
+                        content. These cookies direct you to the correct region or country, and support security and ecommerce.
+                        Strictly necessary cookies also enforce your privacy preferences. Without these strictly
+                        necessary cookies, much of our website will not function.</li>
+                      <li>Analytics cookies are used to track website usage. This data enables us to improve our website
+                        usability, performance and website administration. In our analytics cookies, we do not store any
+                        personal identifying information.</li>
+                      <li>Functionality cookies. These are used to recognize you when you return to our website. This
+                        enables us to personalize our content for you, greet you by name and remember your preferences
+                        (for example, your choice of language or region).</li>
+                      <li>These cookies record your visit to our website, the pages you have visited and the links you
+                        have followed. We will use this information to make our website and the advertising displayed on
+                        it more relevant to your interests. We may also share this information with third parties for
+                        this purpose.</li>
+                    </ol>
+                  </div>
+                  <!-- / m_numbertxt_1c_01 -->
+
+                  <!-- m_txt-l_1c -->
+                  <div class="Gen-Gr-Txt">
+                    <p class="Gen-Txt">Cookies help us help you. Through the use of cookies, we learn what is important
+                      to our visitors and we develop and enhance website content and functionality to support your
+                      experience. Much of our website can be accessed if cookies are disabled, however certain website
+                      functions may not work. And, we believe your current and future visits will be enhanced if cookies
+                      are enabled.</p>
+                  </div>
+                  <!-- / m_txt-l_1c -->
+
+
+                  <!-- m_heading3_01 -->
+                  <div class="Gen-Gr-Header">
+                    <div class="Gen-Header__03">
+                      <h3>4. Which cookies do we use?</h3>
+                    </div>
+                  </div>
+                  <!-- / m_heading3_01 -->
+
+                  <!-- m_txt-l_1c -->
+                  <div class="Gen-Gr-Txt">
+                    <p class="Gen-Txt">There are two ways to manage cookie preferences.</p>
+                  </div>
+                  <!-- / m_txt-l_1c -->
+
+                  <!-- m_numbertxt_1c_01 -->
+                  <div class="Gen-Gr-Txt">
+                    <ol class="Gen-List List__Counter">
+                      <li>You can set your cookie preferences on your device or in your browser.</li>
+                      <li>You can set your cookie preferences at the website level.</li>
+                    </ol>
+                  </div>
+                  <!-- / m_numbertxt_1c_01 -->
+
+                  <!-- m_txt-l_1c -->
+                  <div class="Gen-Gr-Txt">
+                    <p class="Gen-Txt">If you don’t want to receive cookies, you can modify your browser so that it
+                      notifies you when cookies are sent to it or you can refuse cookies altogether. You can also delete
+                      cookies that have already been set.</p>
+                    <p class="Gen-Txt">If you wish to restrict or block web browser cookies which are set on your device
+                      then you can do this through your browser settings; the Help function within your browser should
+                      tell you how. Alternatively, you may wish to visit www.aboutcookies.org, which contains
+                      comprehensive information on how to do this on a wide variety of desktop browsers.</p>
+                  </div>
+                  <!-- / m_txt-l_1c -->
+
+                  <!-- m_heading3_01 -->
+                  <div class="Gen-Gr-Header">
+                    <div class="Gen-Header__03">
+                      <h3>5. What are Internet tags and how do we use them with cookies?</h3>
+                    </div>
+                  </div>
+                  <!-- / m_heading3_01 -->
+
+                  <!-- m_txt-l_1c -->
+                  <div class="Gen-Gr-Txt">
+                    <p class="Gen-Txt">Occasionally, we may use internet tags (also known as action tags, single-pixel
+                      GIFs, clear GIFs, invisible GIFs and 1-by-1 GIFs) at this site and may deploy these tags/cookies
+                      through a third-party advertising partner or a web analytical service partner which may be located
+                      and store the respective information (including your IP-address) in a foreign country. These
+                      tags/cookies are placed on both online advertisements that bring users to this site and on
+                      different pages of this site. We use this technology to measure the visitors' responses to our
+                      sites and the effectiveness of our advertising campaigns (including how many times a page is
+                      opened and which information is consulted) as well as to evaluate your use of this website. The
+                      third-party partner or the web analytical service partner may be able to collect data about
+                      visitors to our and other sites because of these internet tags/cookies, may compose reports
+                      regarding the website’s activity for us and may provide further services which are related to the
+                      use of the website and the internet. They may provide such information to other parties if there
+                      is a legal requirement that they do so, or if they hire the other parties to process information
+                      on their behalf. </p>
+                    <p class="Gen-Txt">If you would like more information about web tags and cookies associated with
+                      on-line advertising or to opt-out of third-party collection of this information, please visit the
+                      Network Advertising Initiative website http://www.networkadvertising.org.</p>
+                  </div>
+                  <!-- / m_txt-l_1c -->
+
+                  <!-- m_heading3_01 -->
+                  <div class="Gen-Gr-Header">
+                    <div class="Gen-Header__03">
+                      <h3>6. Analytics and Advertisement Cookies</h3>
+                    </div>
+                  </div>
+                  <!-- / m_heading3_01 -->
+
+                  <!-- m_txt-l_1c -->
+                  <div class="Gen-Gr-Txt">
+                    <p class="Gen-Txt">We use third-party cookies (such as Google Analytics) to track visitors on our
+                      website, to get reports about how visitors use the website and to inform, optimize and serve ads
+                      based on someone's past visits to our website.</p>
+                  </div>
+                  <!-- / m_txt-l_1c -->
+
+
+
+                  <!-- m_txt-l_1c -->
+                  <div class="Gen-Gr-Txt">
+                    <p class="Gen-Txt">You may opt-out of Google Analytics cookies by the websites provided by Google:
+                    </p>
+                    <p class="Gen-Txt"><a href="https://tools.google.com/dlpage/gaoptout?hl=en" target="_blank">https://tools.google.com/dlpage/gaoptout?hl=en</a></p>
+
+                    <p class="Gen-Txt">As provided in this Privacy Policy (Article 5), you can learn more about opt-out
+                      cookies by the website provided by Network Advertising Initiative:</p>
+                    <p class="Gen-Txt"><a href="http://www.networkadvertising.org" target="_blank">http://www.networkadvertising.org</a></p>
+
+                    <p class="Gen-Txt">We inform you that in such case you will not be able to wholly use all functions
+                      of our website.</p>
+                  </div>
+                  <!-- / m_txt-l_1c -->
+
+
+                </div>
+              </dd>
+            </dl>
+
+          </div>
+        </dd>
+      </dl>
+    </div>
+  </div>
+  <div class="CountrySelector__Close">
+    <p class="mfp-close__Wrapper"><span class="mfp-close">Close</span></p>
+  </div>
+</div>
+
+</div>
+
+    
+    
+    
+<script src="/etc.clientlibs/hpk-global-web/clientlibs/intrix/clientlib-site-common.min.71c01fb0644c4730050094b3825abdc7.js"></script>
+<script src="/etc.clientlibs/hpk-global-web-clientlibs/clientlib-site.min.3249f5dbe698c414a828e671d6e278fa.js"></script>
+
+
+
+    
+
+
+  
+    
+<script src="/etc.clientlibs/hpk-global-web/clientlibs/clientlib-base.min.701f699c0bdfbb270a8f6aa9c503c375.js"></script>
+
+
+
+  
+    
+    
+
+
+
+  
+    
+    
+<script src="/etc.clientlibs/hpk-global-web/clientlibs/intrix/clientlib-site-common-en.min.ebc6516420076eb782822a7291eab1e2.js"></script>
+
+
+
+  
+    
+    
+
+
+
+  
+    
+    
+
+
+
+  
+
+
+
+    
+
+    
+
+
+    
+
+  
+  
+</body>
+
+</html>

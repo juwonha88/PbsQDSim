@@ -1,0 +1,9 @@
+{
+  "scope": "own binomial calculation; not paper output or parameter uncertainty",
+  "N": 10000,
+  "p_assumed_for_check": 0.001,
+  "expected_hits": 10,
+  "binomial_standard_error": 0.0003160696125855822,
+  "relative_standard_error": 0.3160696125855822,
+  "zero_hit_one_sided_95pct_upper": 0.00029952835977664627
+}

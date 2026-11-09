@@ -22,7 +22,9 @@ frontend/playwright-report/
 /fresh_sim/distribution/
 /fresh_sim/.pdf_runtime/
 /fresh_sim/artifacts/runs/
+/fresh_sim/artifacts/local-server*.log
 /fresh_sim/research/*.zip
+/fbmc_recurrence/artifacts/runs/
 
 # Repository scope: current simulator and its authorized references only.
 /*
@@ -30,6 +32,10 @@ frontend/playwright-report/
 !/AGENTS.md
 !/FRESH_SIM_HANDOFF.md
 !/fresh_sim/
+!/fbmc_recurrence/
+!/FBMC/
+/FBMC/**/*.zip
+/FBMC/**/__pycache__/
 !/검증용 논문과 데이터/
 !/로직참고용/
 !/우선순위정리.md

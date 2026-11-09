@@ -1,0 +1,271 @@
+[
+  {
+    "id": "S01",
+    "file": "../Theory of high field carrier transport and impact ionization in wurtzite GaN. Part I- A full band Monte Carlo model (1).pdf",
+    "sha256": "4fcb9cb28d261c392913e42cc9fa6de1543c4fa2aed1e9366ec7276f736e2e67",
+    "bytes": 1636196,
+    "pages": 13,
+    "origin": "user-provided"
+  },
+  {
+    "id": "S02",
+    "file": "../Theory of high field carrier transport and impact ionization in wurtzite GaN. Part II- Application to avalanche photodetectors.pdf",
+    "sha256": "df3fe71f4db8ad6cf3859497bcef03ca4ba95aa284997174f62eb9247b93b27d",
+    "bytes": 746646,
+    "pages": 10,
+    "origin": "user-provided"
+  },
+  {
+    "id": "S03",
+    "file": "sources/S03_Hayat_1992.pdf",
+    "url": "https://people.bu.edu/teich/pdfs/IEEE-ED-39-546-1992.pdf",
+    "accessed": "2026-11-05",
+    "sha256": "84d5b56205543c05f300d95750e327e2dd084d7713aef5250b19f66530cba960",
+    "bytes": 571202,
+    "pages": 7,
+    "reviewedPdfPages": [
+      1,
+      2,
+      3
+    ],
+    "printedPages": "546-548"
+  },
+  {
+    "id": "S04",
+    "file": "sources/S04_Saleh_2000.pdf",
+    "url": "https://people.bu.edu/teich/pdfs/IEEE-ED-47-625-2000.pdf",
+    "accessed": "2026-11-05",
+    "sha256": "79639168bd802640c3453843390fb4582ab109c128e2ca4206826978fb9bde54",
+    "bytes": 217779,
+    "pages": 9,
+    "reviewedPdfPages": [
+      2,
+      3
+    ],
+    "printedPages": "626-627"
+  },
+  {
+    "id": "S05",
+    "file": "sources/S05_Hamamatsu_Si_APD_2025.pdf",
+    "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/si-apd_kapd9007e.pdf",
+    "accessed": "2026-11-05",
+    "sha256": "32957aa604e956d21e3f1c7cb355a7d685aad537f558db076ba2338a988de97b",
+    "bytes": 2223358,
+    "pages": 10
+  },
+  {
+    "id": "S06",
+    "url": "https://physics.nist.gov/cuu/Constants/Value/e.html",
+    "accessed": "2026-11-05",
+    "file": "sources/NIST_elementary_charge.html",
+    "sha256": "8ebffc260d8181b287a3bc0b9cb526af9c02f4d42161c3c3e10f753d6469fa0a",
+    "bytes": 7943
+  },
+  {
+    "id": "S07",
+    "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty",
+    "accessed": "2026-11-05",
+    "file": "sources/NIST_TN1297_appendix_A.html",
+    "sha256": "9434443b2c55b5f647d5641e804ce9a443c0b09da0e1e85b7473d584a1d1f5e3",
+    "bytes": 93610
+  },
+  {
+    "id": "S08",
+    "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-7-reporting-uncertainty",
+    "accessed": "2026-11-05",
+    "file": "sources/NIST_TN1297_reporting.html",
+    "sha256": "7e7b42638bd95d6385b6805d67dc7e12318d1b0c933c9061b2494ed51f95facd",
+    "bytes": 94629
+  },
+  {
+    "id": "S09",
+    "file": "sources/S09_Time_frequency_1992.pdf",
+    "url": "https://people.bu.edu/teich/pdfs/IEEE-ED-39-553-1992.pdf",
+    "accessed": "2026-11-05",
+    "sha256": "e3a6e518ed78a3a6888aacf9c60391178e2c1d2214cbafead36589d1b82b3c83",
+    "bytes": 716179,
+    "pages": 8,
+    "reviewedPdfPages": [
+      1
+    ],
+    "reviewScope": "Title/abstract only; time-response solver not audited"
+  },
+  {
+    "id": "S10",
+    "file": "sources/S10_IRE_1939_09_original_issue.pdf",
+    "url": "https://www.worldradiohistory.com/Archive-IRE/30s/IRE-1939-09.pdf",
+    "accessed": "2026-11-05",
+    "sha256": "098ec0cac3b91672a0e685af26b5c08a2b89b9e587d199ea27c4b214cff23908",
+    "pages": 112,
+    "bytes": 7573128,
+    "candidatePdfPages": [
+      3,
+      58,
+      59,
+      80,
+      93
+    ],
+    "note": "Original Ramo article inside archived journal issue. Princeton mirror download failed certificate verification/HTTP401; this independent archive copy used instead.",
+    "reviewedPdfPages": [
+      58,
+      59
+    ],
+    "printedPages": "584-585"
+  },
+  {
+    "id": "S11",
+    "url": "https://doc.comsol.com/6.3/doc/com.comsol.help.semicond/semicond_ug_semiconductor.6.31.html",
+    "accessed": "2026-11-05",
+    "file": "sources/COMSOL_impact_ionization.html",
+    "sha256": "6a7c38d4d5b998bbca762e6ac999704eb842547d619ee4e655ccb3f233be3e5b",
+    "bytes": 13995
+  },
+  {
+    "id": "S12",
+    "url": "https://optics.ansys.com/hc/en-us/articles/360042454814-Avalanche-photodetector",
+    "accessed": "2026-11-05",
+    "downloadError": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "S13",
+    "url": "https://hub.hamamatsu.com/us/en/technical-notes/detector-selection/the-wits-guide-to-selecting-a-photodetector.html",
+    "accessed": "2026-11-05",
+    "file": "sources/Hamamatsu_QE_responsivity.html",
+    "sha256": "96cda9ad56dc0d78fca5382bf9d7c0e42576290da026543172bfb274518dc0a9",
+    "bytes": 159337
+  },
+  {
+    "id": "S14",
+    "file": "../Full-band Monte Carlo simulation of high-energy carrier transport in single photon avalanche diodes Computation of breakdown probability, time to avalanche breakdown, and jitter.pdf",
+    "origin": "user-provided",
+    "doi": "10.1063/1.3652844",
+    "title": "Full-band Monte Carlo simulation of high-energy carrier transport in single photon avalanche diodes: Computation of breakdown probability, time to avalanche breakdown, and jitter",
+    "sha256": "e571d9320c72b0e8d65a60adcc2cdbc3044ef1f6459a19a6d71c8db3053dad8e",
+    "bytes": 1872254,
+    "pages": 11,
+    "reviewedPdfPages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "visuallyReviewedPdfPages": [
+      7,
+      8,
+      9
+    ],
+    "material": "GaAs",
+    "mode": "Geiger",
+    "temperature_K": 300
+  },
+  {
+    "id": "S15",
+    "url": "https://air.uniud.it/retrieve/1c4ec198-68f0-4024-844f-21aa7dc00848/Accurate_Nonlocal_Impact_Ionization_Models.pdf",
+    "accessed": "2026-11-05",
+    "downloadError": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+    "title": "Accurate Nonlocal Impact Ionization Models for Conventional and Staircase Avalanche Photodiodes Derived by Full Band Monte Carlo Transport Simulations",
+    "doi": "10.1109/JQE.2022.3200728",
+    "primaryFullTextUrl": "https://www.researchgate.net/publication/362865470_Accurate_Nonlocal_Impact_Ionization_Models_for_Conventional_and_Staircase_Avalanche_Photodiodes_derived_by_Full_Band_Monte_Carlo_Transport_Simulations",
+    "reviewScope": "Authors paper full text on ResearchGate: Sec II, III and Conclusion; repository PDF download failed certificate/403. No local PDF or visual equation verification claimed.",
+    "retrievalRecheck20261109": {
+      "result": "HTTP 403 via curl; browser open also failed",
+      "localPdfAvailable": false,
+      "reviewScope": "search-indexed author paper excerpts, no full local PDF visual verification"
+    }
+  },
+  {
+    "id": "S16",
+    "url": "https://in4.iue.tuwien.ac.at/pdfs/sispad2020/SISPAD2020_7-2.pdf",
+    "accessed": "2026-11-05",
+    "file": "sources/S16_Pilotto_SISPAD_2020.pdf",
+    "sha256": "8dd31ff173a0119314cb48b5e19b397541df8bbab026438c2dfcdbac4ccd5bec",
+    "bytes": 5789851,
+    "pages": 4,
+    "title": "Full-Band Monte Carlo simulations of GaAs p-i-n Avalanche PhotoDiodes: What Are the Limits of Nonlocal Impact Ionization Models?",
+    "doi": "10.23919/SISPAD49475.2020.9241632",
+    "reviewedPdfPages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "visuallyReviewedPdfPages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "S17",
+    "url": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2022.944206/pdf",
+    "accessed": "2026-11-05",
+    "file": "sources/S17_Frontiers_2022.pdf",
+    "sha256": "2a7cbb42aa09751b444bc7d6df4575c096248ef2fe0243c6869d9da1c9c145f0",
+    "bytes": 2041538,
+    "pages": 13,
+    "title": "Modeling Approaches for Gain, Noise and Time Response of Avalanche Photodiodes for X-Rays Detection",
+    "doi": "10.3389/fphy.2022.944206",
+    "reviewScope": "Sec 2-5 including original FBMC/NLHD/RPL comparisons, not all bibliography independently verified",
+    "visuallyReviewedPdfPages": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "S18",
+    "title": "Impact ionization scattering model based on the random-k approximation for GaAs, InP, InAlAs, and InGaAs",
+    "doi": "10.1063/1.3699313",
+    "url": "https://iis-people.ee.ethz.ch/~schenk/Dolgos2012_1.pdf",
+    "file": "sources/S18_Dolgos_2012_random_k.pdf",
+    "accessed": "2026-11-09",
+    "sha256": "da012be6cc7ffa5886c640cb39312db95233c2c42de35aa7ba21d1b00dfb106b",
+    "bytes": 1590345,
+    "pages": 7,
+    "reviewedPdfPages": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "visuallyReviewedPdfPages": [
+      5,
+      6
+    ],
+    "status": "II rate and random-k DOS structure adopted in provisional local-EPM hybrid; material unvalidated"
+  },
+  {
+    "id": "S19",
+    "title": "Band Structures and Pseudopotential Form Factors for Fourteen Semiconductors of the Diamond and Zinc-blende Structures",
+    "doi": "10.1103/PhysRev.141.789",
+    "url": "https://dreyer-research-group.github.io/Teaching/Phys555_Fall2022/Homework6/Cohen_Bergstresser1966.pdf",
+    "file": "sources/S19_Cohen_Bergstresser_1966.pdf",
+    "accessed": "2026-11-09",
+    "sha256": "bd4a45631bb60f1981ffb49d9e9acd7e7f5a18c6d7e67761257cdcb7fa7c5e42",
+    "bytes": 676845,
+    "pages": 8,
+    "adopted": "Table II local GaAs form factors; no SOC/nonlocal corrections"
+  },
+  {
+    "id": "S20",
+    "title": "Ioffe NSM GaAs basic parameters",
+    "url": "https://www.ioffe.ru/SVA/NSM/Semicond/GaAs/basic.html",
+    "accessed": "2026-11-09",
+    "adoptedValues": {"latticeConstantM": 5.65325e-10, "densityKgM3": 5320, "epsilonStatic": 12.9, "epsilonHigh": 10.89, "phononEnergyEv": 0.035},
+    "accessStatus": "Web text/index inspected. Local HTML download failed TLS; no archived HTML claimed."
+  },
+  {
+    "id": "S21",
+    "title": "Ioffe NSM AlGaAs mechanical properties, x=0 GaAs",
+    "url": "https://www.ioffe.ru/SVA/NSM/Semicond/AlGaAs/mechanic.html",
+    "accessed": "2026-11-09",
+    "adoptedValues": {"soundVelocityMps_100_longitudinal": 4730},
+    "accessStatus": "Web text/index inspected; x=0 longitudinal [100] value."
+  }
+]

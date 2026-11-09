@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-09",
+  "repository": "https://github.com/RemiHelleboid/UltimateEPM",
+  "commit": "422350f20079f4cda7867597633679be36d7c71c",
+  "files": [
+    {
+      "path": "data/materials/GaAs/material.yaml",
+      "url": "https://raw.githubusercontent.com/RemiHelleboid/UltimateEPM/422350f20079f4cda7867597633679be36d7c71c/data/materials/GaAs/material.yaml",
+      "file": "UltimateEPM_material.yaml",
+      "sha256": "ce6c9f95b8b191a7c16cc9cfeb5ffb8bbbac6e10d1bcb4f83272e46163592e41"
+    },
+    {
+      "path": "data/materials/GaAs/epm/chel.yaml",
+      "url": "https://raw.githubusercontent.com/RemiHelleboid/UltimateEPM/422350f20079f4cda7867597633679be36d7c71c/data/materials/GaAs/epm/chel.yaml",
+      "file": "UltimateEPM_chel.yaml",
+      "sha256": "c83a88d8f9612946ba4a0e2bd8fe47bd6851e7a24bbd6dc68483b70b1a5aa74a"
+    },
+    {
+      "path": "data/materials/GaAs/epm/potz-vogl.yaml",
+      "url": "https://raw.githubusercontent.com/RemiHelleboid/UltimateEPM/422350f20079f4cda7867597633679be36d7c71c/data/materials/GaAs/epm/potz-vogl.yaml",
+      "file": "UltimateEPM_potz-vogl.yaml",
+      "sha256": "a38f413d601400126f7cb8f5f8a665e6ba011617c04543ba7df72e6db887514a"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/RemiHelleboid/UltimateEPM/422350f20079f4cda7867597633679be36d7c71c/LICENSE",
+      "file": "UltimateEPM_LICENSE",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    }
+  ],
+  "buildPerformed": false,
+  "adoptedIntoSimulator": false,
+  "scope": "GaAs EPM parameter candidates only; GaAs electron_phonon and impact_ionization folders returned HTTP 404 during inspection"
+}

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xml:lang="en" lang="en" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <!-- saved from url=(0014)about:internet -->
+    <title>COMSOL 6.3 - Impact Ionization Generation</title>
+    <link rel="StyleSheet" href="css/semicond_ug_semiconductor.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="css/webworks.css" type="text/css" media="all" />
+    <link rel="StyleSheet" href="guide.css" type="text/css" media="all" />
+    <script type="text/javascript" language="JavaScript1.2" src="scripts/expand.js"></script>
+  </head>
+  <body style="margin-bottom: 3px; margin-left: 3px; margin-right: 3px; margin-top: 3px; padding-left: 0px; padding-right: 0px">
+    <script type="text/javascript" language="JavaScript1.2">
+      <!--
+        var  WebWorksRootPath = "";
+      // -->
+    </script>
+    <div class="Head2"><a name="557726">Impact Ionization Generation</a></div>
+    <div class="Body_text"><span class="Menu-Bodytext"><a name="557727">Impact Ionization Generation</a></span><span class="SmallEquationBold"> </span>occurs when, for example, an energetic electron undergoes a collision in which it loses sufficient energy to promote an electron in the valence band to the conduction band, resulting in an additional electron hole pair being produced. It is the mechanism responsible for avalanche breakdown. Select this option from the <span class="Menu-Bodytext">Generation–Recombination</span> submenu.</div>
+    <table class="Image-Tables" cellspacing="0" summary="">
+      <caption></caption>
+      <tr>
+        <td style="border-bottom-color: LightGrey; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: Silver; border-left-width: 1px; border-right-color: Transparent; border-right-style: solid; border-right-width: 1px; border-top-color: LightGrey; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 7pt; padding-right: 7pt; padding-top: 6pt; vertical-align: middle; width: 49.7583779527559pt">
+          <div class="img-tables"><a name="568758"><img class="Default" src="images/semicond_ug_semiconductor.6.31.1.png" width="36" height="36" style="display: block; left: 0.0pt; top: 0.0pt" alt="" /></a></div>
+        </td>
+        <td style="border-bottom-color: LightGrey; border-bottom-style: solid; border-bottom-width: 1px; border-left-color: Silver; border-left-style: solid; border-left-width: 1px; border-right-color: Transparent; border-right-width: 1px; border-top-color: LightGrey; border-top-style: solid; border-top-width: 1px; padding-bottom: 4pt; padding-left: 7pt; padding-right: 7pt; padding-top: 6pt; vertical-align: middle; width: 291.283398425197pt">
+          <div class="Body_text-middle-cell"><span class="Hyperlink"><a href="semicond_ug_semiconductor.6.58.html#560688" title="Recombination and Generation" name="568763">Recombination and Generation</a></span> and <span class="Hyperlink"><a href="semicond_ug_semiconductor.6.58.html#560812" title="Recombination and Generation">Theory for Impact Ionization</a></span></div>
+        </td>
+      </tr>
+    </table>
+    <div class="Body_text"><a name="557728">The carrier generation rate due to impact ionization is given by</a></div>
+    <div class="Eqn"><a name="557732"><img class="Default" src="images/semicond_ug_semiconductor.6.31.2.png" width="196" height="40" style="display: inline; left: 0.0pt; top: 0.0pt" alt="" /></a></div>
+    <div class="Body_text"><a name="557733">The values of </a><span class="Symbol">α</span><span class="EquationVariablesSubscript">n</span> and <span class="Symbol">α</span><span class="EquationVariablesSubscript">p</span> can be user defined or can be related to the material properties in the following manner:</div>
+    <div class="Eqn"><a name="557737"><img class="Default" src="images/semicond_ug_semiconductor.6.31.3.png" width="415" height="90" style="display: inline; left: 0.0pt; top: 0.0pt" alt="" /></a></div>
+    <div class="Body_text"><a name="557744">where </a><span class="EquationVariables">E</span><span class="Subscript-Symbol">||</span><span class="EquationConstantsSubscript">,</span><span class="EquationVariablesSubscript">n</span> and <span class="EquationVariables">E</span><span class="Subscript-Symbol">||</span><span class="EquationConstantsSubscript">,</span><span class="EquationVariablesSubscript">p</span> are the components of the electric field parallel to the electron and hole currents respectively and <span class="EquationVariables">T</span><span class="EquationConstantsSubscript">ref</span>, <span class="EquationVariables">a</span><span class="EquationVariablesSubscript">n</span>, <span class="EquationVariables">a</span><span class="EquationVariablesSubscript">p</span>, <span class="EquationVariables">b</span><span class="EquationVariablesSubscript">n</span>, <span class="EquationVariables">b</span><span class="EquationVariablesSubscript">p</span>, <span class="EquationVariables">c</span><span class="EquationVariablesSubscript">n</span>, <span class="EquationVariables">c</span><span class="EquationVariablesSubscript">p</span>, <span class="EquationVariables">d</span><span class="EquationVariablesSubscript">n</span>, and <span class="EquationVariables">d</span><span class="EquationVariablesSubscript">p</span> are material properties.</div>
+    <div class="Head3"><a name="557745">Impact Ionization Generation</a></div>
+    <div class="Head4"><a name="777613">Indirect Update of Generation Rate</a></div>
+    <div class="Body_text"><a name="777662">The default is disabled, which means that the generation rate is applied directly in the equation system.</a></div>
+    <div class="Body_text"><a name="777768">If the checkbox is selected, then additional degrees of freedom are created for the generation rate. This allows the use of the </a><span class="Menu-Bodytext">Previous Solution</span> node in the solver sequence to delay the update of the generation rate, which helps convergence at the expense of the accuracy of the solution (take smaller steps to check the accuracy).</div>
+    <div class="Head4"><a name="777584">Impact Ionization Model</a></div>
+    <div class="Body_text"><a name="731057">The default </a><span class="Menu-Bodytext">Impact Ionization model</span> is <span class="Menu-Bodytext">Okuto–Crowell model</span>. For <span class="Menu-Bodytext">User defined</span>, enter a desired value or expression in the input field for the values of <span class="Symbol">α</span><span class="EquationVariablesSubscript">n</span> and <span class="Symbol">α</span><span class="EquationVariablesSubscript">p</span>.</div>
+    <div class="Body_text"><a name="557746">For the </a><span class="Menu-Bodytext">Okuto–Crowell model</span>, the default <span class="Menu-Bodytext">Temperature reference</span> <span class="EquationVariables">T</span><span class="EquationConstantsSubscript">ref</span> is 300 K. Two Okuto–Crowell ionization parameters <span class="EquationVariables">n</span><span class="EquationConstantsSubscript">0</span> and <span class="EquationVariables">m</span><span class="EquationConstantsSubscript">0</span> are set to 1 and 2, respectively, as default values. Change these values to adapt to a different model, for example, <span class="EquationVariables">n</span><span class="EquationConstantsSubscript">0</span> = 0 and <span class="EquationVariables">m</span><span class="EquationConstantsSubscript">0</span> = 1.</div>
+    <div class="Body_text"><a name="557747">For the </a><span class="Menu-Bodytext">Okuto–Crowell model</span>, the defaults for the following are all taken <span class="Menu-Bodytext">From material</span>. For <span class="Menu-Bodytext">User defined</span>, enter a different value or expression in the text field.</div>
+    <div class="Bullets-first_outer" style="margin-left: 6pt">
+      <table border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+        <tr style="vertical-align: baseline">
+          <td>
+            <div class="Bullets-first_inner" style="width: 12pt; white-space: nowrap">•</div>
+          </td>
+          <td width="100%">
+            <div class="Bullets-first_inner"><a name="557748"> </a><span class="Menu-Bodytext">a factor, electrons, impact ionization</span> <span class="EquationVariables">a</span><span class="EquationVariablesSubscript">n</span> (SI unit: 1/V). The default is 0.426 (1/V).</div>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <div class="Bullets-first_outer" style="margin-left: 6pt">
+      <table border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+        <tr style="vertical-align: baseline">
+          <td>
+            <div class="Bullets-first_inner" style="width: 12pt; white-space: nowrap">•</div>
+          </td>
+          <td width="100%">
+            <div class="Bullets-first_inner"><a name="557749"> </a><span class="Menu-Bodytext">a factor, holes, impact ionization</span> <span class="EquationVariables">a</span><span class="EquationVariablesSubscript">p</span> (SI unit: 1/V). The default is 0.243 (1/V).</div>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <div class="Bullets-first_outer" style="margin-left: 6pt">
+      <table border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+        <tr style="vertical-align: baseline">
+          <td>
+            <div class="Bullets-first_inner" style="width: 12pt; white-space: nowrap">•</div>
+          </td>
+          <td width="100%">
+            <div class="Bullets-first_inner"><a name="557750"> </a><span class="Menu-Bodytext">b factor, electrons, impact ionization</span> <span class="EquationVariables">b</span><span class="EquationVariablesSubscript">n</span> (SI unit: V/m). The default is 4.81·10<span class="Superscript-Bodytext">5</span> V/cm.</div>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <div class="Bullets-inner_outer" style="margin-left: 6pt">
+      <table border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+        <tr style="vertical-align: baseline">
+          <td>
+            <div class="Bullets-inner_inner" style="width: 12pt; white-space: nowrap">•</div>
+          </td>
+          <td width="100%">
+            <div class="Bullets-inner_inner"><a name="557751"> </a><span class="Menu-Bodytext">b factor, holes, impact ionization</span> <span class="EquationVariables">b</span><span class="EquationVariablesSubscript">p</span> (SI unit: V/m). The default is 6.53·10<span class="Superscript-Bodytext">5</span> V/cm.</div>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <div class="Bullets-inner_outer" style="margin-left: 6pt">
+      <table border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+        <tr style="vertical-align: baseline">
+          <td>
+            <div class="Bullets-inner_inner" style="width: 12pt; white-space: nowrap">•</div>
+          </td>
+          <td width="100%">
+            <div class="Bullets-inner_inner"><a name="557752"> </a><span class="Menu-Bodytext">c factor, electrons, impact ionization</span> <span class="EquationVariables">c</span><span class="EquationVariablesSubscript">n</span> (SI unit: 1/K). The default is 3.05·10<span class="Superscript-Bodytext">-4</span> (1/K).</div>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <div class="Bullets-inner_outer" style="margin-left: 6pt">
+      <table border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+        <tr style="vertical-align: baseline">
+          <td>
+            <div class="Bullets-inner_inner" style="width: 12pt; white-space: nowrap">•</div>
+          </td>
+          <td width="100%">
+            <div class="Bullets-inner_inner"><a name="557753"> </a><span class="Menu-Bodytext">c factor, holes, impact ionization</span> <span class="EquationVariables">c</span><span class="EquationVariablesSubscript">p</span> (SI unit: 1/K). The default is 5.35·10<span class="Superscript-Bodytext">-4</span> (1/K).</div>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <div class="Bullets-inner_outer" style="margin-left: 6pt">
+      <table border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+        <tr style="vertical-align: baseline">
+          <td>
+            <div class="Bullets-inner_inner" style="width: 12pt; white-space: nowrap">•</div>
+          </td>
+          <td width="100%">
+            <div class="Bullets-inner_inner"><a name="557754"> </a><span class="Menu-Bodytext">d factor, electrons, impact ionization</span> <span class="EquationVariables">d</span><span class="EquationVariablesSubscript">n</span> (SI unit: 1/K). The default is 6.86·10<span class="Superscript-Bodytext">-4</span> (1/K).</div>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <div class="Bullets-last_outer" style="margin-left: 6pt">
+      <table border="0" cellspacing="0" cellpadding="0" summary="" role="presentation">
+        <tr style="vertical-align: baseline">
+          <td>
+            <div class="Bullets-last_inner" style="width: 12pt; white-space: nowrap">•</div>
+          </td>
+          <td width="100%">
+            <div class="Bullets-last_inner"><a name="557755"> </a><span class="Menu-Bodytext">d factor, holes, impact ionization</span> <span class="EquationVariables">d</span><span class="EquationVariablesSubscript">p</span> (SI unit: 1/K). The default is 5.67·10<span class="Superscript-Bodytext">-4</span> (1/K).</div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>

@@ -117,3 +117,14 @@ test('separate fourth workspace fills, edits and runs branching without mutating
   await $('#branching-run').fire('click');assert.equal(requests.length,1,'missing MC material blocks dispatch');assert.ok($('#branching-fields').all().some(n=>n.getAttribute('aria-invalid')==='true'));assert.equal($('#advanced-input').value,oldDraft);assert.equal($('#advanced-model').value,'nonlocal');assert.equal($('#advanced-status').textContent,oldStatus);assert.equal($('#advanced-error').hidden,true);
  });
 });
+
+test('fourth example selector fills source conditions without executing and ordinary Run uses edits',async()=>{
+ await workspace('advanced',async({$,requests})=>{
+  const picker=$('#branching-example-select');assert.ok(picker);assert.equal(picker.options.filter(o=>o.value&&!o.disabled).length,6);assert.equal($('#advanced-example-select'),null);
+  const old=$('#advanced-input').value;picker.value='gan_check_h';await picker.fire('change');assert.equal(requests.length,0);assert.equal(JSON.parse($('#branching-input').value).injection.kind,'hole');
+  picker.value='gan_check_pair';await picker.fire('change');const pair=JSON.parse($('#branching-input').value);assert.deepEqual(pair.injection,{kind:'pair',position:5e-8});
+  picker.value='gan_fig7_80v';await picker.fire('change');const original=JSON.parse($('#branching-input').value);assert.equal(original.fieldProfile.length,461);assert.equal(original.refine,true);assert.equal(original.fieldProfile.at(-1).x,4.6e-7);assert.ok($('#branching-example-source').textContent.includes('Fig.7'));assert.equal(requests.length,0);
+  const grid=$('#branching-fields').all().find(n=>n.dataset.path==='gridPoints'&&n.tag==='input');grid.value=101;await grid.fire('input');assert.equal($('#branching-example-source').dataset.modified,'true');await $('#branching-run').fire('click');assert.equal(requests.length,1);assert.equal(requests[0].gridPoints,101);assert.deepEqual(requests[0].fieldProfile,original.fieldProfile);assert.ok($('#branching-chart svg'));
+  const payload=$('#branching-input').value;picker.value='';await picker.fire('change');assert.equal($('#branching-input').value,payload);assert.equal($('#advanced-input').value,old);assert.equal(requests.length,1);
+ });
+});

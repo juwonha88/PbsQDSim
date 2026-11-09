@@ -1,0 +1,34 @@
+{
+  "scope": "GaN uniform field, 100nm worked numerical fixture; not paper device reproduction",
+  "fixed201": {
+    "Me": 2.490416468825803,
+    "Mh": 2.9264036150098156,
+    "residual": 4.857447275676345e-13,
+    "normalizationError": 3.552713678800501e-15,
+    "directRelativeMe": 1.0709854467089063e-12,
+    "directRelativeMh": 1.1944443182058957e-12
+  },
+  "refined": {
+    "gridPoints": 401,
+    "Me": 2.490384363325095,
+    "relativeGridChange": 2.1111668268285095e-05,
+    "status": "converged"
+  },
+  "hand": [
+    {
+      "step": 1,
+      "Me": 1.4572732947968208,
+      "Mh": 1.5577067849439055
+    },
+    {
+      "step": 2,
+      "Me": 1.8056918438211236,
+      "Mh": 2.023044643367461
+    },
+    {
+      "step": 12,
+      "Me": 2.5492045147473394,
+      "Mh": 3.00601522925687
+    }
+  ]
+}

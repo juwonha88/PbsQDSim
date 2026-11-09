@@ -1,0 +1,30 @@
+[
+  {
+    "original": "FBMC로 얻을수있는것.md",
+    "archived": "archive_plans/FBMC로 얻을수있는것.md",
+    "original_sha256": "84a72b9df7c8f0068cc8154bc909bbf5949d6a2c72286a65c52b4aa60bef11d7",
+    "archive_sha256": "d68f4c72577c54df6826c9fe7550661c65dec0770581748103c2e9e8e047be74",
+    "changes": "archive banner and relative Markdown links only"
+  },
+  {
+    "original": "의뢰인답변_검토와_채택사항.md",
+    "archived": "archive_plans/의뢰인답변_검토와_채택사항.md",
+    "original_sha256": "3898b81e3d0fa1964d1a895d8c817fd4d6030561424fa0ce1a2f1b08cc76e12f",
+    "archive_sha256": "9533191f5f93250d7a61fb14a488a64f7a87489d394463d45022b8c9bfcfdd55",
+    "changes": "archive banner and relative Markdown links only"
+  },
+  {
+    "original": "재귀증배_미해결질문_근거조사.md",
+    "archived": "archive_plans/재귀증배_미해결질문_근거조사.md",
+    "original_sha256": "b383c5229c1a5e35520b8e5d777bba6d7f5cea562d7b938b8f0dbb90fa0cd987",
+    "archive_sha256": "2e07e7d018daf34c6afd5645c795f53054a9de47df00e01dabe23bbba647c5cd",
+    "changes": "archive banner and relative Markdown links only"
+  },
+  {
+    "original": "충격이온화_재귀증배_구현전_상세계획.md",
+    "archived": "archive_plans/충격이온화_재귀증배_구현전_상세계획.md",
+    "original_sha256": "f21ca2961f23d1ac07336ddfb5573ed55e2ca11b3ee9fb1eb1c306be2864d5e7",
+    "archive_sha256": "47d507d8e34df50a065ea56fe3da99916fa67fa5788243c99f63c8a5c366e56d",
+    "changes": "archive banner and relative Markdown links only"
+  }
+]

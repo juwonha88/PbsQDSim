@@ -1,0 +1,68 @@
+{
+  "scope": "Independent linear-algebra/charge bookkeeping audit; no microscopic MC or material prediction",
+  "assumptions": "Five-node supplied GaN fixture; monotone drift, ideal complete collection, planar weighting potential s/W",
+  "rows": [
+    {
+      "s_nm": 0,
+      "z": 4.132494148764271,
+      "y": 1,
+      "pairCountGain": 2.5662470743821353,
+      "pairChargeOverQ": 2.5662470743821357,
+      "electronChargeOverQ": 2.5662470743821357,
+      "holeChargeOverQ": 0
+    },
+    {
+      "s_nm": 25,
+      "z": 3.3287637552196427,
+      "y": 1.722897503003174,
+      "pairCountGain": 2.5258306291114083,
+      "pairChargeOverQ": 2.5258306291114083,
+      "electronChargeOverQ": 1.9143818776098214,
+      "holeChargeOverQ": 0.6114487515015872
+    },
+    {
+      "s_nm": 50,
+      "z": 2.4992725345030826,
+      "y": 2.785808663350926,
+      "pairCountGain": 2.6425405989270043,
+      "pairChargeOverQ": 2.6425405989270043,
+      "electronChargeOverQ": 1.2496362672515413,
+      "holeChargeOverQ": 1.3929043316754628
+    },
+    {
+      "s_nm": 75,
+      "z": 1.6275988634143796,
+      "y": 3.8899284922673383,
+      "pairCountGain": 2.758763677840859,
+      "pairChargeOverQ": 2.7587636778408595,
+      "electronChargeOverQ": 0.5637994317071898,
+      "holeChargeOverQ": 2.1949642461336696
+    },
+    {
+      "s_nm": 100,
+      "z": 1,
+      "y": 5.056785027244958,
+      "pairCountGain": 3.028392513622479,
+      "pairChargeOverQ": 3.028392513622479,
+      "electronChargeOverQ": 0,
+      "holeChargeOverQ": 3.028392513622479
+    }
+  ],
+  "maxCountDifferenceFromIterativeFixture": 8.208544954868557e-12,
+  "maxPairChargeCountDifference": 4.440892098500626e-16,
+  "hiddenStateToy": {
+    "primary_first_II_probability": 0.2,
+    "offspring_per_II": 3,
+    "cold_continuation_probability": 0.1,
+    "hot_continuation_probability": 0.2,
+    "primary_count_with_cold_children": 1.5714285714285716,
+    "primary_count_with_hot_children": 2.0000000000000004,
+    "scope": "Constructed three-offspring branching counterexample, NOT material data"
+  },
+  "censoredRowExample": {
+    "firstII": 0.2,
+    "exit": 0.7,
+    "censored": 0.1,
+    "decision": "Do not normalize firstII and exit to one and call the row complete"
+  }
+}
