@@ -1,0 +1,1523 @@
+{
+  "timeRows": [
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "fieldVpm": 1000000,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 6e-13,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 2e-13
+      },
+      "status": "computed_bulk_transport_unvalidated",
+      "summary": {
+        "completed": 4,
+        "requested": 4,
+        "velocity": {
+          "mean": 335399.7940349883,
+          "standardError": 114888.42749600344
+        },
+        "energy": {
+          "mean": 0.24754733135213317,
+          "standardError": 0.04089047416721693
+        }
+      },
+      "diagnostics": {
+        "validation": {
+          "status": "failed_reference_validation",
+          "gammaMesh": "failed",
+          "timeConvergence": "not_demonstrated",
+          "kernelProjection": "source_bias_fixed_descendants_unvalidated",
+          "paperGraphReproduction": "not_passed",
+          "evidence": [
+            "research/gamma-validation.json",
+            "research/raw-epm-gamma-audit.json",
+            "research/completion-numerics.json",
+            "research/s16-bulk-comparison.json"
+          ],
+          "note": "N7/N9/N13 low-energy Gamma velocities differ strongly from direct EPM; source SOC/nonlocal and low-energy treatment remain unmatched. Computed outputs are diagnostics, not validated predictions."
+        },
+        "runtimeBudgetMs": 90000,
+        "geometryChecks": 125760,
+        "fullScanEquivalentChecks": 17309376,
+        "failures": {},
+        "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+        "materialValidated": false,
+        "graphReproduced": false,
+        "warmupConverged": false,
+        "uncertainty": "SEM across independent replicas; time correlation within replicas retained; no equilibrium assertion"
+      }
+    },
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "fieldVpm": 1000000,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 6e-13,
+        "maxStepS": 1e-15,
+        "maxEnergyStepEv": 0.025,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 2e-13
+      },
+      "status": "computed_bulk_transport_unvalidated",
+      "summary": {
+        "completed": 4,
+        "requested": 4,
+        "velocity": {
+          "mean": 592360.2438218778,
+          "standardError": 60795.74406331979
+        },
+        "energy": {
+          "mean": 0.2846484679464167,
+          "standardError": 0.018767899409227372
+        }
+      },
+      "diagnostics": {
+        "validation": {
+          "status": "failed_reference_validation",
+          "gammaMesh": "failed",
+          "timeConvergence": "not_demonstrated",
+          "kernelProjection": "source_bias_fixed_descendants_unvalidated",
+          "paperGraphReproduction": "not_passed",
+          "evidence": [
+            "research/gamma-validation.json",
+            "research/raw-epm-gamma-audit.json",
+            "research/completion-numerics.json",
+            "research/s16-bulk-comparison.json"
+          ],
+          "note": "N7/N9/N13 low-energy Gamma velocities differ strongly from direct EPM; source SOC/nonlocal and low-energy treatment remain unmatched. Computed outputs are diagnostics, not validated predictions."
+        },
+        "runtimeBudgetMs": 90000,
+        "geometryChecks": 392520,
+        "fullScanEquivalentChecks": 38546928,
+        "failures": {},
+        "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+        "materialValidated": false,
+        "graphReproduced": false,
+        "warmupConverged": false,
+        "uncertainty": "SEM across independent replicas; time correlation within replicas retained; no equilibrium assertion"
+      }
+    },
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "fieldVpm": 1000000,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 6e-13,
+        "maxStepS": 5e-16,
+        "maxEnergyStepEv": 0.0125,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 2e-13
+      },
+      "status": "computed_bulk_transport_unvalidated",
+      "summary": {
+        "completed": 4,
+        "requested": 4,
+        "velocity": {
+          "mean": 443365.8055086316,
+          "standardError": 82903.84104830436
+        },
+        "energy": {
+          "mean": 0.1876363942402266,
+          "standardError": 0.018016511025228565
+        }
+      },
+      "diagnostics": {
+        "validation": {
+          "status": "failed_reference_validation",
+          "gammaMesh": "failed",
+          "timeConvergence": "not_demonstrated",
+          "kernelProjection": "source_bias_fixed_descendants_unvalidated",
+          "paperGraphReproduction": "not_passed",
+          "evidence": [
+            "research/gamma-validation.json",
+            "research/raw-epm-gamma-audit.json",
+            "research/completion-numerics.json",
+            "research/s16-bulk-comparison.json"
+          ],
+          "note": "N7/N9/N13 low-energy Gamma velocities differ strongly from direct EPM; source SOC/nonlocal and low-energy treatment remain unmatched. Computed outputs are diagnostics, not validated predictions."
+        },
+        "runtimeBudgetMs": 90000,
+        "geometryChecks": 387240,
+        "fullScanEquivalentChecks": 63930384,
+        "failures": {},
+        "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+        "materialValidated": false,
+        "graphReproduced": false,
+        "warmupConverged": false,
+        "uncertainty": "SEM across independent replicas; time correlation within replicas retained; no equilibrium assertion"
+      }
+    }
+  ],
+  "timeConverged": false,
+  "kernelRows": [
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 1,
+      "seed": 42,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 0.9971855159638257,
+        "relativeDifference": 0.0028144840361741252,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 8,
+        "reachableStates": 8,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789415,
+        "directSeed": 42,
+        "sourceSamples": 1,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 1,
+      "seed": 43,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999999,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999999,
+        "recurrenceM": 0.9994892475677626,
+        "relativeDifference": 0.0005107524322373047,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 8,
+        "reachableStates": 8,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789414,
+        "directSeed": 43,
+        "sourceSamples": 1,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 1,
+      "seed": 44,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 0.9999999999999998,
+        "relativeDifference": 2.220446049250313e-16,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 8,
+        "reachableStates": 8,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789409,
+        "directSeed": 44,
+        "sourceSamples": 1,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 1,
+      "seed": 45,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 0.9999999999999998,
+        "relativeDifference": 0,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 8,
+        "reachableStates": 8,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789408,
+        "directSeed": 45,
+        "sourceSamples": 1,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 1,
+      "seed": 46,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 0.9999999999999998,
+        "relativeDifference": 2.220446049250313e-16,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 8,
+        "reachableStates": 8,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789411,
+        "directSeed": 46,
+        "sourceSamples": 1,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 32,
+      "seed": 42,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 0.9975387962102699,
+        "relativeDifference": 0.0024612037897299155,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 45,
+        "reachableStates": 45,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789415,
+        "directSeed": 42,
+        "sourceSamples": 32,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 32,
+      "seed": 43,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999999,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999999,
+        "recurrenceM": 0.9974054525849301,
+        "relativeDifference": 0.0025945474150698145,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 45,
+        "reachableStates": 45,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789414,
+        "directSeed": 43,
+        "sourceSamples": 32,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 32,
+      "seed": 44,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 0.9976863928451446,
+        "relativeDifference": 0.0023136071548554016,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 45,
+        "reachableStates": 45,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789409,
+        "directSeed": 44,
+        "sourceSamples": 32,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 32,
+      "seed": 45,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 0.9980612609707737,
+        "relativeDifference": 0.0019387390292260331,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 45,
+        "reachableStates": 45,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789408,
+        "directSeed": 45,
+        "sourceSamples": 32,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 32,
+      "seed": 46,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 0.9972877761559916,
+        "relativeDifference": 0.002712223844008377,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 43,
+        "reachableStates": 43,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789411,
+        "directSeed": 46,
+        "sourceSamples": 32,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 128,
+      "seed": 42,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 0.9972863534213073,
+        "relativeDifference": 0.0027136465786924413,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 45,
+        "reachableStates": 45,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789415,
+        "directSeed": 42,
+        "sourceSamples": 128,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 128,
+      "seed": 43,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999999,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999999,
+        "recurrenceM": 0.9973169359268403,
+        "relativeDifference": 0.0026830640731595468,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 45,
+        "reachableStates": 45,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789414,
+        "directSeed": 43,
+        "sourceSamples": 128,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 128,
+      "seed": 44,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 0.9970995207444371,
+        "relativeDifference": 0.0029004792555629155,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 45,
+        "reachableStates": 45,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789409,
+        "directSeed": 44,
+        "sourceSamples": 128,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 128,
+      "seed": 45,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 0.997253280845413,
+        "relativeDifference": 0.0027467191545867964,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 45,
+        "reachableStates": 45,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789408,
+        "directSeed": 45,
+        "sourceSamples": 128,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 128,
+      "seed": 46,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 0.9970113166349069,
+        "relativeDifference": 0.002988683365093059,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 45,
+        "reachableStates": 45,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789411,
+        "directSeed": 46,
+        "sourceSamples": 128,
+        "sourceMode": "vertex_projection",
+        "sourceProjection": "initial shells projected onto vertices (legacy comparison)",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 1,
+      "seed": 42,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 0.9999999999999998,
+        "relativeDifference": 0,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789415,
+        "directSeed": 42,
+        "sourceSamples": 1,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 1,
+      "seed": 43,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999999,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999999,
+        "recurrenceM": 0.9999999999999998,
+        "relativeDifference": 1.1102230246251565e-16,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789414,
+        "directSeed": 43,
+        "sourceSamples": 1,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 1,
+      "seed": 44,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 1,
+        "relativeDifference": 0,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789409,
+        "directSeed": 44,
+        "sourceSamples": 1,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 1,
+      "seed": 45,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 0.9999999999999998,
+        "relativeDifference": 0,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789408,
+        "directSeed": 45,
+        "sourceSamples": 1,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 1,
+      "seed": 46,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 0.9999999999999999,
+        "relativeDifference": 1.1102230246251565e-16,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789411,
+        "directSeed": 46,
+        "sourceSamples": 1,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 32,
+      "seed": 42,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 0.9999999999999999,
+        "relativeDifference": 1.1102230246251565e-16,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789415,
+        "directSeed": 42,
+        "sourceSamples": 32,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 32,
+      "seed": 43,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999999,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999999,
+        "recurrenceM": 0.9999999999999999,
+        "relativeDifference": 0,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789414,
+        "directSeed": 43,
+        "sourceSamples": 32,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 32,
+      "seed": 44,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 1,
+        "relativeDifference": 0,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789409,
+        "directSeed": 44,
+        "sourceSamples": 32,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 32,
+      "seed": 45,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 1,
+        "relativeDifference": 2.220446049250313e-16,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789408,
+        "directSeed": 45,
+        "sourceSamples": 32,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 32,
+      "seed": 46,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 1,
+        "relativeDifference": 0,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789411,
+        "directSeed": 46,
+        "sourceSamples": 32,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 128,
+      "seed": 42,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 1,
+        "relativeDifference": 2.220446049250313e-16,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789415,
+        "directSeed": 42,
+        "sourceSamples": 128,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 128,
+      "seed": 43,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999999,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999999,
+        "recurrenceM": 1,
+        "relativeDifference": 1.1102230246251565e-16,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789414,
+        "directSeed": 43,
+        "sourceSamples": 128,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 128,
+      "seed": 44,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 0,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 1,
+        "relativeDifference": 0,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789409,
+        "directSeed": 44,
+        "sourceSamples": 128,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 128,
+      "seed": 45,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 0.9999999999999998,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 0.9999999999999998,
+        "recurrenceM": 1,
+        "relativeDifference": 2.220446049250313e-16,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789408,
+        "directSeed": 45,
+        "sourceSamples": 128,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 128,
+      "seed": 46,
+      "status": "computed_fullband_unvalidated",
+      "direct": {
+        "mean": 1,
+        "standardError": 7.850462293418876e-17,
+        "completed": 2,
+        "requested": 2
+      },
+      "comparison": {
+        "directMCMean": 1,
+        "recurrenceM": 1,
+        "relativeDifference": 0,
+        "validated": false
+      },
+      "recurrenceStatus": "computed_kernel_unvalidated",
+      "diagnostics": {
+        "states": 2,
+        "reachableStates": 2,
+        "censoredReachableStates": 0,
+        "kernelStatisticalUncertaintyIncluded": false,
+        "stateGridValidated": false,
+        "iterationResidual": 0,
+        "progenyStatus": "converged",
+        "progenyResidual": 0,
+        "directRelativeDifference": 0
+      },
+      "source": {
+        "reasons": {},
+        "geometryChecks": 96,
+        "trainingSeed": 2777789411,
+        "directSeed": 46,
+        "sourceSamples": 128,
+        "sourceMode": "continuous_first_flight",
+        "sourceProjection": "source first-flight integrated before child projection",
+        "sourceDistributionConverged": false,
+        "stateGridValidated": false,
+        "samplesPerState": 1
+      }
+    }
+  ],
+  "kernelGroups": [
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 1,
+      "allComputed": true,
+      "meanAcrossSeeds": 0.9993349527063176,
+      "betweenSeedSEM": 0.0005463858033818543,
+      "halfWidth95StudentDf4": 0.0015170101893491163,
+      "directBaseline": 1,
+      "directBaselineInsideApproximateInterval": true,
+      "fullC7Passed": false,
+      "warning": "Between-seed interval does not cover projection bias; fixture only, no source material validation"
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 32,
+      "allComputed": true,
+      "meanAcrossSeeds": 0.9975959357534221,
+      "betweenSeedSEM": 0.00013401886913885845,
+      "halfWidth95StudentDf4": 0.00037209603322472786,
+      "directBaseline": 1,
+      "directBaselineInsideApproximateInterval": false,
+      "fullC7Passed": false,
+      "warning": "Between-seed interval does not cover projection bias; fixture only, no source material validation"
+    },
+    {
+      "sourceMode": "vertex_projection",
+      "sourceSamples": 128,
+      "allComputed": true,
+      "meanAcrossSeeds": 0.997193481514581,
+      "betweenSeedSEM": 0.00005892996379005329,
+      "halfWidth95StudentDf4": 0.00016361580951437698,
+      "directBaseline": 1,
+      "directBaselineInsideApproximateInterval": false,
+      "fullC7Passed": false,
+      "warning": "Between-seed interval does not cover projection bias; fixture only, no source material validation"
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 1,
+      "allComputed": true,
+      "meanAcrossSeeds": 0.9999999999999998,
+      "betweenSeedSEM": 5.551115123125783e-17,
+      "halfWidth95StudentDf4": 1.5412366411992055e-16,
+      "directBaseline": 1,
+      "directBaselineInsideApproximateInterval": true,
+      "fullC7Passed": false,
+      "warning": "Between-seed interval does not cover projection bias; fixture only, no source material validation"
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 32,
+      "allComputed": true,
+      "meanAcrossSeeds": 1,
+      "betweenSeedSEM": 3.510833468576701e-17,
+      "halfWidth95StudentDf4": 9.747636398994391e-17,
+      "directBaseline": 1,
+      "directBaselineInsideApproximateInterval": true,
+      "fullC7Passed": false,
+      "warning": "Between-seed interval does not cover projection bias; fixture only, no source material validation"
+    },
+    {
+      "sourceMode": "continuous_first_flight",
+      "sourceSamples": 128,
+      "allComputed": true,
+      "meanAcrossSeeds": 1,
+      "betweenSeedSEM": 0,
+      "halfWidth95StudentDf4": 0,
+      "directBaseline": 1,
+      "directBaselineInsideApproximateInterval": true,
+      "fullC7Passed": false,
+      "warning": "Between-seed interval does not cover projection bias; fixture only, no source material validation"
+    }
+  ],
+  "physicalGraphReproductionPassed": false,
+  "reason": "Known Gamma mesh and source-model mismatch. Software assertions cannot override physical validation failures."
+}

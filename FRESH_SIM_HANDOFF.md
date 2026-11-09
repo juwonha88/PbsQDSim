@@ -1,5 +1,7 @@
 # fresh_sim 인수인계 — GitHub 작업자용
 
+> **최신 1.2 검증 결과:** `fbmc_recurrence/research/COMPLETION_RESULTS.md`가 단일 진입점이다. 구현 전에 C1~C9 조건을 고정했다. 7번 첫 II 공간 계수·8번 bulk 및 전계 스캔, source 첫 비행 적분, 실패 행/CSV 보존을 추가했다. **N7/9/13 Γ 격자 속도 검증 실패를 실제로 확인했으며 전체 완료가 아니다.** 원문 SOC/nonlocal/저에너지 연결·일반 자손 투영·논문 재현은 남아 있다. S22·S23 원문과 수치/그림/실행 패킷을 추가했다. 아래 시점별 기록보다 최신 판정이 우선한다.
+
 > **2026-11-09 full-band 후속 구현:** 독립 앱 `fbmc_recurrence/start.cmd`의 **6번**에 3D E(k) local-EPM 수송·포논 산란·II 직접 분기·선택적 커널 재귀를 추가했다. `FULLBAND_GUIDE.md`가 최신 계산 설명이다. GaAs no-SOC 혼합 물성의 수치/기전 검사이며 **논문 그래프 재현 및 PbS 검증은 미완료**다. `FBMC/` 근거·계획도 이제 Git 범위에 포함하며 새 논문은 `FBMC/research_questions/sources/S18_Dolgos_2012_random_k.pdf`에 있다. 아래의 full-band 미구현·FBMC Git 제외 설명은 이전 시점 기록이다. ZIP은 만들지 않았다.
 
 > **독립 앱 구현:** `fbmc_recurrence/start.cmd`가 별도 서버/포트에서 실행하는 연구 앱이다. 원문 재귀, 균일전계 유효 MC, 커널 파일 재귀, 연결 비교, Dolgos 2012 물성식을 제공한다. 실제 full-band 엔진과 검증된 PbS 모델은 미구현으로 명시한다. 기존 fresh_sim 4번은 보존했다. 독립 앱 개발 절차·완료 범위는 `fbmc_recurrence/AGENTS.md`, 쉬운 사용법은 `GUIDE.md`, 직접 검사 절차는 `TEST_GUIDE.md`, 검사 로그는 `artifacts/acceptance-tests.txt`에 있다. 이 폴더를 별도 위치로 복사해 기존 앱 없이 실행하는 검사를 포함한다.

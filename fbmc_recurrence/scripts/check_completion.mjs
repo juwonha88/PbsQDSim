@@ -1,0 +1,13 @@
+// Reproducible numerical assessment. A failed physical check is NOT a test pass.
+import {writeFile} from 'node:fs/promises';
+import {compute} from '../service.mjs';
+import {bulkTransportExamples} from '../web/fullband-presets.mjs';
+import {fullbandFixtures} from '../tests/fixtures/fullband.mjs';
+const options={maxIterations:2000,iterationTolerance:1e-10,residualTolerance:1e-10},timeRows=[],kernelRows=[];
+for(const h of [2e-15,1e-15,5e-16]){const input={...bulkTransportExamples()[0].input,maxStepS:h,maxEnergyStepEv:h/(2e-15)*.05},r=compute({operation:'bulk_transport',input});timeRows.push({input,status:r.status,summary:r.summary,diagnostics:r.diagnostics});}
+for(const sourceMode of ['vertex_projection','continuous_first_flight'])for(const sourceSamples of [1,32,128])for(const seed of [42,43,44,45,46]){
+ const input={...fullbandFixtures()[0].input,widthM:1e-8,injection:{kind:'pair',positionM:5e-9},kernelTraining:true,kernelSpacePoints:3,samplesPerState:1,sourceMode,sourceSamples,maxKernelStates:256,seed},r=compute({operation:'fullband',input,options});kernelRows.push({sourceMode,sourceSamples,seed,status:r.status,direct:r.direct,comparison:r.comparison,recurrenceStatus:r.recurrence.status,diagnostics:r.recurrence.diagnostics,source:r.kernelBundle.diagnostics});
+}
+const kernelGroups=['vertex_projection','continuous_first_flight'].flatMap(sourceMode=>[1,32,128].map(n=>{const rows=kernelRows.filter(r=>r.sourceSamples===n&&r.sourceMode===sourceMode),values=rows.map(r=>r.comparison.recurrenceM).filter(v=>v!==null),mean=values.length===rows.length?values.reduce((a,b)=>a+b,0)/values.length:null,sem=mean===null?null:Math.sqrt(values.reduce((s,v)=>s+(v-mean)**2,0)/(values.length-1)/values.length);return {sourceMode,sourceSamples:n,allComputed:values.length===rows.length,meanAcrossSeeds:mean,betweenSeedSEM:sem,halfWidth95StudentDf4:sem===null?null:2.7764451051977987*sem,directBaseline:1,directBaselineInsideApproximateInterval:mean!==null&&Math.abs(mean-1)<=2.7764451051977987*sem+1e-10,fullC7Passed:false,warning:'Between-seed interval does not cover projection bias; fixture only, no source material validation'};}));
+const timeMeans=timeRows.map(r=>r.summary.velocity.mean),timeConverged=timeMeans.every(v=>v!==null)&&Math.abs(timeMeans[1]/timeMeans[0]-1)<=.01&&Math.abs(timeMeans[2]/timeMeans[1]-1)<=.01;
+const result={timeRows,timeConverged,kernelRows,kernelGroups,physicalGraphReproductionPassed:false,reason:'Known Gamma mesh and source-model mismatch. Software assertions cannot override physical validation failures.'};await writeFile(new URL('../research/completion-numerics.json',import.meta.url),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({timeMeans,timeConverged,kernelGroups},null,2));

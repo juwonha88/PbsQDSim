@@ -7,25 +7,10 @@ os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 from pathlib import Path
 import numpy as np
 import json,hashlib,argparse,time
-P=argparse.ArgumentParser();P.add_argument('--grid',type=int,default=7);P.add_argument('--cutoff',type=int,default=19);args=P.parse_args()
+P=argparse.ArgumentParser();P.add_argument('--grid',type=int,default=7);P.add_argument('--cutoff',type=int,default=43);args=P.parse_args()
 if args.grid<5 or args.grid>21 or args.grid%2==0:raise ValueError('odd grid 5..21 required')
 if args.cutoff<11 or args.cutoff>43:raise ValueError('cutoff G^2 11..43 required')
-Q=1.602176634e-19;HBAR=1.054571817e-34;M0=9.1093837139e-31;RY=13.605693122994;a=5.65325e-10
-B=(2*np.pi/a)*np.array([[-1,1,1],[1,-1,1],[1,1,-1]],dtype=float)
-vs={3:-.23,8:.01,11:.06};va={3:.07,4:.05,11:.01}
-def basis(cutoff):
- r=int(np.sqrt(cutoff))+1
- return np.array([(x,y,z) for x in range(-r,r+1) for y in range(-r,r+1) for z in range(-r,r+1) if (x%2==y%2==z%2) and x*x+y*y+z*z<=cutoff],dtype=float)
-def solver(cutoff):
- g=basis(cutoff);delta=g[:,None,:]-g[None,:,:];g2=np.sum(delta**2,axis=2).astype(int);angle=np.pi*np.sum(delta,axis=2)/4
- potential=np.vectorize(lambda n:vs.get(int(n),0.))(g2)*np.cos(angle)+1j*np.vectorize(lambda n:va.get(int(n),0.))(g2)*np.sin(angle)
- potential*=RY
- assert np.max(np.abs(potential-potential.conj().T))<1e-10
- def eig(u):
-  k=B@np.asarray(u);kin=(HBAR**2/(2*M0*Q))*np.sum((k+g*2*np.pi/a)**2,axis=1)
-  h=potential.copy();h[np.diag_indices(len(g))]+=kin
-  return np.linalg.eigvalsh(h)[:8]
- return eig,len(g)
+from epm_gaas import solver,B,a,vs,va
 start=time.time();eig,count=solver(args.cutoff);n=args.grid;m=n-1
 # Periodic end faces share the same states. The finite plane-wave truncation's
 # periodicity discrepancy is recorded separately, never claimed to be exact EPM.

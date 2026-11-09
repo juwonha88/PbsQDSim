@@ -1,5 +1,7 @@
 # FBMC 근거 자료 보관
 
+추가 확보한 S22 Dolgos 학위논문과 S23 Meier 학위논문도 이 폴더에 보관했다. S22 Table B.1, Table7.1, Appendix C에서 저에너지·산란·valley 자료를 확인했다. 이 자료를 현재 물성에 조용히 섞지 않았다. [모델 대응 감사](../../../fbmc_recurrence/research/MODEL_AUDIT.md), [실제 완성 판정](../../../fbmc_recurrence/research/COMPLETION_RESULTS.md)을 먼저 읽는다. S24 Chelikowsky–Cohen 1976은 DOI 서지를 확인했지만 공개 fulltext 요청이 HTTP401로 실패해 로컬 PDF를 확보하지 못했다.
+
 새로 논의한 Dolgos 2012 논문은 **S18_Dolgos_2012_random_k.pdf**에 넣었다. 감사 폴더의 기존 사본은 보존했다. 밴드 생성에 사용한 Cohen–Bergstresser 1966 원문은 **S19_Cohen_Bergstresser_1966.pdf**다. 제목·주소·DOI·SHA-256은 한 단계 위 `sources_manifest.json`에 기록했다. S15처럼 원문 접근이 되지 않은 항목은 PDF가 확보됐다고 표시하지 않는다.
 
 | 자료 | 이번 구현에서 사용한 부분 | 판단의 한계 |

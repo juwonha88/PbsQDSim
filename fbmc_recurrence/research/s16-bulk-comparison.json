@@ -1,0 +1,465 @@
+{
+  "status": "not_eligible_model_and_convergence_failed",
+  "intervalAssumption": "Student t df3 across 4 independent replica means; approximate normality and equilibrium unverified",
+  "source": "S16 Pilotto SISPAD 2020 PDF p.2 Fig.1, red FBMC cross centres; not experimental raw data",
+  "rows": [
+    {
+      "species": "electron",
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "fieldVpm": 20000.907775790547,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 6e-13,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 2e-13,
+        "maxRuntimeMs": 30000
+      },
+      "source": {
+        "species": "electron",
+        "xPdf": 68.68275833129883,
+        "yPdf": 232.28791046142578,
+        "fieldVpm": 20000.907775790547,
+        "velocityMps": 16260.59551480552,
+        "log10FieldBound": 0.04656254892705335,
+        "log10VelocityBound": 0.0210192515324786
+      },
+      "run": {
+        "id": "5415eb31-e406-4b0b-a0d8-b2424334aa83",
+        "created": "2026-11-09T12:49:39.973Z",
+        "elapsedMs": 475.5016,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "8745dd6b377c809bad39f51de8b7d64ce7e6dc7c5ea708fea982e86ebdd8c173",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "5415eb31-e406-4b0b-a0d8-b2424334aa83.implementation.json",
+        "experimentalValidation": false
+      },
+      "runId": "5415eb31-e406-4b0b-a0d8-b2424334aa83",
+      "status": "computed_bulk_transport_unvalidated",
+      "velocity": {
+        "mean": -14986.26698025508,
+        "standardError": 227759.66567471344
+      },
+      "energy": {
+        "mean": 0.024861827477700806,
+        "standardError": 0.009245645429428807
+      },
+      "failures": {},
+      "graphReproduced": false
+    },
+    {
+      "species": "electron",
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "fieldVpm": 499986.3628680515,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 6e-13,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 2e-13,
+        "maxRuntimeMs": 30000
+      },
+      "source": {
+        "species": "electron",
+        "xPdf": 104.70935440063477,
+        "yPdf": 173.28665161132812,
+        "fieldVpm": 499986.3628680515,
+        "velocityMps": 175632.55957448232,
+        "log10FieldBound": 0.04656254892705335,
+        "log10VelocityBound": 0.0210192515324786
+      },
+      "run": {
+        "id": "ed1ff1d0-5b39-4d34-ab65-071caa2ec14f",
+        "created": "2026-11-09T12:49:40.629Z",
+        "elapsedMs": 635.5274000000001,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "5750cf481d057d25aa6ecc9cd1f2cfd282ad684bafc8add57880d45591f88bd4",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "ed1ff1d0-5b39-4d34-ab65-071caa2ec14f.implementation.json",
+        "experimentalValidation": false
+      },
+      "runId": "ed1ff1d0-5b39-4d34-ab65-071caa2ec14f",
+      "status": "computed_bulk_transport_unvalidated",
+      "velocity": {
+        "mean": 504797.9222479488,
+        "standardError": 129850.17095308071
+      },
+      "energy": {
+        "mean": 0.1571843367664337,
+        "standardError": 0.023674069135361617
+      },
+      "failures": {},
+      "graphReproduced": false
+    },
+    {
+      "species": "electron",
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "fieldVpm": 10000177.088712933,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 6e-13,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 2e-13,
+        "maxRuntimeMs": 30000
+      },
+      "source": {
+        "species": "electron",
+        "xPdf": 138.2397232055664,
+        "yPdf": 199.20484924316406,
+        "fieldVpm": 10000177.088712933,
+        "velocityMps": 61747.69748714603,
+        "log10FieldBound": 0.04656254892705335,
+        "log10VelocityBound": 0.0210192515324786
+      },
+      "run": {
+        "id": "efe6f467-99ef-46d2-a97c-43d75a4f43b0",
+        "created": "2026-11-09T12:49:48.832Z",
+        "elapsedMs": 8192.412400000001,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "ec162c66c3a344bb3829840669c3ae801465d507070089f78134e3f49c5efe16",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "efe6f467-99ef-46d2-a97c-43d75a4f43b0.implementation.json",
+        "experimentalValidation": false
+      },
+      "runId": "efe6f467-99ef-46d2-a97c-43d75a4f43b0",
+      "status": "computed_bulk_transport_unvalidated",
+      "velocity": {
+        "mean": 125961.42470368111,
+        "standardError": 10105.164876495655
+      },
+      "energy": {
+        "mean": 0.7716634344371487,
+        "standardError": 0.0812307487026951
+      },
+      "failures": {},
+      "graphReproduced": false
+    },
+    {
+      "species": "electron",
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "fieldVpm": 49999546.0327085,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 6e-13,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 2e-13,
+        "maxRuntimeMs": 30000
+      },
+      "source": {
+        "species": "electron",
+        "xPdf": 156.2531280517578,
+        "yPdf": 205.51519775390625,
+        "fieldVpm": 49999546.0327085,
+        "velocityMps": 47872.7562293206,
+        "log10FieldBound": 0.04656254892705335,
+        "log10VelocityBound": 0.0210192515324786
+      },
+      "run": {
+        "id": "49b9d5f0-01c1-40f4-8e71-37a63de2034d",
+        "created": "2026-11-09T12:50:18.874Z",
+        "elapsedMs": 30032.033199999998,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "cc2c4d2766592860a2caeab41ceb7cfd1b0115543e2deaab114b029bf990506b",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "49b9d5f0-01c1-40f4-8e71-37a63de2034d.implementation.json",
+        "experimentalValidation": false
+      },
+      "runId": "49b9d5f0-01c1-40f4-8e71-37a63de2034d",
+      "status": "censored_bulk_transport",
+      "velocity": {
+        "mean": null,
+        "standardError": null
+      },
+      "energy": {
+        "mean": null,
+        "standardError": null
+      },
+      "failures": {
+        "runtime_limit": 1
+      },
+      "graphReproduced": false
+    },
+    {
+      "species": "hole",
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "fieldVpm": 100007.36986711078,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "hole"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 6e-13,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 2e-13,
+        "maxRuntimeMs": 30000
+      },
+      "source": {
+        "species": "hole",
+        "xPdf": 201.27850341796875,
+        "yPdf": 232.17056274414062,
+        "fieldVpm": 100007.36986711078,
+        "velocityMps": 2277.786474272076,
+        "log10FieldBound": 0.046611747175937364,
+        "log10VelocityBound": 0.03524831557111963
+      },
+      "run": {
+        "id": "f958e836-16a1-477e-beaf-4d01c02e3cb5",
+        "created": "2026-11-09T12:50:19.235Z",
+        "elapsedMs": 344.1909999999989,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "c071a0e0b2928f37dded071bf1cd9bd7c4efd8d42d81b218c31ddd10a33232cc",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "f958e836-16a1-477e-beaf-4d01c02e3cb5.implementation.json",
+        "experimentalValidation": false
+      },
+      "runId": "f958e836-16a1-477e-beaf-4d01c02e3cb5",
+      "status": "computed_bulk_transport_unvalidated",
+      "velocity": {
+        "mean": 40231.15556326837,
+        "standardError": 64568.64423566684
+      },
+      "energy": {
+        "mean": 0.07772517585971973,
+        "standardError": 0.016692106314689373
+      },
+      "failures": {},
+      "graphReproduced": false
+    },
+    {
+      "species": "hole",
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "fieldVpm": 3000030.5037329714,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "hole"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 6e-13,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 2e-13,
+        "maxRuntimeMs": 30000
+      },
+      "source": {
+        "species": "hole",
+        "xPdf": 239.3056640625,
+        "yPdf": 189.34942626953125,
+        "fieldVpm": 3000030.5037329714,
+        "velocityMps": 41240.487086948575,
+        "log10FieldBound": 0.046611747175937364,
+        "log10VelocityBound": 0.03524831557111963
+      },
+      "run": {
+        "id": "328a7407-c19e-4f92-ab4d-ec6c4af08863",
+        "created": "2026-11-09T12:50:19.705Z",
+        "elapsedMs": 452.2242000000042,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "a01c6a737fba7ce35a6b5f9a826e184c6be34561c3e6c1be0159887667413d86",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "328a7407-c19e-4f92-ab4d-ec6c4af08863.implementation.json",
+        "experimentalValidation": false
+      },
+      "runId": "328a7407-c19e-4f92-ab4d-ec6c4af08863",
+      "status": "computed_bulk_transport_unvalidated",
+      "velocity": {
+        "mean": 81594.49867227659,
+        "standardError": 45289.18229261511
+      },
+      "energy": {
+        "mean": 0.11791364895540435,
+        "standardError": 0.023700714050794703
+      },
+      "failures": {},
+      "graphReproduced": false
+    },
+    {
+      "species": "hole",
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "fieldVpm": 19999702.336218502,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "hole"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 6e-13,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 2e-13,
+        "maxRuntimeMs": 30000
+      },
+      "source": {
+        "species": "hole",
+        "xPdf": 260.5165710449219,
+        "yPdf": 186.17731475830078,
+        "fieldVpm": 19999702.336218502,
+        "velocityMps": 51109.32073429992,
+        "log10FieldBound": 0.046611747175937364,
+        "log10VelocityBound": 0.03524831557111963
+      },
+      "run": {
+        "id": "d9e9e5df-4d4c-497b-aa75-d032d81d1af5",
+        "created": "2026-11-09T12:50:21.943Z",
+        "elapsedMs": 2227.948900000003,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "3d1fb36745ee4d40ad579a183544b098aad6d85835b83e122d7a7cc814d94191",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "d9e9e5df-4d4c-497b-aa75-d032d81d1af5.implementation.json",
+        "experimentalValidation": false
+      },
+      "runId": "d9e9e5df-4d4c-497b-aa75-d032d81d1af5",
+      "status": "computed_bulk_transport_unvalidated",
+      "velocity": {
+        "mean": 69960.2919054827,
+        "standardError": 6007.521750625704
+      },
+      "energy": {
+        "mean": 0.3117508994492113,
+        "standardError": 0.026719140906805845
+      },
+      "failures": {},
+      "graphReproduced": false
+    },
+    {
+      "species": "hole",
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "fieldVpm": 50001631.27254722,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "hole"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 6e-13,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 2e-13,
+        "maxRuntimeMs": 30000
+      },
+      "source": {
+        "species": "hole",
+        "xPdf": 270.76190185546875,
+        "yPdf": 188.84027099609375,
+        "fieldVpm": 50001631.27254722,
+        "velocityMps": 42685.41494029034,
+        "log10FieldBound": 0.046611747175937364,
+        "log10VelocityBound": 0.03524831557111963
+      },
+      "run": {
+        "id": "96b1c0ee-22dc-41cb-9c6c-49b6f968b16f",
+        "created": "2026-11-09T12:50:30.039Z",
+        "elapsedMs": 8087.108899999999,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "9288eb170f296a4748c27a57a11c856f529de5a7f4e87df1f4a8194fc36dceb9",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "96b1c0ee-22dc-41cb-9c6c-49b6f968b16f.implementation.json",
+        "experimentalValidation": false
+      },
+      "runId": "96b1c0ee-22dc-41cb-9c6c-49b6f968b16f",
+      "status": "computed_bulk_transport_unvalidated",
+      "velocity": {
+        "mean": 16314.74663431685,
+        "standardError": 11126.10628593943
+      },
+      "energy": {
+        "mean": 0.6208445678442505,
+        "standardError": 0.08143090649917532
+      },
+      "failures": {},
+      "graphReproduced": false
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "definition": "307-plane-wave local EPM direct diagonalization and central finite difference at same [100] k; not source SOC/nonlocal Hamiltonian",
+  "derivativeHalfStepPerM": 100000.0,
+  "gammaGapEv": 1.4284147701137577,
+  "rows": [
+    {
+      "referenceEnergyEv": 0.01,
+      "rawEpmEnergyEv": 0.008685476365435818,
+      "rawEpmVelocityMps": 202850.61706292548,
+      "sourceReferenceVelocityMps": 232273.30564593663,
+      "sourceModelVelocityRelativeDifference": 0.1266727078309262,
+      "interpolationVelocityRelativeErrors": {
+        "gaas_n7": 2.590835212890335,
+        "gaas_n9": 3.684669256368281,
+        "gaas_n13": 3.191818029650957
+      }
+    },
+    {
+      "referenceEnergyEv": 0.05,
+      "rawEpmEnergyEv": 0.04433962273477654,
+      "rawEpmVelocityMps": 442451.4850896293,
+      "sourceReferenceVelocityMps": 486988.90099040425,
+      "sourceModelVelocityRelativeDifference": 0.09145468369032195,
+      "interpolationVelocityRelativeErrors": {
+        "gaas_n7": 0.6462892842557193,
+        "gaas_n9": 1.1477790931078422,
+        "gaas_n13": 0.9218217196354115
+      }
+    },
+    {
+      "referenceEnergyEv": 0.1,
+      "rawEpmEnergyEv": 0.09073330329551332,
+      "rawEpmVelocityMps": 606196.4632259666,
+      "sourceReferenceVelocityMps": 640732.5855447617,
+      "sourceModelVelocityRelativeDifference": 0.05390099254813452,
+      "interpolationVelocityRelativeErrors": {
+        "gaas_n7": 0.20159582395083264,
+        "gaas_n9": 0.5676238761488639,
+        "gaas_n13": 0.40270180628425956
+      }
+    },
+    {
+      "referenceEnergyEv": 0.2,
+      "rawEpmEnergyEv": 0.18841218727396303,
+      "rawEpmVelocityMps": 804511.7822914701,
+      "sourceReferenceVelocityMps": 801188.4814504524,
+      "sourceModelVelocityRelativeDifference": 0.004147963828687651,
+      "interpolationVelocityRelativeErrors": {
+        "gaas_n7": 0.09460227340438188,
+        "gaas_n9": 0.18119842407197706,
+        "gaas_n13": 0.0569302931875888
+      }
+    },
+    {
+      "referenceEnergyEv": 0.4,
+      "rawEpmEnergyEv": 0.3971186480484121,
+      "rawEpmVelocityMps": 1008323.7772752505,
+      "sourceReferenceVelocityMps": 937883.5666316334,
+      "sourceModelVelocityRelativeDifference": 0.07510549619352003,
+      "interpolationVelocityRelativeErrors": {
+        "gaas_n7": 0.2776098757936484,
+        "gaas_n9": 0.05755663923948717,
+        "gaas_n13": 0.15670651323133877
+      }
+    }
+  ]
+}

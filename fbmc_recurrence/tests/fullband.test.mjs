@@ -44,8 +44,21 @@ test('full-band cannot import masses or an unregistered material as a fallback',
  assert.throws(()=>runFullBand({...fullbandExamples()[0].input,injection:{kind:'pair',positionM:2e-7}}),/outside/);
 });
 test('full-band exports a probability-conserving phase kernel; projection discrepancy stays visible',()=>{
- const p={...fullbandExamples()[0].input,widthM:1e-8,injection:{kind:'pair',positionM:5e-9},kernelTraining:true,kernelSpacePoints:3,samplesPerState:1,maxKernelStates:32};
+ const p={...fullbandExamples()[0].input,widthM:1e-8,injection:{kind:'pair',positionM:5e-9},kernelTraining:true,sourceMode:'vertex_projection',kernelSpacePoints:3,samplesPerState:1,maxKernelStates:32};
  const r=compute({operation:'fullband',input:p,options:{maxIterations:2000,iterationTolerance:1e-10,residualTolerance:1e-10}});
  validateKernel(r.kernelBundle);assert.equal(r.recurrence.status,'computed_kernel_unvalidated');assert.ok(r.recurrence.diagnostics.directRelativeDifference<1e-9);assert.equal(r.comparison.validated,false);assert.notEqual(r.comparison.directMCMean,r.comparison.recurrenceM);assert.equal(r.kernelBundle.diagnostics.sourceDistributionConverged,false);
  const b=compute({operation:'fullband',input:{...p,widthM:1e-7,injection:{kind:'pair',positionM:5e-8}},options:{maxIterations:2000,iterationTolerance:1e-10,residualTolerance:1e-10}});assert.equal(b.recurrence.status,'censored_kernel');assert.equal(b.recurrence.probe,null);
+});
+test('multiple source samples average the initial kernel measure without duplicating or losing carrier mass',()=>{
+ const p={...fullbandExamples()[0].input,widthM:1e-8,injection:{kind:'pair',positionM:5e-9},kernelTraining:true,kernelSpacePoints:3,samplesPerState:1,sourceSamples:32,sourceMode:'vertex_projection',maxKernelStates:32};
+ assert.throws(()=>compute({operation:'fullband',input:p,options:{maxIterations:2000,iterationTolerance:1e-10,residualTolerance:1e-10}}),/maxKernelStates/);
+ const r=compute({operation:'fullband',input:{...p,maxKernelStates:256},options:{maxIterations:2000,iterationTolerance:1e-10,residualTolerance:1e-10}}),k=r.kernelBundle;validateKernel(k);
+ assert.equal(k.diagnostics.sourceSamples,32);assert.equal(k.diagnostics.sourceDistributionConverged,false);assert.ok(k.initial.length<=k.states.length);assert.ok(Math.abs(k.initial.reduce((s,v)=>s+v.weight,0)-2)<1e-12);
+ const table=new FullBandTable(material),energy=k.initial.reduce((sum,a)=>sum+a.weight*table.locate(k.states[a.to].band,k.states[a.to].u).energy,0);assert.ok(Math.abs(energy-.02)<1e-10);assert.equal(r.comparison.validated,false);
+});
+test('continuous source integration removes the manufactured monoenergetic source-projection bias without forcing M=1',()=>{
+ for(const sourceSamples of [1,8,32]){const p={...fullbandExamples()[0].input,widthM:1e-8,injection:{kind:'pair',positionM:5e-9},kernelTraining:true,kernelSpacePoints:3,samplesPerState:1,sourceSamples,maxKernelStates:256},r=compute({operation:'fullband',input:p,options:{maxIterations:2000,iterationTolerance:1e-10,residualTolerance:1e-10}});assert.equal(r.recurrence.status,'computed_kernel_unvalidated');assert.ok(Math.abs(r.recurrence.probe.M-1)<1e-12);assert.equal(r.kernelBundle.diagnostics.sourceMode,'continuous_first_flight');assert.equal(r.kernelBundle.states.length,2);assert.ok(r.kernelBundle.states.every(s=>s.kind==='source_distribution'));assert.equal(r.comparison.validated,false);}
+ // An explicitly isotropic boundary birth includes outward-going particles.
+ // Its source row must retain immediate back escape, not force a unit value.
+ const p={...fullbandExamples()[0].input,widthM:1e-8,injection:{kind:'electron'},boundaryBirth:'isotropic_shell',kernelTraining:true,kernelSpacePoints:3,samplesPerState:1,sourceSamples:32,maxKernelStates:256},r=compute({operation:'fullband',input:p,options:{maxIterations:2000,iterationTolerance:1e-10,residualTolerance:1e-10}});assert.ok(r.recurrence.probe);assert.ok(Math.abs(r.recurrence.probe.M-1)>.1);
 });

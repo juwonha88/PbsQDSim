@@ -1,5 +1,5 @@
-import {fullbandExamples} from './web/fullband-presets.mjs';import http from 'node:http';import {readFile} from 'node:fs/promises';import {capabilities} from './service.mjs';import {submitJob,waitJob,cancelJob,getJob} from './jobs.mjs';import {branchingExamples} from './web/branching-presets.mjs';import {parseUniqueJson} from './web/structured-inputs.mjs';
-const assets=new Map([['/','web/index.html'],['/app.mjs','web/app.mjs'],['/style.css','web/style.css'],['/structured-inputs.mjs','web/structured-inputs.mjs'],['/input-errors.mjs','web/input-errors.mjs'],['/fullband-guide','FULLBAND_GUIDE.md'],['/guide','GUIDE.md'],['/test-guide','TEST_GUIDE.md']]);
+import {fullbandExamples,firstIonizationExamples,bulkTransportExamples,bulkSweepExamples} from './web/fullband-presets.mjs';import http from 'node:http';import {readFile} from 'node:fs/promises';import {capabilities} from './service.mjs';import {submitJob,waitJob,cancelJob,getJob} from './jobs.mjs';import {branchingExamples} from './web/branching-presets.mjs';import {parseUniqueJson} from './web/structured-inputs.mjs';
+const assets=new Map([['/','web/index.html'],['/app.mjs','web/app.mjs'],['/style.css','web/style.css'],['/structured-inputs.mjs','web/structured-inputs.mjs'],['/input-errors.mjs','web/input-errors.mjs'],['/fullband-guide','FULLBAND_GUIDE.md'],['/completion-status','research/COMPLETION_RESULTS.md'],['/guide','GUIDE.md'],['/test-guide','TEST_GUIDE.md']]);
 let port=Number(process.env.PORT||0);
 const server=http.createServer(async(req,res)=>{
  res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' blob: data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'");
@@ -7,7 +7,7 @@ const server=http.createServer(async(req,res)=>{
  try{
   const u=new URL(req.url,'http://127.0.0.1');
   if(req.method==='GET'&&u.pathname==='/api/capabilities')return json(200,capabilities);
-  if(req.method==='GET'&&u.pathname==='/api/examples')return json(200,[...branchingExamples(),...fullbandExamples()]);
+  if(req.method==='GET'&&u.pathname==='/api/examples')return json(200,[...branchingExamples(),...fullbandExamples(),...firstIonizationExamples(),...bulkTransportExamples(),...bulkSweepExamples()]);
   if(req.method==='GET'&&u.pathname==='/api/health')return json(200,{app:'transport-recurrence-lab',version:capabilities.version});
   if(req.method==='POST'){
    if(req.headers.origin&&![`http://127.0.0.1:${port}`,`http://localhost:${port}`].includes(req.headers.origin))return json(403,{error:'허용되지 않은 origin'});

@@ -54,7 +54,7 @@
       "destination": "web/structured-inputs.mjs",
       "sourceSHA256": "a318bbdcee5a1f8ddcf516213190bc891788f9ea74ae405bf545797aec3debe5",
       "policy": "audited current implementation; independently retested, no legacy root code",
-      "destinationSHA256": "65cc6be80e346e293075c96646d5b48fe2ff02b090691e7d86d33d55d1e3e695",
+      "destinationSHA256": "82ac0d979c552be03566e32541396a1c8a9998d22bffa64466a2d4e49ed6d262",
       "modifiedForStandalone": true
     },
     {

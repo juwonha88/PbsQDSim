@@ -1,6 +1,36 @@
 {
   "files": [
     {
+      "file": "core/bulk-transport.mjs",
+      "sha256": "544d0fce16f09249d7922868397bec688cbbceeb07d56089d43c29a329dd9281",
+      "bytes": 7345
+    },
+    {
+      "file": "core/first-ionization.mjs",
+      "sha256": "8bb21402b89a5464135bc9d067153b439e472c9187ec3abdc03da8d1e2fd73bb",
+      "bytes": 6517
+    },
+    {
+      "file": "core/fullband-table.mjs",
+      "sha256": "fa223189e9a3aa79c2353889b6d494b7aef6d48ab4d3acd9ee74a1f0b920ca4a",
+      "bytes": 10307
+    },
+    {
+      "file": "core/fullband.mjs",
+      "sha256": "ecced8419c65d6eabee1f808a97073e527f2a51d711d6afa7f4fc0366f563533",
+      "bytes": 20513
+    },
+    {
+      "file": "core/validation-status.mjs",
+      "sha256": "ef0f13811800885d1bc331dac2d4864cb3ba4a90bef19a7e3aa96ec1c9474847",
+      "bytes": 752
+    },
+    {
+      "file": "materials/gaas_n13.json",
+      "sha256": "c05b92f768d4bf52d8668223408237417bc15daa94ce06630da65b1c4b6226e7",
+      "bytes": 216306
+    },
+    {
       "file": "materials/gaas_n7.json",
       "sha256": "9fe06f6681e775ba8f5c80b5e48f16881a9bf57a3596592e86f4b4d679d9ef33",
       "bytes": 36064
@@ -12,23 +42,18 @@
     },
     {
       "file": "scripts/build_gaas.py",
-      "sha256": "91ae316291b230aad4770c5b0bf290641274b5036eef5c9993a38b9627635438",
-      "bytes": 4906
+      "sha256": "d3e3f30a51fa8be99fec8920d9e891ab7aa1a1bb6f84a38fcec278d6cbcc2c0b",
+      "bytes": 4029
     },
     {
-      "file": "core/fullband.mjs",
-      "sha256": "216af0e3527f03645eabfea079d00adbef54d6f202fc0e90a75bb078d78c0837",
-      "bytes": 16827
-    },
-    {
-      "file": "core/fullband-table.mjs",
-      "sha256": "11ac0ad4e96a52bf40c204d32c5614c1c3f6f7b50abaff162abd28e3d3b20d54",
-      "bytes": 8443
+      "file": "scripts/epm_gaas.py",
+      "sha256": "6758ebac2bb10b4b4dbc72d1d23105d3410c31ff2facc0e88a2f46f112aa694b",
+      "bytes": 1152
     },
     {
       "file": "web/fullband-presets.mjs",
-      "sha256": "1918318d415e524870d385b7cf13bc2b6ba7eb4ac0f5cfdb0390f90b96033240",
-      "bytes": 1128
+      "sha256": "e246e2a99287e4b0eadc9b6108d6b87c01171ebff69710e4b227c185254961bd",
+      "bytes": 2937
     }
   ]
 }

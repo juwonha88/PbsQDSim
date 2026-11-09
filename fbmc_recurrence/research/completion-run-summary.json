@@ -1,0 +1,168 @@
+{
+  "old_2ps": {
+    "request": {
+      "operation": "fullband",
+      "input": {
+        "model": "fullband",
+        "materialId": "gaas_n7",
+        "widthM": 1e-7,
+        "fieldVpm": 52000000.00000001,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "boundaryBirth": "inward_flux",
+        "trials": 2,
+        "seed": 42,
+        "maxTimeS": 2e-12,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxParticles": 200,
+        "maxGeometryChecks": 40000000,
+        "daughterDivisions": 8,
+        "impactIonization": true,
+        "ionizationCarriers": "electron",
+        "phonons": true,
+        "kernelTraining": false
+      }
+    },
+    "status": "censored_fullband",
+    "elapsedMs": 34587.3388,
+    "direct": {
+      "mean": null,
+      "standardError": null,
+      "completed": 1,
+      "requested": 2
+    },
+    "geometryChecks": 5437800,
+    "failures": {
+      "time_limit": 1
+    },
+    "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b"
+  },
+  "completed_4ps": {
+    "request": {
+      "operation": "fullband",
+      "input": {
+        "model": "fullband",
+        "materialId": "gaas_n7",
+        "widthM": 1e-7,
+        "fieldVpm": 52000000.00000001,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "boundaryBirth": "inward_flux",
+        "trials": 2,
+        "seed": 42,
+        "maxTimeS": 4e-12,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxParticles": 200,
+        "maxGeometryChecks": 40000000,
+        "daughterDivisions": 8,
+        "impactIonization": true,
+        "ionizationCarriers": "electron",
+        "phonons": true,
+        "kernelTraining": false
+      }
+    },
+    "status": "computed_fullband_unvalidated",
+    "elapsedMs": 47293.3199,
+    "direct": {
+      "mean": 1.5000000000000024,
+      "standardError": 0.49999999999999933,
+      "completed": 2,
+      "requested": 2
+    },
+    "geometryChecks": 7147440,
+    "failures": {},
+    "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b"
+  },
+  "completed_8ps": {
+    "request": {
+      "operation": "fullband",
+      "input": {
+        "model": "fullband",
+        "materialId": "gaas_n7",
+        "widthM": 1e-7,
+        "fieldVpm": 52000000.00000001,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "boundaryBirth": "inward_flux",
+        "trials": 2,
+        "seed": 42,
+        "maxTimeS": 8e-12,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxParticles": 200,
+        "maxGeometryChecks": 40000000,
+        "daughterDivisions": 8,
+        "impactIonization": true,
+        "ionizationCarriers": "electron",
+        "phonons": true,
+        "kernelTraining": false
+      }
+    },
+    "status": "computed_fullband_unvalidated",
+    "elapsedMs": 46395.187399999995,
+    "direct": {
+      "mean": 1.5000000000000024,
+      "standardError": 0.49999999999999933,
+      "completed": 2,
+      "requested": 2
+    },
+    "geometryChecks": 7147440,
+    "failures": {},
+    "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b"
+  },
+  "first_II_4trials": {
+    "request": {
+      "operation": "first_ionization",
+      "input": {
+        "model": "first_ionization",
+        "materialId": "gaas_n7",
+        "widthM": 1e-7,
+        "fieldVpm": 52000000.00000001,
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 4e-12,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": true,
+        "ionizationCarriers": "electron",
+        "phonons": true,
+        "probePositionM": 0,
+        "birthConvention": "inward_flux",
+        "positionBins": 20
+      }
+    },
+    "status": "computed_first_ionization_unvalidated",
+    "elapsedMs": 52306.192599999995,
+    "summary": {
+      "requested": 4,
+      "firstII": 3,
+      "escapeLeft": 0,
+      "escapeRight": 1,
+      "censored": 0,
+      "firstIIProbability": 0.75,
+      "escapeProbability": 0.25,
+      "probabilityMassResidual": 0,
+      "uncertainty": "binwise Wilson 95%; not simultaneous bands; no model/grid uncertainty"
+    },
+    "geometryChecks": 8076936,
+    "failures": {},
+    "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b"
+  }
+}

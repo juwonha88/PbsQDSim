@@ -1,5 +1,7 @@
 # 독립 수송·재귀 연구 앱
 
+- 후속 작업 전 `research/COMPLETION_CONTRACT.md`, `COMPLETION_RESULTS.md`, `MODEL_AUDIT.md`를 읽는다. 현재 Γ 검증은 실패다. `core/validation-status.mjs`의 실패를 실행 증거 없이 성공으로 바꾸지 않는다. 확보된 자료의 미구현과 실제 미확보 자료를 구별한다.
+
 - 사용자 승인한 독립 개발 대상이다. 기존 fresh_sim을 실행하거나 import해서 동작하지 않는다.
 - 절차: 출처 확인 → 수식·단위·조건 계약 → 코어 → 독립 검산·오류 검사 → UI/HTTP/취소/독립 실행 → 쉬운 설명서 갱신.
 - 과학 근거: FBMC/ 지정 논문 및 사용자가 후속 승인한 조사 자료. 다른 재료 값을 섞거나 필수 값을 1로 자동 채우지 않는다.

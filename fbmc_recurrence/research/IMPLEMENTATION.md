@@ -1,5 +1,7 @@
 # 구현 범위와 개발 절차 이행 기록
 
+> **1.2 최신:** 완료 기준을 구현 전에 `COMPLETION_CONTRACT.md`로 고정하고, 실제 판정·원문 그림·실행 패킷을 `COMPLETION_RESULTS.md`에 모았다. Γ 격자 검증 실패, 시간/통계 미수렴을 확인했다. source 적분 편향은 수정했지만 전체 물리 모델은 미완료다. 아래 초기판의 31개/미구현 기록은 당시 기록이다. 현재 개수는 acceptance-tests.txt를 따른다.
+
 > **후속 구현:** 6번에 3D periodic E(k) full-band 연구 엔진과 직접 분기, 선택적 상태 커널→재귀를 추가했다. GaAs local-EPM/no-SOC 혼합 물성의 논문 그래프 재현은 미완료다. 최신 계약·사용법·한계는 `../FULLBAND_GUIDE.md`, 최신 자동 검사 로그는 `../artifacts/acceptance-tests.txt`를 따른다. 아래 31개 검사 및 full-band 미구현 서술은 초기 독립판의 역사 기록이다.
 
 최종 자동 검사: **31개 통과, 실패 0개, 생략 0개**. 로그는 `artifacts/acceptance-tests.txt`다. 전하 부호 상쇄로 0이 나와도 자손 수 평균이 미수렴이면 최종 전하 평균을 승인하지 않는 검사도 포함했다.

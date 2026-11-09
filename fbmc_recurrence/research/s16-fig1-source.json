@@ -1,0 +1,432 @@
+{
+  "source": "S16 Pilotto SISPAD 2020 PDF p.2 Fig.1, red FBMC cross centres; not experimental raw data",
+  "sourceSHA256": "8dd31ff173a0119314cb48b5e19b397541df8bbab026438c2dfcdbac4ccd5bec",
+  "calibrations": [
+    {
+      "species": "electron",
+      "xAt100VPerCm": 60.92417,
+      "xAt10000VPerCm": 112.46774,
+      "yAtBaseVelocity": 244.3418,
+      "baseLog10CmPerS": 6,
+      "yAtNextDecade": 187.25128,
+      "readingBoundPdfPoints": 1.2
+    },
+    {
+      "species": "hole",
+      "xAt100VPerCm": 175.53309631347656,
+      "xAt10000VPerCm": 227.0222625732422,
+      "yAtBaseVelocity": 244.3418,
+      "baseLog10CmPerS": 5,
+      "yAtNextDecade": 210.29762,
+      "readingBoundPdfPoints": 1.2
+    }
+  ],
+  "points": [
+    {
+      "species": "electron",
+      "xPdf": 68.68275833129883,
+      "yPdf": 232.28791046142578,
+      "fieldVpm": 20000.907775790547,
+      "velocityMps": 16260.59551480552,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 73.22056198120117,
+      "yPdf": 224.78465270996094,
+      "fieldVpm": 30000.336616072836,
+      "velocityMps": 22007.151428562618,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 78.93840408325195,
+      "yPdf": 212.21646118164062,
+      "fieldVpm": 50002.36506809863,
+      "velocityMps": 36534.97498487469,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 80.97914505004883,
+      "yPdf": 205.34600067138672,
+      "fieldVpm": 60003.36837800131,
+      "velocityMps": 48200.561299710935,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 86.69595718383789,
+      "yPdf": 195.78184509277344,
+      "fieldVpm": 100000.0195115435,
+      "velocityMps": 70888.90296219323,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 94.45371627807617,
+      "yPdf": 180.32361602783203,
+      "fieldVpm": 199994.29898726847,
+      "velocityMps": 132234.6468241111,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 98.99254989624023,
+      "yPdf": 174.20242309570312,
+      "fieldVpm": 300008.80511602794,
+      "velocityMps": 169263.89793172572,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 102.21126937866211,
+      "yPdf": 172.42047119140625,
+      "fieldVpm": 399969.75690423726,
+      "velocityMps": 181876.70765782718,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 104.70935440063477,
+      "yPdf": 173.28665161132812,
+      "fieldVpm": 499986.3628680515,
+      "velocityMps": 175632.55957448232,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 106.75010299682617,
+      "yPdf": 174.89582061767578,
+      "fieldVpm": 599989.3469914711,
+      "velocityMps": 164595.80304282787,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 109.9704704284668,
+      "yPdf": 179.0586700439453,
+      "fieldVpm": 800019.616732147,
+      "velocityMps": 139156.05486495997,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 111.28893661499023,
+      "yPdf": 180.7223663330078,
+      "fieldVpm": 900036.0909523524,
+      "velocityMps": 130124.9968984022,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 112.46691513061523,
+      "yPdf": 183.0785675048828,
+      "fieldVpm": 999926.3046016345,
+      "velocityMps": 118328.5141875769,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 124.76330184936523,
+      "yPdf": 192.9111099243164,
+      "fieldVpm": 2999811.162495789,
+      "velocityMps": 79590.67281343763,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 130.48031616210938,
+      "yPdf": 195.04559326171875,
+      "fieldVpm": 4999495.890212342,
+      "velocityMps": 73025.48906269057,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 134.2478485107422,
+      "yPdf": 197.2781524658203,
+      "fieldVpm": 7000264.881076226,
+      "velocityMps": 66737.33671658719,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 138.2397232055664,
+      "yPdf": 199.20484924316406,
+      "fieldVpm": 10000177.088712933,
+      "velocityMps": 61747.69748714603,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 142.77670288085938,
+      "yPdf": 202.32962036132812,
+      "fieldVpm": 14998648.909717182,
+      "velocityMps": 54436.11748541355,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 144.81744384765625,
+      "yPdf": 203.09056091308594,
+      "fieldVpm": 17998537.758691836,
+      "velocityMps": 52790.82819008728,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 145.99727630615234,
+      "yPdf": 203.65335083007812,
+      "fieldVpm": 19999412.080373578,
+      "velocityMps": 51606.05049260697,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 148.49536895751953,
+      "yPdf": 205.31976318359375,
+      "fieldVpm": 25000490.534770004,
+      "velocityMps": 48251.594857243916,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 150.5361099243164,
+      "yPdf": 205.9034194946289,
+      "fieldVpm": 30000853.782526568,
+      "velocityMps": 47129.01071924998,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 152.26123809814453,
+      "yPdf": 206.41370391845703,
+      "fieldVpm": 35000339.08293189,
+      "velocityMps": 46168.96722636222,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 153.75482940673828,
+      "yPdf": 207.00701904296875,
+      "fieldVpm": 39996940.05539586,
+      "velocityMps": 45077.27211768794,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 155.07308959960938,
+      "yPdf": 206.16461944580078,
+      "fieldVpm": 44996430.45159215,
+      "velocityMps": 46635.123806129515,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "electron",
+      "xPdf": 156.2531280517578,
+      "yPdf": 205.51519775390625,
+      "fieldVpm": 49999546.0327085,
+      "velocityMps": 47872.7562293206,
+      "log10FieldBound": 0.04656254892705335,
+      "log10VelocityBound": 0.0210192515324786
+    },
+    {
+      "species": "hole",
+      "xPdf": 201.27850341796875,
+      "yPdf": 232.17056274414062,
+      "fieldVpm": 100007.36986711078,
+      "velocityMps": 2277.786474272076,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 213.56088256835938,
+      "yPdf": 219.85997009277344,
+      "fieldVpm": 299997.7278807189,
+      "velocityMps": 5237.443954028201,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 216.77793884277344,
+      "yPdf": 214.1362075805664,
+      "fieldVpm": 400017.0262087212,
+      "velocityMps": 7713.4181960128535,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 219.27252960205078,
+      "yPdf": 210.1057586669922,
+      "fieldVpm": 500007.1005153529,
+      "velocityMps": 10130.611417852351,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 221.31143188476562,
+      "yPdf": 209.8059539794922,
+      "fieldVpm": 600030.7441252683,
+      "velocityMps": 10338.130242082376,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 225.8451156616211,
+      "yPdf": 203.96371459960938,
+      "fieldVpm": 900069.2778488261,
+      "velocityMps": 15347.921890356876,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 239.3056640625,
+      "yPdf": 189.34942626953125,
+      "fieldVpm": 3000030.5037329714,
+      "velocityMps": 41240.487086948575,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 245.01734161376953,
+      "yPdf": 186.40351104736328,
+      "fieldVpm": 5000173.363148516,
+      "velocityMps": 50333.358595462385,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 248.77950286865234,
+      "yPdf": 186.22555541992188,
+      "fieldVpm": 7000340.31336856,
+      "velocityMps": 50942.8346776007,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 252.76787567138672,
+      "yPdf": 186.19212341308594,
+      "fieldVpm": 10000921.241875416,
+      "velocityMps": 51058.1559608843,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 257.3013458251953,
+      "yPdf": 185.32525634765625,
+      "fieldVpm": 15001481.279854175,
+      "velocityMps": 54141.23134723019,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 259.3385925292969,
+      "yPdf": 185.7969512939453,
+      "fieldVpm": 17999778.7957565,
+      "velocityMps": 52441.21580447569,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 260.5165710449219,
+      "yPdf": 186.17731475830078,
+      "fieldVpm": 19999702.336218502,
+      "velocityMps": 51109.32073429992,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 263.0113525390625,
+      "yPdf": 186.996826171875,
+      "fieldVpm": 24999345.31514948,
+      "velocityMps": 48353.521849156255,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 265.05027770996094,
+      "yPdf": 186.6795196533203,
+      "fieldVpm": 30000386.922669016,
+      "velocityMps": 49402.45658508959,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 266.7735290527344,
+      "yPdf": 188.0223388671875,
+      "fieldVpm": 34999619.2016571,
+      "velocityMps": 45113.353926269265,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 268.2671203613281,
+      "yPdf": 187.232666015625,
+      "fieldVpm": 40001757.21282969,
+      "velocityMps": 47588.35001972164,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 269.58375549316406,
+      "yPdf": 188.8788604736328,
+      "fieldVpm": 45000909.31875762,
+      "velocityMps": 42574.1509620016,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    },
+    {
+      "species": "hole",
+      "xPdf": 270.76190185546875,
+      "yPdf": 188.84027099609375,
+      "fieldVpm": 50001631.27254722,
+      "velocityMps": 42685.41494029034,
+      "log10FieldBound": 0.046611747175937364,
+      "log10VelocityBound": 0.03524831557111963
+    }
+  ],
+  "comparisonEligibility": "model and convergence prerequisites still fail; matching points alone cannot pass C8"
+}

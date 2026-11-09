@@ -21,8 +21,11 @@ export function validateKernel(k){
  const mass=k.initial.reduce((s,a)=>s+a.weight,0);if(!(mass>0)||mass>2+1e-10)throw Error('kernel.initial: 총 초기 전하 수는 0 초과 2 이하여야 합니다.');
  return k;
 }
+export function validateSolverOptions(options){
+ if(!options||typeof options!=='object')throw Error('options: recurrence settings required');integer(options.maxIterations,'maxIterations',1,20000);for(const name of ['iterationTolerance','residualTolerance']){number(options[name],name,0,true);if(options[name]>=1)throw Error(name+': 1 미만이어야 합니다.');}return options;
+}
 export function solveKernel(k,options){
- validateKernel(k);integer(options.maxIterations,'maxIterations',1,20000);for(const name of ['iterationTolerance','residualTolerance']){number(options[name],name,0,true);if(options[name]>=1)throw Error(name+': 1 미만이어야 합니다.');}
+ validateKernel(k);validateSolverOptions(options);
  if(options.expectedCalibrationId&&options.expectedCalibrationId!==k.calibrationId)throw Error('expectedCalibrationId: 다른 보정 모델의 커널입니다.');
  const selected=reachable(k.rows,k.initial),index=new Map(selected.map((v,i)=>[v,i])),bad=selected.filter(i=>k.censoredProbability[i]>0);
  const base={model:'kernel_recurrence',schema:k.schema,evidence:k.evidence,materialId:k.materialId,calibrationId:k.calibrationId,fieldId:k.fieldId,boundaryId:k.boundaryId,diagnostics:{states:k.states.length,reachableStates:selected.length,censoredReachableStates:bad.length,kernelStatisticalUncertaintyIncluded:false,stateGridValidated:false},assumptions:['입력된 기대 자손 커널의 평균 전하를 계산합니다. 실제 재료의 물리 검증과 구별합니다.','잘림이 있는 도달 가능 상태는 최종 평균에서 제외하거나 재정규화하지 않습니다.','반복 번호는 분기 깊이이며 실제 시간이 아닙니다.']};

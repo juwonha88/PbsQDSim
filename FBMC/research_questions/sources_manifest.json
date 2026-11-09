@@ -257,7 +257,13 @@
     "title": "Ioffe NSM GaAs basic parameters",
     "url": "https://www.ioffe.ru/SVA/NSM/Semicond/GaAs/basic.html",
     "accessed": "2026-11-09",
-    "adoptedValues": {"latticeConstantM": 5.65325e-10, "densityKgM3": 5320, "epsilonStatic": 12.9, "epsilonHigh": 10.89, "phononEnergyEv": 0.035},
+    "adoptedValues": {
+      "latticeConstantM": 5.65325e-10,
+      "densityKgM3": 5320,
+      "epsilonStatic": 12.9,
+      "epsilonHigh": 10.89,
+      "phononEnergyEv": 0.035
+    },
     "accessStatus": "Web text/index inspected. Local HTML download failed TLS; no archived HTML claimed."
   },
   {
@@ -265,7 +271,44 @@
     "title": "Ioffe NSM AlGaAs mechanical properties, x=0 GaAs",
     "url": "https://www.ioffe.ru/SVA/NSM/Semicond/AlGaAs/mechanic.html",
     "accessed": "2026-11-09",
-    "adoptedValues": {"soundVelocityMps_100_longitudinal": 4730},
+    "adoptedValues": {
+      "soundVelocityMps_100_longitudinal": 4730
+    },
     "accessStatus": "Web text/index inspected; x=0 longitudinal [100] value."
+  },
+  {
+    "id": "S22",
+    "title": "Full-Band Monte Carlo Simulation of Single Photon Avalanche Diodes",
+    "url": "https://iis-people.ee.ethz.ch/~schenk/theses/dolgos.pdf",
+    "doi": null,
+    "file": "sources/S22_Dolgos_thesis.pdf",
+    "accessed": "2026-11-09",
+    "sha256": "f5f7e46ae7f66a8e6b939ba202cf809b536465d93f7eb7dab268e5d10bd7007a",
+    "bytes": 60312984,
+    "reviewScope": "PDF pp.37,92-95,132,145: ESEP/nonlocal/SOC provenance; low Gamma treatment; Table B.1; distinct calibration sets. Reference/audit only, not a silently adopted transport model.",
+    "adoptedIntoMaterialDefaults": false
+  },
+  {
+    "id": "S23",
+    "title": "Design, characterization and simulation of avalanche photodiodes",
+    "url": "https://lab.semi.ac.cn/library/upload/files/2020/7/1310117363.pdf",
+    "doi": "10.3929/ethz-a-006445001",
+    "file": "sources/S23_Meier_thesis.pdf",
+    "accessed": "2026-11-09",
+    "sha256": "d0895eac0567fd14e3008da0b4742dce534673dc263ffba7d54299873f54f82b",
+    "bytes": 21755358,
+    "reviewScope": "203-page primary thesis mirror. Nonparabolic transport/scattering reference; hybrid full-band seam not reconstructed. Initial guessed ETH URL returned404; actual mirror downloaded.",
+    "adoptedIntoMaterialDefaults": false
+  },
+  {
+    "id": "S24",
+    "title": "Nonlocal pseudopotential calculations for the electronic structure of eleven diamond and zinc-blende semiconductors",
+    "doi": "10.1103/PhysRevB.14.556",
+    "url": "https://doi.org/10.1103/PhysRevB.14.556",
+    "accessed": "2026-11-09",
+    "localPdf": false,
+    "fulltextAttempt": "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevB.14.556/fulltext",
+    "fulltextStatus": "HTTP 401 Unauthorized; no bypass attempted",
+    "adoptedIntoMaterialDefaults": false
   }
 ]

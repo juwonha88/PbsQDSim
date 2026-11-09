@@ -1,0 +1,186 @@
+{
+  "reference": "S22 Dolgos thesis PDF p.132 Table B.1 and Eqs.B26-B28: Gamma mass .063 m0, nonparabolicity 1.16 eV^-1",
+  "definition": "same physical [100] k evaluated in three local-EPM tables vs source analytic Gamma; differences include model and mesh error",
+  "threshold": 0.01,
+  "gridPassed": false,
+  "sourceAgreementPassed": false,
+  "rows": [
+    {
+      "materialId": "gaas_n7",
+      "referenceEnergyEv": 0.01,
+      "kPerM": 129334151.15318182,
+      "referenceVelocityMps": 232273.30564593663,
+      "tableEnergyEv": 0.06200843815595841,
+      "tableVelocityMps": 728403.1387060859,
+      "energyRelativeDifference": 5.200843815595841,
+      "velocityRelativeDifference": 2.135974393098876
+    },
+    {
+      "materialId": "gaas_n7",
+      "referenceEnergyEv": 0.05,
+      "kPerM": 295758096.6971842,
+      "referenceVelocityMps": 486988.90099040425,
+      "tableEnergyEv": 0.14179934290093463,
+      "tableVelocityMps": 728403.1387060859,
+      "energyRelativeDifference": 1.8359868580186922,
+      "velocityRelativeDifference": 0.49572841850134597
+    },
+    {
+      "materialId": "gaas_n7",
+      "referenceEnergyEv": 0.1,
+      "kPerM": 429576884.5588743,
+      "referenceVelocityMps": 640732.5855447617,
+      "tableEnergyEv": 0.2059579116721399,
+      "tableVelocityMps": 728403.1387060859,
+      "energyRelativeDifference": 1.0595791167213986,
+      "velocityRelativeDifference": 0.1368286163981891
+    },
+    {
+      "materialId": "gaas_n7",
+      "referenceEnergyEv": 0.2,
+      "kPerM": 638306340.5515587,
+      "referenceVelocityMps": 801188.4814504524,
+      "tableEnergyEv": 0.3060319249767894,
+      "tableVelocityMps": 728403.1387060859,
+      "energyRelativeDifference": 0.5301596248839469,
+      "velocityRelativeDifference": 0.0908467163838872
+    },
+    {
+      "materialId": "gaas_n7",
+      "referenceEnergyEv": 0.4,
+      "kPerM": 984032269.9746526,
+      "referenceVelocityMps": 937883.5666316334,
+      "tableEnergyEv": 0.47178802823641747,
+      "tableVelocityMps": 728403.1387060859,
+      "energyRelativeDifference": 0.1794700705910437,
+      "velocityRelativeDifference": 0.22335440706983178
+    },
+    {
+      "materialId": "gaas_n9",
+      "referenceEnergyEv": 0.01,
+      "kPerM": 129334151.15318182,
+      "referenceVelocityMps": 232273.30564593663,
+      "tableEnergyEv": 0.08089734188353633,
+      "tableVelocityMps": 950288.049390022,
+      "energyRelativeDifference": 7.089734188353633,
+      "velocityRelativeDifference": 3.0912495163718186
+    },
+    {
+      "materialId": "gaas_n9",
+      "referenceEnergyEv": 0.05,
+      "kPerM": 295758096.6971842,
+      "referenceVelocityMps": 486988.90099040425,
+      "tableEnergyEv": 0.18499401472854995,
+      "tableVelocityMps": 950288.049390022,
+      "energyRelativeDifference": 2.699880294570999,
+      "velocityRelativeDifference": 0.9513546355109779
+    },
+    {
+      "materialId": "gaas_n9",
+      "referenceEnergyEv": 0.1,
+      "kPerM": 429576884.5588743,
+      "referenceVelocityMps": 640732.5855447617,
+      "tableEnergyEv": 0.2686964563154272,
+      "tableVelocityMps": 950288.049390022,
+      "energyRelativeDifference": 1.6869645631542718,
+      "velocityRelativeDifference": 0.48312739328228615
+    },
+    {
+      "materialId": "gaas_n9",
+      "referenceEnergyEv": 0.2,
+      "kPerM": 638306340.5515587,
+      "referenceVelocityMps": 801188.4814504524,
+      "tableEnergyEv": 0.39925484334659544,
+      "tableVelocityMps": 950288.049390022,
+      "energyRelativeDifference": 0.9962742167329772,
+      "velocityRelativeDifference": 0.1860979924095305
+    },
+    {
+      "materialId": "gaas_n9",
+      "referenceEnergyEv": 0.4,
+      "kPerM": 984032269.9746526,
+      "referenceVelocityMps": 937883.5666316334,
+      "tableEnergyEv": 0.615503285549755,
+      "tableVelocityMps": 950288.049390022,
+      "energyRelativeDifference": 0.5387582138743874,
+      "velocityRelativeDifference": 0.013226037004719693
+    },
+    {
+      "materialId": "gaas_n13",
+      "referenceEnergyEv": 0.01,
+      "kPerM": 129334151.15318182,
+      "referenceVelocityMps": 232273.30564593663,
+      "tableEnergyEv": 0.07238652671098807,
+      "tableVelocityMps": 850312.873930193,
+      "energyRelativeDifference": 6.238652671098807,
+      "velocityRelativeDifference": 2.6608290891005724
+    },
+    {
+      "materialId": "gaas_n13",
+      "referenceEnergyEv": 0.05,
+      "kPerM": 295758096.6971842,
+      "referenceVelocityMps": 486988.90099040425,
+      "tableEnergyEv": 0.16553169581022184,
+      "tableVelocityMps": 850312.873930193,
+      "energyRelativeDifference": 2.3106339162044365,
+      "velocityRelativeDifference": 0.7460621221569643
+    },
+    {
+      "materialId": "gaas_n13",
+      "referenceEnergyEv": 0.1,
+      "kPerM": 429576884.5588743,
+      "referenceVelocityMps": 640732.5855447617,
+      "tableEnergyEv": 0.24042821135242712,
+      "tableVelocityMps": 850312.873930193,
+      "energyRelativeDifference": 1.4042821135242711,
+      "velocityRelativeDifference": 0.32709478667647685
+    },
+    {
+      "materialId": "gaas_n13",
+      "referenceEnergyEv": 0.2,
+      "kPerM": 638306340.5515587,
+      "referenceVelocityMps": 801188.4814504524,
+      "tableEnergyEv": 0.3572511866212649,
+      "tableVelocityMps": 850312.873930193,
+      "energyRelativeDifference": 0.7862559331063246,
+      "velocityRelativeDifference": 0.061314401813175046
+    },
+    {
+      "materialId": "gaas_n13",
+      "referenceEnergyEv": 0.4,
+      "kPerM": 984032269.9746526,
+      "referenceVelocityMps": 937883.5666316334,
+      "tableEnergyEv": 0.5507491838766501,
+      "tableVelocityMps": 850312.873930193,
+      "energyRelativeDifference": 0.37687295969162515,
+      "velocityRelativeDifference": 0.09337053747081492
+    }
+  ],
+  "comparisons": [
+    {
+      "energyEv": 0.01,
+      "n7To9": 0.3046182792101719,
+      "n9To13": 0.10520512756527012
+    },
+    {
+      "energyEv": 0.05,
+      "n7To9": 0.3046182792101719,
+      "n9To13": 0.10520512756527012
+    },
+    {
+      "energyEv": 0.1,
+      "n7To9": 0.3046182792101719,
+      "n9To13": 0.10520512756527012
+    },
+    {
+      "energyEv": 0.2,
+      "n7To9": 0.3046182792101719,
+      "n9To13": 0.10520512756527012
+    },
+    {
+      "energyEv": 0.4,
+      "n7To9": 0.3046182792101719,
+      "n9To13": 0.10520512756527012
+    }
+  ]
+}

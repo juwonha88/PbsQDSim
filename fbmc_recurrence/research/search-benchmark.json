@@ -1,0 +1,74 @@
+{
+  "runs": [
+    {
+      "mode": "full_scan",
+      "repetition": 0,
+      "buildMs": 32.7611,
+      "queryMs": 315.5663,
+      "candidateChecks": 362880,
+      "fullScanEquivalentChecks": 362880,
+      "checksum": 2.3732392121122263e+29
+    },
+    {
+      "mode": "indexed",
+      "repetition": 0,
+      "buildMs": 72.20179999999999,
+      "queryMs": 154.34360000000004,
+      "candidateChecks": 17328,
+      "fullScanEquivalentChecks": 362880,
+      "checksum": 2.3732392121122263e+29
+    },
+    {
+      "mode": "indexed",
+      "repetition": 1,
+      "buildMs": 65.58699999999999,
+      "queryMs": 113.6268,
+      "candidateChecks": 17328,
+      "fullScanEquivalentChecks": 362880,
+      "checksum": 2.3732392121122263e+29
+    },
+    {
+      "mode": "full_scan",
+      "repetition": 1,
+      "buildMs": 17.200199999999995,
+      "queryMs": 130.25160000000005,
+      "candidateChecks": 362880,
+      "fullScanEquivalentChecks": 362880,
+      "checksum": 2.3732392121122263e+29
+    },
+    {
+      "mode": "full_scan",
+      "repetition": 2,
+      "buildMs": 12.317800000000034,
+      "queryMs": 236.24459999999988,
+      "candidateChecks": 362880,
+      "fullScanEquivalentChecks": 362880,
+      "checksum": 2.3732392121122263e+29
+    },
+    {
+      "mode": "indexed",
+      "repetition": 2,
+      "buildMs": 79.54239999999982,
+      "queryMs": 110.27410000000009,
+      "candidateChecks": 17328,
+      "fullScanEquivalentChecks": 362880,
+      "checksum": 2.3732392121122263e+29
+    }
+  ],
+  "summary": [
+    {
+      "mode": "full_scan",
+      "medianQueryMs": 236.24459999999988,
+      "medianBuildMs": 17.200199999999995,
+      "candidateChecks": 362880
+    },
+    {
+      "mode": "indexed",
+      "medianQueryMs": 113.6268,
+      "medianBuildMs": 72.20179999999999,
+      "candidateChecks": 17328
+    }
+  ],
+  "allChecksumsEqual": true,
+  "scope": "Same 40 surface requests; excludes full device completion and physical validation. Timing is machine-specific."
+}
