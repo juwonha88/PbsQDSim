@@ -1,5 +1,7 @@
 # fresh_sim 인수인계 — GitHub 작업자용
 
+> **FBMC 문서 안내:** 독립 앱의 현재 사용·개념 설명은 [GUIDE](fbmc_recurrence/GUIDE.md)(8개 탭 전체), 직접 검사는 [TEST_GUIDE](fbmc_recurrence/TEST_GUIDE.md), 현재 물리 검증 판정은 [COMPLETION_RESULTS](fbmc_recurrence/research/COMPLETION_RESULTS.md), 수송 계산 상세는 [FULLBAND_GUIDE](fbmc_recurrence/FULLBAND_GUIDE.md)다. [README](fbmc_recurrence/README.md)에 문서별 역할이 있다. 아래 시점별 기록은 개발 이력이며 현재 기능·검증 상태의 안내로 사용하지 않는다.
+
 > **최신 1.2 검증 결과:** `fbmc_recurrence/research/COMPLETION_RESULTS.md`가 단일 진입점이다. 구현 전에 C1~C9 조건을 고정했다. 7번 첫 II 공간 계수·8번 bulk 및 전계 스캔, source 첫 비행 적분, 실패 행/CSV 보존을 추가했다. **N7/9/13 Γ 격자 속도 검증 실패를 실제로 확인했으며 전체 완료가 아니다.** 원문 SOC/nonlocal/저에너지 연결·일반 자손 투영·논문 재현은 남아 있다. S22·S23 원문과 수치/그림/실행 패킷을 추가했다. 아래 시점별 기록보다 최신 판정이 우선한다.
 
 > **2026-11-09 full-band 후속 구현:** 독립 앱 `fbmc_recurrence/start.cmd`의 **6번**에 3D E(k) local-EPM 수송·포논 산란·II 직접 분기·선택적 커널 재귀를 추가했다. `FULLBAND_GUIDE.md`가 최신 계산 설명이다. GaAs no-SOC 혼합 물성의 수치/기전 검사이며 **논문 그래프 재현 및 PbS 검증은 미완료**다. `FBMC/` 근거·계획도 이제 Git 범위에 포함하며 새 논문은 `FBMC/research_questions/sources/S18_Dolgos_2012_random_k.pdf`에 있다. 아래의 full-band 미구현·FBMC Git 제외 설명은 이전 시점 기록이다. ZIP은 만들지 않았다.
