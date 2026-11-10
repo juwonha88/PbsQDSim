@@ -1,0 +1,26 @@
+{
+  "reviewDate": "2026-11-10",
+  "natureDOI": "10.1038/s41565-024-01831-x",
+  "originalFiles": [
+    {
+      "path": "검증용 논문과 데이터/avalanch effect, pbs qd, nature elec (2).pdf",
+      "sha256": "1e763da450af0dd95464c4c4a03c568a3eec74b76217938ed9355b0612d42d10",
+      "bytes": 3243674
+    },
+    {
+      "path": "검증용 논문과 데이터/어발란치 (2).pdf",
+      "sha256": "96c45eb31e6530190d192e55d848a16f0cd0f92492a3b3f63f4bbbda5d2558c2",
+      "bytes": 2215171
+    }
+  ],
+  "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+  "implementationArchive": "../completion-implementation.json",
+  "sourcePagesRendered": [
+    9,
+    10,
+    33,
+    35,
+    36
+  ],
+  "scenarioCriteria": "All eight laws converged at requested 201-to-401 refinement; II-off mean equals 1. No material-validation claim."
+}

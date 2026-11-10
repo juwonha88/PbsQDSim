@@ -18,6 +18,7 @@
 | [FULLBAND_GUIDE](FULLBAND_GUIDE.md) | 6~8번의 밴드·산란·분기·관측량 계산 상세 | 계산 과정을 더 알고 싶은 사람 |
 | [MODEL_AUDIT](research/MODEL_AUDIT.md) | 논문과 구현의 수식·물성·가정 차이 | 과학적 근거를 검토하는 사람 |
 | [COMPLETION_CONTRACT](research/COMPLETION_CONTRACT.md) | 구현 전 고정한 C1~C9 완성 기준 | 검증 기준을 검토하는 사람 |
+| [혼합막 자료 요청·적용 판정](research/material_requirements/README.md) | FPA-S/PbS:P3HT:N2200의 필요 물성·측정법·네이처 논문 입력 부족·명시적 가정 시연 | 실험 담당자와 실제 재료 적용을 준비하는 사람 |
 | [IMPLEMENTATION](research/IMPLEMENTATION.md) | 개발 단계의 기록과 당시 검증 범위 | 개발 이력이 필요한 사람. 현재 판정은 COMPLETION_RESULTS 우선 |
 
 자동 테스트의 최신 실행 결과는 [검사 로그](artifacts/acceptance-tests.txt)에서 확인합니다. 로그의 통과 개수와 물리 모델 검증 판정은 서로 다릅니다. 연구 기록·원문·수치 증거는 보존하며 일반 사용 설명서와 구분합니다.

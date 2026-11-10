@@ -1,0 +1,780 @@
+{
+  "classification": "ASSUMPTION_ONLY_NOT_MATERIAL_VALIDATION",
+  "law": {
+    "electron": {
+      "A": 2000000,
+      "Ecrit": 40000000,
+      "exponent": 1.5,
+      "thresholdEv": 1.2
+    },
+    "hole": {
+      "A": 200000,
+      "Ecrit": 40000000,
+      "exponent": 1.5,
+      "thresholdEv": 1.2
+    }
+  },
+  "rows": [
+    {
+      "widthM": 4e-7,
+      "fieldVpm": 10000000,
+      "activeLayerVoltageV": 4,
+      "status": "converged",
+      "M": 1.0000723247830186,
+      "request": {
+        "operation": "recurrence",
+        "input": {
+          "model": "branching",
+          "backend": "law",
+          "fieldProfile": [
+            {
+              "x": 0,
+              "field": 10000000
+            },
+            {
+              "x": 4e-7,
+              "field": 10000000
+            }
+          ],
+          "electron": {
+            "A": 2000000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "hole": {
+            "A": 200000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "injection": {
+            "kind": "generation"
+          },
+          "generationProfile": [
+            {
+              "x": 0,
+              "weight": 1
+            },
+            {
+              "x": 4e-7,
+              "weight": 1
+            }
+          ],
+          "gridPoints": 201,
+          "refine": true,
+          "relativeTolerance": 0.001,
+          "maxIterations": 2000,
+          "iterationTolerance": 1e-10,
+          "residualTolerance": 1e-10,
+          "provenance": "ASSUMED pedagogical effective law, 2026-11-10. NOT measured PbS/FPA-S/P3HT/N2200 constants. NOT Nature paper reproduction. Uniform internal generation and complete collection; no trapping/hopping/contact/thermal dynamics."
+        }
+      },
+      "diagnostics": {
+        "residual": 2.686738637830488e-14,
+        "absoluteResidual": 2.6867397195928788e-14,
+        "normalizationError": 5.551115123125783e-15,
+        "minPivot": 0.9999999999874614,
+        "gridPoints": 401,
+        "coarseGridPoints": 201,
+        "refinementStatus": "passed",
+        "relativeGridChange": 8.881450474537835e-15,
+        "relativeTolerance": 0.001,
+        "residualTolerance": 1e-10,
+        "residualOK": true,
+        "iterationStatus": "converged",
+        "iterations": 3,
+        "iterationRelativeChange": 8.261396310822142e-13,
+        "iterationResidual": 2.220428467380612e-16,
+        "directRelativeDifference": 2.708943089382806e-14
+      },
+      "run": {
+        "id": "75f2f8f7-3c3f-4b8d-959b-c9a86078c789",
+        "created": "2026-11-10T13:42:36.232Z",
+        "elapsedMs": 390.5073,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "f62f088183e6682146de598ceb5c3d8b67c12da6076f74ce173f2c0d4d90911e",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "75f2f8f7-3c3f-4b8d-959b-c9a86078c789.implementation.json",
+        "experimentalValidation": false
+      }
+    },
+    {
+      "widthM": 4e-7,
+      "fieldVpm": 20000000,
+      "activeLayerVoltageV": 8,
+      "status": "converged",
+      "M": 1.01890954212216,
+      "request": {
+        "operation": "recurrence",
+        "input": {
+          "model": "branching",
+          "backend": "law",
+          "fieldProfile": [
+            {
+              "x": 0,
+              "field": 20000000
+            },
+            {
+              "x": 4e-7,
+              "field": 20000000
+            }
+          ],
+          "electron": {
+            "A": 2000000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "hole": {
+            "A": 200000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "injection": {
+            "kind": "generation"
+          },
+          "generationProfile": [
+            {
+              "x": 0,
+              "weight": 1
+            },
+            {
+              "x": 4e-7,
+              "weight": 1
+            }
+          ],
+          "gridPoints": 201,
+          "refine": true,
+          "relativeTolerance": 0.001,
+          "maxIterations": 2000,
+          "iterationTolerance": 1e-10,
+          "residualTolerance": 1e-10,
+          "provenance": "ASSUMED pedagogical effective law, 2026-11-10. NOT measured PbS/FPA-S/P3HT/N2200 constants. NOT Nature paper reproduction. Uniform internal generation and complete collection; no trapping/hopping/contact/thermal dynamics."
+        }
+      },
+      "diagnostics": {
+        "residual": 5.730892448733737e-15,
+        "absoluteResidual": 5.773159728050814e-15,
+        "normalizationError": 8.881784197001252e-15,
+        "minPivot": 0.999999522915462,
+        "gridPoints": 401,
+        "coarseGridPoints": 201,
+        "refinementStatus": "passed",
+        "relativeGridChange": 1.3261532873629548e-9,
+        "relativeTolerance": 0.001,
+        "residualTolerance": 1e-10,
+        "residualOK": true,
+        "iterationStatus": "converged",
+        "iterations": 6,
+        "iterationRelativeChange": 9.614986768822862e-11,
+        "iterationResidual": 1.4048200357669232e-12,
+        "directRelativeDifference": 1.4259744895198595e-12
+      },
+      "run": {
+        "id": "375a7ed9-4f1d-4d2c-846e-9647f01d6f2b",
+        "created": "2026-11-10T13:42:36.887Z",
+        "elapsedMs": 640.4601,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "efc7ae87b868c14b7297c3e0207783f96e7af25f1b0f7d48000750f41bc6d36b",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "375a7ed9-4f1d-4d2c-846e-9647f01d6f2b.implementation.json",
+        "experimentalValidation": false
+      }
+    },
+    {
+      "widthM": 4e-7,
+      "fieldVpm": 30000000,
+      "activeLayerVoltageV": 12,
+      "status": "converged",
+      "M": 1.0794467330378206,
+      "request": {
+        "operation": "recurrence",
+        "input": {
+          "model": "branching",
+          "backend": "law",
+          "fieldProfile": [
+            {
+              "x": 0,
+              "field": 30000000
+            },
+            {
+              "x": 4e-7,
+              "field": 30000000
+            }
+          ],
+          "electron": {
+            "A": 2000000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "hole": {
+            "A": 200000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "injection": {
+            "kind": "generation"
+          },
+          "generationProfile": [
+            {
+              "x": 0,
+              "weight": 1
+            },
+            {
+              "x": 4e-7,
+              "weight": 1
+            }
+          ],
+          "gridPoints": 201,
+          "refine": true,
+          "relativeTolerance": 0.001,
+          "maxIterations": 2000,
+          "iterationTolerance": 1e-10,
+          "residualTolerance": 1e-10,
+          "provenance": "ASSUMED pedagogical effective law, 2026-11-10. NOT measured PbS/FPA-S/P3HT/N2200 constants. NOT Nature paper reproduction. Uniform internal generation and complete collection; no trapping/hopping/contact/thermal dynamics."
+        }
+      },
+      "diagnostics": {
+        "residual": 5.200450329859315e-15,
+        "absoluteResidual": 5.329070518200751e-15,
+        "normalizationError": 1.6653345369377348e-14,
+        "minPivot": 0.9999930655721514,
+        "gridPoints": 401,
+        "coarseGridPoints": 201,
+        "refinementStatus": "passed",
+        "relativeGridChange": 2.505534693910766e-8,
+        "relativeTolerance": 0.001,
+        "residualTolerance": 1e-10,
+        "residualOK": true,
+        "iterationStatus": "converged",
+        "iterations": 10,
+        "iterationRelativeChange": 7.747721681201801e-12,
+        "iterationResidual": 4.956545187230775e-13,
+        "directRelativeDifference": 5.299935441835033e-13
+      },
+      "run": {
+        "id": "63f05168-89b2-4d5c-80c9-18dee478ba76",
+        "created": "2026-11-10T13:42:37.323Z",
+        "elapsedMs": 426.6998000000001,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "fc72e4a4f50a5ab901b79c04bf62db8f470a56b277705a7cce40da7b61179cbd",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "63f05168-89b2-4d5c-80c9-18dee478ba76.implementation.json",
+        "experimentalValidation": false
+      }
+    },
+    {
+      "widthM": 4e-7,
+      "fieldVpm": 40000000,
+      "activeLayerVoltageV": 16,
+      "status": "converged",
+      "M": 1.1503364473844444,
+      "request": {
+        "operation": "recurrence",
+        "input": {
+          "model": "branching",
+          "backend": "law",
+          "fieldProfile": [
+            {
+              "x": 0,
+              "field": 40000000
+            },
+            {
+              "x": 4e-7,
+              "field": 40000000
+            }
+          ],
+          "electron": {
+            "A": 2000000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "hole": {
+            "A": 200000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "injection": {
+            "kind": "generation"
+          },
+          "generationProfile": [
+            {
+              "x": 0,
+              "weight": 1
+            },
+            {
+              "x": 4e-7,
+              "weight": 1
+            }
+          ],
+          "gridPoints": 201,
+          "refine": true,
+          "relativeTolerance": 0.001,
+          "maxIterations": 2000,
+          "iterationTolerance": 1e-10,
+          "residualTolerance": 1e-10,
+          "provenance": "ASSUMED pedagogical effective law, 2026-11-10. NOT measured PbS/FPA-S/P3HT/N2200 constants. NOT Nature paper reproduction. Uniform internal generation and complete collection; no trapping/hopping/contact/thermal dynamics."
+        }
+      },
+      "diagnostics": {
+        "residual": 6.6076938560791254e-15,
+        "absoluteResidual": 6.8833827526759706e-15,
+        "normalizationError": 1.84297022087776e-14,
+        "minPivot": 0.9999778346438658,
+        "gridPoints": 401,
+        "coarseGridPoints": 201,
+        "refinementStatus": "passed",
+        "relativeGridChange": 9.11250750355958e-8,
+        "relativeTolerance": 0.001,
+        "residualTolerance": 1e-10,
+        "residualOK": true,
+        "iterationStatus": "converged",
+        "iterations": 12,
+        "iterationRelativeChange": 4.0190341033329397e-11,
+        "iterationResidual": 4.73997697565127e-12,
+        "directRelativeDifference": 5.373778979710993e-12
+      },
+      "run": {
+        "id": "85dd8028-5111-4d45-a2f0-3f20efde35ce",
+        "created": "2026-11-10T13:42:37.793Z",
+        "elapsedMs": 452.0036,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "f9b15aa014cc97dcdda795c7b163acb61cba236be8b7d21031b69a1d43fe6220",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "85dd8028-5111-4d45-a2f0-3f20efde35ce.implementation.json",
+        "experimentalValidation": false
+      }
+    },
+    {
+      "widthM": 8e-7,
+      "fieldVpm": 10000000,
+      "activeLayerVoltageV": 8,
+      "status": "converged",
+      "M": 1.000213302421141,
+      "request": {
+        "operation": "recurrence",
+        "input": {
+          "model": "branching",
+          "backend": "law",
+          "fieldProfile": [
+            {
+              "x": 0,
+              "field": 10000000
+            },
+            {
+              "x": 8e-7,
+              "field": 10000000
+            }
+          ],
+          "electron": {
+            "A": 2000000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "hole": {
+            "A": 200000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "injection": {
+            "kind": "generation"
+          },
+          "generationProfile": [
+            {
+              "x": 0,
+              "weight": 1
+            },
+            {
+              "x": 8e-7,
+              "weight": 1
+            }
+          ],
+          "gridPoints": 201,
+          "refine": true,
+          "relativeTolerance": 0.001,
+          "maxIterations": 2000,
+          "iterationTolerance": 1e-10,
+          "residualTolerance": 1e-10,
+          "provenance": "ASSUMED pedagogical effective law, 2026-11-10. NOT measured PbS/FPA-S/P3HT/N2200 constants. NOT Nature paper reproduction. Uniform internal generation and complete collection; no trapping/hopping/contact/thermal dynamics."
+        }
+      },
+      "diagnostics": {
+        "residual": 7.549510486502432e-15,
+        "absoluteResidual": 7.549516567451064e-15,
+        "normalizationError": 1.0547118733938987e-14,
+        "minPivot": 0.9999999999390028,
+        "gridPoints": 401,
+        "coarseGridPoints": 201,
+        "refinementStatus": "passed",
+        "relativeGridChange": 1.7693181014176984e-13,
+        "relativeTolerance": 0.001,
+        "residualTolerance": 1e-10,
+        "residualOK": true,
+        "iterationStatus": "converged",
+        "iterations": 3,
+        "iterationRelativeChange": 5.027209604413377e-11,
+        "iterationResidual": 7.098987267308439e-15,
+        "directRelativeDifference": 7.764517323618545e-15
+      },
+      "run": {
+        "id": "be42e1e1-e719-4170-8d0c-fab559d71018",
+        "created": "2026-11-10T13:42:38.195Z",
+        "elapsedMs": 388.4447,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "b516b99f17849551cba0bf56d9722d8ad4c9c393cfaf57017b6ff372b8c0a5ee",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "be42e1e1-e719-4170-8d0c-fab559d71018.implementation.json",
+        "experimentalValidation": false
+      }
+    },
+    {
+      "widthM": 8e-7,
+      "fieldVpm": 20000000,
+      "activeLayerVoltageV": 16,
+      "status": "converged",
+      "M": 1.045661268345307,
+      "request": {
+        "operation": "recurrence",
+        "input": {
+          "model": "branching",
+          "backend": "law",
+          "fieldProfile": [
+            {
+              "x": 0,
+              "field": 20000000
+            },
+            {
+              "x": 8e-7,
+              "field": 20000000
+            }
+          ],
+          "electron": {
+            "A": 2000000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "hole": {
+            "A": 200000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "injection": {
+            "kind": "generation"
+          },
+          "generationProfile": [
+            {
+              "x": 0,
+              "weight": 1
+            },
+            {
+              "x": 8e-7,
+              "weight": 1
+            }
+          ],
+          "gridPoints": 201,
+          "refine": true,
+          "relativeTolerance": 0.001,
+          "maxIterations": 2000,
+          "iterationTolerance": 1e-10,
+          "residualTolerance": 1e-10,
+          "provenance": "ASSUMED pedagogical effective law, 2026-11-10. NOT measured PbS/FPA-S/P3HT/N2200 constants. NOT Nature paper reproduction. Uniform internal generation and complete collection; no trapping/hopping/contact/thermal dynamics."
+        }
+      },
+      "diagnostics": {
+        "residual": 7.460320713720518e-15,
+        "absoluteResidual": 7.549516567451064e-15,
+        "normalizationError": 9.992007221626409e-15,
+        "minPivot": 0.9999978692291884,
+        "gridPoints": 401,
+        "coarseGridPoints": 201,
+        "refinementStatus": "passed",
+        "relativeGridChange": 8.702674237046294e-9,
+        "relativeTolerance": 0.001,
+        "residualTolerance": 1e-10,
+        "residualOK": true,
+        "iterationStatus": "converged",
+        "iterations": 8,
+        "iterationRelativeChange": 4.159492191899061e-11,
+        "iterationResidual": 1.6094140593683677e-12,
+        "directRelativeDifference": 1.6735199108133667e-12
+      },
+      "run": {
+        "id": "33635878-2106-4965-a085-406f882f2b1c",
+        "created": "2026-11-10T13:42:38.615Z",
+        "elapsedMs": 404.49670000000015,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "ac472079b38f4d2c523f84bf60b5c7f30400699afee00964071e96323ec780e6",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "33635878-2106-4965-a085-406f882f2b1c.implementation.json",
+        "experimentalValidation": false
+      }
+    },
+    {
+      "widthM": 8e-7,
+      "fieldVpm": 30000000,
+      "activeLayerVoltageV": 24,
+      "status": "converged",
+      "M": 1.1910737826265498,
+      "request": {
+        "operation": "recurrence",
+        "input": {
+          "model": "branching",
+          "backend": "law",
+          "fieldProfile": [
+            {
+              "x": 0,
+              "field": 30000000
+            },
+            {
+              "x": 8e-7,
+              "field": 30000000
+            }
+          ],
+          "electron": {
+            "A": 2000000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "hole": {
+            "A": 200000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "injection": {
+            "kind": "generation"
+          },
+          "generationProfile": [
+            {
+              "x": 0,
+              "weight": 1
+            },
+            {
+              "x": 8e-7,
+              "weight": 1
+            }
+          ],
+          "gridPoints": 201,
+          "refine": true,
+          "relativeTolerance": 0.001,
+          "maxIterations": 2000,
+          "iterationTolerance": 1e-10,
+          "residualTolerance": 1e-10,
+          "provenance": "ASSUMED pedagogical effective law, 2026-11-10. NOT measured PbS/FPA-S/P3HT/N2200 constants. NOT Nature paper reproduction. Uniform internal generation and complete collection; no trapping/hopping/contact/thermal dynamics."
+        }
+      },
+      "diagnostics": {
+        "residual": 6.275349129595228e-15,
+        "absoluteResidual": 6.661338147750939e-15,
+        "normalizationError": 6.8833827526759706e-15,
+        "minPivot": 0.9999677207698948,
+        "gridPoints": 401,
+        "coarseGridPoints": 201,
+        "refinementStatus": "passed",
+        "relativeGridChange": 1.516032734821172e-7,
+        "relativeTolerance": 0.001,
+        "residualTolerance": 1e-10,
+        "residualOK": true,
+        "iterationStatus": "converged",
+        "iterations": 13,
+        "iterationRelativeChange": 9.355908382152048e-11,
+        "iterationResidual": 1.3981631974557776e-11,
+        "directRelativeDifference": 1.643779634094469e-11
+      },
+      "run": {
+        "id": "bb06837d-9d7c-4f2a-b981-e4ce600dc438",
+        "created": "2026-11-10T13:42:39.091Z",
+        "elapsedMs": 461.1642999999999,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "e00172cd950155de18661dbc476034886def0ff3ad287a4773169ca495960a6f",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "bb06837d-9d7c-4f2a-b981-e4ce600dc438.implementation.json",
+        "experimentalValidation": false
+      }
+    },
+    {
+      "widthM": 8e-7,
+      "fieldVpm": 40000000,
+      "activeLayerVoltageV": 32,
+      "status": "converged",
+      "M": 1.374877759772256,
+      "request": {
+        "operation": "recurrence",
+        "input": {
+          "model": "branching",
+          "backend": "law",
+          "fieldProfile": [
+            {
+              "x": 0,
+              "field": 40000000
+            },
+            {
+              "x": 8e-7,
+              "field": 40000000
+            }
+          ],
+          "electron": {
+            "A": 2000000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "hole": {
+            "A": 200000,
+            "Ecrit": 40000000,
+            "exponent": 1.5,
+            "thresholdEv": 1.2
+          },
+          "injection": {
+            "kind": "generation"
+          },
+          "generationProfile": [
+            {
+              "x": 0,
+              "weight": 1
+            },
+            {
+              "x": 8e-7,
+              "weight": 1
+            }
+          ],
+          "gridPoints": 201,
+          "refine": true,
+          "relativeTolerance": 0.001,
+          "maxIterations": 2000,
+          "iterationTolerance": 1e-10,
+          "residualTolerance": 1e-10,
+          "provenance": "ASSUMED pedagogical effective law, 2026-11-10. NOT measured PbS/FPA-S/P3HT/N2200 constants. NOT Nature paper reproduction. Uniform internal generation and complete collection; no trapping/hopping/contact/thermal dynamics."
+        }
+      },
+      "diagnostics": {
+        "residual": 6.000723566388689e-15,
+        "absoluteResidual": 6.8833827526759706e-15,
+        "normalizationError": 7.993605777301127e-15,
+        "minPivot": 0.999889877339392,
+        "gridPoints": 401,
+        "coarseGridPoints": 201,
+        "refinementStatus": "passed",
+        "relativeGridChange": 0.000004423429398590201,
+        "relativeTolerance": 0.001,
+        "residualTolerance": 1e-10,
+        "residualOK": true,
+        "iterationStatus": "converged",
+        "iterations": 18,
+        "iterationRelativeChange": 9.458974900949524e-11,
+        "iterationResidual": 2.4529377069673818e-11,
+        "directRelativeDifference": 3.311552620562294e-11
+      },
+      "run": {
+        "id": "4b264b76-be12-4afd-bace-f632adf177f4",
+        "created": "2026-11-10T13:42:39.579Z",
+        "elapsedMs": 471.8117000000002,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "42b85a2de7dd491eef4e270132e0afce377b419f855ad94085624b1603566590",
+        "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": "4b264b76-be12-4afd-bace-f632adf177f4.implementation.json",
+        "experimentalValidation": false
+      }
+    }
+  ],
+  "iiOff": {
+    "M": 1,
+    "status": "converged",
+    "run": {
+      "id": "96d6f1b6-1ad8-465e-af09-2bb7a416fb04",
+      "created": "2026-11-10T13:42:39.742Z",
+      "elapsedMs": 149.6591999999996,
+      "version": "1.2.0",
+      "nodeVersion": "v26.13.0",
+      "inputSHA256": "be76abb150fc0d851291e56d6c42b41e2a9aa8eb9e78a8be709a85e8012036e4",
+      "implementationSHA256": "d41eeb02b479d1e33edfe7035fc3125c08a049ee43b0edce98dc62a5edd59c9b",
+      "implementationSource": "module_startup_snapshot",
+      "implementationArchive": "96d6f1b6-1ad8-465e-af09-2bb7a416fb04.implementation.json",
+      "experimentalValidation": false
+    }
+  },
+  "natureLiteralAudit": {
+    "source": "DOI 10.1038/s41565-024-01831-x SI PDF pp.33,35,36; printed numbers only, no dimensional endorsement",
+    "j0_mA_cm2": 1,
+    "rows": [
+      {
+        "ligand": "EthaneDT",
+        "dNm": 3.86,
+        "n": 152,
+        "VBR": 12.7,
+        "EthEv": 0.437,
+        "ai": 0.13,
+        "anPerNm": 0.25,
+        "ae": 0.5,
+        "m": 3.7,
+        "Mtable": 1.364,
+        "pbar": 0.792,
+        "Mliteral": 1.066586719806489,
+        "log10Jliteral_mA_cm2": -58.90533271092
+      },
+      {
+        "ligand": "PropaneDT",
+        "dNm": 4.06,
+        "n": 144,
+        "VBR": 21.3,
+        "EthEv": 0.224,
+        "ai": 0.13,
+        "anPerNm": 0.18,
+        "ae": 0.5,
+        "m": 3.7,
+        "Mtable": 2.366,
+        "pbar": 0.452,
+        "Mliteral": 2.2133305250038218,
+        "log10Jliteral_mA_cm2": -41.80603944277477
+      },
+      {
+        "ligand": "PentaneDT",
+        "dNm": 4.3,
+        "n": 136,
+        "VBR": 25.2,
+        "EthEv": 0.189,
+        "ai": 0.13,
+        "anPerNm": 0.17,
+        "ae": 0.5,
+        "m": 3.7,
+        "Mtable": 3.629,
+        "pbar": 0.285,
+        "Mliteral": 2.711846300407662,
+        "log10Jliteral_mA_cm2": -41.48692157212459
+      }
+    ]
+  },
+  "limitations": [
+    "No measured material parameter set.",
+    "Current Γ-mesh failure is not repaired or used by this law calculation.",
+    "Numerical convergence is not evidence for physical avalanche.",
+    "Nature SI literal calculation is an audit, not paper simulation reproduction."
+  ]
+}

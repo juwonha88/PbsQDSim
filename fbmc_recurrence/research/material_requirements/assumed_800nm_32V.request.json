@@ -1,0 +1,49 @@
+{
+  "operation": "recurrence",
+  "input": {
+    "model": "branching",
+    "backend": "law",
+    "fieldProfile": [
+      {
+        "x": 0,
+        "field": 40000000
+      },
+      {
+        "x": 8e-7,
+        "field": 40000000
+      }
+    ],
+    "electron": {
+      "A": 2000000,
+      "Ecrit": 40000000,
+      "exponent": 1.5,
+      "thresholdEv": 1.2
+    },
+    "hole": {
+      "A": 200000,
+      "Ecrit": 40000000,
+      "exponent": 1.5,
+      "thresholdEv": 1.2
+    },
+    "injection": {
+      "kind": "generation"
+    },
+    "generationProfile": [
+      {
+        "x": 0,
+        "weight": 1
+      },
+      {
+        "x": 8e-7,
+        "weight": 1
+      }
+    ],
+    "gridPoints": 201,
+    "refine": true,
+    "relativeTolerance": 0.001,
+    "maxIterations": 2000,
+    "iterationTolerance": 1e-10,
+    "residualTolerance": 1e-10,
+    "provenance": "ASSUMED pedagogical effective law, 2026-11-10. NOT measured PbS/FPA-S/P3HT/N2200 constants. NOT Nature paper reproduction. Uniform internal generation and complete collection; no trapping/hopping/contact/thermal dynamics."
+  }
+}
