@@ -25,6 +25,7 @@ frontend/playwright-report/
 /fresh_sim/artifacts/local-server*.log
 /fresh_sim/research/*.zip
 /fbmc_recurrence/artifacts/runs/
+/fbmc_recurrence/artifacts/path-checkpoints/
 
 # Repository scope: current simulator and its authorized references only.
 /*

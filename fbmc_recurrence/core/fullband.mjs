@@ -13,7 +13,7 @@ export function transportTable(material,p,options={}){
 export const materialIds=['gaas_n7','gaas_n9','gaas_n13'];
 export function loadMaterial(id){if(!materialIds.includes(id))throw Error('materialId: '+materialIds.join(' / '));return JSON.parse(readFileSync(new URL('../materials/'+id+'.json',import.meta.url),'utf8'));}
 export function ionizationRate(E,species){if(E<=1.42)return 0;const p={electron:[[5.53e-4,3.94],[.0262,8.15],[2.31,4.17]],hole:[[.402,3.93],[4.72,6.61],[66.8,4.26]]}[species];const [K,c]=p[E<=1.82?0:E<=4.5?1:2];return K*(E-1.42)**c*1e12;}
-export function rng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return ((t^t>>>14)>>>0)/4294967296;};}
+export function rng(seed){let a=seed>>>0;const next=()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return ((t^t>>>14)>>>0)/4294967296;};next.state=()=>a;return next;}
 const pick=(items,weight,random)=>{const sum=items.reduce((a,b)=>a+weight(b),0);if(!(sum>0))throw Error('final_state_unavailable');let r=random()*sum;for(const a of items){r-=weight(a);if(r<=0)return a;}return items.at(-1);};
 function birthState(table,species,p,random){const boundary=p.injection.kind!=='pair',s=boundary&&p.boundaryBirth==='inward_flux'?table.sampleFlux(species,p.initialEnergyEv,random,species==='electron'?1:-1):table.sample(species,p.initialEnergyEv,random);return {...s,x:boundary?(species==='electron'?0:p.widthM):p.injection.positionM};}
 export function scatteringChannels(table,state,E,{impactIonization,phonons,ionizationCarriers='both',iiPhysics,analyticGamma=false}){
@@ -41,12 +41,16 @@ function fieldCellAt(edges,x,v){
  while(hi-lo>1){const mid=(lo+hi)>>1;if(x>edges[mid]||(x===edges[mid]&&v>=0))lo=mid;else hi=mid;}
  return lo;
 }
-export function firstFlight(table,start,p,random){
- let state=structuredClone(start),time=0,reward=0,maxWorkResidualEv=0,steps=0;const path=[],events={acoustic:0,nonpolar:0,polar:0,ionization:0},sign=state.species==='electron'?-1:1;
+export function firstFlight(table,start,p,random,continuation){
+ const saved=continuation?.saved;
+ let state=structuredClone(saved?.state??start),time=saved?.time??0,reward=0,maxWorkResidualEv=saved?.maxWorkResidualEv??0,steps=saved?.steps??0;const path=[],events=saved?{...saved.events}:{acoustic:0,nonpolar:0,polar:0,ionization:0},sign=state.species==='electron'?-1:1;
  let physicalField=-p.fieldVpm,du=scale(mat(table.inv,[physicalField,0,0]),sign*Q/HBAR);
- const moments={sampledTimeS:0,displacementM:0,energyTimeEvS:0,iiExposure:0};
+ const moments=saved?{...saved.moments}:{sampledTimeS:0,displacementM:0,energyTimeEvS:0,iiExposure:0};
  const finish=(status,reason,children=[])=>({status,reason,children,state,time,reward,maxWorkResidualEv,steps,path,events,moments});
  try{for(;steps<p.maxSteps;steps++){
+   if(continuation&&steps%continuation.every===0&&steps!==saved?.steps){
+     continuation.save({state,time,steps,maxWorkResidualEv,moments,events});
+   }
    if(p.deadlineMs!==undefined&&performance.now()>p.deadlineMs)return finish('censored','runtime_limit');
    let here=table.locate(state.band,state.u,du),cellFace=null;
    let left=p.bulkObservation?-Infinity:0,right=p.bulkObservation?Infinity:p.widthM;

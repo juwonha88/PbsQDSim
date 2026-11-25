@@ -3,11 +3,11 @@ import {number,integer} from './branching-kernel.mjs';
 import {dosIonization} from './dolgos-dos.mjs';
 
 // S22 p.91; S23 PDF p.117 §6.1.1. Only intervals with two observed II endpoints.
-export function taggedPaths(initial,flight,follow,p){
-  let state=initial,t=0,last=null,drift=0,chord=0,arc=0,count=0,events=0;
-  const samples=[];
+export function taggedPaths(initial,flight,follow,p,saved){
+  let state=initial,{t=0,last=null,drift=0,chord=0,arc=0,count=0,events=0}=saved??{};
+  const samples=saved?[...saved.samples]:[];
   while(t<p.maxTimeS){
-    const f=flight(state,p.maxTimeS-t);
+    const f=flight(state,p.maxTimeS-t,()=>({t,last,drift,chord,arc,count,events,samples}));
     if(f.status==='censored'&&f.reason==='time_limit')return {complete:true,events,count,drift,chord,arc,samples};
     if(f.status!=='ionization')return {complete:false,reason:f.reason,events,count,drift,chord,arc,samples};
     if(!(f.time>0)||t+f.time<=t)throw Error('bulk_interval_time_stall');
@@ -27,7 +27,8 @@ export function taggedPaths(initial,flight,follow,p){
   return {complete:true,events,count,drift,chord,arc,samples};
 }
 
-export function runBulkPaths(input){
+export function runBulkPaths(input,continuation){
+  if(continuation&&(input.trials!==1||input.fieldValuesVpm!==undefined))throw Error('trials: 이어 계산은 단일 전계, 궤적 1개를 선택하세요.');
   const {fieldValuesVpm,warmupS,pathMeasurement,...rest}=input;
   if(input.model!=='bulk_transport'||!input.impactIonization)throw Error('impactIonization: 연속 II 거리 모드는 충격이온화를 켜야 합니다.');
   if(!['electron','hole'].includes(input.injection?.kind))throw Error('injection.kind: 단일 종이 필요합니다.');
@@ -46,19 +47,24 @@ export function runBulkPaths(input){
   const species=p.injection.kind,material=loadMaterial(p.materialId),deadline=performance.now()+(p.maxRuntimeMs??90000);
   const profile=[],runs=[];
   for(const fieldVpm of fields){
-    const table=transportTable(material,p),random=rng(p.seed);
+    const table=transportTable(material,p),random=rng(continuation?.saved?.randomState??p.seed);
     const physics=dosIonization(table,{dosStepEv:pathMeasurement.dosStepEv,divisions:pathMeasurement.divisions,prefactorElectron:.03,prefactorHole:1000,deadline});
     const rows=[];
     for(let j=0;j<p.trials;j++){
       try{
         if(performance.now()>deadline)throw Error('not_started_runtime_limit');
-        const start={...table.sample(species,p.initialEnergyEv,random),x:0};
-        const flight=(s,remaining)=>firstFlight(table,s,{...p,bulkObservation:true,trackPathLength:true,warmupS:0,fieldVpm,iiPhysics:physics,firstIonizationOnly:true,recordPath:false,maxTimeS:remaining,deadlineMs:deadline},random);
+        let saved=continuation?.saved;
+        const start=saved?.flight.state??{...table.sample(species,p.initialEnergyEv,random),x:0};
+        const flight=(s,remaining,progress)=>{
+          const controls=continuation&&{saved:saved?.flight,every:continuation.every,save:flightState=>continuation.save({flight:flightState,lineage:progress(),randomState:random.state()})};
+          saved=null;
+          return firstFlight(table,s,{...p,bulkObservation:true,trackPathLength:true,warmupS:0,fieldVpm,iiPhysics:physics,firstIonizationOnly:true,recordPath:false,maxTimeS:remaining,deadlineMs:deadline},random,controls);
+        };
         const follow=f=>{
           const E=table.locate(f.state.band,f.state.u).energy;
           return physics.children(f.state,E,random)[random()<.5?0:1];
         };
-        rows.push(taggedPaths(start,flight,follow,{warmupS,maxTimeS:p.maxTimeS}));
+        rows.push(taggedPaths(start,flight,follow,{warmupS,maxTimeS:p.maxTimeS},saved?.lineage));
       }catch(e){rows.push({complete:false,reason:e.message});}
     }
     const sum=k=>rows.reduce((s,r)=>s+(r[k]??0),0),n=sum('count'),complete=rows.filter(r=>r.complete).length;

@@ -6,6 +6,8 @@ import {runFullBand,buildFullBandKernel} from './core/fullband.mjs';
 import {runFirstIonization} from './core/first-ionization.mjs';
 import {eqeRatio,linearGain} from './core/linear-response.mjs';
 import {runSpad} from './core/spad.mjs';
+import {fileURLToPath} from 'node:url';
+import {checkpointedPaths} from './core/path-checkpoint.mjs';
 import {runBulkTransport} from './core/bulk-transport.mjs';
 import {fullBandValidationStatus} from './core/validation-status.mjs';
 function implementationSnapshot(){const hash=createHash('sha256'),files=[];for(const name of [...readdirSync(new URL('./core/',import.meta.url)).filter(n=>n.endsWith('.mjs')).sort(),'service.mjs']){const path=name==='service.mjs'?name:'core/'+name,bytes=readFileSync(new URL('./'+path,import.meta.url));hash.update(name);hash.update(bytes);files.push({path,sha256:createHash('sha256').update(bytes).digest('hex'),source:bytes.toString('utf8')});}return {sha256:hash.digest('hex'),files};}
@@ -29,7 +31,12 @@ export function compute(request){
   case 'linear_gain':return linearGain(request.input);
   case 'eqe_ratio':return eqeRatio(request.input);
   case 'spad_rpl':case 'spad_fb':if(request.operation!==request.input?.model)throw Error('model: operation mismatch');return runSpad(request.input);
-  case 'bulk_transport':return runBulkTransport(request.input);
+  case 'bulk_transport':{
+   if(request.resumePath===true)return checkpointedPaths(request.input,{
+     root:fileURLToPath(new URL('./artifacts/path-checkpoints/',import.meta.url)),implementation:loadedImplementation.sha256
+   });
+   return runBulkTransport(request.input);
+  }
   case 'fullband':{
    if(request.input?.kernelTraining)validateSolverOptions(request.options);const started=performance.now(),result=runFullBand(request.input);
    if(request.input.kernelTraining){const remaining=Math.floor((request.input.maxRuntimeMs??90000)-(performance.now()-started));

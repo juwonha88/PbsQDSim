@@ -42,7 +42,7 @@ export class FullBandTable{
   return {band,energy:dot(bary,E),velocity,gradient:g,faceTime,bary,vertices:ids.map((ijk,i)=>({ijk,u:ijk.map(x=>-.5+x*this.h),weight:Math.max(0,bary[i])}))};
  }
  surface(species,E,bandOnly=null){
-  if(!Number.isFinite(E)||E<=0)return {triangles:[],weight:0,dosEvM3:0};const key=species+':'+bandOnly+':'+E.toPrecision(13);if(this.surfaces.has(key))return this.surfaces.get(key);
+  if(!Number.isFinite(E)||E<=0)return {triangles:[],weight:0,dosEvM3:0};const key=species+':'+bandOnly+':'+String(E);if(this.surfaces.has(key))return this.surfaces.get(key);
   const triangles=[];let total=0;
   const candidates=this.surfaceSearch==='full_scan'?this.tets:(this.energyIndex.get((bandOnly===null?'s'+species:'b'+bandOnly)+':'+Math.floor(E/this.indexStepEv))??[]);this.fullScanEquivalentChecks+=this.tets.length;this.surfaceQueries++;
   for(const t of candidates){if(++this.checks>this.limit)throw Error('surface_work_limit');if(t.species!==species||(bandOnly!==null&&t.band!==bandOnly)||E<t.min||E>t.max)continue;
