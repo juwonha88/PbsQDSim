@@ -1,0 +1,252 @@
+{
+  "summary": {
+    "completed": 8,
+    "requested": 8,
+    "velocity": {
+      "mean": 216447.67057589165,
+      "standardError": 13953.943692327792
+    }
+  },
+  "blocks": [
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 2,
+        "seed": 42,
+        "maxTimeS": 1.6e-11,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "fieldVpm": 400000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "7bfd39a7-6d5e-4fdd-a57a-b5f9da135df8",
+        "created": "2026-11-25T13:08:04.332Z",
+        "elapsedMs": 5651.720999999998,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "80d6312cc6ebf4f5b290a91f26c43c7f0f744c85acea26f36c09b014ad3d9caa",
+        "implementationSHA256": "10ba1d6a76cdd7514984a108d63c56e243c69c6b7237e3c0c33d7090a0f1a3e4",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "status": "computed_bulk_transport_unvalidated",
+      "replicas": [
+        {
+          "replica": 0,
+          "complete": 1,
+          "sampledTimeS": 1.1000000000000665e-11,
+          "meanVelocityXMps": 160209.3088401695,
+          "driftSpeedMps": 160209.3088401695,
+          "meanEnergyEv": 0.06773941415075413,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        },
+        {
+          "replica": 1,
+          "complete": 1,
+          "sampledTimeS": 1.1000000000000653e-11,
+          "meanVelocityXMps": 234845.06288645862,
+          "driftSpeedMps": 234845.06288645862,
+          "meanEnergyEv": 0.10280876479259969,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        }
+      ],
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e"
+    },
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 2,
+        "seed": 43,
+        "maxTimeS": 1.6e-11,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "fieldVpm": 400000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "1022811d-a9e4-4085-a2dc-8fa2cfff5c0a",
+        "created": "2026-11-25T13:08:07.973Z",
+        "elapsedMs": 3641.1517999999996,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "cdff5824d65e176675b124f3846ec22bcc8190afd4c99ef6cd2445e794ec26cb",
+        "implementationSHA256": "10ba1d6a76cdd7514984a108d63c56e243c69c6b7237e3c0c33d7090a0f1a3e4",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "status": "computed_bulk_transport_unvalidated",
+      "replicas": [
+        {
+          "replica": 0,
+          "complete": 1,
+          "sampledTimeS": 1.1000000000000642e-11,
+          "meanVelocityXMps": 150887.59057472966,
+          "driftSpeedMps": 150887.59057472966,
+          "meanEnergyEv": 0.060671747455815016,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        },
+        {
+          "replica": 1,
+          "complete": 1,
+          "sampledTimeS": 1.1000000000000655e-11,
+          "meanVelocityXMps": 250649.16382647687,
+          "driftSpeedMps": 250649.16382647687,
+          "meanEnergyEv": 0.08098083764921359,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        }
+      ],
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e"
+    },
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 2,
+        "seed": 44,
+        "maxTimeS": 1.6e-11,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "fieldVpm": 400000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "70ce4c21-4971-4c66-a07c-1b3b6f9b051a",
+        "created": "2026-11-25T13:08:11.747Z",
+        "elapsedMs": 3773.211899999995,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "c182a05c1455bf90648c955c27df5e2796c0b54374d00c8882851e65bc1a7a1a",
+        "implementationSHA256": "10ba1d6a76cdd7514984a108d63c56e243c69c6b7237e3c0c33d7090a0f1a3e4",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "status": "computed_bulk_transport_unvalidated",
+      "replicas": [
+        {
+          "replica": 0,
+          "complete": 1,
+          "sampledTimeS": 1.1000000000000662e-11,
+          "meanVelocityXMps": 214826.09314089039,
+          "driftSpeedMps": 214826.09314089039,
+          "meanEnergyEv": 0.08460154471036513,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        },
+        {
+          "replica": 1,
+          "complete": 1,
+          "sampledTimeS": 1.1000000000000678e-11,
+          "meanVelocityXMps": 245330.1086863527,
+          "driftSpeedMps": 245330.1086863527,
+          "meanEnergyEv": 0.07771094604716967,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        }
+      ],
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e"
+    },
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 2,
+        "seed": 45,
+        "maxTimeS": 1.6e-11,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 10000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "fieldVpm": 400000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "f605ab27-fc0a-4ca7-81ea-8b18db2a7d73",
+        "created": "2026-11-25T13:08:15.114Z",
+        "elapsedMs": 3366.69249999999,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "c882e2632954b6780170ccb05a13129d7a300b139c6cbf9ffb22e0880ac99e75",
+        "implementationSHA256": "10ba1d6a76cdd7514984a108d63c56e243c69c6b7237e3c0c33d7090a0f1a3e4",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "status": "computed_bulk_transport_unvalidated",
+      "replicas": [
+        {
+          "replica": 0,
+          "complete": 1,
+          "sampledTimeS": 1.100000000000066e-11,
+          "meanVelocityXMps": 247870.89455101322,
+          "driftSpeedMps": 247870.89455101322,
+          "meanEnergyEv": 0.07206236540198017,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        },
+        {
+          "replica": 1,
+          "complete": 1,
+          "sampledTimeS": 1.1000000000000657e-11,
+          "meanVelocityXMps": 226963.1421010423,
+          "driftSpeedMps": 226963.1421010423,
+          "meanEnergyEv": 0.0654597858959809,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        }
+      ],
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e"
+    }
+  ]
+}

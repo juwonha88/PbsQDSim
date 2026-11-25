@@ -1,0 +1,173 @@
+{
+  "input": {
+    "model": "bulk_transport",
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "injection": {
+      "kind": "hole"
+    },
+    "trials": 1,
+    "seed": 43,
+    "maxTimeS": 1.5e-11,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 30000,
+    "maxGeometryChecks": 40000000,
+    "impactIonization": true,
+    "ionizationCarriers": "both",
+    "phonons": true,
+    "warmupS": 5e-12,
+    "gammaAngularDivisions": 4,
+    "pathMeasurement": {
+      "lengthDefinition": "axial_separation",
+      "dosStepEv": 0.1,
+      "divisions": 8
+    },
+    "fieldVpm": 80000000,
+    "maxRuntimeMs": 30000
+  },
+  "slices": [
+    {
+      "start": 0,
+      "end": 22,
+      "resumedAtPs": 0,
+      "elapsedMs": 30807.486399999998,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 22,
+      "end": 36,
+      "resumedAtPs": 3.080566775443256,
+      "elapsedMs": 32546.818400000004,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 36,
+      "end": 50,
+      "resumedAtPs": 5.314353652059756,
+      "elapsedMs": 31890.074800000002,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 50,
+      "end": 63,
+      "resumedAtPs": 7.319963358461273,
+      "elapsedMs": 31100.97069999999,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 63,
+      "end": 78,
+      "resumedAtPs": 9.450422779474133,
+      "elapsedMs": 31069.240199999986,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 78,
+      "end": 94,
+      "resumedAtPs": 11.814818513157485,
+      "elapsedMs": 30368.6795,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 94,
+      "end": 98,
+      "resumedAtPs": 14.211228007047854,
+      "elapsedMs": 9498.253700000001,
+      "status": "sample_estimate_unvalidated",
+      "reason": ""
+    }
+  ],
+  "profile": {
+    "inverseFieldCmPerV": 0.00000125,
+    "coefficientPerCm": 171314.35511256225,
+    "fieldVpm": 80000000,
+    "events": 7,
+    "intervals": 6,
+    "completed": 1,
+    "requested": 1,
+    "meanSeparationM": 5.8372224519244114e-8,
+    "censorReasons": "",
+    "status": "sample_estimate_unvalidated"
+  },
+  "replica": {
+    "complete": true,
+    "events": 7,
+    "count": 6,
+    "drift": 3.5023334711546467e-7,
+    "chord": 3.5023334711546467e-7,
+    "arc": 0.000003355741939950278,
+    "samples": [
+      {
+        "eventTimePs": 7.178829236901388,
+        "driftDistanceM": 5.397618839210039e-8,
+        "axialDistanceM": 5.397618839210039e-8,
+        "travelDistanceM": 3.14688933748125e-7
+      },
+      {
+        "eventTimePs": 8.94098874317894,
+        "driftDistanceM": 8.682591327772362e-8,
+        "axialDistanceM": 8.682591327772362e-8,
+        "travelDistanceM": 8.659588203981386e-7
+      },
+      {
+        "eventTimePs": 11.106703526629147,
+        "driftDistanceM": 8.404461140733063e-8,
+        "axialDistanceM": 8.404461140733063e-8,
+        "travelDistanceM": 0.0000010600764246290332
+      },
+      {
+        "eventTimePs": 11.273895253201292,
+        "driftDistanceM": 2.2955478154791773e-8,
+        "axialDistanceM": 2.2955478154791773e-8,
+        "travelDistanceM": 7.358805464384841e-8
+      },
+      {
+        "eventTimePs": 13.126314141672262,
+        "driftDistanceM": 7.048146850353982e-8,
+        "axialDistanceM": 7.048146850353982e-8,
+        "travelDistanceM": 9.155844477261249e-7
+      },
+      {
+        "eventTimePs": 13.388475136142223,
+        "driftDistanceM": 3.1949687379978445e-8,
+        "axialDistanceM": 3.1949687379978445e-8,
+        "travelDistanceM": 1.25845258805008e-7
+      }
+    ]
+  },
+  "run": {
+    "id": "255fc0d0-6968-4b49-a8c4-bdf620f0a0e6",
+    "created": "2026-11-25T06:40:07.357Z",
+    "elapsedMs": 9498.253700000001,
+    "version": "1.2.0",
+    "nodeVersion": "v26.13.0",
+    "inputSHA256": "274f01375f63aff1d4abcb49312871423af451d466e605ef89d320c6c29c4948",
+    "implementationSHA256": "e80100df83481b22db0d18059c15801cafa259a2f85014c34422a76c0fffd6d1",
+    "implementationSource": "module_startup_snapshot",
+    "implementationArchive": null,
+    "experimentalValidation": false
+  },
+  "diagnostics": {
+    "graphReproduced": false,
+    "materialValidated": false,
+    "warmupConverged": false,
+    "lengthDefinition": "axial_separation",
+    "reference": "S22 PDF p.91; S23 PDF p.117 §6.1.1; S14 Eqs.13–17 for II rate and daughters",
+    "checkpoint": {
+      "key": "252a5e2070c61b03db3bb2ef8a6d72ef6b06e67beb93a9b127e2ff58e29d2550",
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+      "startGeneration": 94,
+      "generation": 98,
+      "resumedAtPs": 14.211228007047854,
+      "advanced": true,
+      "stepsPerSave": 128
+    }
+  }
+}

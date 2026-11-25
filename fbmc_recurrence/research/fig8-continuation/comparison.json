@@ -1,0 +1,251 @@
+{
+  "velocity": [
+    {
+      "fieldVpm": 200000,
+      "durationPs": 8,
+      "paperKmS": 132.11009174311926,
+      "completed": 8,
+      "requested": 8,
+      "velocity": {
+        "mean": 165734.86249704054,
+        "standardError": 29391.83809179781
+      }
+    },
+    {
+      "fieldVpm": 400000,
+      "durationPs": 8,
+      "paperKmS": 206.42201834862385,
+      "completed": 8,
+      "requested": 8,
+      "velocity": {
+        "mean": 204443.62221518237,
+        "standardError": 34907.4425356077
+      }
+    },
+    {
+      "fieldVpm": 600000,
+      "durationPs": 8,
+      "paperKmS": 190.36697247706422,
+      "completed": 8,
+      "requested": 8,
+      "velocity": {
+        "mean": 219058.27955323938,
+        "standardError": 38176.48853175713
+      }
+    },
+    {
+      "fieldVpm": 400000,
+      "durationPs": 16,
+      "paperKmS": 206.42201834862385,
+      "completed": 8,
+      "requested": 8,
+      "velocity": {
+        "mean": 216447.67057589165,
+        "standardError": 13953.943692327792
+      }
+    }
+  ],
+  "paths": [
+    {
+      "species": "electron",
+      "fieldVpm": 50000000,
+      "durationPs": 15,
+      "seeds": [
+        42
+      ],
+      "completed": 1,
+      "events": 7,
+      "intervals": 6,
+      "paperPerCm": 63900.78843433794,
+      "perCm": {
+        "chord": 131225.45071155706,
+        "arc": 11521.439626733889,
+        "drift": 131225.45071155706
+      }
+    },
+    {
+      "species": "electron",
+      "fieldVpm": 80000000,
+      "durationPs": 15,
+      "seeds": [
+        42
+      ],
+      "completed": 1,
+      "events": 12,
+      "intervals": 11,
+      "paperPerCm": 174050.37190012579,
+      "perCm": {
+        "chord": 227026.6953316513,
+        "arc": 16194.8811759083,
+        "drift": 227026.6953316513
+      }
+    },
+    {
+      "species": "hole",
+      "fieldVpm": 50000000,
+      "durationPs": 30,
+      "seeds": [
+        42,
+        43
+      ],
+      "completed": 2,
+      "events": 4,
+      "intervals": 2,
+      "paperPerCm": 43773.15149897679,
+      "perCm": {
+        "chord": 19969.382646776507,
+        "arc": 2001.7111844980575,
+        "drift": 19969.382646776507
+      }
+    },
+    {
+      "species": "hole",
+      "fieldVpm": 80000000,
+      "durationPs": 15,
+      "seeds": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "completed": 4,
+      "events": 25,
+      "intervals": 21,
+      "paperPerCm": 194769.26541342173,
+      "perCm": {
+        "chord": 163372.26650135068,
+        "arc": 16890.219137406813,
+        "drift": 163372.26650135068
+      }
+    },
+    {
+      "species": "hole",
+      "fieldVpm": 80000000,
+      "durationPs": 30,
+      "seeds": [
+        42,
+        43
+      ],
+      "completed": 2,
+      "events": 30,
+      "intervals": 28,
+      "paperPerCm": 194769.26541342173,
+      "perCm": {
+        "chord": 138425.91816049285,
+        "arc": 12881.861031287386,
+        "drift": 138425.91816049285
+      }
+    }
+  ],
+  "spad": {
+    "trials": 4,
+    "hits": 0,
+    "misses": 2,
+    "censored": 2,
+    "pb": null,
+    "meanTimePs": null,
+    "jitterPs": null,
+    "seedResults": [
+      {
+        "seed": 42,
+        "file": "spad-long-42.json",
+        "biasV": 6.7,
+        "pb": 0,
+        "lower95": 0,
+        "upper95": 0.7934506856227626,
+        "meanTimePs": null,
+        "jitterPs": null,
+        "hits": 0,
+        "misses": 1,
+        "censored": 0,
+        "started": 1,
+        "notStarted": 0,
+        "censoredAfterStart": 0,
+        "trials": 1,
+        "minFraction": 0,
+        "maxFraction": 0,
+        "meanFieldVpm": 121818181.81818181,
+        "fieldDropV": 6.7,
+        "leftM": 0,
+        "widthM": 5.5e-08,
+        "censorReasons": "",
+        "excessBiasV": null
+      },
+      {
+        "seed": 43,
+        "file": "spad-long-43-900000.json",
+        "biasV": 6.7,
+        "pb": null,
+        "lower95": null,
+        "upper95": null,
+        "meanTimePs": null,
+        "jitterPs": null,
+        "hits": 0,
+        "misses": 0,
+        "censored": 1,
+        "started": 1,
+        "notStarted": 0,
+        "censoredAfterStart": 1,
+        "trials": 1,
+        "minFraction": 0,
+        "maxFraction": 1,
+        "meanFieldVpm": 121818181.81818181,
+        "fieldDropV": 6.7,
+        "leftM": 0,
+        "widthM": 5.5e-08,
+        "censorReasons": "surface_work_limit=1",
+        "excessBiasV": null
+      },
+      {
+        "seed": 44,
+        "file": "spad-long-44-900000.json",
+        "biasV": 6.7,
+        "pb": null,
+        "lower95": null,
+        "upper95": null,
+        "meanTimePs": null,
+        "jitterPs": null,
+        "hits": 0,
+        "misses": 0,
+        "censored": 1,
+        "started": 1,
+        "notStarted": 0,
+        "censoredAfterStart": 1,
+        "trials": 1,
+        "minFraction": 0,
+        "maxFraction": 1,
+        "meanFieldVpm": 121818181.81818181,
+        "fieldDropV": 6.7,
+        "leftM": 0,
+        "widthM": 5.5e-08,
+        "censorReasons": "surface_work_limit=1",
+        "excessBiasV": null
+      },
+      {
+        "seed": 45,
+        "file": "spad-long-45.json",
+        "biasV": 6.7,
+        "pb": 0,
+        "lower95": 0,
+        "upper95": 0.7934506856227626,
+        "meanTimePs": null,
+        "jitterPs": null,
+        "hits": 0,
+        "misses": 1,
+        "censored": 0,
+        "started": 1,
+        "notStarted": 0,
+        "censoredAfterStart": 0,
+        "trials": 1,
+        "minFraction": 0,
+        "maxFraction": 0,
+        "meanFieldVpm": 121818181.81818181,
+        "fieldDropV": 6.7,
+        "leftM": 0,
+        "widthM": 5.5e-08,
+        "censorReasons": "",
+        "excessBiasV": null
+      }
+    ]
+  }
+}

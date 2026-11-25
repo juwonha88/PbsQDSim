@@ -1,0 +1,404 @@
+{
+  "input": {
+    "model": "bulk_transport",
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "injection": {
+      "kind": "electron"
+    },
+    "trials": 1,
+    "seed": 42,
+    "maxTimeS": 1.5e-11,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 30000,
+    "maxGeometryChecks": 40000000,
+    "impactIonization": true,
+    "ionizationCarriers": "both",
+    "phonons": true,
+    "warmupS": 5e-12,
+    "gammaAngularDivisions": 4,
+    "pathMeasurement": {
+      "lengthDefinition": "axial_separation",
+      "dosStepEv": 0.1,
+      "divisions": 8
+    },
+    "fieldVpm": 80000000,
+    "maxRuntimeMs": 30000
+  },
+  "slices": [
+    {
+      "start": 0,
+      "end": 5,
+      "resumedAtPs": 0,
+      "elapsedMs": 30123.1724,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 5,
+      "end": 9,
+      "resumedAtPs": 0.5781031706253881,
+      "elapsedMs": 30147.398299999997,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 9,
+      "end": 14,
+      "resumedAtPs": 1.1798665194752964,
+      "elapsedMs": 30748.643299999996,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 14,
+      "end": 18,
+      "resumedAtPs": 1.8727741955335004,
+      "elapsedMs": 30189.1483,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 18,
+      "end": 21,
+      "resumedAtPs": 2.4403828402815924,
+      "elapsedMs": 30185.045299999998,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 21,
+      "end": 25,
+      "resumedAtPs": 2.88351610405994,
+      "elapsedMs": 30245.56090000001,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 25,
+      "end": 28,
+      "resumedAtPs": 3.3406375726561244,
+      "elapsedMs": 30235.7451,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 28,
+      "end": 31,
+      "resumedAtPs": 3.7488971426712685,
+      "elapsedMs": 30446.318300000014,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 31,
+      "end": 34,
+      "resumedAtPs": 4.241857336189499,
+      "elapsedMs": 30315.243400000007,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 34,
+      "end": 37,
+      "resumedAtPs": 4.642665883233512,
+      "elapsedMs": 31041.763699999952,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 37,
+      "end": 40,
+      "resumedAtPs": 5.053760204780252,
+      "elapsedMs": 31298.42499999999,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 40,
+      "end": 43,
+      "resumedAtPs": 5.390270660122287,
+      "elapsedMs": 30443.135499999975,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 43,
+      "end": 46,
+      "resumedAtPs": 5.7523908662452,
+      "elapsedMs": 31258.407999999996,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 46,
+      "end": 48,
+      "resumedAtPs": 6.128964201869899,
+      "elapsedMs": 32067.27919999999,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 48,
+      "end": 51,
+      "resumedAtPs": 6.4181479019647005,
+      "elapsedMs": 31582.580000000016,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 51,
+      "end": 54,
+      "resumedAtPs": 6.846626191689544,
+      "elapsedMs": 30764.383899999957,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 54,
+      "end": 56,
+      "resumedAtPs": 7.187590831516468,
+      "elapsedMs": 30363.21000000002,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 56,
+      "end": 59,
+      "resumedAtPs": 7.463016122361494,
+      "elapsedMs": 30997.833600000013,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 59,
+      "end": 63,
+      "resumedAtPs": 7.863472294768199,
+      "elapsedMs": 30196.757899999968,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 63,
+      "end": 66,
+      "resumedAtPs": 8.47999316108473,
+      "elapsedMs": 30386.051199999987,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 66,
+      "end": 69,
+      "resumedAtPs": 8.87362297551144,
+      "elapsedMs": 30194.26159999997,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 69,
+      "end": 73,
+      "resumedAtPs": 9.320270078823672,
+      "elapsedMs": 30170.204999999958,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 73,
+      "end": 77,
+      "resumedAtPs": 9.907334916206864,
+      "elapsedMs": 30141.881700000027,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 77,
+      "end": 81,
+      "resumedAtPs": 10.484488539001228,
+      "elapsedMs": 30119.589800000074,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 81,
+      "end": 84,
+      "resumedAtPs": 10.973428377146103,
+      "elapsedMs": 30128.584799999953,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 84,
+      "end": 87,
+      "resumedAtPs": 11.422988203499557,
+      "elapsedMs": 30593.554600000032,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 87,
+      "end": 90,
+      "resumedAtPs": 11.863179841304362,
+      "elapsedMs": 30638.355899999966,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 90,
+      "end": 94,
+      "resumedAtPs": 12.284080344663895,
+      "elapsedMs": 31127.62710000004,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 94,
+      "end": 98,
+      "resumedAtPs": 12.701411260808863,
+      "elapsedMs": 31060.210300000035,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 98,
+      "end": 101,
+      "resumedAtPs": 13.114426049874563,
+      "elapsedMs": 30272.18869999994,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 101,
+      "end": 106,
+      "resumedAtPs": 13.562048203347588,
+      "elapsedMs": 30374.80859999999,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 106,
+      "end": 111,
+      "resumedAtPs": 14.099516808757748,
+      "elapsedMs": 30151.817099999986,
+      "status": "censored",
+      "reason": "runtime_limit"
+    }
+  ],
+  "profile": {
+    "inverseFieldCmPerV": 0.00000125,
+    "coefficientPerCm": null,
+    "fieldVpm": 80000000,
+    "events": 12,
+    "intervals": 11,
+    "completed": 0,
+    "requested": 1,
+    "meanSeparationM": null,
+    "censorReasons": "runtime_limit",
+    "status": "censored"
+  },
+  "replica": {
+    "complete": false,
+    "reason": "runtime_limit",
+    "events": 12,
+    "count": 11,
+    "drift": 4.84524517433101e-7,
+    "chord": 4.84524517433101e-7,
+    "arc": 0.000006792269656392251,
+    "samples": [
+      {
+        "eventTimePs": 5.6064089880784636,
+        "driftDistanceM": 4.13203483216489e-8,
+        "axialDistanceM": 4.13203483216489e-8,
+        "travelDistanceM": 3.499627977643554e-7
+      },
+      {
+        "eventTimePs": 5.995802596855915,
+        "driftDistanceM": 4.227762161405254e-8,
+        "axialDistanceM": 4.227762161405254e-8,
+        "travelDistanceM": 2.3668648990239558e-7
+      },
+      {
+        "eventTimePs": 6.92348816273299,
+        "driftDistanceM": 3.867252786203731e-8,
+        "axialDistanceM": 3.867252786203731e-8,
+        "travelDistanceM": 6.558965334827014e-7
+      },
+      {
+        "eventTimePs": 7.863472294768199,
+        "driftDistanceM": 3.469674170008866e-8,
+        "axialDistanceM": 3.469674170008866e-8,
+        "travelDistanceM": 6.948217132600066e-7
+      },
+      {
+        "eventTimePs": 10.542672535282577,
+        "driftDistanceM": 6.140998183982226e-8,
+        "axialDistanceM": 6.140998183982226e-8,
+        "travelDistanceM": 0.000001910653469848324
+      },
+      {
+        "eventTimePs": 12.563868622079738,
+        "driftDistanceM": 6.901336293511e-8,
+        "axialDistanceM": 6.901336293511e-8,
+        "travelDistanceM": 0.0000014646303421629572
+      },
+      {
+        "eventTimePs": 12.923458154562823,
+        "driftDistanceM": 3.8038642017333774e-8,
+        "axialDistanceM": 3.8038642017333774e-8,
+        "travelDistanceM": 2.1841193441704714e-7
+      },
+      {
+        "eventTimePs": 13.114426049874563,
+        "driftDistanceM": 4.540972530221875e-8,
+        "axialDistanceM": 4.540972530221875e-8,
+        "travelDistanceM": 1.4927684716868126e-7
+      },
+      {
+        "eventTimePs": 13.708217497294228,
+        "driftDistanceM": 3.1172577704198904e-8,
+        "axialDistanceM": 3.1172577704198904e-8,
+        "travelDistanceM": 4.5495652901011744e-7
+      },
+      {
+        "eventTimePs": 14.099516808757748,
+        "driftDistanceM": 4.7110308439966656e-8,
+        "axialDistanceM": 4.7110308439966656e-8,
+        "travelDistanceM": 2.7839080889168165e-7
+      },
+      {
+        "eventTimePs": 14.598242975707864,
+        "driftDistanceM": 3.5402679696623285e-8,
+        "axialDistanceM": 3.5402679696623285e-8,
+        "travelDistanceM": 3.7858219048398335e-7
+      }
+    ]
+  },
+  "run": {
+    "id": "d885d57f-dacd-4d66-abf2-007472466c83",
+    "created": "2026-11-25T06:46:56.781Z",
+    "elapsedMs": 30151.817099999986,
+    "version": "1.2.0",
+    "nodeVersion": "v26.13.0",
+    "inputSHA256": "9bc234775f5ffe6acdc4e58c9fa5bea80c6259ff3158457d1b94e1adb5fb5466",
+    "implementationSHA256": "e80100df83481b22db0d18059c15801cafa259a2f85014c34422a76c0fffd6d1",
+    "implementationSource": "module_startup_snapshot",
+    "implementationArchive": null,
+    "experimentalValidation": false
+  },
+  "diagnostics": {
+    "graphReproduced": false,
+    "materialValidated": false,
+    "warmupConverged": false,
+    "lengthDefinition": "axial_separation",
+    "reference": "S22 PDF p.91; S23 PDF p.117 §6.1.1; S14 Eqs.13–17 for II rate and daughters",
+    "checkpoint": {
+      "key": "d6e48c890b7281d10ab3df06b923f140934fafccd901f0d803693078dbd11501",
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+      "startGeneration": 106,
+      "generation": 111,
+      "resumedAtPs": 14.099516808757748,
+      "advanced": true,
+      "stepsPerSave": 128
+    }
+  }
+}

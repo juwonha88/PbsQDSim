@@ -18,14 +18,19 @@ export function curvedSegment(table,state,here,du,signedField,maxDt,left,right,m
     for(let i=0;i<48;i++){const mid=(low+high)/2;if(predicate(mid))high=mid;else low=mid;}
     return high;
   }
+  maxDt=Math.min(maxDt,here.faceTime);
   let dt=maxDt;
   if(signedField){
     const transformEnd=at(dt),mid=at(dt/2);
     // At a tetrahedral face the outgoing derivative may jump. Inspect the
     // interior limit when testing for a smooth turning point.
-    const near=at(dt*(1-1e-9)),sign=Math.sign(v0||mid.velocity[0]);
-    for(const [t,probe] of [[dt/2,mid],[dt*(1-1e-9),near]]){
-      if(sign*probe.velocity[0]<0){dt=firstTime(t,s=>sign*at(s).velocity[0]<=0);break;}
+    // GammaTable already bounds an analytic Kane flight at k·dk = 0.
+    // Re-bisecting a roundoff-sized velocity there can produce a zero step.
+    if(!here.analyticGamma){
+      const near=at(dt*(1-1e-9)),sign=Math.sign(v0||mid.velocity[0]);
+      for(const [t,probe] of [[dt/2,mid],[dt*(1-1e-9),near]]){
+        if(sign*probe.velocity[0]<0){dt=firstTime(t,s=>sign*at(s).velocity[0]<=0);break;}
+      }
     }
     const delta=(dt===maxDt?transformEnd:at(dt)).energy-start;
     let limit=maxEnergyStepEv;

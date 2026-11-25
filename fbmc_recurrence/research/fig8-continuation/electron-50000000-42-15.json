@@ -1,0 +1,309 @@
+{
+  "input": {
+    "model": "bulk_transport",
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "injection": {
+      "kind": "electron"
+    },
+    "trials": 1,
+    "seed": 42,
+    "maxTimeS": 1.5e-11,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 30000,
+    "maxGeometryChecks": 40000000,
+    "impactIonization": true,
+    "ionizationCarriers": "both",
+    "phonons": true,
+    "warmupS": 5e-12,
+    "gammaAngularDivisions": 4,
+    "pathMeasurement": {
+      "lengthDefinition": "axial_separation",
+      "dosStepEv": 0.1,
+      "divisions": 8
+    },
+    "fieldVpm": 50000000,
+    "maxRuntimeMs": 30000
+  },
+  "slices": [
+    {
+      "start": 0,
+      "end": 6,
+      "resumedAtPs": 0,
+      "elapsedMs": 30176.741599999998,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 6,
+      "end": 11,
+      "resumedAtPs": 0.9208194825431345,
+      "elapsedMs": 30121.2184,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 11,
+      "end": 15,
+      "resumedAtPs": 1.8416474951551058,
+      "elapsedMs": 30218.94580000001,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 15,
+      "end": 20,
+      "resumedAtPs": 2.55208866085895,
+      "elapsedMs": 30143.2108,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 20,
+      "end": 24,
+      "resumedAtPs": 3.3539206226364517,
+      "elapsedMs": 30195.83110000001,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 24,
+      "end": 27,
+      "resumedAtPs": 4.107135906480906,
+      "elapsedMs": 30673.980700000015,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 27,
+      "end": 31,
+      "resumedAtPs": 4.66823108614378,
+      "elapsedMs": 30198.925100000022,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 31,
+      "end": 35,
+      "resumedAtPs": 5.335108847702526,
+      "elapsedMs": 30426.80959999998,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 35,
+      "end": 39,
+      "resumedAtPs": 6.0399218238470205,
+      "elapsedMs": 30226.98120000001,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 39,
+      "end": 42,
+      "resumedAtPs": 6.6577111175332595,
+      "elapsedMs": 31712.68279999995,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 42,
+      "end": 44,
+      "resumedAtPs": 7.20471486217207,
+      "elapsedMs": 31229.00469999999,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 44,
+      "end": 47,
+      "resumedAtPs": 7.568985805503392,
+      "elapsedMs": 32088.080000000016,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 47,
+      "end": 50,
+      "resumedAtPs": 7.973887489134518,
+      "elapsedMs": 31058.803400000033,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 50,
+      "end": 54,
+      "resumedAtPs": 8.53343375846959,
+      "elapsedMs": 31836.815899999987,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 54,
+      "end": 57,
+      "resumedAtPs": 9.120037709737696,
+      "elapsedMs": 31526.961100000015,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 57,
+      "end": 60,
+      "resumedAtPs": 9.701698737432139,
+      "elapsedMs": 31960.434099999955,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 60,
+      "end": 63,
+      "resumedAtPs": 10.170840443040419,
+      "elapsedMs": 31137.651700000046,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 63,
+      "end": 66,
+      "resumedAtPs": 10.725798406150645,
+      "elapsedMs": 30753.155099999974,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 66,
+      "end": 70,
+      "resumedAtPs": 11.251723855196412,
+      "elapsedMs": 31541.67889999994,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 70,
+      "end": 74,
+      "resumedAtPs": 11.980394380613008,
+      "elapsedMs": 30108.878600000055,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 74,
+      "end": 77,
+      "resumedAtPs": 12.62716675439307,
+      "elapsedMs": 30292.536199999973,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 77,
+      "end": 81,
+      "resumedAtPs": 13.160512270849061,
+      "elapsedMs": 30730.593600000022,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 81,
+      "end": 85,
+      "resumedAtPs": 13.899603124497657,
+      "elapsedMs": 30253.539100000053,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 85,
+      "end": 86,
+      "resumedAtPs": 14.654733122369976,
+      "elapsedMs": 15548.492800000007,
+      "status": "sample_estimate_unvalidated",
+      "reason": ""
+    }
+  ],
+  "profile": {
+    "inverseFieldCmPerV": 0.000002,
+    "coefficientPerCm": 131225.45071155706,
+    "fieldVpm": 50000000,
+    "events": 7,
+    "intervals": 6,
+    "completed": 1,
+    "requested": 1,
+    "meanSeparationM": 7.620472969058964e-8,
+    "censorReasons": "",
+    "status": "sample_estimate_unvalidated"
+  },
+  "replica": {
+    "complete": true,
+    "events": 7,
+    "count": 6,
+    "drift": 4.5722837814353785e-7,
+    "chord": 4.5722837814353785e-7,
+    "arc": 0.000005207682541752716,
+    "samples": [
+      {
+        "eventTimePs": 6.0399218238470205,
+        "driftDistanceM": 7.574562654768225e-8,
+        "axialDistanceM": 7.574562654768225e-8,
+        "travelDistanceM": 6.200514028740911e-7
+      },
+      {
+        "eventTimePs": 6.4627110182212375,
+        "driftDistanceM": 7.095109168166461e-8,
+        "axialDistanceM": 7.095109168166461e-8,
+        "travelDistanceM": 3.049844773564288e-7
+      },
+      {
+        "eventTimePs": 7.973887489134518,
+        "driftDistanceM": 8.150579564632647e-8,
+        "axialDistanceM": 8.150579564632647e-8,
+        "travelDistanceM": 0.00000117932974210059
+      },
+      {
+        "eventTimePs": 8.909257360008587,
+        "driftDistanceM": 4.692434009924512e-8,
+        "axialDistanceM": 4.692434009924512e-8,
+        "travelDistanceM": 6.931011927228935e-7
+      },
+      {
+        "eventTimePs": 9.994931226066843,
+        "driftDistanceM": 6.467303868342474e-8,
+        "axialDistanceM": 6.467303868342474e-8,
+        "travelDistanceM": 7.934020087442796e-7
+      },
+      {
+        "eventTimePs": 12.289514723429594,
+        "driftDistanceM": 1.1742848548519468e-7,
+        "axialDistanceM": 1.1742848548519468e-7,
+        "travelDistanceM": 0.0000016168137179544334
+      }
+    ]
+  },
+  "run": {
+    "id": "29499a77-f377-456b-ad49-edc3653dabc2",
+    "created": "2026-11-25T06:42:42.979Z",
+    "elapsedMs": 15548.492800000007,
+    "version": "1.2.0",
+    "nodeVersion": "v26.13.0",
+    "inputSHA256": "d0c7b9fa95a4acf3fe8f50e6dbe22e01f1dd226b036bf0c708201d8d9a3339dc",
+    "implementationSHA256": "e80100df83481b22db0d18059c15801cafa259a2f85014c34422a76c0fffd6d1",
+    "implementationSource": "module_startup_snapshot",
+    "implementationArchive": null,
+    "experimentalValidation": false
+  },
+  "diagnostics": {
+    "graphReproduced": false,
+    "materialValidated": false,
+    "warmupConverged": false,
+    "lengthDefinition": "axial_separation",
+    "reference": "S22 PDF p.91; S23 PDF p.117 §6.1.1; S14 Eqs.13–17 for II rate and daughters",
+    "checkpoint": {
+      "key": "57f795a88c1bc4ab3f23aa6d270b3db8236d761045d881c5cc63da34396c9fbf",
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+      "startGeneration": 85,
+      "generation": 86,
+      "resumedAtPs": 14.654733122369976,
+      "advanced": true,
+      "stepsPerSave": 128
+    }
+  }
+}

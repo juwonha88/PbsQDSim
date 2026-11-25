@@ -168,9 +168,11 @@ function validate(p){
   return scans;
 }
 
-export function runSpad(p){
+export function runSpad(p,{offlineRuntimeMs}={}){
   const scans=validate(p);
-  const rpl=p.model==='spad_rpl',deadline=performance.now()+(p.maxRuntimeMs??90000);
+  if(offlineRuntimeMs!==undefined)integer(offlineRuntimeMs,'offlineRuntimeMs',100,3600000);
+  const runtimeBudgetMs=offlineRuntimeMs??p.maxRuntimeMs??90000;
+  const rpl=p.model==='spad_rpl',deadline=performance.now()+runtimeBudgetMs;
   const material=rpl?null:loadMaterial(p.materialId);
   const table=rpl?null:transportTable(material,p);
   const iiPhysics=p.dosKernel?dosIonization(table,{...p.dosKernel,deadline}):null;
@@ -210,7 +212,7 @@ export function runSpad(p){
   for(const row of profile)row.excessBiasV=vb===null?null:row.biasV-vb;
   const censored=profile.reduce((n,r)=>n+r.censored,0);
   return {model:p.model,status:censored?'censored_spad':'computed_spad_unvalidated',input:structuredClone(p),profile,summary:{vb,censored,trials:p.trials*profile.length},
-    ionizationNodes:iiPhysics?Object.fromEntries(['electron','hole'].map(s=>[s,iiPhysics.nodes().filter(n=>n.species===s)])):{},diagnostics:{gamma:table?.stats,ionizationModel:rpl?'enabled_RPL':iiPhysics?'2011_RKA_CMA_band_grouped':'2012_empirical_rate_joint_DOS_split',graphReproduced:false,materialValidated:false,materialSHA256:material?createHash('sha256').update(JSON.stringify(material)).digest('hex'):null,geometryChecks:table?.checks??null},
+    ionizationNodes:iiPhysics?Object.fromEntries(['electron','hole'].map(s=>[s,iiPhysics.nodes().filter(n=>n.species===s)])):{},diagnostics:{runtimeBudgetMs,gamma:table?.stats,ionizationModel:rpl?'enabled_RPL':iiPhysics?'2011_RKA_CMA_band_grouped':'2012_empirical_rate_joint_DOS_split',graphReproduced:false,materialValidated:false,materialSHA256:material?createHash('sha256').update(JSON.stringify(material)).digest('hex'):null,geometryChecks:table?.checks??null},
     trace:[{label:'인가 역전압의 크기',formula:p.fieldCases?'Δφ = Σ Fᵢ Δxᵢ':'F = Vr / W',note:p.fieldCases?'입력한 양끝 좌표를 흡수 공핍 경계로 사용합니다.':'활성층 전체가 공핍되고 인가 전압이 전부 이 층에 걸린다고 가정합니다.'},
       {label:'비행',formula:rpl&&p.fieldCases?'Σ F Δx = Eth 이후 Σ αenabled Δx = −ln(U), Δt = 거리/v':rpl?'L = Eth/F − ln(U)/αenabled(F), Δt = min(L, 경계거리)/v':'3차원 k와 밴드 속도로 전파 → 포논 산란, 탈출 또는 첫 이온화',note:'전자 한 개를 왼쪽에서 주입합니다.'},
       {label:'판정',formula:'tb = 최초 N생존,II(t) > 문턱 시각',note:'이온화마다 새 쌍만 두 개 더하고, 그 전하가 빠져나가면 한 개 뺍니다.'},

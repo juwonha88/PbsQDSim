@@ -3,7 +3,7 @@
 기본 GaAs 격자는 저에너지 Γ 속도 검증에서 실패했습니다. 8·10번의 새 해석적 Γ 경로로 Fig. 7의 속도와 Fig. 8의 사건 사이 거리를 계산할 수 있습니다. Fig. 7~10의 정량 재현과 실제 PbS 검증은 미완료입니다. [새 경로의 원문 그림 비교와 실행 조건](research/SPAD_VALIDATION.md#gamma-transport) · [기본 격자의 검증 기록](research/COMPLETION_RESULTS.md)
 
 1. Node.js 22 이상이 있는 Windows에서 **start.cmd**를 실행합니다.
-2. 새 브라우저의 예제를 선택하고 **계산 실행**을 누릅니다.
+2. 새 브라우저의 예제를 선택하고 **계산 실행**을 누릅니다. 8번의 장시간 Fig. 8(a)·8(b) 예제는 **Fig. 8 단일 궤적 저장·재개**를 누르면 중단한 뒤에도 같은 궤적을 이어 계산합니다. [전계별 결과와 원문 그림](research/fig8-continuation/RESULTS.md)
 3. **test.cmd**로 자동 검사를 실행할 수 있습니다.
 
 ## 문서 안내

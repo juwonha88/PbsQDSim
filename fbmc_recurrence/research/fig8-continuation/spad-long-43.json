@@ -1,0 +1,68 @@
+{
+  "input": {
+    "model": "spad_fb",
+    "seed": 43,
+    "trials": 1,
+    "threshold": 30,
+    "windowS": 5e-10,
+    "maxEvents": 10000,
+    "impactIonization": true,
+    "widthM": 5.5e-8,
+    "biasesV": [
+      6.7
+    ],
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "phonons": true,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 20000,
+    "maxGeometryChecks": 100000000,
+    "dosKernel": {
+      "dosStepEv": 0.1,
+      "divisions": 8,
+      "prefactorElectron": 0.03,
+      "prefactorHole": 1000
+    },
+    "gammaAngularDivisions": 4
+  },
+  "node": "v26.13.0",
+  "coreSHA256": "76c52820c24e564f9b4838be9580b35daf5f7340a50dec9a752285d852d7b360",
+  "elapsedMs": 360017.8317,
+  "profile": {
+    "biasV": 6.7,
+    "pb": null,
+    "lower95": null,
+    "upper95": null,
+    "meanTimePs": null,
+    "jitterPs": null,
+    "hits": 0,
+    "misses": 0,
+    "censored": 1,
+    "started": 1,
+    "notStarted": 0,
+    "censoredAfterStart": 1,
+    "trials": 1,
+    "minFraction": 0,
+    "maxFraction": 1,
+    "meanFieldVpm": 121818181.81818181,
+    "fieldDropV": 6.7,
+    "leftM": 0,
+    "widthM": 5.5e-8,
+    "censorReasons": "runtime_limit=1",
+    "excessBiasV": null
+  },
+  "diagnostics": {
+    "runtimeBudgetMs": 360000,
+    "gamma": {
+      "analyticLocations": 1604,
+      "collarLocations": 15738,
+      "angularNodes": 384
+    },
+    "ionizationModel": "2011_RKA_CMA_band_grouped",
+    "graphReproduced": false,
+    "materialValidated": false,
+    "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+    "geometryChecks": 45301368
+  }
+}

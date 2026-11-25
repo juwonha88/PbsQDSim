@@ -63,3 +63,15 @@ test('carrier turning toward a nearby contact is counted before it can reverse',
  const t=curvedSegment(table,{band:0,u,x:1e-9},table.locate(0,u,du),du,F,k*HBAR/(Q*F),0,1e-5,.5,[]);
  assert.equal(t.face,0);close(t.dt,(k-radiusAt(.09))*HBAR/(Q*F),1e-9);
 });
+test('SPAD seed 44: transverse Gamma state leaves its analytic turning point without a second zero-time crossing',()=>{
+ const F=6.7/55e-9;
+ const du=mat(table.inv,[Q*F/HBAR,0,0]);
+ const state={species:'electron',band:0,u:[-.031175164963272422,-.04255644666895017,.011381281705677745],x:7.980771730060068e-9};
+ const here=table.locate(0,state.u,du);
+ assert.equal(here.analyticGamma,true);
+ const seg=curvedSegment(table,state,here,du,F,here.faceTime,0,55e-9,.05,[.4]);
+ assert.ok(seg.dt>1e-19);
+ assert.ok(seg.at(seg.dt/2).velocity[0]>0);
+ assert.ok(Math.abs(seg.at(seg.dt).energy-here.energy-F*seg.distance(seg.dt))<1e-12);
+ assert.equal(seg.face,null);
+});

@@ -1,0 +1,189 @@
+{
+  "input": {
+    "model": "bulk_transport",
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "injection": {
+      "kind": "hole"
+    },
+    "trials": 1,
+    "seed": 42,
+    "maxTimeS": 3e-11,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 30000,
+    "maxGeometryChecks": 40000000,
+    "impactIonization": true,
+    "ionizationCarriers": "both",
+    "phonons": true,
+    "warmupS": 5e-12,
+    "gammaAngularDivisions": 4,
+    "pathMeasurement": {
+      "lengthDefinition": "axial_separation",
+      "dosStepEv": 0.1,
+      "divisions": 8
+    },
+    "fieldVpm": 50000000,
+    "maxRuntimeMs": 30000
+  },
+  "slices": [
+    {
+      "start": 0,
+      "end": 25,
+      "resumedAtPs": 0,
+      "elapsedMs": 31057.135400000003,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 25,
+      "end": 38,
+      "resumedAtPs": 4.329561365140484,
+      "elapsedMs": 31532.592600000004,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 38,
+      "end": 52,
+      "resumedAtPs": 6.828068668660894,
+      "elapsedMs": 31329.737700000005,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 52,
+      "end": 62,
+      "resumedAtPs": 9.416761254450211,
+      "elapsedMs": 30648.5098,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 62,
+      "end": 77,
+      "resumedAtPs": 11.250820049087741,
+      "elapsedMs": 31112.058900000004,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 77,
+      "end": 87,
+      "resumedAtPs": 14.26727906020589,
+      "elapsedMs": 30771.71769999998,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 87,
+      "end": 100,
+      "resumedAtPs": 16.184508361603356,
+      "elapsedMs": 30887.301099999982,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 100,
+      "end": 116,
+      "resumedAtPs": 18.55444966849815,
+      "elapsedMs": 31085.43609999999,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 116,
+      "end": 126,
+      "resumedAtPs": 21.70929553982443,
+      "elapsedMs": 31062.739900000015,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 126,
+      "end": 136,
+      "resumedAtPs": 23.630825676661782,
+      "elapsedMs": 30626.302000000025,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 136,
+      "end": 152,
+      "resumedAtPs": 25.50797138025151,
+      "elapsedMs": 30562.24979999999,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 152,
+      "end": 160,
+      "resumedAtPs": 28.56016113525687,
+      "elapsedMs": 14465.522499999963,
+      "status": "sample_estimate_unvalidated",
+      "reason": ""
+    }
+  ],
+  "profile": {
+    "inverseFieldCmPerV": 0.000002,
+    "coefficientPerCm": 19969.382646776507,
+    "fieldVpm": 50000000,
+    "events": 3,
+    "intervals": 2,
+    "completed": 1,
+    "requested": 1,
+    "meanSeparationM": 5.007666074050726e-7,
+    "censorReasons": "",
+    "status": "sample_estimate_unvalidated"
+  },
+  "replica": {
+    "complete": true,
+    "events": 3,
+    "count": 2,
+    "drift": 0.0000010015332148101451,
+    "chord": 0.0000010015332148101451,
+    "arc": 0.000009991451391632771,
+    "samples": [
+      {
+        "eventTimePs": 16.41828583280147,
+        "driftDistanceM": 4.266937382315573e-7,
+        "axialDistanceM": 4.266937382315573e-7,
+        "travelDistanceM": 0.0000041636232036308174
+      },
+      {
+        "eventTimePs": 28.596588797299706,
+        "driftDistanceM": 5.748394765785879e-7,
+        "axialDistanceM": 5.748394765785879e-7,
+        "travelDistanceM": 0.000005827828188001953
+      }
+    ]
+  },
+  "run": {
+    "id": "9d3dadb6-0e8f-41f2-b06a-c894c3989805",
+    "created": "2026-11-25T06:40:54.520Z",
+    "elapsedMs": 14465.522499999963,
+    "version": "1.2.0",
+    "nodeVersion": "v26.13.0",
+    "inputSHA256": "21f24efdbefe830c302f83f071b7ed0186ad92d563d9950122f6c14611493fa8",
+    "implementationSHA256": "e80100df83481b22db0d18059c15801cafa259a2f85014c34422a76c0fffd6d1",
+    "implementationSource": "module_startup_snapshot",
+    "implementationArchive": null,
+    "experimentalValidation": false
+  },
+  "diagnostics": {
+    "graphReproduced": false,
+    "materialValidated": false,
+    "warmupConverged": false,
+    "lengthDefinition": "axial_separation",
+    "reference": "S22 PDF p.91; S23 PDF p.117 §6.1.1; S14 Eqs.13–17 for II rate and daughters",
+    "checkpoint": {
+      "key": "7d1c268470ae0569baa43f5d8afcb07b1bd90d5530f4a16906d3dfc0e45b218d",
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+      "startGeneration": 152,
+      "generation": 160,
+      "resumedAtPs": 28.56016113525687,
+      "advanced": true,
+      "stepsPerSave": 128
+    }
+  }
+}

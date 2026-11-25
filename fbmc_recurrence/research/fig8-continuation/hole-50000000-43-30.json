@@ -1,0 +1,160 @@
+{
+  "input": {
+    "model": "bulk_transport",
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "injection": {
+      "kind": "hole"
+    },
+    "trials": 1,
+    "seed": 43,
+    "maxTimeS": 3e-11,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 30000,
+    "maxGeometryChecks": 40000000,
+    "impactIonization": true,
+    "ionizationCarriers": "both",
+    "phonons": true,
+    "warmupS": 5e-12,
+    "gammaAngularDivisions": 4,
+    "pathMeasurement": {
+      "lengthDefinition": "axial_separation",
+      "dosStepEv": 0.1,
+      "divisions": 8
+    },
+    "fieldVpm": 50000000,
+    "maxRuntimeMs": 30000
+  },
+  "slices": [
+    {
+      "start": 0,
+      "end": 27,
+      "resumedAtPs": 0,
+      "elapsedMs": 31261.148800000003,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 27,
+      "end": 47,
+      "resumedAtPs": 4.7614337142309076,
+      "elapsedMs": 30242.628299999997,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 47,
+      "end": 67,
+      "resumedAtPs": 8.577735141820183,
+      "elapsedMs": 30147.566099999996,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 67,
+      "end": 84,
+      "resumedAtPs": 12.506600365094483,
+      "elapsedMs": 30190.2776,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 84,
+      "end": 100,
+      "resumedAtPs": 15.7229565068549,
+      "elapsedMs": 30108.309999999983,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 100,
+      "end": 114,
+      "resumedAtPs": 18.765070168554,
+      "elapsedMs": 30278.841599999985,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 114,
+      "end": 124,
+      "resumedAtPs": 21.35840537145135,
+      "elapsedMs": 31061.660800000012,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 124,
+      "end": 136,
+      "resumedAtPs": 23.20855050653912,
+      "elapsedMs": 30528.267099999997,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 136,
+      "end": 148,
+      "resumedAtPs": 25.4671681390678,
+      "elapsedMs": 30705.410000000033,
+      "status": "censored",
+      "reason": "runtime_limit"
+    },
+    {
+      "start": 148,
+      "end": 159,
+      "resumedAtPs": 27.765956658227378,
+      "elapsedMs": 24390.354500000016,
+      "status": "insufficient_intervals",
+      "reason": ""
+    }
+  ],
+  "profile": {
+    "inverseFieldCmPerV": 0.000002,
+    "coefficientPerCm": null,
+    "fieldVpm": 50000000,
+    "events": 1,
+    "intervals": 0,
+    "completed": 1,
+    "requested": 1,
+    "meanSeparationM": null,
+    "censorReasons": "",
+    "status": "insufficient_intervals"
+  },
+  "replica": {
+    "complete": true,
+    "events": 1,
+    "count": 0,
+    "drift": 0,
+    "chord": 0,
+    "arc": 0,
+    "samples": []
+  },
+  "run": {
+    "id": "8f64914f-3b4e-4003-9516-40cb614013d1",
+    "created": "2026-11-25T06:45:56.588Z",
+    "elapsedMs": 24390.354500000016,
+    "version": "1.2.0",
+    "nodeVersion": "v26.13.0",
+    "inputSHA256": "60a22d2e59774deb1d5091cbc327c9b945fbf16e2475bd5c285f9c0181011da1",
+    "implementationSHA256": "e80100df83481b22db0d18059c15801cafa259a2f85014c34422a76c0fffd6d1",
+    "implementationSource": "module_startup_snapshot",
+    "implementationArchive": null,
+    "experimentalValidation": false
+  },
+  "diagnostics": {
+    "graphReproduced": false,
+    "materialValidated": false,
+    "warmupConverged": false,
+    "lengthDefinition": "axial_separation",
+    "reference": "S22 PDF p.91; S23 PDF p.117 §6.1.1; S14 Eqs.13–17 for II rate and daughters",
+    "checkpoint": {
+      "key": "838a61f0706d528a9ff1317dd93a17e366dcbe1c110bc3b18b762c88b72ff799",
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+      "startGeneration": 148,
+      "generation": 159,
+      "resumedAtPs": 27.765956658227378,
+      "advanced": true,
+      "stepsPerSave": 128
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "summary": {
+    "hits": 0,
+    "misses": 0,
+    "censored": 4,
+    "pb": null,
+    "interval95": null
+  },
+  "blocks": [
+    {
+      "input": {
+        "model": "spad_fb",
+        "seed": 42,
+        "trials": 1,
+        "threshold": 30,
+        "windowS": 5e-10,
+        "maxEvents": 10000,
+        "impactIonization": true,
+        "widthM": 5.5e-8,
+        "biasesV": [
+          6.7
+        ],
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "phonons": true,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 20000,
+        "maxGeometryChecks": 40000000,
+        "dosKernel": {
+          "dosStepEv": 0.1,
+          "divisions": 8,
+          "prefactorElectron": 0.03,
+          "prefactorHole": 1000
+        },
+        "gammaAngularDivisions": 4,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "51109789-3779-4205-86df-e31f697697e0",
+        "created": "2026-11-25T06:34:34.612Z",
+        "elapsedMs": 106256.3859,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "8c1e93f8b6e3a9019509a946707db3e59724a14304d28de3be5bac3fd7fcf54b",
+        "implementationSHA256": "e80100df83481b22db0d18059c15801cafa259a2f85014c34422a76c0fffd6d1",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "status": "censored_spad",
+      "profile": [
+        {
+          "biasV": 6.7,
+          "pb": null,
+          "lower95": null,
+          "upper95": null,
+          "meanTimePs": null,
+          "jitterPs": null,
+          "hits": 0,
+          "misses": 0,
+          "censored": 1,
+          "started": 1,
+          "notStarted": 0,
+          "censoredAfterStart": 1,
+          "trials": 1,
+          "minFraction": 0,
+          "maxFraction": 1,
+          "meanFieldVpm": 121818181.81818181,
+          "fieldDropV": 6.7,
+          "leftM": 0,
+          "widthM": 5.5e-8,
+          "censorReasons": "runtime_limit=1",
+          "excessBiasV": null
+        }
+      ],
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e"
+    },
+    {
+      "input": {
+        "model": "spad_fb",
+        "seed": 43,
+        "trials": 1,
+        "threshold": 30,
+        "windowS": 5e-10,
+        "maxEvents": 10000,
+        "impactIonization": true,
+        "widthM": 5.5e-8,
+        "biasesV": [
+          6.7
+        ],
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "phonons": true,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 20000,
+        "maxGeometryChecks": 40000000,
+        "dosKernel": {
+          "dosStepEv": 0.1,
+          "divisions": 8,
+          "prefactorElectron": 0.03,
+          "prefactorHole": 1000
+        },
+        "gammaAngularDivisions": 4,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "16c67a10-bb6f-484c-a1b8-dde3cc7e823a",
+        "created": "2026-11-25T06:36:20.220Z",
+        "elapsedMs": 105594.95160000001,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "edef9f635018261a68dafea218d390fbd64c890da2c83a46b0819c99de94de64",
+        "implementationSHA256": "e80100df83481b22db0d18059c15801cafa259a2f85014c34422a76c0fffd6d1",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "status": "censored_spad",
+      "profile": [
+        {
+          "biasV": 6.7,
+          "pb": null,
+          "lower95": null,
+          "upper95": null,
+          "meanTimePs": null,
+          "jitterPs": null,
+          "hits": 0,
+          "misses": 0,
+          "censored": 1,
+          "started": 1,
+          "notStarted": 0,
+          "censoredAfterStart": 1,
+          "trials": 1,
+          "minFraction": 0,
+          "maxFraction": 1,
+          "meanFieldVpm": 121818181.81818181,
+          "fieldDropV": 6.7,
+          "leftM": 0,
+          "widthM": 5.5e-8,
+          "censorReasons": "runtime_limit=1",
+          "excessBiasV": null
+        }
+      ],
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e"
+    },
+    {
+      "input": {
+        "model": "spad_fb",
+        "seed": 44,
+        "trials": 1,
+        "threshold": 30,
+        "windowS": 5e-10,
+        "maxEvents": 10000,
+        "impactIonization": true,
+        "widthM": 5.5e-8,
+        "biasesV": [
+          6.7
+        ],
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "phonons": true,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 20000,
+        "maxGeometryChecks": 40000000,
+        "dosKernel": {
+          "dosStepEv": 0.1,
+          "divisions": 8,
+          "prefactorElectron": 0.03,
+          "prefactorHole": 1000
+        },
+        "gammaAngularDivisions": 4,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "7d9bb962-64b5-45e5-b2be-29ec9e9d3be5",
+        "created": "2026-11-25T06:37:56.097Z",
+        "elapsedMs": 95873.58529999998,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "346b6d1f24a9ab5a01af628120c608c095682c4e8ba494710477d2def5359a2c",
+        "implementationSHA256": "e80100df83481b22db0d18059c15801cafa259a2f85014c34422a76c0fffd6d1",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "status": "censored_spad",
+      "profile": [
+        {
+          "biasV": 6.7,
+          "pb": null,
+          "lower95": null,
+          "upper95": null,
+          "meanTimePs": null,
+          "jitterPs": null,
+          "hits": 0,
+          "misses": 0,
+          "censored": 1,
+          "started": 1,
+          "notStarted": 0,
+          "censoredAfterStart": 1,
+          "trials": 1,
+          "minFraction": 0,
+          "maxFraction": 1,
+          "meanFieldVpm": 121818181.81818181,
+          "fieldDropV": 6.7,
+          "leftM": 0,
+          "widthM": 5.5e-8,
+          "censorReasons": "tetrahedron_stall=1",
+          "excessBiasV": null
+        }
+      ],
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e"
+    },
+    {
+      "input": {
+        "model": "spad_fb",
+        "seed": 45,
+        "trials": 1,
+        "threshold": 30,
+        "windowS": 5e-10,
+        "maxEvents": 10000,
+        "impactIonization": true,
+        "widthM": 5.5e-8,
+        "biasesV": [
+          6.7
+        ],
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "phonons": true,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 20000,
+        "maxGeometryChecks": 40000000,
+        "dosKernel": {
+          "dosStepEv": 0.1,
+          "divisions": 8,
+          "prefactorElectron": 0.03,
+          "prefactorHole": 1000
+        },
+        "gammaAngularDivisions": 4,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "0ea9ccf4-5d86-4491-a9cc-65811aead968",
+        "created": "2026-11-25T06:39:42.715Z",
+        "elapsedMs": 106614.10980000003,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "964476ee70270b354b4ecd7f593926ace66800bc25402cd68b5476696f875c0c",
+        "implementationSHA256": "e80100df83481b22db0d18059c15801cafa259a2f85014c34422a76c0fffd6d1",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "status": "censored_spad",
+      "profile": [
+        {
+          "biasV": 6.7,
+          "pb": null,
+          "lower95": null,
+          "upper95": null,
+          "meanTimePs": null,
+          "jitterPs": null,
+          "hits": 0,
+          "misses": 0,
+          "censored": 1,
+          "started": 1,
+          "notStarted": 0,
+          "censoredAfterStart": 1,
+          "trials": 1,
+          "minFraction": 0,
+          "maxFraction": 1,
+          "meanFieldVpm": 121818181.81818181,
+          "fieldDropV": 6.7,
+          "leftM": 0,
+          "widthM": 5.5e-8,
+          "censorReasons": "runtime_limit=1",
+          "excessBiasV": null
+        }
+      ],
+      "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e"
+    }
+  ]
+}

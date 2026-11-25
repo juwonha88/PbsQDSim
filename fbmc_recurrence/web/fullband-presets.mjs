@@ -35,5 +35,16 @@ export function bulkSweepExamples(){
   delete measured.input.fieldValuesVpm;
   Object.assign(measured.input,{fieldVpm:8e7,warmupS:5e-12,maxTimeS:15e-12,maxRuntimeMs:105000,maxSteps:30000});
   measured.note='5 ps 평형화 후 10 ps 동안 정공 계보 하나를 추적합니다. 관측된 구간 수와 평균 거리로 계수를 계산합니다. 원문 장시간 통계와의 일치는 미검증입니다.';
-  return [...sweeps,velocity,...paths,measured];
+  const longerPaths=[];
+  for(const [species,ps,panel] of [['electron',15,'a'],['hole',30,'b']]){
+    for(const field of [5e7,8e7]){
+      const example=structuredClone(measured);
+      example.id='bulk_fig8_'+species+'_'+field+'_'+ps;
+      example.title='Dolgos Fig. 8('+panel+') · '+(species==='electron'?'전자':'정공')+' · '+(field/1e7)+'×10⁷ V/m · '+ps+' ps';
+      Object.assign(example.input,{injection:{kind:species},fieldVpm:field,maxTimeS:ps===15?15e-12:30e-12,maxRuntimeMs:30000});
+      example.note='단일 궤적 저장·재개로 실행합니다. 첫 5 ps를 제외합니다. 전계·관찰 시간·시드는 비교용으로 정한 값이며 원문의 장시간 계산과 차이가 있습니다.';
+      longerPaths.push(example);
+    }
+  }
+  return [...sweeps,velocity,...paths,measured,...longerPaths];
 }
