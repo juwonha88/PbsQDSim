@@ -1,0 +1,84 @@
+{
+  "id": "bulk_s14_paths_hole",
+  "input": {
+    "model": "bulk_transport",
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "injection": {
+      "kind": "hole"
+    },
+    "trials": 1,
+    "seed": 42,
+    "maxTimeS": 1.5e-11,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 30000,
+    "maxGeometryChecks": 40000000,
+    "impactIonization": true,
+    "ionizationCarriers": "both",
+    "phonons": true,
+    "warmupS": 5e-12,
+    "gammaAngularDivisions": 4,
+    "pathMeasurement": {
+      "lengthDefinition": "axial_separation",
+      "dosStepEv": 0.1,
+      "divisions": 8
+    },
+    "fieldVpm": 50000000,
+    "maxRuntimeMs": 105000
+  },
+  "status": "insufficient_bulk_intervals",
+  "run": {
+    "id": "582128c1-fbc3-4af6-bc1e-8edf23abb2c6",
+    "created": "2026-11-25T01:00:13.599Z",
+    "elapsedMs": 56505.7497,
+    "version": "1.2.0",
+    "nodeVersion": "v26.13.0",
+    "inputSHA256": "93dfd72283040109f63bda10e827b975df3538b6a18fe46fdfc5b0d3085c9914",
+    "implementationSHA256": "3af94ff139f94ecaafbb9d0407d376bdc62f223233c3417bb0cd02abf34c1dfb",
+    "implementationSource": "module_startup_snapshot",
+    "implementationArchive": null,
+    "experimentalValidation": false
+  },
+  "profile": [
+    {
+      "inverseFieldCmPerV": 0.000002,
+      "coefficientPerCm": null,
+      "fieldVpm": 50000000,
+      "events": 1,
+      "intervals": 0,
+      "completed": 1,
+      "requested": 1,
+      "meanSeparationM": null,
+      "status": "insufficient_intervals"
+    }
+  ],
+  "diagnostics": {
+    "graphReproduced": false,
+    "materialValidated": false,
+    "warmupConverged": false,
+    "lengthDefinition": "axial_separation",
+    "reference": "S22 PDF p.91; S23 PDF p.117 §6.1.1; S14 Eqs.13–17 for II rate and daughters"
+  },
+  "runs": [
+    {
+      "fieldVpm": 50000000,
+      "replicas": [
+        {
+          "complete": true,
+          "events": 1,
+          "count": 0,
+          "drift": 0,
+          "chord": 0,
+          "arc": 0,
+          "samples": []
+        }
+      ],
+      "gamma": {
+        "analyticLocations": 0,
+        "collarLocations": 0,
+        "angularNodes": 384
+      }
+    }
+  ]
+}

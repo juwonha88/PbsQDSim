@@ -1,0 +1,372 @@
+{
+  "summary": {
+    "completed": 2,
+    "requested": 4,
+    "intervals": 18,
+    "coefficientPerCm": null
+  },
+  "records": [
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "hole"
+        },
+        "trials": 1,
+        "seed": 42,
+        "maxTimeS": 1.5e-11,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 30000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": true,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "pathMeasurement": {
+          "lengthDefinition": "axial_separation",
+          "dosStepEv": 0.1,
+          "divisions": 8
+        },
+        "fieldVpm": 80000000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "2b15791f-8ded-4a8c-9a83-a6adb663b523",
+        "created": "2026-11-25T05:25:07.194Z",
+        "elapsedMs": 35062.5094,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "660fbe6e77519441829f9fdcffcbe9fb17c8315ba79080a2920fe1448e977a37",
+        "implementationSHA256": "ee1e9ece961131ba0daeb73c24a71799f02c30608629db18bcf413b93a1afc02",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "profile": {
+        "inverseFieldCmPerV": 0.00000125,
+        "coefficientPerCm": 142645.70867297697,
+        "fieldVpm": 80000000,
+        "events": 3,
+        "intervals": 2,
+        "completed": 1,
+        "requested": 1,
+        "meanSeparationM": 7.010375631366201e-8,
+        "censorReasons": "",
+        "status": "sample_estimate_unvalidated"
+      },
+      "replica": {
+        "complete": true,
+        "events": 3,
+        "count": 2,
+        "drift": 1.4020751262732402e-7,
+        "chord": 1.4020751262732402e-7,
+        "arc": 0.0000016830420781061186,
+        "samples": [
+          {
+            "eventTimePs": 6.724919629496284,
+            "driftDistanceM": 2.7493703072130972e-8,
+            "axialDistanceM": 2.7493703072130972e-8,
+            "travelDistanceM": 7.437502716978788e-8
+          },
+          {
+            "eventTimePs": 10.051604994441126,
+            "driftDistanceM": 1.1271380955519305e-7,
+            "axialDistanceM": 1.1271380955519305e-7,
+            "travelDistanceM": 0.0000016086670509363308
+          }
+        ]
+      }
+    },
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "hole"
+        },
+        "trials": 1,
+        "seed": 43,
+        "maxTimeS": 1.5e-11,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 30000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": true,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "pathMeasurement": {
+          "lengthDefinition": "axial_separation",
+          "dosStepEv": 0.1,
+          "divisions": 8
+        },
+        "fieldVpm": 80000000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "0b8a49d8-6265-4933-a87e-b82f96a65143",
+        "created": "2026-11-25T05:26:44.331Z",
+        "elapsedMs": 97133.94850000001,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "2b1b29036d770aafd157a1d03e95af91bce785d8396a77f04c4e109998cd91c2",
+        "implementationSHA256": "ee1e9ece961131ba0daeb73c24a71799f02c30608629db18bcf413b93a1afc02",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "profile": {
+        "inverseFieldCmPerV": 0.00000125,
+        "coefficientPerCm": 171314.3551125622,
+        "fieldVpm": 80000000,
+        "events": 7,
+        "intervals": 6,
+        "completed": 1,
+        "requested": 1,
+        "meanSeparationM": 5.837222451924414e-8,
+        "censorReasons": "",
+        "status": "sample_estimate_unvalidated"
+      },
+      "replica": {
+        "complete": true,
+        "events": 7,
+        "count": 6,
+        "drift": 3.5023334711546483e-7,
+        "chord": 3.5023334711546483e-7,
+        "arc": 0.000003355741939950278,
+        "samples": [
+          {
+            "eventTimePs": 7.178829236901388,
+            "driftDistanceM": 5.397618839210039e-8,
+            "axialDistanceM": 5.397618839210039e-8,
+            "travelDistanceM": 3.14688933748125e-7
+          },
+          {
+            "eventTimePs": 8.94098874317894,
+            "driftDistanceM": 8.682591327772356e-8,
+            "axialDistanceM": 8.682591327772356e-8,
+            "travelDistanceM": 8.659588203981385e-7
+          },
+          {
+            "eventTimePs": 11.106703526629147,
+            "driftDistanceM": 8.404461140733063e-8,
+            "axialDistanceM": 8.404461140733063e-8,
+            "travelDistanceM": 0.0000010600764246290332
+          },
+          {
+            "eventTimePs": 11.273895253201292,
+            "driftDistanceM": 2.2955478154791773e-8,
+            "axialDistanceM": 2.2955478154791773e-8,
+            "travelDistanceM": 7.358805464384843e-8
+          },
+          {
+            "eventTimePs": 13.126314141672262,
+            "driftDistanceM": 7.048146850354003e-8,
+            "axialDistanceM": 7.048146850354003e-8,
+            "travelDistanceM": 9.155844477261247e-7
+          },
+          {
+            "eventTimePs": 13.388475136142223,
+            "driftDistanceM": 3.1949687379978445e-8,
+            "axialDistanceM": 3.1949687379978445e-8,
+            "travelDistanceM": 1.2584525880500803e-7
+          }
+        ]
+      }
+    },
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "hole"
+        },
+        "trials": 1,
+        "seed": 44,
+        "maxTimeS": 1.5e-11,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 30000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": true,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "pathMeasurement": {
+          "lengthDefinition": "axial_separation",
+          "dosStepEv": 0.1,
+          "divisions": 8
+        },
+        "fieldVpm": 80000000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "327062ce-bf05-44ef-bca2-dffdd5d3cd4d",
+        "created": "2026-11-25T05:28:29.721Z",
+        "elapsedMs": 105389.9577,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "cb9902b26713540fdb90a0e00cb81124fbbe74f14ffe2355ef171ea98a56c6cd",
+        "implementationSHA256": "ee1e9ece961131ba0daeb73c24a71799f02c30608629db18bcf413b93a1afc02",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "profile": {
+        "inverseFieldCmPerV": 0.00000125,
+        "coefficientPerCm": null,
+        "fieldVpm": 80000000,
+        "events": 7,
+        "intervals": 6,
+        "completed": 0,
+        "requested": 1,
+        "meanSeparationM": null,
+        "censorReasons": "runtime_limit",
+        "status": "censored"
+      },
+      "replica": {
+        "complete": false,
+        "reason": "runtime_limit",
+        "events": 7,
+        "count": 6,
+        "drift": 3.1860733390744776e-7,
+        "chord": 3.1860733390744776e-7,
+        "arc": 0.0000026799020822930705,
+        "samples": [
+          {
+            "eventTimePs": 6.423954638822325,
+            "driftDistanceM": 6.013178559523812e-8,
+            "axialDistanceM": 6.013178559523812e-8,
+            "travelDistanceM": 5.595649449717096e-7
+          },
+          {
+            "eventTimePs": 6.705307316941565,
+            "driftDistanceM": 3.049632573101259e-8,
+            "axialDistanceM": 3.049632573101259e-8,
+            "travelDistanceM": 1.347699100856449e-7
+          },
+          {
+            "eventTimePs": 7.07052206598785,
+            "driftDistanceM": 3.309783098351861e-8,
+            "axialDistanceM": 3.309783098351861e-8,
+            "travelDistanceM": 1.8034336429733086e-7
+          },
+          {
+            "eventTimePs": 9.58579945302421,
+            "driftDistanceM": 1.0412005659204993e-7,
+            "axialDistanceM": 1.0412005659204993e-7,
+            "travelDistanceM": 0.000001226076519571675
+          },
+          {
+            "eventTimePs": 10.07590033757002,
+            "driftDistanceM": 3.38776812251684e-8,
+            "axialDistanceM": 3.38776812251684e-8,
+            "travelDistanceM": 2.499659509410512e-7
+          },
+          {
+            "eventTimePs": 10.775247906326127,
+            "driftDistanceM": 5.688365378046011e-8,
+            "axialDistanceM": 5.688365378046011e-8,
+            "travelDistanceM": 3.291813924256591e-7
+          }
+        ]
+      }
+    },
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "hole"
+        },
+        "trials": 1,
+        "seed": 45,
+        "maxTimeS": 1.5e-11,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 30000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": true,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "pathMeasurement": {
+          "lengthDefinition": "axial_separation",
+          "dosStepEv": 0.1,
+          "divisions": 8
+        },
+        "fieldVpm": 80000000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "25cfbe7c-7ce8-491b-877f-df6efb8d777f",
+        "created": "2026-11-25T05:30:14.804Z",
+        "elapsedMs": 105082.17949999997,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "ddea8c3ae95c25303f2490b795c32596d02bc7685858adbf6505a6f506f1ba51",
+        "implementationSHA256": "ee1e9ece961131ba0daeb73c24a71799f02c30608629db18bcf413b93a1afc02",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "profile": {
+        "inverseFieldCmPerV": 0.00000125,
+        "coefficientPerCm": null,
+        "fieldVpm": 80000000,
+        "events": 5,
+        "intervals": 4,
+        "completed": 0,
+        "requested": 1,
+        "meanSeparationM": null,
+        "censorReasons": "runtime_limit",
+        "status": "censored"
+      },
+      "replica": {
+        "complete": false,
+        "reason": "runtime_limit",
+        "events": 5,
+        "count": 4,
+        "drift": 2.7056030365336315e-7,
+        "chord": 2.7056030365336315e-7,
+        "arc": 0.000002923805523063616,
+        "samples": [
+          {
+            "eventTimePs": 7.392729806473399,
+            "driftDistanceM": 2.128042361388807e-8,
+            "axialDistanceM": 2.128042361388807e-8,
+            "travelDistanceM": 3.4417474625071565e-8
+          },
+          {
+            "eventTimePs": 8.704958409799312,
+            "driftDistanceM": 6.839891839830369e-8,
+            "axialDistanceM": 6.839891839830369e-8,
+            "travelDistanceM": 6.569739366302891e-7
+          },
+          {
+            "eventTimePs": 12.958376275375556,
+            "driftDistanceM": 1.484817610473647e-7,
+            "axialDistanceM": 1.484817610473647e-7,
+            "travelDistanceM": 0.000002074449824414481
+          },
+          {
+            "eventTimePs": 13.285541360862679,
+            "driftDistanceM": 3.2399200593806686e-8,
+            "axialDistanceM": 3.2399200593806686e-8,
+            "travelDistanceM": 1.5796428739377448e-7
+          }
+        ]
+      }
+    }
+  ]
+}

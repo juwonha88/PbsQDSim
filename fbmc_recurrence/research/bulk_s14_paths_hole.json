@@ -1,0 +1,116 @@
+{
+  "id": "bulk_s14_paths_hole",
+  "input": {
+    "model": "bulk_transport",
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "injection": {
+      "kind": "hole"
+    },
+    "trials": 1,
+    "seed": 42,
+    "maxTimeS": 1e-12,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 10000,
+    "maxGeometryChecks": 40000000,
+    "impactIonization": true,
+    "ionizationCarriers": "both",
+    "phonons": true,
+    "warmupS": 2e-13,
+    "fieldValuesVpm": [
+      50000000,
+      80000000
+    ],
+    "gammaAngularDivisions": 4,
+    "pathMeasurement": {
+      "lengthDefinition": "axial_separation",
+      "dosStepEv": 0.1,
+      "divisions": 8
+    }
+  },
+  "status": "insufficient_bulk_intervals",
+  "run": {
+    "id": "cf46f189-7ba9-4fea-b820-be05ac6ee20b",
+    "created": "2026-11-25T00:58:26.257Z",
+    "elapsedMs": 9897.285300000001,
+    "version": "1.2.0",
+    "nodeVersion": "v26.13.0",
+    "inputSHA256": "14a196e7d88e0be5e346200cad9e9419a077328f7c9052e7a8fe204bc7e7e1dd",
+    "implementationSHA256": "3af94ff139f94ecaafbb9d0407d376bdc62f223233c3417bb0cd02abf34c1dfb",
+    "implementationSource": "module_startup_snapshot",
+    "implementationArchive": null,
+    "experimentalValidation": false
+  },
+  "profile": [
+    {
+      "inverseFieldCmPerV": 0.000002,
+      "coefficientPerCm": null,
+      "fieldVpm": 50000000,
+      "events": 0,
+      "intervals": 0,
+      "completed": 1,
+      "requested": 1,
+      "meanSeparationM": null,
+      "status": "insufficient_intervals"
+    },
+    {
+      "inverseFieldCmPerV": 0.00000125,
+      "coefficientPerCm": null,
+      "fieldVpm": 80000000,
+      "events": 1,
+      "intervals": 0,
+      "completed": 1,
+      "requested": 1,
+      "meanSeparationM": null,
+      "status": "insufficient_intervals"
+    }
+  ],
+  "diagnostics": {
+    "graphReproduced": false,
+    "materialValidated": false,
+    "warmupConverged": false,
+    "lengthDefinition": "axial_separation",
+    "reference": "S22 PDF p.91; S23 PDF p.117 §6.1.1; S14 Eqs.13–17 for II rate and daughters"
+  },
+  "runs": [
+    {
+      "fieldVpm": 50000000,
+      "replicas": [
+        {
+          "complete": true,
+          "events": 0,
+          "count": 0,
+          "drift": 0,
+          "chord": 0,
+          "arc": 0,
+          "samples": []
+        }
+      ],
+      "gamma": {
+        "analyticLocations": 0,
+        "collarLocations": 0,
+        "angularNodes": 384
+      }
+    },
+    {
+      "fieldVpm": 80000000,
+      "replicas": [
+        {
+          "complete": true,
+          "events": 1,
+          "count": 0,
+          "drift": 0,
+          "chord": 0,
+          "arc": 0,
+          "samples": []
+        }
+      ],
+      "gamma": {
+        "analyticLocations": 0,
+        "collarLocations": 0,
+        "angularNodes": 384
+      }
+    }
+  ]
+}

@@ -2,25 +2,31 @@ import {fullBandValidationStatus} from './validation-status.mjs';
 // Spatial 1D / reciprocal 3D full-band research transport, not a mass approximation.
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-import {FullBandTable,Q,HBAR,KB,EPS0,mat,add,scale} from './fullband-table.mjs';
+import {FullBandTable,Q,HBAR,KB,EPS0,mat,add,scale,norm} from './fullband-table.mjs';
+import {GammaTable,gammaCutEv} from './gamma-table.mjs';
+import {curvedSegment} from './curved-flight.mjs';
 import {number,integer} from './branching-kernel.mjs';
+export function transportTable(material,p,options={}){
+ const Table=p.gammaAngularDivisions!==undefined?GammaTable:FullBandTable;
+ return new Table(material,{...options,angularDivisions:p.gammaAngularDivisions,maxGeometryChecks:p.maxGeometryChecks});
+}
 export const materialIds=['gaas_n7','gaas_n9','gaas_n13'];
 export function loadMaterial(id){if(!materialIds.includes(id))throw Error('materialId: '+materialIds.join(' / '));return JSON.parse(readFileSync(new URL('../materials/'+id+'.json',import.meta.url),'utf8'));}
 export function ionizationRate(E,species){if(E<=1.42)return 0;const p={electron:[[5.53e-4,3.94],[.0262,8.15],[2.31,4.17]],hole:[[.402,3.93],[4.72,6.61],[66.8,4.26]]}[species];const [K,c]=p[E<=1.82?0:E<=4.5?1:2];return K*(E-1.42)**c*1e12;}
 export function rng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return ((t^t>>>14)>>>0)/4294967296;};}
 const pick=(items,weight,random)=>{const sum=items.reduce((a,b)=>a+weight(b),0);if(!(sum>0))throw Error('final_state_unavailable');let r=random()*sum;for(const a of items){r-=weight(a);if(r<=0)return a;}return items.at(-1);};
 function birthState(table,species,p,random){const boundary=p.injection.kind!=='pair',s=boundary&&p.boundaryBirth==='inward_flux'?table.sampleFlux(species,p.initialEnergyEv,random,species==='electron'?1:-1):table.sample(species,p.initialEnergyEv,random);return {...s,x:boundary?(species==='electron'?0:p.widthM):p.injection.positionM};}
-export function scatteringChannels(table,state,E,{impactIonization,phonons,ionizationCarriers='both'}){
+export function scatteringChannels(table,state,E,{impactIonization,phonons,ionizationCarriers='both',iiPhysics,analyticGamma=false}){
  const p=table.data.scattering,s=p[state.species],channels=[];
  if(phonons){const hw=p.phononEnergyEv,omega=hw*Q/HBAR,N=1/Math.expm1(hw*Q/(KB*p.temperatureK));
-  channels.push({kind:'acoustic',rate:2*Math.PI/HBAR*(s.acousticEv*Q)**2*KB*p.temperatureK/(p.densityKgM3*p.soundVelocityMps**2)*table.density(state.species,E)/Q,delta:0});
+  channels.push({kind:'acoustic',rate:2*Math.PI/HBAR*((analyticGamma?7:s.acousticEv)*Q)**2*KB*p.temperatureK/(p.densityKgM3*p.soundVelocityMps**2)*(analyticGamma?table.gammaWeight(E)*table.volume/(2*Math.PI)**3:table.density(state.species,E))/Q,delta:0});
   for(const sign of [-1,1]){const target=E+sign*hw;if(target<=0)continue;const occupancy=sign<0?N+1:N;
-   channels.push({kind:'nonpolar',rate:Math.PI*(s.nonpolarEvPerNm*Q*1e9)**2/(p.densityKgM3*omega)*occupancy*table.density(state.species,target)/Q,delta:sign*hw});
+   if(!analyticGamma)channels.push({kind:'nonpolar',rate:Math.PI*(s.nonpolarEvPerNm*Q*1e9)**2/(p.densityKgM3*omega)*occupancy*table.density(state.species,target)/Q,delta:sign*hw});
    const polar=table.polar(state.species,state.band,state.u,target,{collectPoints:false}),C=Math.PI*Q**2*omega/EPS0*(1/p.epsilonHigh-1/p.epsilonStatic);
    channels.push({kind:'polar',rate:C*occupancy*polar.integralJ,delta:sign*hw});
   }
  }
- if(impactIonization&&(ionizationCarriers==='both'||ionizationCarriers===state.species))channels.push({kind:'ionization',rate:ionizationRate(E,state.species),delta:0});
+ if(impactIonization&&(ionizationCarriers==='both'||ionizationCarriers===state.species))channels.push({kind:'ionization',rate:iiPhysics?iiPhysics.evaluate(state.species,E).rateS:ionizationRate(E,state.species),delta:0});
  if(channels.some(c=>!Number.isFinite(c.rate)||c.rate<0))throw Error('invalid_scattering_rate');return channels;
 }
 export function daughters(table,state,E,random,divisions){
@@ -29,39 +35,62 @@ export function daughters(table,state,E,random,divisions){
  for(let i=0;i<divisions;i++)for(let j=0;j<divisions-i;j++)for(const offset of [1/3,2/3]){const a=(i+offset)/divisions,b=(j+offset)/divisions,c=1-a-b;if(c<=0)continue;const energies=[a*available,b*available,c*available];const weight=table.density(state.species,energies[0])*table.density(state.species,energies[1])*table.density(opposite,energies[2]);candidates.push({energies,weight});}
  const chosen=pick(candidates,x=>x.weight,random);return chosen.energies.map((e,i)=>({...table.sample(i<2?state.species:opposite,e,random),x:state.x,energyEv:e}));
 }
+// At an interior mesh face choose the cell in the direction of travel.
+function fieldCellAt(edges,x,v){
+ let lo=0,hi=edges.length-1;
+ while(hi-lo>1){const mid=(lo+hi)>>1;if(x>edges[mid]||(x===edges[mid]&&v>=0))lo=mid;else hi=mid;}
+ return lo;
+}
 export function firstFlight(table,start,p,random){
- let state=structuredClone(start),time=0,reward=0,maxWorkResidualEv=0,steps=0;const path=[],events={acoustic:0,nonpolar:0,polar:0,ionization:0},sign=state.species==='electron'?-1:1,physicalField=-p.fieldVpm,du=scale(mat(table.inv,[physicalField,0,0]),sign*Q/HBAR);
+ let state=structuredClone(start),time=0,reward=0,maxWorkResidualEv=0,steps=0;const path=[],events={acoustic:0,nonpolar:0,polar:0,ionization:0},sign=state.species==='electron'?-1:1;
+ let physicalField=-p.fieldVpm,du=scale(mat(table.inv,[physicalField,0,0]),sign*Q/HBAR);
  const moments={sampledTimeS:0,displacementM:0,energyTimeEvS:0,iiExposure:0};
  const finish=(status,reason,children=[])=>({status,reason,children,state,time,reward,maxWorkResidualEv,steps,path,events,moments});
  try{for(;steps<p.maxSteps;steps++){
    if(p.deadlineMs!==undefined&&performance.now()>p.deadlineMs)return finish('censored','runtime_limit');
-   const here=table.locate(state.band,state.u,du),E=here.energy,v=here.velocity[0];
+   let here=table.locate(state.band,state.u,du),cellFace=null;
+   let left=p.bulkObservation?-Infinity:0,right=p.bulkObservation?Infinity:p.widthM;
+   if(p.fieldCells){
+     const {edges,fields}=p.fieldCells;
+     const i=fieldCellAt(edges,state.x,here.velocity[0]);
+     left=edges[i];right=edges[i+1];
+     physicalField=-fields[i];du=scale(mat(table.inv,[physicalField,0,0]),sign*Q/HBAR);
+     here=table.locate(state.band,state.u,du);
+     if(here.velocity[0]>0&&i+1<fields.length)cellFace=edges[i+1];
+     if(here.velocity[0]<0&&i>0)cellFace=edges[i];
+   }
+   const E=here.energy,v=here.velocity[0];
    if(E>7)return finish('censored','ionization_fit_energy_range_exceeded');
    if(!p.bulkObservation&&((state.x<=0&&v<0)||(state.x>=p.widthM&&v>0)))return finish('exit','absorbing_boundary');
    const tx=p.bulkObservation?Infinity:v>0?(p.widthM-state.x)/v:v<0?-state.x/v:Infinity;
    const workRate=sign*physicalField*v,energyStep=workRate? p.maxEnergyStepEv/Math.abs(workRate):Infinity;
    // Never drift through material/empirical rate boundaries in a single frozen-rate step.
    let thresholdTime=Infinity;for(const threshold of [table.data.scattering.phononEnergyEv,1.42,1.82,4.5,7]){if(Math.abs(threshold-E)<1e-10)continue;const t=(threshold-E)/workRate;if(t>1e-28)thresholdTime=Math.min(thresholdTime,t);}
-   const dt=Math.min(p.maxStepS,energyStep,here.faceTime,tx,p.maxTimeS-time,thresholdTime);
+   const cellTime=cellFace===null?Infinity:(cellFace-state.x)/v;
+   const curved=here.curved?curvedSegment(table,state,here,du,sign*physicalField,Math.min(p.maxStepS,here.faceTime,p.maxTimeS-time),left,right,p.maxEnergyStepEv,[table.data.scattering.phononEnergyEv,gammaCutEv,1.42,1.82,4.5,7]):null;
+   const dt=curved?curved.dt:Math.min(p.maxStepS,energyStep,here.faceTime,tx,cellTime,p.maxTimeS-time,thresholdTime);
    if(!(dt>1e-30))return finish('censored',time>=p.maxTimeS*(1-1e-12)?'time_limit':'tetrahedron_stall');
-   const channels=scatteringChannels(table,state,E,p),total=channels.reduce((s,c)=>s+c.rate,0),eventTime=total? -Math.log(Math.max(Number.MIN_VALUE,1-random()))/total:Infinity,event=eventTime<dt,actual=event?eventTime:dt;
-   if(p.bulkObservation){const left=Math.max(0,p.warmupS-time),tau=Math.max(0,actual-left);if(tau>0){moments.sampledTimeS+=tau;moments.displacementM+=v*tau;moments.energyTimeEvS+=(E+workRate*(left+actual)/2)*tau;moments.iiExposure+=ionizationRate(E,state.species)*tau;}}
-   const dx=v*actual;state.u=add(state.u,scale(du,actual));state.x+=dx;time+=actual;if(!p.bulkObservation)reward+=-sign*dx/p.widthM;
+   const channels=scatteringChannels(table,state,E,here.analyticGamma?{...p,analyticGamma:true}:p),total=channels.reduce((s,c)=>s+c.rate,0),eventTime=total? -Math.log(Math.max(Number.MIN_VALUE,1-random()))/total:Infinity,event=eventTime<dt,actual=event?eventTime:dt;
+   if(p.bulkObservation){const left=Math.max(0,p.warmupS-time),tau=Math.max(0,actual-left);if(tau>0){moments.sampledTimeS+=tau;moments.displacementM+=curved?curved.distance(actual)-curved.distance(left):v*tau;moments.energyTimeEvS+=curved?(curved.at(left).energy+4*curved.at((left+actual)/2).energy+curved.at(actual).energy)*tau/6:(E+workRate*(left+actual)/2)*tau;moments.iiExposure+=ionizationRate(E,state.species)*tau;}}
+   if(p.trackPathLength){const speed=curved?(norm(here.velocity)+4*norm(curved.at(actual/2).velocity)+norm(curved.at(actual*(1-1e-10)).velocity))/6:norm(here.velocity);moments.arcLengthM=(moments.arcLengthM??0)+speed*actual;}
+   const dx=curved?curved.distance(actual):v*actual;state.u=add(state.u,scale(du,actual));state.x+=dx;time+=actual;if(!p.bulkObservation)reward+=-sign*dx/p.widthM;
    const endEnergy=table.locate(state.band,state.u,du).energy;maxWorkResidualEv=Math.max(maxWorkResidualEv,Math.abs(endEnergy-E-sign*physicalField*dx));
    if(maxWorkResidualEv>1e-10)return finish('censored','energy_work_residual');
-   if(path.length<512)path.push({step:steps,timeS:time,xM:state.x,energyEv:endEnergy,velocityMps:v,chargeOverQ:reward});
-   if(!event){if(tx<=dt*(1+1e-12))return finish('exit','absorbing_boundary');if(time>=p.maxTimeS*(1-1e-12))return finish('censored','time_limit');continue;}
+   if(p.recordPath!==false&&path.length<512)path.push({step:steps,timeS:time,xM:state.x,energyEv:endEnergy,velocityMps:v,chargeOverQ:reward});
+   if(!event){if(curved?.face!=null)state.x=curved.face;else if(!curved&&cellTime===dt)state.x=cellFace;if(curved?(!p.bulkObservation&&curved.face!==null&&(curved.face===0||curved.face===p.widthM)):(p.fieldCells?tx===dt:tx<=dt*(1+1e-12)))return finish('exit','absorbing_boundary');if(time>=p.maxTimeS*(1-1e-12))return finish('censored','time_limit');continue;}
    const channel=pick(channels,c=>c.rate,random);events[channel.kind]++;
    if(channel.kind==='ionization')return finish('ionization','first_II',p.firstIonizationOnly?[]:daughters(table,state,endEnergy,random,p.daughterDivisions));
    const target=endEnergy+channel.delta;if(target<=0)return finish('censored','frozen_rate_threshold_crossing');
-   const next=channel.kind==='polar'?pick(table.polar(state.species,state.band,state.u,target).points,c=>c.weight,random):table.sample(state.species,target,random);
+   const next=channel.kind==='polar'?pick(table.polar(state.species,state.band,state.u,target,{random}).points,c=>c.weight,random):
+     here.analyticGamma&&channel.kind==='acoustic'&&target<=gammaCutEv?table.isotropicGamma(target,random):table.sample(state.species,target,random);
    state={species:state.species,band:next.band,u:next.u,x:state.x};
   }return finish('censored','step_limit');
  }catch(e){return finish('censored',e.message);}
 }
 export function validateFullBandInput(p,{singleFlight=false,bulk=false}={}){
  if(p?.model!=='fullband')throw Error('model: fullband required');
- const allowed=new Set(['model','materialId','widthM','fieldVpm','boundaryBirth','injection','initialEnergyEv','phonons','impactIonization','ionizationCarriers','trials','seed','maxTimeS','maxStepS','maxEnergyStepEv','maxSteps','maxParticles','maxGeometryChecks','daughterDivisions','kernelTraining','kernelSpacePoints','samplesPerState','sourceSamples','sourceMode','maxKernelStates','maxRuntimeMs']);for(const key of Object.keys(p))if(!allowed.has(key))throw Error(key+': incompatible full-band input');
+ const allowed=new Set(['model','materialId','widthM','fieldVpm','boundaryBirth','injection','initialEnergyEv','phonons','impactIonization','ionizationCarriers','trials','seed','maxTimeS','maxStepS','maxEnergyStepEv','maxSteps','maxParticles','maxGeometryChecks','daughterDivisions','kernelTraining','kernelSpacePoints','samplesPerState','sourceSamples','sourceMode','maxKernelStates','maxRuntimeMs','gammaAngularDivisions']);for(const key of Object.keys(p))if(!allowed.has(key))throw Error(key+': incompatible full-band input');
+ if(p.gammaAngularDivisions!==undefined){integer(p.gammaAngularDivisions,'gammaAngularDivisions',1,32);if(p.kernelTraining)throw Error('kernelTraining: Γ 해석 모델의 상태 투영은 지원되지 않습니다.');}
  if(p.maxRuntimeMs!==undefined)integer(p.maxRuntimeMs,'maxRuntimeMs',100,110000);
  if(p.ionizationCarriers!==undefined&&!['both','electron','hole'].includes(p.ionizationCarriers))throw Error('ionizationCarriers: both / electron / hole');
  if(p.sourceMode!==undefined&&!['continuous_first_flight','vertex_projection'].includes(p.sourceMode))throw Error('sourceMode: continuous_first_flight / vertex_projection');
@@ -83,7 +112,7 @@ export function validateFullBandInput(p,{singleFlight=false,bulk=false}={}){
 export function runFullBand(p,engineOptions={}){
  validateFullBandInput(p);
  const deadlineMs=performance.now()+(p.maxRuntimeMs??90000);
- const material=loadMaterial(p.materialId),table=new FullBandTable(material,{...engineOptions,maxGeometryChecks:p.maxGeometryChecks}),random=rng(p.seed),trials=[],failures={},flights=[],path=[];
+ const material=loadMaterial(p.materialId),table=transportTable(material,p,engineOptions),random=rng(p.seed),trials=[],failures={},flights=[],path=[];
  let maxWorkResidualEv=0;const eventCounts={acoustic:0,nonpolar:0,polar:0,ionization:0};
  for(let trial=0;trial<p.trials;trial++){
   let charge=0,complete=true,particles=0;const queue=[];
@@ -96,12 +125,13 @@ export function runFullBand(p,engineOptions={}){
   if(table.checks>table.limit){for(let j=trial+1;j<p.trials;j++)trials.push({trial:j,complete:0,chargeOverQ:null,particles:0});break;}
  }
  const complete=trials.every(t=>t.complete),mean=complete?trials.reduce((s,t)=>s+t.chargeOverQ,0)/trials.length:null,standardError=complete&&trials.length>1?Math.sqrt(trials.reduce((s,t)=>s+(t.chargeOverQ-mean)**2,0)/(trials.length-1)/trials.length):null;
- return {model:'fullband',status:complete?'computed_fullband_unvalidated':'censored_fullband',input:structuredClone(p),direct:{mean,standardError,completed:trials.filter(t=>t.complete).length,requested:p.trials},trials,path,flights,diagnostics:{validation:fullBandValidationStatus,engine:'periodic_3D_Ek_tetrahedra',spatialDimensions:1,reciprocalDimensions:3,materialSHA256:createHash('sha256').update(JSON.stringify(material)).digest('hex'),geometryChecks:table.checks,fullScanEquivalentChecks:table.fullScanEquivalentChecks,surfaceQueries:table.surfaceQueries,runtimeBudgetMs:p.maxRuntimeMs??90000,maxWorkResidualEv,eventCounts,failures,materialValidated:false,gridValidated:false,graphReproduced:false,rateIntegrator:'piecewise_frozen_hazard_first_order',kernelExport:false,material:material.diagnostics},trace:[{label:'밴드 속도',formula:'v = (1/ℏ) ∇k E(k)'},{label:'전기장에 의한 k 이동',formula:'ℏ dk/dt = q E'},{label:'전극에 유도된 전하',formula:'Q/q = Σ (−qcarrier/q) Δx / W'},{label:'충격이온화의 자손',formula:'E1 + E2 + E3 + Eg = Eparent; 자손 세 개를 각각 다시 추적'}],assumptions:['GaAs local EPM (Cohen–Bergstresser 1966); 7개 spinless 밴드, SOC 없음. Dolgos 원문의 보정된 full-band 모델과 동일하지 않습니다.','Dolgos 2011 산란 파라미터와 Dolgos 2012 이온화율의 조합은 검증 전 연구 모델입니다.','삼각형 DOS 배분은 random-k 근사의 수치 구적법입니다. 에너지 보존을 확인하되 결정운동량 보존을 강제하지 않습니다.','포논을 끄면 무산란 수치 진단입니다. 논문 소자의 실험 gain으로 해석하지 않습니다.','격자/시간 스텝/통계 수렴 및 논문 그래프 재현은 미완료입니다. 제한에 걸린 시행을 제외한 평균을 보고하지 않습니다.','직접 분기 MC와 선택적 상태 커널→평균 재귀를 제공합니다. 투영·출발 분포·통계 검증은 미완료입니다.']};
+ return {model:'fullband',status:complete?'computed_fullband_unvalidated':'censored_fullband',input:structuredClone(p),direct:{mean,standardError,completed:trials.filter(t=>t.complete).length,requested:p.trials},trials,path,flights,diagnostics:{validation:fullBandValidationStatus,engine:table.stats?'analytic_gamma_star_collar':'periodic_3D_Ek_tetrahedra',gamma:table.stats,spatialDimensions:1,reciprocalDimensions:3,materialSHA256:createHash('sha256').update(JSON.stringify(material)).digest('hex'),geometryChecks:table.checks,fullScanEquivalentChecks:table.fullScanEquivalentChecks,surfaceQueries:table.surfaceQueries,runtimeBudgetMs:p.maxRuntimeMs??90000,maxWorkResidualEv,eventCounts,failures,materialValidated:false,gridValidated:false,graphReproduced:false,rateIntegrator:'piecewise_frozen_hazard_first_order',kernelExport:false,material:material.diagnostics},trace:[{label:'밴드 속도',formula:'v = (1/ℏ) ∇k E(k)'},{label:'전기장에 의한 k 이동',formula:'ℏ dk/dt = q E'},{label:'전극에 유도된 전하',formula:'Q/q = Σ (−qcarrier/q) Δx / W'},{label:'충격이온화의 자손',formula:'E1 + E2 + E3 + Eg = Eparent; 자손 세 개를 각각 다시 추적'}],assumptions:['GaAs local EPM (Cohen–Bergstresser 1966); 7개 spinless 밴드, SOC 없음. Dolgos 원문의 보정된 full-band 모델과 동일하지 않습니다.','Dolgos 2011 산란 파라미터와 Dolgos 2012 이온화율의 조합은 검증 전 연구 모델입니다.','삼각형 DOS 배분은 random-k 근사의 수치 구적법입니다. 에너지 보존을 확인하되 결정운동량 보존을 강제하지 않습니다.','포논을 끄면 무산란 수치 진단입니다. 논문 소자의 실험 gain으로 해석하지 않습니다.','격자/시간 스텝/통계 수렴 및 논문 그래프 재현은 미완료입니다. 제한에 걸린 시행을 제외한 평균을 보고하지 않습니다.','직접 분기 MC와 선택적 상태 커널→평균 재귀를 제공합니다. 투영·출발 분포·통계 검증은 미완료입니다.']};
 }
 
 // Dynamic phase-state projection: space-linear × tetrahedral-k barycentric.
 // Limits censor an entire trial; no discarded probability is renormalized.
 export function buildFullBandKernel(p){
+ if(p.gammaAngularDivisions!==undefined)throw Error('kernelTraining: Γ 해석 모델의 상태 투영은 지원되지 않습니다.');
  const deadlineMs=performance.now()+(p.maxRuntimeMs??90000);
  integer(p.kernelSpacePoints,'kernelSpacePoints',2,9);integer(p.samplesPerState,'samplesPerState',1,32);integer(p.maxKernelStates,'maxKernelStates',16,256);
  const material=loadMaterial(p.materialId),table=new FullBandTable(material,{maxGeometryChecks:p.maxGeometryChecks}),random=rng((p.seed^0xA591B3CD)>>>0),states=[],ids=new Map(),rows=[],reward=[],exitProbability=[],iiProbability=[],censoredProbability=[],reasons={};

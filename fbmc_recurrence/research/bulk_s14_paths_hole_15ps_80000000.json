@@ -1,0 +1,97 @@
+{
+  "id": "bulk_s14_paths_hole",
+  "input": {
+    "model": "bulk_transport",
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "injection": {
+      "kind": "hole"
+    },
+    "trials": 1,
+    "seed": 42,
+    "maxTimeS": 1.5e-11,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 30000,
+    "maxGeometryChecks": 40000000,
+    "impactIonization": true,
+    "ionizationCarriers": "both",
+    "phonons": true,
+    "warmupS": 5e-12,
+    "gammaAngularDivisions": 4,
+    "pathMeasurement": {
+      "lengthDefinition": "axial_separation",
+      "dosStepEv": 0.1,
+      "divisions": 8
+    },
+    "fieldVpm": 80000000,
+    "maxRuntimeMs": 105000
+  },
+  "status": "computed_bulk_paths_unvalidated",
+  "run": {
+    "id": "d5b88f6f-cd59-4ad3-a1c4-2a9921f3cd15",
+    "created": "2026-11-25T01:00:26.031Z",
+    "elapsedMs": 68965.8194,
+    "version": "1.2.0",
+    "nodeVersion": "v26.13.0",
+    "inputSHA256": "660fbe6e77519441829f9fdcffcbe9fb17c8315ba79080a2920fe1448e977a37",
+    "implementationSHA256": "3af94ff139f94ecaafbb9d0407d376bdc62f223233c3417bb0cd02abf34c1dfb",
+    "implementationSource": "module_startup_snapshot",
+    "implementationArchive": null,
+    "experimentalValidation": false
+  },
+  "profile": [
+    {
+      "inverseFieldCmPerV": 0.00000125,
+      "coefficientPerCm": 142645.70867297697,
+      "fieldVpm": 80000000,
+      "events": 3,
+      "intervals": 2,
+      "completed": 1,
+      "requested": 1,
+      "meanSeparationM": 7.010375631366201e-8,
+      "status": "sample_estimate_unvalidated"
+    }
+  ],
+  "diagnostics": {
+    "graphReproduced": false,
+    "materialValidated": false,
+    "warmupConverged": false,
+    "lengthDefinition": "axial_separation",
+    "reference": "S22 PDF p.91; S23 PDF p.117 §6.1.1; S14 Eqs.13–17 for II rate and daughters"
+  },
+  "runs": [
+    {
+      "fieldVpm": 80000000,
+      "replicas": [
+        {
+          "complete": true,
+          "events": 3,
+          "count": 2,
+          "drift": 1.4020751262732402e-7,
+          "chord": 1.4020751262732402e-7,
+          "arc": 0.0000016830420781061186,
+          "samples": [
+            {
+              "eventTimePs": 6.724919629496284,
+              "driftDistanceM": 2.7493703072130972e-8,
+              "axialDistanceM": 2.7493703072130972e-8,
+              "travelDistanceM": 7.437502716978788e-8
+            },
+            {
+              "eventTimePs": 10.051604994441126,
+              "driftDistanceM": 1.1271380955519305e-7,
+              "axialDistanceM": 1.1271380955519305e-7,
+              "travelDistanceM": 0.0000016086670509363308
+            }
+          ]
+        }
+      ],
+      "gamma": {
+        "analyticLocations": 0,
+        "collarLocations": 0,
+        "angularNodes": 384
+      }
+    }
+  ]
+}

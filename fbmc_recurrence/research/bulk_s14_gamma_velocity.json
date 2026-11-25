@@ -1,0 +1,370 @@
+{
+  "id": "bulk_s14_gamma_velocity",
+  "input": {
+    "model": "bulk_transport",
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "injection": {
+      "kind": "electron"
+    },
+    "trials": 8,
+    "seed": 42,
+    "maxTimeS": 2e-12,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 10000,
+    "maxGeometryChecks": 40000000,
+    "impactIonization": false,
+    "ionizationCarriers": "both",
+    "phonons": true,
+    "warmupS": 5e-13,
+    "fieldValuesVpm": [
+      100000,
+      400000,
+      1000000
+    ],
+    "gammaAngularDivisions": 4
+  },
+  "status": "computed_bulk_sweep_unvalidated",
+  "run": {
+    "id": "0fe090d3-d57d-40e4-a6ae-99d7705cc675",
+    "created": "2026-11-25T00:58:27.789Z",
+    "elapsedMs": 11364.7808,
+    "version": "1.2.0",
+    "nodeVersion": "v26.13.0",
+    "inputSHA256": "60514b217f6be70dc07d79476c5c28e2b13261ed555175bfacca35cf33c2eb4e",
+    "implementationSHA256": "3af94ff139f94ecaafbb9d0407d376bdc62f223233c3417bb0cd02abf34c1dfb",
+    "implementationSource": "module_startup_snapshot",
+    "implementationArchive": null,
+    "experimentalValidation": false
+  },
+  "profile": [
+    {
+      "fieldVpm": 100000,
+      "fieldVpcm": 1000,
+      "driftSpeedMps": 86513.80321192302,
+      "driftStandardErrorMps": 61552.46101313258,
+      "meanEnergyEv": 0.04879469710299243,
+      "energyStandardErrorEv": 0.008876424631674528,
+      "completed": 8,
+      "requested": 8,
+      "status": "computed_bulk_transport_unvalidated"
+    },
+    {
+      "fieldVpm": 400000,
+      "fieldVpcm": 4000,
+      "driftSpeedMps": 115207.28645651333,
+      "driftStandardErrorMps": 51911.02992808968,
+      "meanEnergyEv": 0.06961062741473992,
+      "energyStandardErrorEv": 0.01212128074849875,
+      "completed": 8,
+      "requested": 8,
+      "status": "computed_bulk_transport_unvalidated"
+    },
+    {
+      "fieldVpm": 1000000,
+      "fieldVpcm": 10000,
+      "driftSpeedMps": 206030.0955296514,
+      "driftStandardErrorMps": 32416.218107431396,
+      "meanEnergyEv": 0.17979808088593977,
+      "energyStandardErrorEv": 0.02191862262729302,
+      "completed": 8,
+      "requested": 8,
+      "status": "computed_bulk_transport_unvalidated"
+    }
+  ],
+  "diagnostics": {
+    "gammaAngularDivisions": 4,
+    "validation": {
+      "status": "failed_reference_validation",
+      "gammaMesh": "failed",
+      "timeConvergence": "not_demonstrated",
+      "kernelProjection": "source_bias_fixed_descendants_unvalidated",
+      "paperGraphReproduction": "not_passed",
+      "evidence": [
+        "research/gamma-validation.json",
+        "research/raw-epm-gamma-audit.json",
+        "research/completion-numerics.json",
+        "research/s16-bulk-comparison.json"
+      ],
+      "note": "N7/N9/N13 low-energy Gamma velocities differ strongly from direct EPM; source SOC/nonlocal and low-energy treatment remain unmatched. Computed outputs are diagnostics, not validated predictions."
+    },
+    "materialValidated": false,
+    "graphReproduced": false,
+    "warmupConverged": false,
+    "sharedRuntimeBudgetMs": 90000,
+    "commonSeedAcrossFields": true
+  },
+  "runs": [
+    {
+      "fieldVpm": 100000,
+      "replicas": [
+        {
+          "replica": 0,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999819e-12,
+          "meanVelocityXMps": -91011.93870971858,
+          "driftSpeedMps": -91011.93870971858,
+          "meanEnergyEv": 0.07438479385686858,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.3552527156068805e-20
+        },
+        {
+          "replica": 1,
+          "complete": 1,
+          "sampledTimeS": 1.499999999999983e-12,
+          "meanVelocityXMps": -194418.6136703559,
+          "driftSpeedMps": -194418.6136703559,
+          "meanEnergyEv": 0.03555811708294069,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 6.776263578034403e-21
+        },
+        {
+          "replica": 2,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999827e-12,
+          "meanVelocityXMps": 259884.45694869032,
+          "driftSpeedMps": 259884.45694869032,
+          "meanEnergyEv": 0.08893092587928546,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.3552527156068805e-20
+        },
+        {
+          "replica": 3,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999823e-12,
+          "meanVelocityXMps": 299176.9480407057,
+          "driftSpeedMps": 299176.9480407057,
+          "meanEnergyEv": 0.024956582191061505,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 6.776263578034403e-21
+        },
+        {
+          "replica": 4,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999825e-12,
+          "meanVelocityXMps": 207221.53289257028,
+          "driftSpeedMps": 207221.53289257028,
+          "meanEnergyEv": 0.03475921948358735,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.3552527156068805e-20
+        },
+        {
+          "replica": 5,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999827e-12,
+          "meanVelocityXMps": -1354.6087672739086,
+          "driftSpeedMps": -1354.6087672739086,
+          "meanEnergyEv": 0.06941327886052133,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.3552527156068805e-20
+        },
+        {
+          "replica": 6,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999823e-12,
+          "meanVelocityXMps": 65249.07598000979,
+          "driftSpeedMps": 65249.07598000979,
+          "meanEnergyEv": 0.04012704203293859,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.3552527156068805e-20
+        },
+        {
+          "replica": 7,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999825e-12,
+          "meanVelocityXMps": 147363.5729807565,
+          "driftSpeedMps": 147363.5729807565,
+          "meanEnergyEv": 0.02222761743673596,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.0408340855860843e-17
+        }
+      ],
+      "gamma": {
+        "analyticLocations": 92816,
+        "collarLocations": 0,
+        "angularNodes": 384
+      }
+    },
+    {
+      "fieldVpm": 400000,
+      "replicas": [
+        {
+          "replica": 0,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999825e-12,
+          "meanVelocityXMps": 117347.90034481516,
+          "driftSpeedMps": 117347.90034481516,
+          "meanEnergyEv": 0.12513668478503634,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        },
+        {
+          "replica": 1,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999825e-12,
+          "meanVelocityXMps": 178640.2527319842,
+          "driftSpeedMps": 178640.2527319842,
+          "meanEnergyEv": 0.08557363959706075,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        },
+        {
+          "replica": 2,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999823e-12,
+          "meanVelocityXMps": 272426.61280228454,
+          "driftSpeedMps": 272426.61280228454,
+          "meanEnergyEv": 0.11136910886529822,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        },
+        {
+          "replica": 3,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999823e-12,
+          "meanVelocityXMps": 105075.68254999351,
+          "driftSpeedMps": 105075.68254999351,
+          "meanEnergyEv": 0.06217447054701432,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.734723475976807e-18
+        },
+        {
+          "replica": 4,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999827e-12,
+          "meanVelocityXMps": -19543.191779270415,
+          "driftSpeedMps": -19543.191779270415,
+          "meanEnergyEv": 0.029040137739336506,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 2.7755575615628914e-17
+        },
+        {
+          "replica": 5,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999831e-12,
+          "meanVelocityXMps": 103196.33775242975,
+          "driftSpeedMps": 103196.33775242975,
+          "meanEnergyEv": 0.05193774767326917,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        },
+        {
+          "replica": 6,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999827e-12,
+          "meanVelocityXMps": 307628.19976423646,
+          "driftSpeedMps": 307628.19976423646,
+          "meanEnergyEv": 0.04507056433379213,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 6.938893903907228e-18
+        },
+        {
+          "replica": 7,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999827e-12,
+          "meanVelocityXMps": -143113.50251436658,
+          "driftSpeedMps": -143113.50251436658,
+          "meanEnergyEv": 0.04658266577711195,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 5.421010862427522e-20
+        }
+      ],
+      "gamma": {
+        "analyticLocations": 94349,
+        "collarLocations": 0,
+        "angularNodes": 384
+      }
+    },
+    {
+      "fieldVpm": 1000000,
+      "replicas": [
+        {
+          "replica": 0,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999827e-12,
+          "meanVelocityXMps": 199681.70738098046,
+          "driftSpeedMps": 199681.70738098046,
+          "meanEnergyEv": 0.18636301065569083,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.0842021724855044e-19
+        },
+        {
+          "replica": 1,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999827e-12,
+          "meanVelocityXMps": 231685.37764031097,
+          "driftSpeedMps": 231685.37764031097,
+          "meanEnergyEv": 0.2298274670858775,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.0842021724855044e-19
+        },
+        {
+          "replica": 2,
+          "complete": 1,
+          "sampledTimeS": 1.499999999999983e-12,
+          "meanVelocityXMps": 98142.76997623277,
+          "driftSpeedMps": 98142.76997623277,
+          "meanEnergyEv": 0.2788625451598386,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.0842021724855044e-19
+        },
+        {
+          "replica": 3,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999825e-12,
+          "meanVelocityXMps": 155569.15859050342,
+          "driftSpeedMps": 155569.15859050342,
+          "meanEnergyEv": 0.11772419229343602,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.3010426069826053e-18
+        },
+        {
+          "replica": 4,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999835e-12,
+          "meanVelocityXMps": 102372.70692844834,
+          "driftSpeedMps": 102372.70692844834,
+          "meanEnergyEv": 0.07664545703165408,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.0842021724855044e-19
+        },
+        {
+          "replica": 5,
+          "complete": 1,
+          "sampledTimeS": 1.499999999999983e-12,
+          "meanVelocityXMps": 344185.3247912418,
+          "driftSpeedMps": 344185.3247912418,
+          "meanEnergyEv": 0.18617296696109437,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 4.163336342344337e-17
+        },
+        {
+          "replica": 6,
+          "complete": 1,
+          "sampledTimeS": 1.4999999999999823e-12,
+          "meanVelocityXMps": 192481.82414139813,
+          "driftSpeedMps": 192481.82414139813,
+          "meanEnergyEv": 0.17986424675539017,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.0842021724855044e-19
+        },
+        {
+          "replica": 7,
+          "complete": 1,
+          "sampledTimeS": 1.499999999999983e-12,
+          "meanVelocityXMps": 324121.8947880953,
+          "driftSpeedMps": 324121.8947880953,
+          "meanEnergyEv": 0.18292476114453654,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.0842021724855044e-19
+        }
+      ],
+      "gamma": {
+        "analyticLocations": 90461,
+        "collarLocations": 4410,
+        "angularNodes": 384
+      }
+    }
+  ]
+}

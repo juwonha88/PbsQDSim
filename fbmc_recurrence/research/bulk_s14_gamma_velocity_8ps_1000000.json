@@ -1,0 +1,83 @@
+{
+  "id": "bulk_s14_gamma_velocity",
+  "input": {
+    "model": "bulk_transport",
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "injection": {
+      "kind": "electron"
+    },
+    "trials": 16,
+    "seed": 42,
+    "maxTimeS": 8e-12,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 30000,
+    "maxGeometryChecks": 40000000,
+    "impactIonization": false,
+    "ionizationCarriers": "both",
+    "phonons": true,
+    "warmupS": 5e-12,
+    "gammaAngularDivisions": 4,
+    "fieldVpm": 1000000,
+    "maxRuntimeMs": 105000
+  },
+  "status": "censored_bulk_transport",
+  "run": {
+    "id": "a4c6e1f3-c3a0-4c79-bb28-159f396e7ce4",
+    "created": "2026-11-25T01:02:22.812Z",
+    "elapsedMs": 105053.856,
+    "version": "1.2.0",
+    "nodeVersion": "v26.13.0",
+    "inputSHA256": "fb5d4bbf932d3d50f18259d002b3fb1d7f934c0cc7fabb8b0c0dacc8e12bf88b",
+    "implementationSHA256": "3af94ff139f94ecaafbb9d0407d376bdc62f223233c3417bb0cd02abf34c1dfb",
+    "implementationSource": "module_startup_snapshot",
+    "implementationArchive": null,
+    "experimentalValidation": false
+  },
+  "diagnostics": {
+    "gamma": {
+      "analyticLocations": 143836,
+      "collarLocations": 34717,
+      "angularNodes": 384
+    },
+    "validation": {
+      "status": "failed_reference_validation",
+      "gammaMesh": "failed",
+      "timeConvergence": "not_demonstrated",
+      "kernelProjection": "source_bias_fixed_descendants_unvalidated",
+      "paperGraphReproduction": "not_passed",
+      "evidence": [
+        "research/gamma-validation.json",
+        "research/raw-epm-gamma-audit.json",
+        "research/completion-numerics.json",
+        "research/s16-bulk-comparison.json"
+      ],
+      "note": "N7/N9/N13 low-energy Gamma velocities differ strongly from direct EPM; source SOC/nonlocal and low-energy treatment remain unmatched. Computed outputs are diagnostics, not validated predictions."
+    },
+    "runtimeBudgetMs": 105000,
+    "geometryChecks": 27820944,
+    "fullScanEquivalentChecks": 1285947000,
+    "failures": {
+      "runtime_limit": 1,
+      "not_started_runtime_limit": 6
+    },
+    "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+    "materialValidated": false,
+    "graphReproduced": false,
+    "warmupConverged": false,
+    "uncertainty": "SEM across independent replicas; time correlation within replicas retained; no equilibrium assertion"
+  },
+  "summary": {
+    "completed": 9,
+    "requested": 16,
+    "velocity": {
+      "mean": null,
+      "standardError": null
+    },
+    "energy": {
+      "mean": null,
+      "standardError": null
+    }
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "widthNm": 55,
+    "paperApproxV": 6.7,
+    "simulationInterpolatedV": 5.87,
+    "simBracketV": [
+      5.5,
+      6.05
+    ]
+  },
+  {
+    "widthNm": 250,
+    "paperApproxV": 12.96,
+    "simulationInterpolatedV": 12.23,
+    "simBracketV": [
+      11.5,
+      12.5
+    ]
+  },
+  {
+    "widthNm": 500,
+    "paperApproxV": 21.12,
+    "simulationInterpolatedV": 20.11,
+    "simBracketV": [
+      19,
+      21
+    ]
+  }
+]

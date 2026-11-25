@@ -1,0 +1,449 @@
+{
+  "id": "bulk_s14_gamma_velocity",
+  "blocks": [
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 42,
+        "maxTimeS": 8e-12,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 30000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "fieldVpm": 1000000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "9dbfb525-65ff-44ba-9f74-5953b366e54c",
+        "created": "2026-11-25T01:03:22.925Z",
+        "elapsedMs": 34900.8153,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "d5704d10129358c53fb0f820c8442b4fa0f84d805a225f7f49a5fcae3cd2bacd",
+        "implementationSHA256": "ee1e9ece961131ba0daeb73c24a71799f02c30608629db18bcf413b93a1afc02",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "replicas": [
+        {
+          "replica": 0,
+          "complete": 1,
+          "sampledTimeS": 3.0000000000000995e-12,
+          "meanVelocityXMps": 172789.80913741625,
+          "driftSpeedMps": 172789.80913741625,
+          "meanEnergyEv": 0.44651917809173763,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.056934487847494e-15
+        },
+        {
+          "replica": 1,
+          "complete": 1,
+          "sampledTimeS": 3.000000000000111e-12,
+          "meanVelocityXMps": 171317.8713606778,
+          "driftSpeedMps": 171317.8713606778,
+          "meanEnergyEv": 0.14647652159155355,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 7.572545024241635e-16
+        },
+        {
+          "replica": 2,
+          "complete": 1,
+          "sampledTimeS": 3.000000000000111e-12,
+          "meanVelocityXMps": 128914.05355227353,
+          "driftSpeedMps": 128914.05355227353,
+          "meanEnergyEv": 0.42533311772654603,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 2.3518301883124034e-15
+        },
+        {
+          "replica": 3,
+          "complete": 1,
+          "sampledTimeS": 3.0000000000001027e-12,
+          "meanVelocityXMps": 121509.30815376378,
+          "driftSpeedMps": 121509.30815376378,
+          "meanEnergyEv": 0.44411322406575593,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.241303067278654e-15
+        }
+      ],
+      "status": "computed_bulk_transport_unvalidated",
+      "diagnostics": {
+        "gamma": {
+          "analyticLocations": 58610,
+          "collarLocations": 15642,
+          "angularNodes": 384
+        },
+        "validation": {
+          "status": "failed_reference_validation",
+          "gammaMesh": "failed",
+          "timeConvergence": "not_demonstrated",
+          "kernelProjection": "source_bias_fixed_descendants_unvalidated",
+          "paperGraphReproduction": "not_passed",
+          "evidence": [
+            "research/gamma-validation.json",
+            "research/raw-epm-gamma-audit.json",
+            "research/completion-numerics.json",
+            "research/s16-bulk-comparison.json"
+          ],
+          "note": "N7/N9/N13 low-energy Gamma velocities differ strongly from direct EPM; source SOC/nonlocal and low-energy treatment remain unmatched. Computed outputs are diagnostics, not validated predictions."
+        },
+        "runtimeBudgetMs": 105000,
+        "geometryChecks": 12486480,
+        "fullScanEquivalentChecks": 540898488,
+        "failures": {},
+        "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+        "materialValidated": false,
+        "graphReproduced": false,
+        "warmupConverged": false,
+        "uncertainty": "SEM across independent replicas; time correlation within replicas retained; no equilibrium assertion"
+      }
+    },
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 43,
+        "maxTimeS": 8e-12,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 30000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "fieldVpm": 1000000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "dca8ca8a-6d5e-495c-b002-7a12a0e38d03",
+        "created": "2026-11-25T01:03:48.187Z",
+        "elapsedMs": 25260.5236,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "b614450fcd4ab65385f637ce9e98da7ead2e4525fa5c19b50d54af92ba990610",
+        "implementationSHA256": "ee1e9ece961131ba0daeb73c24a71799f02c30608629db18bcf413b93a1afc02",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "replicas": [
+        {
+          "replica": 0,
+          "complete": 1,
+          "sampledTimeS": 3.0000000000001043e-12,
+          "meanVelocityXMps": 142269.61787565923,
+          "driftSpeedMps": 142269.61787565923,
+          "meanEnergyEv": 0.44905587963891014,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.2474830196618214e-15
+        },
+        {
+          "replica": 1,
+          "complete": 1,
+          "sampledTimeS": 3.000000000000106e-12,
+          "meanVelocityXMps": 223419.43586528767,
+          "driftSpeedMps": 223419.43586528767,
+          "meanEnergyEv": 0.4114997044647967,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.0668549377257364e-15
+        },
+        {
+          "replica": 2,
+          "complete": 1,
+          "sampledTimeS": 3.0000000000001088e-12,
+          "meanVelocityXMps": 241544.5640072873,
+          "driftSpeedMps": 241544.5640072873,
+          "meanEnergyEv": 0.3496053418584923,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.1102230246251565e-15
+        },
+        {
+          "replica": 3,
+          "complete": 1,
+          "sampledTimeS": 3.000000000000109e-12,
+          "meanVelocityXMps": 233819.31212869426,
+          "driftSpeedMps": 233819.31212869426,
+          "meanEnergyEv": 0.39414416402620056,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.2219434255129391e-15
+        }
+      ],
+      "status": "computed_bulk_transport_unvalidated",
+      "diagnostics": {
+        "gamma": {
+          "analyticLocations": 64182,
+          "collarLocations": 11385,
+          "angularNodes": 384
+        },
+        "validation": {
+          "status": "failed_reference_validation",
+          "gammaMesh": "failed",
+          "timeConvergence": "not_demonstrated",
+          "kernelProjection": "source_bias_fixed_descendants_unvalidated",
+          "paperGraphReproduction": "not_passed",
+          "evidence": [
+            "research/gamma-validation.json",
+            "research/raw-epm-gamma-audit.json",
+            "research/completion-numerics.json",
+            "research/s16-bulk-comparison.json"
+          ],
+          "note": "N7/N9/N13 low-energy Gamma velocities differ strongly from direct EPM; source SOC/nonlocal and low-energy treatment remain unmatched. Computed outputs are diagnostics, not validated predictions."
+        },
+        "runtimeBudgetMs": 105000,
+        "geometryChecks": 8959368,
+        "fullScanEquivalentChecks": 489261552,
+        "failures": {},
+        "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+        "materialValidated": false,
+        "graphReproduced": false,
+        "warmupConverged": false,
+        "uncertainty": "SEM across independent replicas; time correlation within replicas retained; no equilibrium assertion"
+      }
+    },
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 44,
+        "maxTimeS": 8e-12,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 30000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "fieldVpm": 1000000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "f8ec1724-5586-4bc2-9c8a-dcbf0646a4a2",
+        "created": "2026-11-25T01:04:10.153Z",
+        "elapsedMs": 21965.831599999998,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "650b0a9a994cdd89d3e7617e7410951c4dc41448423b34670d4e4143c4d8c6f5",
+        "implementationSHA256": "ee1e9ece961131ba0daeb73c24a71799f02c30608629db18bcf413b93a1afc02",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "replicas": [
+        {
+          "replica": 0,
+          "complete": 1,
+          "sampledTimeS": 3.000000000000107e-12,
+          "meanVelocityXMps": -39440.38191251588,
+          "driftSpeedMps": -39440.38191251588,
+          "meanEnergyEv": 0.38512949599388335,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.7933261915864247e-15
+        },
+        {
+          "replica": 1,
+          "complete": 1,
+          "sampledTimeS": 3.000000000000108e-12,
+          "meanVelocityXMps": 202415.60661024292,
+          "driftSpeedMps": 202415.60661024292,
+          "meanEnergyEv": 0.4122827121411957,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.2212453270876722e-15
+        },
+        {
+          "replica": 2,
+          "complete": 1,
+          "sampledTimeS": 3.0000000000001064e-12,
+          "meanVelocityXMps": 173958.67029116105,
+          "driftSpeedMps": 173958.67029116105,
+          "meanEnergyEv": 0.36867138502126673,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.2314790815490864e-15
+        },
+        {
+          "replica": 3,
+          "complete": 1,
+          "sampledTimeS": 3.0000000000001048e-12,
+          "meanVelocityXMps": 255477.57530486662,
+          "driftSpeedMps": 255477.57530486662,
+          "meanEnergyEv": 0.18340637239042765,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.1330840203550765e-15
+        }
+      ],
+      "status": "computed_bulk_transport_unvalidated",
+      "diagnostics": {
+        "gamma": {
+          "analyticLocations": 83412,
+          "collarLocations": 19216,
+          "angularNodes": 384
+        },
+        "validation": {
+          "status": "failed_reference_validation",
+          "gammaMesh": "failed",
+          "timeConvergence": "not_demonstrated",
+          "kernelProjection": "source_bias_fixed_descendants_unvalidated",
+          "paperGraphReproduction": "not_passed",
+          "evidence": [
+            "research/gamma-validation.json",
+            "research/raw-epm-gamma-audit.json",
+            "research/completion-numerics.json",
+            "research/s16-bulk-comparison.json"
+          ],
+          "note": "N7/N9/N13 low-energy Gamma velocities differ strongly from direct EPM; source SOC/nonlocal and low-energy treatment remain unmatched. Computed outputs are diagnostics, not validated predictions."
+        },
+        "runtimeBudgetMs": 105000,
+        "geometryChecks": 8611248,
+        "fullScanEquivalentChecks": 464153352,
+        "failures": {},
+        "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+        "materialValidated": false,
+        "graphReproduced": false,
+        "warmupConverged": false,
+        "uncertainty": "SEM across independent replicas; time correlation within replicas retained; no equilibrium assertion"
+      }
+    },
+    {
+      "input": {
+        "model": "bulk_transport",
+        "materialId": "gaas_n7",
+        "initialEnergyEv": 0.01,
+        "injection": {
+          "kind": "electron"
+        },
+        "trials": 4,
+        "seed": 45,
+        "maxTimeS": 8e-12,
+        "maxStepS": 2e-15,
+        "maxEnergyStepEv": 0.05,
+        "maxSteps": 30000,
+        "maxGeometryChecks": 40000000,
+        "impactIonization": false,
+        "ionizationCarriers": "both",
+        "phonons": true,
+        "warmupS": 5e-12,
+        "gammaAngularDivisions": 4,
+        "fieldVpm": 1000000,
+        "maxRuntimeMs": 105000
+      },
+      "run": {
+        "id": "29f577aa-fd68-48c6-91e7-5fe447b8b4c0",
+        "created": "2026-11-25T01:04:29.468Z",
+        "elapsedMs": 19315.697400000005,
+        "version": "1.2.0",
+        "nodeVersion": "v26.13.0",
+        "inputSHA256": "ddcca8dd4171ccb339ac7fc0243df51d71f1d54afdb1a043bb0a2eceb6c06a62",
+        "implementationSHA256": "ee1e9ece961131ba0daeb73c24a71799f02c30608629db18bcf413b93a1afc02",
+        "implementationSource": "module_startup_snapshot",
+        "implementationArchive": null,
+        "experimentalValidation": false
+      },
+      "replicas": [
+        {
+          "replica": 0,
+          "complete": 1,
+          "sampledTimeS": 3.000000000000106e-12,
+          "meanVelocityXMps": 2830.126954742775,
+          "driftSpeedMps": 2830.126954742775,
+          "meanEnergyEv": 0.4267244203161075,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.389405084040174e-15
+        },
+        {
+          "replica": 1,
+          "complete": 1,
+          "sampledTimeS": 3.0000000000001068e-12,
+          "meanVelocityXMps": 247242.46584663694,
+          "driftSpeedMps": 247242.46584663694,
+          "meanEnergyEv": 0.22982275932184873,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.186334017133639e-15
+        },
+        {
+          "replica": 2,
+          "complete": 1,
+          "sampledTimeS": 3.0000000000001132e-12,
+          "meanVelocityXMps": 154284.39312306754,
+          "driftSpeedMps": 154284.39312306754,
+          "meanEnergyEv": 0.4194181289212718,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.1708299260670962e-15
+        },
+        {
+          "replica": 3,
+          "complete": 1,
+          "sampledTimeS": 3.000000000000111e-12,
+          "meanVelocityXMps": 88698.37806392847,
+          "driftSpeedMps": 88698.37806392847,
+          "meanEnergyEv": 0.4056139298271583,
+          "iiOffMeanHazardS": 0,
+          "maxWorkResidualEv": 1.1102230246251565e-15
+        }
+      ],
+      "status": "computed_bulk_transport_unvalidated",
+      "diagnostics": {
+        "gamma": {
+          "analyticLocations": 75030,
+          "collarLocations": 12210,
+          "angularNodes": 384
+        },
+        "validation": {
+          "status": "failed_reference_validation",
+          "gammaMesh": "failed",
+          "timeConvergence": "not_demonstrated",
+          "kernelProjection": "source_bias_fixed_descendants_unvalidated",
+          "paperGraphReproduction": "not_passed",
+          "evidence": [
+            "research/gamma-validation.json",
+            "research/raw-epm-gamma-audit.json",
+            "research/completion-numerics.json",
+            "research/s16-bulk-comparison.json"
+          ],
+          "note": "N7/N9/N13 low-energy Gamma velocities differ strongly from direct EPM; source SOC/nonlocal and low-energy treatment remain unmatched. Computed outputs are diagnostics, not validated predictions."
+        },
+        "runtimeBudgetMs": 105000,
+        "geometryChecks": 8098512,
+        "fullScanEquivalentChecks": 457647840,
+        "failures": {},
+        "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+        "materialValidated": false,
+        "graphReproduced": false,
+        "warmupConverged": false,
+        "uncertainty": "SEM across independent replicas; time correlation within replicas retained; no equilibrium assertion"
+      }
+    }
+  ],
+  "summary": {
+    "completed": 16,
+    "requested": 16,
+    "velocity": {
+      "mean": 157565.67539769938,
+      "standardError": 21153.850487722375
+    }
+  }
+}

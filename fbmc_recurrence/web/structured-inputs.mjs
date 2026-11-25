@@ -46,8 +46,28 @@ export function modelSchema(model,v={}){
  let s;
  switch(model){
  case'first_ionization':{s=modelSchema('fullband',v);for(const k of ['model','kernelTraining','boundaryBirth','maxParticles','daughterDivisions','kernelSpacePoints','samplesPerState','sourceSamples','sourceMode','maxKernelStates'])delete s.fields[k];s.fields.injection=O({kind:E(['electron','hole'],'첫 비행 캐리어')});s.fields.trials=N('첫 비행 시행 수 [1..100000]');Object.assign(s.fields,{probePositionM:N('출발 위치 [m] · 경계/내부'),birthConvention:E(['inward_flux','isotropic_shell'],'출생 k 분포 규약'),positionBins:N('위치 bin 수 [2..200]')});break;}
- case'bulk_transport':{s=modelSchema('fullband',v);for(const k of ['model','widthM','fieldVpm','kernelTraining','boundaryBirth','maxParticles','daughterDivisions','kernelSpacePoints','samplesPerState','sourceSamples','sourceMode','maxKernelStates'])delete s.fields[k];s.fields.injection=O({kind:E(['electron','hole'],'bulk 캐리어')});s.fields.trials=N('독립 궤적 수 [1..512]');s.fields.maxTimeS=N('전체 관찰 시간 [s] · 평형화 포함');s.fields.warmupS=N('평균에서 제외할 평형화 시간 [s]');s.groups=[selectionGroup('전계 지정 · 정확히 하나',[{id:'scalar',label:'단일 전계',fields:{fieldVpm:N('균일 전계 [V/m]')}},{id:'scan',label:'전계 목록 → 곡선',fields:{fieldValuesVpm:V('증가하는 전계 목록 [V/m]',2)}}])];break;}
- case'fullband':s=O({maxRuntimeMs:opt(N('전체 실행 한도 [ms] · 기본 90000')),...((v.injection?.kind&&v.injection.kind!=='pair')?{boundaryBirth:E(['inward_flux','isotropic_shell'],'경계 출생 규약')} : {}),materialId:E(['gaas_n7','gaas_n9','gaas_n13'],'GaAs E(k) 밴드 표 · 미검증 연구 모델'),widthM:N('광활성층 두께 [m]'),fieldVpm:N('균일 전계 크기 [V/m] · 실제 E 방향은 −x'),injection:O({kind:E(['electron','hole','pair'],'주입 종류'),...(v.injection?.kind==='pair'?{positionM:N('광쌍 생성 위치 [m]')}:{})}),initialEnergyEv:N('출생 운동 에너지 [eV]'),phonons:B('음향·비극성·극성 포논 산란'),impactIonization:B('충격이온화와 직접 자손 분기'),ionizationCarriers:E(['both','electron','hole'],'II 적용 캐리어'),trials:N('독립 분기 시행 수 [1..200]'),seed:N('난수 seed'),maxTimeS:N('입자당 시간 한도 [s]'),maxStepS:N('최대 시간 스텝 [s]'),maxEnergyStepEv:N('스텝당 최대 전계 에너지 변화 [eV]'),maxSteps:N('입자당 스텝 한도'),maxParticles:N('시행당 누적 입자 한도'),maxGeometryChecks:N('요청 전체 밴드 기하 연산 한도'),daughterDivisions:N('자손 에너지 삼각 구적 분할 수 [2..32]'),kernelTraining:B('추가로 상태 커널 생성 → 평균 재귀 실행 · 검증 전'),...(v.kernelTraining?{kernelSpacePoints:N('커널 공간 격자 수 [2..9]'),samplesPerState:N('커널 상태당 시행 수 [1..32]'),sourceSamples:N('출발 분포 평균 표본 수 [1..512]'),sourceMode:opt(E(['continuous_first_flight','vertex_projection'],'출발 처리 · 기본 직접 첫 비행 적분')),maxKernelStates:N('커널 상태 수 한도 [16..256]')}:{})});break;
+ case'eqe_ratio':s=O({sample:S('시료·패널 이름'),wavelengthNm:N('비교 파장 [nm]'),referenceV:N('기준 전압 [V] · 부호 포함'),conditions:A(O({biasV:N('측정 전압 [V]'),eqePercent:N('암전류 차감 EQE [%]')}),'동일 파장 측정값')});break;
+ case'linear_gain':s=O({electron:carrier(),hole:carrier(),conditions:A(O({biasV:N('외부 바이어스 [V] · 부호 포함'),fieldProfile:profile(),generationProfile:A(O({x:N('두께 방향 위치 [m]'),weight:N('자유 쌍 생성 분포 · 상대 가중치')}),'내부 생성 분포',2)}),'전압별 입력'),gridPoints:N('공간 격자 수'),trials:N('전압당 시행 수'),seed:N('난수 seed'),maxEvents:N('시행당 II 사건 한도'),maxParticles:N('동시 대기 입자 한도'),maxTotalParticles:N('전압당 누적 입자 한도'),tailThreshold:N('큰 증배 사건을 셀 기준 m*')});break;
+ case'spad_rpl':case'spad_fb':{
+  const common={widthM:N('공핍·흡수 경계 사이 두께 [m]'),biasesV:V('역전압 크기 목록 [V] · 오름차순'),threshold:N('동시 생존 II 생성 전하 문턱 · 초과 판정'),windowS:N('시행 관측창 [s]'),trials:N('전압당 시행 수'),seed:N('난수 seed'),maxEvents:N('시행당 사건 한도'),impactIonization:B('충격이온화 활성화'),maxRuntimeMs:opt(N('전체 계산 한도 [ms]'))};
+  if(model==='spad_rpl'){
+    const ion=label=>O({...carrier().fields,speedMps:N('이동 속도 크기 [m/s]')},label);
+    s=O({...common,electron:ion('전자 · 활성화 후 계수'),hole:ion('정공 · 활성화 후 계수')});
+  }else{
+    const fb=modelSchema('fullband',{}).fields;
+    s=O({...common,...Object.fromEntries(['materialId','initialEnergyEv','phonons','maxStepS','maxEnergyStepEv','maxSteps','maxGeometryChecks',...(v.dosKernel?[]:['daughterDivisions'])].map(k=>[k,fb[k]]))});
+  }
+  if(model==='spad_fb')s.fields.gammaAngularDivisions=opt(N('해석적 Γ 영역 사용 · 각도 분할 수 [1..32]'));
+  if(model==='spad_fb')s.fields.dosKernel=opt(O({dosStepEv:N('DOS·율 표 간격 [eV]'),divisions:N('에너지 적분 삼각형 분할'),prefactorElectron:N('전자 Λ [nm⁹ eV/ps]'),prefactorHole:N('정공 Λ [nm⁹ eV/ps]')},'Dolgos 2011 RKA/CMA · 밴드별 DOS 사용'));
+  delete s.fields.widthM;delete s.fields.biasesV;
+  s.groups=[selectionGroup('전계 입력 · 정확히 하나',[
+    {id:'uniform',label:'균일 전계 Vr/W',fields:{widthM:common.widthM,biasesV:common.biasesV}},
+    {id:'external',label:'전압별 외부 공핍층 전계',fields:{fieldCases:A(O({biasV:N('역바이어스 크기 [V]'),edgesM:V('공핍층 셀 경계 좌표 [m]',2),fieldsVpm:V('각 셀의 전계 크기 [V/m]')}),'전압별 전계 표')}}
+  ])];
+  break;
+ }
+ case'bulk_transport':{s=modelSchema('fullband',v);for(const k of ['model','widthM','fieldVpm','kernelTraining','boundaryBirth','maxParticles','daughterDivisions','kernelSpacePoints','samplesPerState','sourceSamples','sourceMode','maxKernelStates'])delete s.fields[k];s.fields.injection=O({kind:E(['electron','hole'],'bulk 캐리어')});s.fields.trials=N('독립 궤적 수 [1..512]');s.fields.maxTimeS=N('전체 관찰 시간 [s] · 평형화 포함');s.fields.warmupS=N('평균에서 제외할 평형화 시간 [s]');s.fields.pathMeasurement=opt(O({lengthDefinition:E(['axial_separation','drift_projection','trajectory_length'],'사건 사이 거리 규약'),dosStepEv:N('2011 DOS 에너지 간격 [eV]'),divisions:N('자손 에너지 적분 분할 수')},'Fig. 8 연속 II 거리 측정 · 충격이온화 켬 필요'));s.groups=[selectionGroup('전계 지정 · 정확히 하나',[{id:'scalar',label:'단일 전계',fields:{fieldVpm:N('균일 전계 [V/m]')}},{id:'scan',label:'전계 목록 → 곡선',fields:{fieldValuesVpm:V('증가하는 전계 목록 [V/m]',2)}}])];break;}
+ case'fullband':s=O({gammaAngularDivisions:opt(N('해석적 Γ 영역 사용 · 각도 분할 수 [1..32]')),maxRuntimeMs:opt(N('전체 실행 한도 [ms] · 기본 90000')),...((v.injection?.kind&&v.injection.kind!=='pair')?{boundaryBirth:E(['inward_flux','isotropic_shell'],'경계 출생 규약')} : {}),materialId:E(['gaas_n7','gaas_n9','gaas_n13'],'GaAs E(k) 밴드 표 · 미검증 연구 모델'),widthM:N('광활성층 두께 [m]'),fieldVpm:N('균일 전계 크기 [V/m] · 실제 E 방향은 −x'),injection:O({kind:E(['electron','hole','pair'],'주입 종류'),...(v.injection?.kind==='pair'?{positionM:N('광쌍 생성 위치 [m]')}:{})}),initialEnergyEv:N('출생 운동 에너지 [eV]'),phonons:B('음향·비극성·극성 포논 산란'),impactIonization:B('충격이온화와 직접 자손 분기'),ionizationCarriers:E(['both','electron','hole'],'II 적용 캐리어'),trials:N('독립 분기 시행 수 [1..200]'),seed:N('난수 seed'),maxTimeS:N('입자당 시간 한도 [s]'),maxStepS:N('최대 시간 스텝 [s]'),maxEnergyStepEv:N('스텝당 최대 전계 에너지 변화 [eV]'),maxSteps:N('입자당 스텝 한도'),maxParticles:N('시행당 누적 입자 한도'),maxGeometryChecks:N('요청 전체 밴드 기하 연산 한도'),daughterDivisions:N('자손 에너지 삼각 구적 분할 수 [2..32]'),kernelTraining:B('추가로 상태 커널 생성 → 평균 재귀 실행 · 검증 전'),...(v.kernelTraining?{kernelSpacePoints:N('커널 공간 격자 수 [2..9]'),samplesPerState:N('커널 상태당 시행 수 [1..32]'),sourceSamples:N('출발 분포 평균 표본 수 [1..512]'),sourceMode:opt(E(['continuous_first_flight','vertex_projection'],'출발 처리 · 기본 직접 첫 비행 적분')),maxKernelStates:N('커널 상태 수 한도 [16..256]')}:{})});break;
  case'transport':{s=modelSchema('branching',{...v,backend:'effective_mc'});for(const key of ['model','maxIterations','iterationTolerance','residualTolerance'])delete s.fields[key];s.fields.backend=E(['effective_mc'],'유효 수송 MC · full-band 아님');break;}
  case'source_components':s=O({energyMinEv:N('에너지 시작 [eV]'),energyMaxEv:N('에너지 끝 [eV] · 7 이하'),points:N('계산 지점 수'),probeEnergyEv:N('자손 배분을 볼 에너지 [eV]'),splitRandom:N('자손 둘의 배분 비 r [0..1]')});break;
  case'branching':{
@@ -104,6 +124,8 @@ export function validateDependencies(input,{partial=false}={}){
    if(o.refine===true&&!(o.relativeTolerance>0))throw Error(path+'.relativeTolerance: 격자 검사 시 필수입니다.');
   }
   if(o.model==='dd'){exclusive(o,[['mobilityElectron','mobilityHole'],['mobilityTables']],path+' 이동도',!partial);exclusive(o,[['alpha','beta'],['ionizationLaws'],['ionizationTables']],path+' 이온화 계수',!partial);}
+  if(o.model==='spad_fb'&&o.dosKernel&&o.daughterDivisions!==undefined)throw Error('daughterDivisions: DOS 에너지 분배와 중복 작성할 수 없습니다.');
+  if(['spad_rpl','spad_fb'].includes(o.model))exclusive(o,[['widthM','biasesV'],['fieldCases']],path+' 전계 지정',!partial);
   if(o.model==='bulk_transport')exclusive(o,[['fieldVpm'],['fieldValuesVpm']],path+' field input',!partial);
   if(o.model==='sweep')exclusive(o,[['axis'],['cases']],path+' 탐색 조건',!partial);
   if(o.model==='depletion_apd'&&!partial){
@@ -260,6 +282,7 @@ export class StructuredInputEditor{
    if(schema.type!=='object')return;
    const fields={...schema.fields};for(const group of schema.groups??[])for(const option of group.options)if(Object.keys(option.fields).some(k=>Object.hasOwn(value,k)))Object.assign(fields,option.fields);
    if(value.model==='branching')for(const key of ['electron','hole','refine','relativeTolerance','generationProfile','provenance','transport','birth','energyNodesEv','directionCosines','samplesPerState','directTrials','seed','maxFlightTimeS','maxFlightSteps','maxParticles'])if(!fields[key])delete value[key];
+   if(value.model==='spad_fb'&&value.dosKernel)delete value.daughterDivisions;
    if(value.model==='fullband')for(const key of ['boundaryBirth','kernelSpacePoints','samplesPerState','sourceSamples','sourceMode','maxKernelStates'])if(!fields[key])delete value[key];
    if(path.at(-1)==='injection'&&Object.hasOwn(value,'positionM')&&!fields.positionM)delete value.positionM;
    // Known conditional leaves must not survive a mode switch as a second source.

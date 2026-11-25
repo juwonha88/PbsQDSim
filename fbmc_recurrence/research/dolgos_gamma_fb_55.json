@@ -1,0 +1,104 @@
+{
+  "id": "dolgos_gamma_fb_55",
+  "input": {
+    "model": "spad_fb",
+    "seed": 20261124,
+    "trials": 2,
+    "threshold": 30,
+    "windowS": 5e-10,
+    "maxEvents": 10000,
+    "impactIonization": true,
+    "widthM": 5.5e-8,
+    "biasesV": [
+      3,
+      5
+    ],
+    "materialId": "gaas_n7",
+    "initialEnergyEv": 0.01,
+    "phonons": true,
+    "maxStepS": 2e-15,
+    "maxEnergyStepEv": 0.05,
+    "maxSteps": 20000,
+    "maxGeometryChecks": 40000000,
+    "dosKernel": {
+      "dosStepEv": 0.1,
+      "divisions": 8,
+      "prefactorElectron": 0.03,
+      "prefactorHole": 1000
+    },
+    "gammaAngularDivisions": 4
+  },
+  "status": "censored_spad",
+  "run": {
+    "id": "4c6fb270-ff22-4c53-954f-3f5f06c41faf",
+    "created": "2026-11-25T00:59:46.405Z",
+    "elapsedMs": 90043.0035,
+    "version": "1.2.0",
+    "nodeVersion": "v26.13.0",
+    "inputSHA256": "1e4c6e1df41b940245b87241f6da0c4f13d4c7f074b6958498c5b641b2fe0eca",
+    "implementationSHA256": "3af94ff139f94ecaafbb9d0407d376bdc62f223233c3417bb0cd02abf34c1dfb",
+    "implementationSource": "module_startup_snapshot",
+    "implementationArchive": null,
+    "experimentalValidation": false
+  },
+  "profile": [
+    {
+      "biasV": 3,
+      "pb": 0,
+      "lower95": 0,
+      "upper95": 0.6576197724933469,
+      "meanTimePs": null,
+      "jitterPs": null,
+      "hits": 0,
+      "misses": 2,
+      "censored": 0,
+      "started": 2,
+      "notStarted": 0,
+      "censoredAfterStart": 0,
+      "trials": 2,
+      "minFraction": 0,
+      "maxFraction": 0,
+      "meanFieldVpm": 54545454.54545454,
+      "fieldDropV": 3,
+      "leftM": 0,
+      "widthM": 5.5e-8,
+      "censorReasons": "",
+      "excessBiasV": null
+    },
+    {
+      "biasV": 5,
+      "pb": null,
+      "lower95": null,
+      "upper95": null,
+      "meanTimePs": null,
+      "jitterPs": null,
+      "hits": 0,
+      "misses": 1,
+      "censored": 1,
+      "started": 2,
+      "notStarted": 0,
+      "censoredAfterStart": 1,
+      "trials": 2,
+      "minFraction": 0,
+      "maxFraction": 0.5,
+      "meanFieldVpm": 90909090.9090909,
+      "fieldDropV": 5,
+      "leftM": 0,
+      "widthM": 5.5e-8,
+      "censorReasons": "runtime_limit=1",
+      "excessBiasV": null
+    }
+  ],
+  "diagnostics": {
+    "gamma": {
+      "analyticLocations": 1824,
+      "collarLocations": 7783,
+      "angularNodes": 384
+    },
+    "ionizationModel": "2011_RKA_CMA_band_grouped",
+    "graphReproduced": false,
+    "materialValidated": false,
+    "materialSHA256": "3bed36a413daf07cdc59654fd66ec821ba35c280934304ca71fd9b7bdf46e62e",
+    "geometryChecks": 18575832
+  }
+}
