@@ -29,13 +29,13 @@ const condition=(a,b)=>['sample_id','bias_V','wavelength_nm'].every(k=>(a[k]??nu
 const tagNumber=(value,unit)=>finite(value)?formatValue(value)+' '+unit:null;
 const carrierLabel=row=>row.carrier?generalLabel(row.carrier):null;
 const isReference=(name,row)=>row.provenance==='figure_digitized'&&
- (name==='GaNFig12'||(name==='RateVsEnergy'&&row.series?.endsWith(' · 원문 평균선')));
+ (name==='GaNFig12'||name==='FirstIonization'||(name==='RateVsEnergy'&&row.series?.endsWith(' · 원문 평균선')));
 
 export function rowLabel(name,r){
  const id=[r.sample_id??(r.material_id?generalLabel(r.material_id):null),r.hole_sample_id,carrierLabel(r),
   tagNumber(r.bias_V,'V'),tagNumber(r.wavelength_nm,'nm'), tagNumber(r.temperature_K,'K'),
   tagNumber(r.optical_power_W,'W'),tagNumber(r.energy_eV,'eV'),tagNumber(r.field_V_per_m,'V/m'),
-  tagNumber(r.x_nm,'nm'),r.sample_id&&r.measurement_id?r.measurement_id:null];
+  tagNumber(r.x_nm,'nm'),name==='FitRecurrence'?r.step+'회':null,r.sample_id&&r.measurement_id?r.measurement_id:null];
  if(isReference(name,r))id.push('참조값',r.carrier?null:generalLabel(r.series??''));
  return id.filter(Boolean).join(' · ')||'조건 미지정';
 }
@@ -171,7 +171,9 @@ function rateSteps(resultSet,name,r){
   const law=input.tables.Ionization?.find(l=>l.material_id===material&&l.carrier===carrier);
   if(law&&E>0){
    const expression=(A,crit,E,m)=>group(A,mo('×'),mi('exp'),paren(mo('−'),pow(paren(frac(crit,E)),m)));
-   out.push(step(generalLabel(carrier)+' 계수에 전계 대입하기','계수 A, 특성 전계, 지수를 사용합니다. 이 계산은 거리당 이온화 계수를 반환합니다.',
+   const source=law.provenance==='assumed'?'가정 입력':formatValue(law.provenance??'입력');
+   out.push(step(generalLabel(carrier)+' 계수에 전계 대입하기','입력 구분 '+source+' · '+formatValue(law.coefficient_definition)+
+    ' 계수. A, 특성 전계, 지수를 대입해 거리당 이온화 계수를 계산합니다.',
     assign(mi(symbol),expression(mi('A'),sub('E','crit'),mi('E'),mi('m'))),
     result(expression(num(law.A_per_m),num(law.Ecrit_V_per_m),num(E),num(law.exponent)),a),a,'m⁻¹'));
   }else out.push(step(generalLabel(carrier)+' 계수 읽기',E===0?'전계가 0인 경계에서 계산한 값입니다.':'입력 표에 해당 전계가 없으면 인접한 두 점 사이를 선형 보간합니다.',null,null,a,'m⁻¹'));
@@ -181,16 +183,109 @@ function rateSteps(resultSet,name,r){
  return out;
 }
 
+function graphSteps(resultSet,name,r){
+ if(name==='FirstIonization'){
+  if(isReference(name,r))return [];
+  const steps=[];
+  if(all(r.threshold_eV,r.field_V_per_m,r.dead_space_nm)&&r.field_V_per_m>0)
+   steps.push(step('문턱에 도달할 거리',
+    '입력한 균일 전계에서 캐리어가 문턱 에너지를 얻는 거리입니다.',
+    assign(mi('d'),frac(sub('E','th'),mi('E'))),
+    result(ratio(r.threshold_eV,r.field_V_per_m),r.dead_space_nm*1e-9),r.dead_space_nm*1e-9,'m'));
+  if(all(r.pdf_per_m,r.enabled_per_m,r.survival)){
+   const enabled=r.dead_space_nm!=null&&r.distance_nm>=r.dead_space_nm&&
+    !(r.distance_nm===r.dead_space_nm&&r.pdf_per_m===0&&r.enabled_per_m>0);
+   steps.push(step('첫 이온화 확률밀도',
+    enabled?'해당 위치까지 이온화 없이 남았을 확률에 그 위치의 거리당 계수를 곱합니다.':'문턱 전의 첫 이온화 확률밀도는 0입니다.',
+    assign(mi('h'),enabled?mul(mi('a'),mi('S')):mn(0)),
+    enabled?result(mul(num(r.enabled_per_m),num(r.survival)),r.pdf_per_m):null,r.pdf_per_m,'m⁻¹'));
+  }
+  if(all(r.cdf,r.survival))steps.push(step('이동 거리까지의 누적확률',
+   '여기까지 이온화 없이 남아 있는 확률을 1에서 뺍니다.',
+   assign(mi('CDF'),minus(mn(1),mi('S'))),result(minus(mn(1),num(r.survival)),r.cdf),r.cdf));
+  if(all(r.event_probability,r.exit_survival,r.probability_sum))steps.push(step('전극까지 확률 보존 확인',
+   '전극까지 이온화하는 전체 확률과 이온화 없이 탈출하는 확률을 더합니다.',
+   assign(mn(1),group(sub('P','II'),mo('+'),sub('S','exit'))),
+   result(group(num(r.event_probability),mo('+'),num(r.exit_survival)),r.probability_sum),r.probability_sum));
+  return steps;
+ }
+ if(name==='NoisePSD'&&all(r.light_A_sqrt_Hz,r.dark_A_sqrt_Hz,r.delta_A2_Hz))return [step(
+  '광·암 ASD에서 전력밀도 차이 구하기',tagNumber(r.frequency_Hz,'Hz')+'의 광·암 ASD 입력을 각각 제곱하고 빼면 ΔPSD가 됩니다.',
+  assign(mi('ΔS'),minus(pow(sub('ASD','light'),mn(2)),pow(sub('ASD','dark'),mn(2)))),
+  result(minus(pow(num(r.light_A_sqrt_Hz),mn(2)),pow(num(r.dark_A_sqrt_Hz),mn(2))),r.delta_A2_Hz),r.delta_A2_Hz,'A²/Hz')];
+ if(name==='FirstEvent'&&all(r.cdf,r.survival))return [step(
+  '첫 이온화 누적확률 구하기','선택한 이동 거리까지 이온화 없이 남아 있을 확률을 1에서 빼고, 경계 탈출확률은 별도로 남깁니다.',
+  assign(mi('CDF'),minus(mn(1),mi('S'))),result(minus(mn(1),num(r.survival)),r.cdf),r.cdf)];
+ if(name==='Spatial'){
+  const steps=[];
+  if(finite(r.field_V_per_m))steps.push(step('선택한 깊이의 전계 읽기',
+   tagNumber(r.x_nm,'nm')+'에서의 값입니다. 전계 프로파일의 입력점 사이는 선형 보간합니다.',null,null,r.field_V_per_m,'V/m'));
+  if(finite(r.relative_free_pair_generation))steps.push(step('선택한 깊이의 생성량 읽기',
+   '생성분포의 상대 가중치입니다. 위치별로 입력했다면 가까운 입력점 사이를 선형 보간합니다.',null,null,r.relative_free_pair_generation));
+  if(all(r.z,r.y,r.Mpair))steps.push(step('전하쌍 증배 구하기','같은 깊이에서 시작한 전자와 정공의 자손 기댓값을 합산합니다.',
+   assign(sub('M','pair'),frac(group(mi('z'),mo('+'),mi('y')),mn(2))),
+   result(frac(group(num(r.z),mo('+'),num(r.y)),mn(2)),r.Mpair),r.Mpair));
+  return [...steps,...rateSteps(resultSet,name,r)];
+ }
+ if(name==='Iterations'&&finite(r.M))return [step('해당 재귀 반복의 평균 읽기',
+  r.step+'회에서의 값입니다. 내부 광생성 조건이면 해당 반복에서 얻은 깊이별 전하쌍 증배를 생성량으로 가중합니다.',null,null,r.M)];
+ if(name==='Mechanisms')return [
+  ['충격이온화 모델 잔차',r.Msim,r.ionization_residual],['대체 모델 잔차',r.prediction,r.alternative_residual]
+ ].filter(([,model,residual])=>all(r.Mexp,model,residual)).map(([title,model,residual])=>step(
+  title,'같은 측정 조건의 실측 증배를 모델 값에서 뺐습니다.',
+  assign(mi('ΔM'),minus(sub('M','model'),sub('M','exp'))),result(minus(num(model),num(r.Mexp)),residual),residual));
+ return null;
+}
+
+function fitSteps(resultSet,name,r){
+ if(name==='FitLaws'&&finite(r.A_per_m)){
+  const factor=r.A_per_m/r.initial_A_per_m;
+  return [step('적합 시작값에서 A 복원하기','정방향 또는 실측 증배와의 잔차가 작아지도록 배율을 조정합니다.',
+   assign(sub('A','fit'),mul(sub('A','start'),mi('s'))),result(mul(num(r.initial_A_per_m),num(factor)),r.A_per_m),r.A_per_m,'m⁻¹')];
+ }
+ if(name==='FitConditions')return [
+  ['전자 주입',r.Me_observed,r.Me_sim,r.Me_residual],['정공 주입',r.Mh_observed,r.Mh_sim,r.Mh_residual]
+ ].filter(([,target,replayed,delta])=>all(target,replayed,delta)).map(([label,target,replayed,delta])=>step(
+  label+' 증배 잔차',r.split==='holdout'?'적합에서 제외한 바이어스에 복원한 A를 대입합니다.':'적합에 포함한 바이어스에서 잔차를 계산합니다.',
+  assign(mi('ΔM'),minus(sub('M','fit'),sub('M','target'))),result(minus(num(replayed),num(target)),delta),delta));
+ if(name==='FitSpatial'){
+  const rows=resultSet.tables.FitLaws??[];
+  const steps=[['electron','α',r.alpha_per_m],['hole','β',r.beta_per_m]].flatMap(([carrier,symbol,value])=>{
+   const law=rows.find(row=>row.carrier===carrier);
+   if(!law||!(r.field_V_per_m>0)||!finite(value))return [];
+   const powered=(critical,field,m)=>group(mo('−'),pow(paren(frac(critical,field)),m));
+   const lawExpr=(A,C,E,m)=>group(A,mo('×'),pow(mi('e'),powered(C,E,m)));
+   return [step('복원한 A로 '+symbol+' 계산하기','문턱 뒤 이동에 적용할 거리당 계수입니다.',
+    assign(mi(symbol),lawExpr(mi('A'),sub('E','crit'),mi('E'),mi('m'))),
+    result(lawExpr(num(law.A_per_m),num(law.Ecrit_V_per_m),num(r.field_V_per_m),num(law.exponent)),value),value,'m⁻¹')];
+  });
+  if(all(r.alpha_per_m,r.beta_per_m,r.k))steps.push(step('계수비 구하기','같은 위치의 정공 계수를 전자 계수로 나눕니다.',
+   assign(mi('k'),frac(mi('β'),mi('α'))),result(ratio(r.beta_per_m,r.alpha_per_m),r.k),r.k));
+  return [...steps,...(graphSteps(resultSet,'Spatial',r)??[])];
+ }
+ if(name==='FitRecurrence'&&finite(r.recurrence_value)){
+  const e=r.carrier==='electron',z=pow(sub('z','j'),mi('r')),y=pow(sub('y','j'),mi('r'));
+  const descendants=e?group(mul(mn(2),z),mo('+'),y):group(z,mo('+'),mul(mn(2),y));
+  return [step('복원한 A로 재귀식 '+r.step+'회 대입하기',
+   '이온화 없이 탈출할 확률과, 첫 이온화 위치별 자손 기대값의 가중합을 더합니다.',
+   assign(pow(sub(e?'z':'y','i'),group(mi('r'),mo('+'),mn(1))),group(sub('S',e?'e,i':'h,i'),mo('+'),sub('∑','j'),sub('K',e?'e,ij':'h,ij'),paren(descendants))),
+   result(group(num(r.survival),mo('+'),num(r.weighted_descendants)),r.recurrence_value),r.recurrence_value)];
+ }
+ return [];
+}
+
 export function walkthrough(resultSet,name,r){
  const section=resultSet.section;
  let steps;
  if(section===1&&name==='Coefficients')steps=inverseSteps(resultSet,r);
+ else if(section===1&&name.startsWith('Fit'))steps=fitSteps(resultSet,name,r);
  else if(name==='NoiseMeasured'||(name==='NoiseVsGain'&&Object.hasOwn(r,'Fexp')))steps=noiseSteps(resultSet,r);
  else if(section===5)steps=rateSteps(resultSet,name,r);
- else steps=[...currentSteps(r),...gainSteps(resultSet,r)];
+ else steps=graphSteps(resultSet,name,r)??[...currentSteps(r),...gainSteps(resultSet,r)];
  const statuses=[r.status,r.k_status!=='computed'?r.k_status:null,r.simulation_status].filter(Boolean).map(formatValue);
  if(section===3&&!finite(r.Msim)&&!finite(r.Mexp)&&finite(r.eqe_ratio))statuses.unshift('계산된 값은 기준 EQE 대비 비입니다.');
  if(section===5&&isReference(name,r))statuses.unshift('그림에서 읽은 참조값입니다. 이 행의 수치 대입 과정은 없습니다.');
+ if(section===6&&isReference(name,r))statuses.unshift('논문 벡터 그림에서 읽은 비교 참조값입니다.');
  if(section===1&&r.M_selection===null)statuses.push(formatValue(r.selection_basis));
  return {steps,statuses:[...new Set(statuses)],label:rowLabel(name,r)};
 }

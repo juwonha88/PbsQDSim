@@ -1,4 +1,4 @@
-const privateFields = new Set(['source','provenance','source_sha256','slide','panel','coefficient_provenance']);
+const privateFields = new Set(['source','provenance','source_sha256','slide','panel','coefficient_provenance','M_reference_source']);
 export const visibleColumns = keys => keys.filter(key => !privateFields.has(key));
 
 // Keep the on-screen projection independent of the file schema.
@@ -15,7 +15,7 @@ const names = {
  bias_V:'바이어스 [V]',reference_V:'기준 바이어스 [V]',wavelength_nm:'파장 [nm]',temperature_K:'온도 [K]',
  optical_power_W:'광파워 [W]',thickness_nm:'두께 [nm]',area_cm2:'면적 [cm²]',x_nm:'깊이 [nm]',distance_nm:'이동 거리 [nm]',
  energy_eV:'운동에너지 [eV]',threshold_eV:'문턱 에너지 [eV]',field_drop_V:'활성층 전위차 [V]',
- active_layer_voltage_V:'활성층 전압 [V]',field_V_per_m:'전계 [V/m]',inverse_field_1e7_cm_V:'역전계 [10⁻⁷ cm/V]',
+ active_layer_voltage_V:'활성층 전압 [V]',field_V_per_m:'전계 [V/m]',field_min_V_per_m:'계수 유효 전계 하한 [V/m]',field_max_V_per_m:'계수 유효 전계 상한 [V/m]',inverse_field_1e7_cm_V:'역전계 [10⁻⁷ cm/V]',
  A_per_m:'계수 A [m⁻¹]',Ecrit_V_per_m:'특성 전계 [V/m]',exponent:'지수',alpha_per_m:'전자 계수 α [m⁻¹]',
  beta_per_m:'정공 계수 β [m⁻¹]',alpha_per_cm:'전자 계수 α [cm⁻¹]',beta_per_cm:'정공 계수 β [cm⁻¹]',
  coefficient_per_m:'이온화 계수 [m⁻¹]',coefficient_per_cm:'이온화 계수 [cm⁻¹]',
@@ -39,13 +39,29 @@ const names = {
  dead_e_nm:'전자 문턱 거리 [nm]',dead_h_nm:'정공 문턱 거리 [nm]',
  field_model:'전계 입력 방식',generation_model:'생성분포 입력 방식',injection_type:'주입 방식',
  n_repeats:'사용 반복 수',mc_completed_trials:'완료한 시행',mc_truncated_trials:'잘린 시행',
- model_at_reference_per_cm:'참조 전계에서 계산한 계수 [cm⁻¹]',relative_difference:'계산−참조 상대차'
+ model_at_reference_per_cm:'참조 전계에서 계산한 계수 [cm⁻¹]',relative_difference:'계산−참조 상대차',
+ reverse_bias_V:'역바이어스 크기 [V]',plot_distance_nm:'이동 거리 [nm]',plot_distance_um:'이동 거리 [µm]',
+ pdf_per_m:'첫 이온화 확률밀도 [m⁻¹]',pdf_per_um:'첫 이온화 확률밀도 [µm⁻¹]',
+ dead_space_nm:'문턱 거리 [nm]',first_start_nm:'시작 깊이 [nm]',event_probability:'첫 이온화 확률',
+ exit_survival:'이온화 없는 탈출확률',probability_sum:'이온화 및 탈출 확률합',
+ M_plotted:'재귀 증배',M_MC_plotted:'RPL-MC 증배',M_reference:'논문 재귀선 판독',sim_ratio_plotted:'기준 모델 증배 대비 비',
+ M_device:'내부 광생성 증배',
+ initial_A_per_m:'적합 시작 A [m⁻¹]',forward_A_per_m:'정방향 입력 A [m⁻¹]',relative_A_error:'A 상대 오차',
+ electron_A_per_m:'복원 Aₑ [m⁻¹]',hole_A_per_m:'복원 Aₕ [m⁻¹]',calibration_chi2:'적합 목적함수',calibration_pairs:'적합에 사용한 조건 수',
+ sensitivity_ratio:'전자·정공 감도 분리 지표',bound_reached:'탐색 경계 도달',evaluations:'후보 평가 횟수',
+ Me_observed:'입력 Mₑ',Mh_observed:'입력 Mₕ',Me_sim:'복원 후 Mₑ',Mh_sim:'복원 후 Mₕ',Me_residual:'Mₑ 잔차',Mh_residual:'Mₕ 잔차',
+ target_kind:'입력 증배 출처',split:'조건 용도',equation:'재귀식',weighted_descendants:'자손 가중합',recurrence_value:'재귀식 결과',
+ equation_residual:'해당 식의 대입 잔차',iteration_residual:'최종 반복 잔차',
+ MC_same_case_trials:'RPL-MC 시행 수',MC_same_case_completed:'RPL-MC 완료 시행',MC_same_case_censored:'RPL-MC 잘린 시행'
 };
 export const fieldLabel = key => names[key]??key.replace(/_/g,' ');
 const titleOverrides = {GaNFig12:'결정 방향별 이온화 계수'};
 export const chartTitle = definition => titleOverrides[definition.table]??definition.title;
 const values = {
+ fbmc_input_required:'FBMC 입력 필요',figure_digitized_reference:'논문 곡선 판독값',
  computed:'계산 완료',matched_input_conditions:'일치',missing_or_invalid_input:'입력 확인 필요',
+ forward_recurrence:'정방향 재귀',measured_current:'실측 전류',calibration:'적합용',holdout:'검증용',
+ bounded_amplitude_fit_grid_unchecked:'적합 계산 완료 · 격자 미검사',amplitude_fit_at_bound:'적합값이 탐색 경계에 도달',
  computed_grid_unchecked:'계산 완료 · 격자 미검사',converged:'수렴',grid_not_converged:'격자 미수렴',
  completed_mc_grid_unchecked:'시행 완료 · 격자 미검사',truncated_statistics_withheld:'통계 보류 · 잘린 시행',
  input:'입력값 사용',missing:'입력 없음',profile:'위치별 분포',uniform:'균일 분포',

@@ -62,6 +62,28 @@ test('paired nonlocal fit estimates amplitudes from calibration rows and reserve
  close(fit.tables.Fit[0].electron_A_per_m,2e6);close(fit.tables.Fit[0].hole_A_per_m,2e5);
  assert.equal(fit.tables.FitConditions.filter(r=>r.split==='holdout').length,1);
 });
+test('forward recurrence recovers hidden amplitudes from distinct guesses and replays the held-out bias',()=>{
+ const r=run(1,'amplitude-roundtrip');
+ const [e,h]=r.tables.FitLaws;
+ assert.notEqual(e.initial_A_per_m,e.forward_A_per_m);assert.notEqual(h.initial_A_per_m,h.forward_A_per_m);
+ close(e.A_per_m,2e6,1e-7);close(h.A_per_m,2e5,1e-7);
+ assert.equal(r.tables.Measurements.length,0);
+ assert.equal(r.tables.Fit[0].calibration_pairs,2);
+ const held=r.tables.FitConditions.find(row=>row.split==='holdout');
+ assert.equal(held.bias_V,-20);close(held.Me_sim,held.Me_observed,1e-9);close(held.Mh_sim,held.Mh_observed,1e-9);
+ assert.ok(r.tables.FitSpatial.every(row=>Math.abs(row.k-.1)<1e-8));
+ for(const row of r.tables.FitRecurrence){
+  close(row.survival+row.event_probability,1,1e-10);
+  close(row.recurrence_value,row.survival+row.weighted_descendants,1e-9);
+  assert.ok(walkthrough(r,'FitRecurrence',row).steps.length);
+ }
+ const missing=run(1,'amplitude-roundtrip',{fitHoldoutBiasV:-19});
+ assert.match(missing.tables.Fit[0].reason,/검증용/);
+ const flat=studyPreset('amplitude-roundtrip');
+ for(const law of flat.tables.Ionization)law.threshold_eV=500;
+ const unresolved=runStudy({section:1,...flat});
+ assert.match(unresolved.tables.Fit[0].reason,/독립적으로 구분/);
+});
 test('201-to-401 recurrence, selectable same-case MC, and no-II first/second moments',()=>{
  const p=studyPreset('assumed');
  p.tables.Samples=[p.tables.Samples[1]];
@@ -73,6 +95,10 @@ test('201-to-401 recurrence, selectable same-case MC, and no-II first/second mom
  close(row.generation_weighted_gain_integral/row.generation_weight_integral,row.Msim);
  close(row.first_exit_e+3*row.first_II_e,row.recurrence_first_step_z);
  assert.equal(walkthrough(rec,'Gains',row).steps.at(-1).value,row.Msim);
+ const first=rec.tables.FirstEvent.find(p=>p.cdf>0);
+ assert.equal(walkthrough(rec,'FirstEvent',first).steps[0].value,first.cdf);
+ const depth=rec.tables.Spatial[0];
+ assert.equal(walkthrough(rec,'Spatial',depth).steps.find(s=>s.title==='전하쌍 증배 구하기').value,depth.Mpair);
  assert.equal(rec.tables.Gains[0].grid_points,401);
  assert.ok(rec.tables.Gains[0].M_MC_same_case>=1);
  for(const law of p.tables.Ionization)law.A_per_m=0;
@@ -91,6 +117,8 @@ test('matched measured noise squares ASD, averages the selected band and reports
  close(x.Mexp,2);close(x.Fexp,3);close(x.Fexp_SE,0);assert.equal(x.n_repeats,2);
  close(x.mean_delta_A2_Hz/x.shot_noise_denominator_A2_Hz,x.Fexp);
  assert.equal(walkthrough(result,'NoiseMeasured',x).steps.at(-1).value,x.Fexp);
+ const psd=result.tables.NoisePSD[0];
+ assert.equal(walkthrough(result,'NoisePSD',psd).steps[0].value,psd.delta_A2_Hz);
  p.tables.Noise=p.tables.Noise.filter(r=>!(r.repeat==='b'&&r.frequency_Hz===300));
  assert.equal(runStudy({section:4,...p,settings:{...p.settings,noiseMinHz:100,noiseMaxHz:300}}).tables.NoiseMeasured[0].Fexp,null);
  p.tables.Noise=p.tables.Noise.filter(r=>r.repeat==='a');
@@ -128,6 +156,66 @@ test('reads the supplied vector slide when available',async t=>{
  close(r.tables.Gains.find(x=>x.sample_id==='FPA-S-A'&&x.bias_V===-20&&x.wavelength_nm===1550).eqe_ratio,1.7170608841666426);
  assert.ok(p.Measurements.every(x=>x.provenance==='figure_digitized'&&x.slide===1));
 });
+test('Part II 4 MV/cm first event uses the 8.75 nm dead space and reports source curves separately',()=>{
+ const result=run(6,'gan-part2-first');
+ const calculated=result.tables.FirstIonization.filter(row=>row.method==='hard_threshold_uniform');
+ assert.ok(result.tables.FirstIonization.some(row=>row.method==='hardThreshold'&&row.provenance==='figure_digitized'));
+ assert.ok(result.tables.FirstIonization.some(row=>row.method==='fullBandMonteCarlo'&&row.provenance==='figure_digitized'));
+ assert.ok(!result.tables.GainVsBias.length);
+ for(const carrier of ['electron','hole']){
+  const rows=calculated.filter(row=>row.carrier===carrier);
+  const positive=rows.filter(row=>row.pdf_per_m>0).sort((a,b)=>a.distance_nm-b.distance_nm)[0];
+  close(positive.distance_nm,8.75,1e-9);
+  close(positive.pdf_per_um,positive.pdf_per_m*1e-6);
+  assert.ok(rows.every(row=>carrier==='electron'?row.plot_distance_um<=0:row.plot_distance_um>=0));
+  close(rows.reduce((sum,row)=>sum+row.event_mass,0)+positive.exit_survival,1,1e-10);
+  assert.equal(walkthrough(result,'FirstIonization',positive).steps.length,4);
+ }
+ const edited=studyPreset('gan-part2-first');
+ edited.settings.firstStartNm=200;
+ edited.settings.firstCarrier='electron';
+ edited.tables.Field[0].field_V_per_m=2e8;
+ const changed=runStudy({section:6,...edited});
+ assert.ok(changed.tables.FirstIonization.length>0);
+ assert.ok(changed.tables.FirstIonization.every(row=>row.carrier==='electron'&&row.method==='path_hazard_midpoint'));
+ const first=changed.tables.FirstIonization.find(row=>row.pdf_per_m>0);
+ assert.ok(first.dead_space_nm>8.75&&first.dead_space_nm<17.5);
+ edited.tables.Ionization[0].field_min_V_per_m=3e8;
+ const outside=runStudy({section:6,...edited});
+ assert.equal(outside.tables.FirstIonization.length,0);
+ assert.ok(outside.tables.Diagnostics.some(row=>/유효 범위/.test(row.reason??'')));
+});
+test('Part II gain uses only the supplied two original fields and reproduces the agreed fixture values',()=>{
+ const result=run(6,'gan-part2-gain');
+ assert.deepEqual(result.tables.GainVsBias.map(r=>r.bias_V),[-88,-80]);
+ close(result.tables.GainVsBias[0].Msim,2.864016963725197);
+ close(result.tables.GainVsBias[1].Msim,1.7257107177403828);
+ assert.ok(result.tables.GainVsBias.every(r=>r.M_reference>0&&r.M_reference!==r.Msim));
+ assert.ok(result.tables.Sources.some(r=>r.table==='GainVsBias'&&r.provenance==='figure_digitized'));
+ assert.ok(result.tables.Diagnostics.some(r=>r.status==='fbmc_input_required'));
+});
+test('Part II PbS scenarios retain distinct thickness, optional RPL, and the no-ionization limit',()=>{
+ const p=studyPreset('pbs-part2');
+ for(const name of ['Field','Generation'])p.tables[name]=p.tables[name].filter(r=>r.bias_V===-20);
+ const result=runStudy({section:6,tables:p.tables,settings:{...p.settings,compareMC:true,trials:32}});
+ const gains=result.tables.GainVsBias;
+ close(gains.find(r=>r.thickness_nm===400).Msim,1.2150032536566064);
+ close(gains.find(r=>r.thickness_nm===800).Msim,1.1096399878853245);
+ assert.ok(gains.every(r=>r.M_MC_same_case>=1&&r.MC_same_case_trials===32&&r.MC_same_case_censored===0));
+ for(const row of p.tables.Ionization)row.A_per_m=0;
+ const zero=runStudy({section:6,tables:p.tables,settings:{...p.settings,sampleId:'가정-800'}});
+ close(zero.tables.GainVsBias[0].Msim,1);
+ assert.ok(zero.tables.FirstIonization.every(r=>r.pdf_per_m===0&&r.exit_survival===1&&r.cdf===0));
+});
+test('Part II EQE import emits experimental curves and leaves physics outputs waiting for inputs',()=>{
+ const r=run(6,'eqe');
+ assert.equal(r.tables.Measurements.length,26);
+ assert.equal(r.tables.FirstIonization.length,0);
+ assert.ok(r.tables.GainVsBias.every(row=>row.Msim===null));
+ const a=r.tables.GainVsBias.find(row=>row.sample_id==='FPA-S-A'&&row.bias_V===-20&&row.wavelength_nm===1550);
+ close(a.eqe_ratio,593.09/345.41);
+ assert.ok(r.tables.Diagnostics.some(row=>/전계/.test(row.reason??'')));
+});
 test('standalone server serves only the new workspace at root and calculates every requested tab through one worker entry',async()=>{
  const child=fork(fileURLToPath(new URL('../server.mjs',import.meta.url)),[],{env:{...process.env,PORT:'0'},stdio:['ignore','ignore','pipe','ipc'],windowsHide:true});
  try{
@@ -136,7 +224,15 @@ test('standalone server serves only the new workspace at root and calculates eve
   const html=await(await fetch(base)).text();
   assert.match(html,/study\.mjs/);assert.doesNotMatch(html,/research-tools|fullband-guide/);
   for(const asset of ['study-display.mjs','study-walkthrough.mjs'])assert.equal((await fetch(base+'/'+asset)).status,200);
-  for(const section of [1,2,3,4,5]){
+  const catalog=await(await fetch(base+'/api/study/catalog')).json();
+  assert.equal(catalog.length,6);
+  assert.ok(catalog[0].some(([id])=>id==='amplitude-roundtrip'));
+  for(const id of new Set(catalog.flat().map(([id])=>id))){
+   const example=await fetch(base+'/api/study/preset?id='+encodeURIComponent(id));
+   assert.equal(example.status,200,id);
+   assert.ok((await example.json()).tables,id);
+  }
+  for(const section of [1,2,3,4,5,6]){
    const p=await(await fetch(base+'/api/study/preset?id='+(section===3?'eqe':'blank'))).json();
    const r=await fetch(base+'/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({operation:'pbs_study',input:{section,...p}})});
    assert.equal(r.status,200);const data=await r.json();

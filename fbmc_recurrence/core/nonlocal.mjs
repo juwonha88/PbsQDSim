@@ -75,12 +75,16 @@ function exponentialMean(rate,length){
   return 1/rate-(z>700?0:length/Math.expm1(z));
 }
 /** First-event probability mass, retaining the no-ionization exit probability. */
-function kernel(model,grid,start,direction,param,includePath=false){
+function kernel(model,grid,start,direction,param,includePath=false,includeThreshold=false){
   const n=grid.length,step=model.width/(n-1),weights=new Float64Array(n);
   const dead=model.deadEnd(start,direction,param.thresholdEv);
   let survival=1,firstEventDistanceMoment=0;
   const path=includePath?[{x:start,distance:0,workEv:0,enabledCoefficient:rateAt(model.field(start),param),pdf:param.thresholdEv===0?rateAt(model.field(start),param):0,eventMass:0,cdf:0,survival:1}]:null;
   const stops=direction===1?grid.filter(x=>x>start):grid.filter(x=>x<start).reverse();
+  if(includeThreshold&&dead!==null&&direction*(dead-start)>0&&!stops.includes(dead)){
+    stops.push(dead);
+    stops.sort((a,b)=>direction*(a-b));
+  }
   let previous=start;
   for(const end of stops){
     const near=direction===1?Math.max(previous,dead??Infinity):Math.min(previous,dead??-Infinity);
@@ -93,7 +97,11 @@ function kernel(model,grid,start,direction,param,includePath=false){
       if(mass>0){const location=near+direction*exponentialMean(rate,length);addLocation(weights,location,mass,step,n);firstEventDistanceMoment+=mass*Math.abs(location-start);}
       survival*=Math.exp(-z);
     }
-    if(path)path.push({x:end,distance:Math.abs(end-start),workEv:Math.abs(model.potential(end)-model.potential(start)),enabledCoefficient:rateAt(model.field(end),param),pdf:dead!==null&&direction*(end-dead)>=0?rateAt(model.field(end),param)*survival:0,eventMass:mass,cdf:1-survival,survival});
+    if(path){
+      const point={x:end,distance:Math.abs(end-start),workEv:Math.abs(model.potential(end)-model.potential(start)),enabledCoefficient:rateAt(model.field(end),param),pdf:dead!==null&&direction*(end-dead)>=0?rateAt(model.field(end),param)*survival:0,eventMass:mass,cdf:1-survival,survival};
+      if(includeThreshold&&end===dead&&point.pdf>0)path.push({...point,pdf:0,eventMass:0});
+      path.push(point);
+    }
     previous=end;
   }
   const mass=weights.reduce((s,x)=>s+x,0);
@@ -138,16 +146,17 @@ function recurrence(model,params,n){
 /** Shared first-event quadrature for the additive branching module.
  * Does not change the original solver or replace enabled coefficients.
  * Caller validates injection via runNonlocal before using select(). */
-export function nonlocalFirstEvent(input,position){
+export function nonlocalFirstEvent(input,position,{carriers=['electron','hole'],includeThreshold=false}={}){
   const model=fieldModel(input.fieldProfile),n=input.gridPoints;
   if(!(position>=0&&position<=model.width)||!Number.isInteger(n)||n<5||n>MAX_POINTS)throw Error('첫 사건 계산의 위치 또는 격자를 확인하세요.');
   const grid=Array.from({length:n},(_,i)=>model.width*i/(n-1));
   const calc=(name,direction)=>{
     const p=carrier(input[name],name);
-    const {eventProbability,normalizationError,survival,deadSpace,path}=kernel(model,grid,position,direction,p,true);
+    const {eventProbability,normalizationError,survival,deadSpace,path}=kernel(model,grid,position,direction,p,true,includeThreshold);
     return {eventProbability,normalizationError,exitSurvival:survival,deadSpace,samples:path};
   };
-  return {electron:calc('electron',1),hole:calc('hole',-1)};
+  if(carriers.some(name=>!['electron','hole'].includes(name)))throw Error('첫 사건의 전하 종류를 확인하세요.');
+  return Object.fromEntries(carriers.map(name=>[name,calc(name,name==='electron'?1:-1)]));
 }
 export function nonlocalRecurrenceKernel(input){
   const model=fieldModel(input.fieldProfile),params={electron:carrier(input.electron,'electron'),hole:carrier(input.hole,'hole')},n=input.gridPoints;

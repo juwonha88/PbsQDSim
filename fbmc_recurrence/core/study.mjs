@@ -1,11 +1,12 @@
-import {fitSelectiveGain} from './study-fit.mjs';
+import {fitSelectiveGain,runAmplitudeRoundTrip} from './study-fit.mjs';
 import {ganReferences} from './study-gan-reference.mjs';
 import {runBranching} from './branching.mjs';
 import {runNonlocalMc,nonlocalFirstEvent} from './nonlocal.mjs';
 import {integer,number} from './branching-kernel.mjs';
 import {columns,isNumericColumn} from './study-tables.mjs';
 import {conditionKey,groups,inversePair,measurements,measuredNoise,sampleMap} from './study-measurements.mjs';
-import {coefficientModel,coefficientRow,evaluateRates,fieldProfile,generationProfile,interpolate} from './study-fields.mjs';
+import {checkCoefficientApplicability,coefficientModel,coefficientRow,evaluateRates,fieldProfile,generationProfile,interpolate} from './study-fields.mjs';
+import {studyFirstIonization,ganPart2GainReference,part2Source,part2SourceHash} from './study-first-ionization.mjs';
 
 const finite=Number.isFinite;
 const sourceFields=['source','provenance'];
@@ -18,7 +19,7 @@ const traces={
  noise:'qₑ = Se + Ke(2qₑ+qₕ+2z²+4zy), qₕ = Sh + Kh(qₑ+2qₕ+2y²+4zy). E[m²|x] = (qₑ+qₕ+2zy)/4. 생성 깊이에서 M과 E[m²]를 각각 평균한 뒤 Fsim = E[m²]/M².',
  psd:'ΔSI = ASDlight² − ASDdark². Fexp = 대역 평균 ΔSI / (2q |Iph| Mexp). 동일 광세기의 실측 전류와 일차 전류를 사용합니다.'
 };
-function validateTables(tables){
+export function validateTables(tables){
  if(!tables||Object.keys(tables).some(k=>!Object.hasOwn(columns,k)))throw Error('입력 양식의 시트 이름을 확인하세요.');
  for(const [name,rows] of Object.entries(tables)){
   if(!Array.isArray(rows)||rows.length>10000||rows.some(r=>!r||typeof r!=='object'||Array.isArray(r)||Object.keys(r).some(k=>!columns[name].includes(k))))
@@ -87,7 +88,8 @@ function series1(rows,cases,settings){
    if(!eF.concat(hF).every(p=>Math.abs(p.field-E)<=1e-10*Math.max(1,E)))return missing('두 시료의 동일 균일 전계 필요');
    const inferred=inversePair(base.Me,base.Mh,e.thickness_nm*1e-9,e.uncertainty??0,h.uncertainty??0);
    return {...base,field_V_per_m:E,...inferred,coefficient_definition:'local',
-    provenance:e.selection_basis.startsWith('assumed')||h.selection_basis.startsWith('assumed')||e.dark_source.startsWith('assumed')||h.dark_source.startsWith('assumed')?'assumed':'inferred',status:'computed'};
+    provenance:e.provenance==='assumed'||h.provenance==='assumed'||e.selection_basis.startsWith('assumed')||h.selection_basis.startsWith('assumed')||
+     e.dark_source.startsWith('assumed')||h.dark_source.startsWith('assumed')?'assumed':'inferred',status:'computed'};
   }catch(err){return missing(err.message);}
  });
 }
@@ -104,9 +106,16 @@ function simulate(cases,tables,settings,kind){
   try{
    const {input:p,models,fieldModel}=setup(c,tables,settings);
    const mc=kind==='mc';
+   if(kind==='part2'){
+    if(models.electron.definition!=='enabled')throw Error('6번 증배 계산에는 전자·정공의 문턱 이후(enabled) 계수를 사용하세요.');
+    for(const model of Object.values(models))checkCoefficientApplicability(model,p.fieldProfile,settings.matchTemperatureK);
+   }
    if(mc&&p.injection.kind!=='generation')throw Error('2번 내부 광생성은 internal_pair 시료를 사용합니다.');
    const r=mc?mcGain(p,settings,p.gridPoints):runBranching({...p,secondMoment:kind==='noise'});
-   const pairedMC=kind==='recurrence'&&settings.compareMC===true&&r.profile.length?mcGain(p,settings,r.profile.length):null;
+   let pairedMC=null,pairedError=null;
+   if(['recurrence','part2'].includes(kind)&&settings.compareMC===true&&r.profile.length){
+    try{pairedMC=mcGain(p,settings,r.profile.length);}catch(error){pairedError=error.message;}
+   }
    const first=mc?nonlocalFirstEvent(p,p.fieldProfile.at(-1).x/2):r.path;
    const grid=r.profile??[];
    const probeIndex=p.injection.kind==='electron'?0:p.injection.kind==='hole'?grid.length-1:Math.floor(grid.length/2);
@@ -121,6 +130,8 @@ function simulate(cases,tables,settings,kind){
      :{generation_weight_integral:r.probe?.weightIntegral??null,generation_weighted_gain_integral:r.probe?.weightedIntegral??null,
       recurrence_first_step_x_nm:firstStep?firstStep.x*1e9:null,recurrence_first_step_z:firstStep?.z??null}),
     ...(uniform?coefficientRow(models,p.fieldProfile[0].field):{}),Msim:M??null,MC_SE:r.statistics?.MStandardError??null,
+    ...(kind==='part2'?{Me:r.probe?.Me??null,Mh:r.probe?.Mh??null,
+     M_device:p.injection.kind==='generation'?M??null:null}:{}),
     Fsim:F??null,Fsim_SE:r.statistics?.FApproxStandardError??null,second_moment:r.statistics?.secondMoment??r.moments?.secondMoment??null,
     coefficient_provenance:[...new Set([...models.electron.rows,...models.hole.rows].map(r=>r.provenance??'unspecified'))].join(' + '),
     first_II_e:first?.electron?.eventProbability??null,first_II_h:first?.hole?.eventProbability??null,
@@ -129,7 +140,10 @@ function simulate(cases,tables,settings,kind){
     grid_points:r.diagnostics.gridPoints??p.gridPoints,status:r.status,
     ...(pairedMC?{M_MC_same_case:pairedMC.statistics?.M??null,MC_same_case_SE:pairedMC.statistics?.MStandardError??null,
      MC_same_case_status:pairedMC.status,MC_same_case_censored:pairedMC.diagnostics.truncatedTrials,
-     MC_minus_recurrence:pairedMC.statistics?pairedMC.statistics.M-r.probe.M:null}:{})});
+     MC_same_case_trials:pairedMC.diagnostics.trials,MC_same_case_completed:pairedMC.diagnostics.completedTrials,
+     MC_same_case_seed:pairedMC.diagnostics.seed,
+     MC_minus_recurrence:pairedMC.statistics&&finite(M)?pairedMC.statistics.M-M:null}:{})});
+   if(pairedError){gains.at(-1).MC_same_case_status='missing_or_invalid_input';gains.at(-1).MC_same_case_reason=pairedError;}
    const gen=(p.generationProfile??[]).map(q=>({x:q.x,y:q.weight}));
    const field=p.fieldProfile.map(q=>({x:q.x,y:q.field}));
    const positions=new Set((r.profile??[]).map(q=>q.x));
@@ -222,9 +236,54 @@ function study5(cases,tables,settings){
  }
  return {RateVsEnergy:[...rate.spectrum,...rateReference],RateStates:rate.states,CoefficientVsField:coeff,CoefficientVsBias:bias,SpatialProfiles:spatial,Diagnostics:diagnostics,GaNFig12:ganCurves};
 }
+function study6(cases,tables,settings,measured,provenance,series){
+ const mode=settings.part2Mode??'both';
+ const distanceUnit=settings.firstDistanceUnit??'nm',densityUnit=settings.firstDensityUnit??'m';
+ if(!['both','first','gain'].includes(mode)||!['nm','um'].includes(distanceUnit)||!['m','um'].includes(densityUnit))
+  throw Error('첫 이온화 계산 범위와 표시 단위를 확인하세요.');
+ const first=mode==='gain'?{rows:[],diagnostics:[]}:studyFirstIonization(cases,tables,settings);
+ const sim=mode==='first'?{gains:[],spatial:[],iterations:[],diagnostics:[]}:simulate(cases,tables,settings,'part2');
+ const reference=mode!=='first'&&settings.ganPart2Reference==='gain'?
+  ganPart2GainReference.filter(ref=>cases.some(c=>c.sample.sample_id===ref.sample_id&&c.bias===ref.bias_V)): [];
+ const xKey=settings.reverseBiasMagnitude===true?'reverse_bias_V':'bias_V';
+ const relative=settings.compareRelative===true;
+ const gains=compare(measured,sim.gains,settings).map(r=>{
+  const ref=reference.find(ref=>r.sample_id===ref.sample_id&&r.bias_V===ref.bias_V);
+  const comparable=!r.comparison_status||r.comparison_status==='matched_input_conditions';
+  return {...r,reverse_bias_V:Math.abs(r.bias_V),M_reference:ref?.M_reference??null,
+   M_plotted:comparable?r.Msim:null,M_MC_plotted:comparable?r.M_MC_same_case??null:null,
+   MC_plot_SE:comparable?r.MC_same_case_SE??null:null,sim_ratio_plotted:comparable&&relative?r.sim_ratio??null:null,
+   ...(ref?{M_reference_source:part2Source+' · PDF 9 Fig. 7 재귀선 판독'}:{})};
+ });
+ const diagnostics=[...first.diagnostics,...sim.diagnostics,
+  {record:'FBMC',status:'fbmc_input_required',detail:'재료별 Eₙ(k), 전자·정공 포논 산란율, 상태별 충격이온화율과 자손 상태, 밴드 간 전이, 소자 전계 및 주입 경계가 필요합니다.'}];
+ const inputs=[...Object.entries(tables).flatMap(([table,rows])=>rows.map(row=>({table,...row}))),
+  ...Object.entries(settings).map(([key,value])=>({table:'Settings',setting:key,value}))];
+ const sources=[...provenance];
+ if(first.rows.some(row=>row.provenance==='figure_digitized'))sources.push({table:'FirstIonization',provenance:'figure_digitized',
+  source:part2Source+' · PDF 8 Fig. 6',method:'PDF 벡터 선 중심 판독',
+  source_sha256:first.rows.find(row=>row.source_sha256).source_sha256});
+ if(reference.length)sources.push({table:'GainVsBias',source:part2Source+' · PDF 9 Fig. 7 재귀선 판독',
+  provenance:'figure_digitized',source_sha256:part2SourceHash});
+ const sheets={FirstIonization:first.rows,GainVsBias:gains,Spatial:sim.spatial,Inputs:inputs,Sources:sources,Diagnostics:diagnostics,
+  Measurements:measured.map(r=>({...r,reverse_bias_V:Math.abs(r.bias_V)})),Iterations:sim.iterations};
+ const conditionBy=['sample_id','bias_V','wavelength_nm'];
+ const distance='plot_distance_'+distanceUnit,density=densityUnit==='um'?'pdf_per_um':'pdf_per_m';
+ const charts=[chart('FirstIonization','첫 이온화 확률밀도',distance,[density],['series'],{conditionBy,legendGroupOnly:true}),
+  chart('FirstIonization','첫 이온화 누적 확률',distance,['cdf'],['series'],{conditionBy,legendGroupOnly:true}),
+  chart('GainVsBias','전압별 평균 증배',xKey,['M_plotted','Mexp','M_reference'],series,{logY:settings.gainLog===true}),
+  chart('Measurements','실측 EQE',xKey,['eqe_percent'],series),
+  chart('GainVsBias','기준 전압 대비 응답',xKey,relative?['eqe_ratio','sim_ratio_plotted']:['eqe_ratio'],series),
+  chart('Spatial','깊이별 쌍 증배','x_nm',['Mpair'],conditionBy),
+  chart('Iterations','재귀 수렴','step',['M'],conditionBy)];
+ if(settings.compareMC===true)
+  charts.push(chart('GainVsBias','동일 조건의 재귀와 RPL-MC',xKey,['M_plotted','M_MC_plotted'],series,{
+   logY:settings.gainLog===true,errorBy:{M_MC_plotted:'MC_plot_SE'}}));
+ return {sheets,charts};
+}
 export function runStudy(request){
  const {section,settings={}}=request;
- integer(section,'기획안 항목',1,5);
+ integer(section,'기획안 항목',1,6);
  validateTables(request.tables);
  const tables=Object.fromEntries(Object.entries(request.tables).map(([name,rows])=>[name,rows.map(r=>Object.fromEntries(Object.entries(r).filter(([,v])=>v!==null&&v!=='')))]));
  const samples=sampleMap(tables.Samples??[]);
@@ -242,13 +301,22 @@ export function runStudy(request){
    chart('SelectionGains','순광전류','bias_V',['Iph_A'],series),
    chart('Coefficients','국소 이온화 계수','bias_V',['alpha_per_m','beta_per_m'],series),
    chart('Coefficients','이온화 계수비','bias_V',['k'],series)];
-  if(settings.fitNonlocal===true){
+  if(settings.fitNonlocal===true||settings.fitRoundTrip===true){
    try{
-    const fit=fitSelectiveGain(sheets.SelectionGains,cases,tables,settings);
-    sheets.Fit=fit.summary;sheets.FitConditions=fit.report;
-    charts.push(chart('FitConditions','비국소 적합 및 검증','bias_V',['Me_observed','Me_sim','Mh_observed','Mh_sim'],['split','wavelength_nm']));
-   }catch(e){sheets.Fit=[{status:e.message}];}
-   trace.push('비국소 적합은 Mₑ·Mₕ의 오차를 함께 사용해 활성화 계수식의 A만 조정하며, holdout은 목적함수에서 제외합니다.');
+    const roundTrip=settings.fitRoundTrip===true;
+    if(roundTrip&&settings.fitNonlocal===true)throw Error('실측 비국소 적합과 정방향 재귀 A 복원 중 하나를 선택하세요.');
+    const fit=roundTrip?runAmplitudeRoundTrip(cases,tables,settings):fitSelectiveGain(sheets.SelectionGains,cases,tables,settings);
+    Object.assign(sheets,{Fit:fit.summary,FitLaws:fit.lawRows,FitConditions:fit.report,FitSpatial:fit.spatial,FitRecurrence:fit.check});
+    const fitSeries=['sample_id','wavelength_nm','temperature_K','optical_power_W'];
+    charts.unshift(chart('FitConditions',roundTrip?'정방향 증배와 복원 후 증배':'실측 증배와 복원 후 증배','bias_V',
+     ['Me_sim','Mh_sim','Me_observed','Mh_observed'],fitSeries,{pointsBy:['Me_observed','Mh_observed']}),
+     chart('FitConditions','복원 후 증배 잔차','bias_V',['Me_residual','Mh_residual'],fitSeries),
+     chart('FitSpatial','복원 계수 α·β','x_nm',['alpha_per_m','beta_per_m'],[...fitSeries,'bias_V']),
+     chart('FitSpatial','복원 계수비 k','x_nm',['k'],[...fitSeries,'bias_V']),
+     chart('FitSpatial','복원 후 깊이별 증배','x_nm',['Mpair'],[...fitSeries,'bias_V']));
+   }catch(e){sheets.Fit=[{status:'missing_or_invalid_input',reason:e.message}];}
+   trace.push('정방향 재귀 또는 실측의 Mₑ·Mₕ와 재계산한 증배의 제곱 잔차로 A를 조정합니다. 검증용 행은 목적함수에서 제외합니다.',
+    traces.law,traces.recursion,'경계 주입 증배는 Mₑ=(z(0)+1)/2, Mₕ=(y(W)+1)/2입니다.');
   }
  }else if(section<=4){
   const sim=simulate(cases,tables,settings,section===2?'mc':section===3?'recurrence':'noise');
@@ -289,7 +357,7 @@ export function runStudy(request){
    charts.push(chart('Mechanisms','충격이온화와 대체 모델','bias_V',['Mexp','Msim','prediction'],['sample_id','model','split']),
     chart('Mechanisms','모델 잔차','bias_V',['ionization_residual','alternative_residual'],['sample_id','model','split']));
   }
- }else{
+ }else if(section===5){
   sheets={...study5(cases,tables,settings),Inputs:Object.entries(tables).flatMap(([table,rows])=>rows.map(r=>({table,...r}))),Sources:provenance};
   trace=[traces.law,'WII(ε) = W₀ · max[(ε−Eth)/(1 eV),0]ᵖ. 율 표는 양수 구간에서 로그 보간하고 0을 포함하면 선형으로 보간합니다. 표 밖은 비워 둡니다.',
    '균일 전계 등가 변환을 선택하면 d=Eth/E, a_bulk,eq=1/(d+1/a_enabled). 기존 bulk에는 변환을 적용하지 않습니다.'];
@@ -301,6 +369,10 @@ export function runStudy(request){
    chart('CoefficientVsBias','전압별 계수','bias_V',['alpha_per_m','beta_per_m','alpha_equivalent_bulk_per_m','beta_equivalent_bulk_per_m'],series),
    chart('CoefficientVsBias','전압별 계수비','bias_V',['k'],series),
    chart('SpatialProfiles','비균일 전계의 깊이별 계수','x_nm',['alpha_per_m','beta_per_m'],['sample_id','bias_V'])];
+ }else{
+  ({sheets,charts}=study6(cases,tables,settings,measured,provenance,series));
+  trace.push(traces.law,'균일 전계에서 d = Eth/E. h = a(E)·S, CDF = 1−S, 사건확률과 경계 탈출확률의 합은 1입니다.',
+   traces.recursion,traces.mc,'원문 Fig. 6 판독 곡선과 Fig. 7 재귀선 판독점의 역할은 참조 비교입니다.');
  }
  return {model:'pbs_study',section,input:structuredClone(request),status:'study_results',tables:sheets,charts,trace,
   assumptions:['실측 또는 독립 입력이 비어 있는 결과는 값 대신 상태를 표시합니다.','현재 PbS 증배는 사용자가 지정한 계수 기반 1D 완전 수집 모델입니다.','문헌 보고값, 그림 판독값, 가정값은 입력 출처를 유지합니다.']};

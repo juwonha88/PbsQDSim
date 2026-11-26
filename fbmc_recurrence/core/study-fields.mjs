@@ -71,6 +71,17 @@ export function coefficientModel(tables,material,{required=false}={}){
  if(required&&result.electron.definition!==result.hole.definition)throw Error('전자·정공에 같은 국소 또는 enabled 정의를 지정하세요.');
  return result;
 }
+export function checkCoefficientApplicability(model,profile,temperature){
+ const row=model.rows[0];
+ if(row.temperature_K!==undefined){
+  finite(row.temperature_K,'계수 적용 온도 [K]',0,false);
+  if(temperature!==undefined&&temperature!==row.temperature_K)throw Error(row.carrier+' · 모델 온도와 계수의 적용 온도가 다릅니다.');
+ }
+ const min=row.field_min_V_per_m===undefined?0:finite(row.field_min_V_per_m,'계수 유효 전계 하한');
+ const max=row.field_max_V_per_m===undefined?Infinity:finite(row.field_max_V_per_m,'계수 유효 전계 상한');
+ if(max<min)throw Error('계수 유효 전계 상한은 하한 이상이어야 합니다.');
+ if(profile.some(p=>p.field<min||p.field>max))throw Error(row.carrier+' · 입력 전계가 계수의 유효 범위를 벗어납니다.');
+}
 export function coefficientRow(model,E,equivalent=false){
  const e=model.electron,h=model.hole,alpha=e?.value(E)??null,beta=h?.value(E)??null;
  const matches=e&&h&&e.definition===h.definition&&e.rows[0].temperature_K===h.rows[0].temperature_K&&e.rows[0].direction===h.rows[0].direction;

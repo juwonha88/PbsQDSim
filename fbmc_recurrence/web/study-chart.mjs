@@ -14,10 +14,13 @@ export function drawChart(host,definition,rows){
  const series=[];
  for(const [groupLabel,groupRows] of groups)for(const y of ys){
   const valid=(v,log)=>Number.isFinite(v)&&(!log||v>0);
-  const values=groupRows.filter(r=>valid(r[x],logX)).map(r=>({x:r[x],y:valid(r[y],logY)?r[y]:null,error:definition.error?r[definition.error]:null})).sort((a,b)=>a.x-b.x);
-  const reference=groupRows.every(r=>r.provenance==='figure_digitized')&&['GaNFig12','RateVsEnergy'].includes(definition.table);
-  if(values.some(p=>p.y!==null))series.push({label:[groupLabel?formatValue(groupLabel):'',fieldLabel(y)].filter(Boolean).join(' · '),
-   values,reference,points:definition.points===true||(definition.pointsOnlyGroupPrefix&&groupLabel.startsWith(definition.pointsOnlyGroupPrefix))});
+  const errorKey=definition.errorBy?.[y]??definition.error;
+  const values=groupRows.filter(r=>valid(r[x],logX)).map(r=>({x:r[x],y:valid(r[y],logY)?r[y]:null,error:errorKey?r[errorKey]:null})).sort((a,b)=>a.x-b.x);
+  const reference=y==='M_reference'||(groupRows.every(r=>r.provenance==='figure_digitized')&&
+   ['GaNFig12','RateVsEnergy','FirstIonization'].includes(definition.table));
+  const legend=groupLabel?formatValue(groupLabel):'';
+  if(values.some(p=>p.y!==null))series.push({label:definition.legendGroupOnly&&legend?legend:[legend,fieldLabel(y)].filter(Boolean).join(' · '),
+   values,reference,points:definition.points===true||definition.pointsBy?.includes(y)||(definition.pointsOnlyGroupPrefix&&groupLabel.startsWith(definition.pointsOnlyGroupPrefix))});
  }
  if(!series.length){host.textContent='유효한 수치가 없습니다. 빈 값의 사유는 결과 표에서 확인하세요. 로그축은 0을 표시하지 않습니다.';return null;}
  const mapX=logX?Math.log10:v=>v,mapY=logY?Math.log10:v=>v;
@@ -71,7 +74,11 @@ export function drawChart(host,definition,rows){
    }
   }
   const xx=left+(i%2)*425,yy=390+22*Math.floor(i/2);
-  svg.append(node('path',{d:'M'+xx+' '+(yy-4)+' h16',stroke:color,'stroke-width':3,...dash}),node('text',{x:xx+22,y:yy,'font-size':11.5,fill:'#293e47'},s.label.length>57?s.label.slice(0,56)+'…':s.label));
+  const legend=node('text',{x:xx+22,y:yy,'font-size':11.5,fill:'#293e47'},s.label.length>57?s.label.slice(0,56)+'…':s.label);
+  legend.append(node('title',{},s.label));
+  const mark=s.points?node('circle',{cx:xx+8,cy:yy-4,r:3.5,fill:color}):
+   node('path',{d:'M'+xx+' '+(yy-4)+' h16',stroke:color,'stroke-width':3,...dash});
+  svg.append(mark,legend);
  }
  host.append(svg);
  return svg;

@@ -1,4 +1,5 @@
 import {inflateRawSync} from 'node:zlib';
+import {createHash} from 'node:crypto';
 import {columns,rowsFromCells} from './core/study-tables.mjs';
 
 const MAX_BYTES=32*1024*1024;
@@ -31,7 +32,7 @@ function openZip(bytes,maxPacked=MAX_BYTES){
   offset+=46+nameLength+extra+comment;
  }
  const cache=new Map();
- return {has:name=>entry.has(name),get(name){
+ return {has:name=>entry.has(name),keys:()=>entry.keys(),get(name){
   if(cache.has(name))return cache.get(name);
   const v=entry.get(name);
   if(!v||v.size>MAX_BYTES||v.local+30>=end||v.flags&1||![0,8].includes(v.method)||bytes.readUInt32LE(v.local)!==signatures.local)
@@ -111,20 +112,33 @@ export function makeWorkbook(sheets,template=false){
 }
 const getAttr=(s,name)=>unescapeXml(s.match(new RegExp('(?:^|\\s)'+name+'="([^"]*)"'))?.[1]??'');
 const textParts=s=>[...s.matchAll(/<t(?:\s[^>]*)?>([\s\S]*?)<\/t>/g)].map(m=>unescapeXml(m[1])).join('');
-export function loadWorkbook(bytes){
+function percentFormats(xml){
+ const ids=new Set(['9','10']);
+ for(const [,attr] of xml.matchAll(/<numFmt\s([^>]+)>/g)){
+  const format=getAttr(attr,'formatCode').replace(/"[^"]*"|\\./g,'');
+  if(format.includes('%'))ids.add(getAttr(attr,'numFmtId'));
+ }
+ const xfs=xml.match(/<cellXfs\b[^>]*>([\s\S]*?)<\/cellXfs>/)?.[1]??'';
+ return [...xfs.matchAll(/<xf\s([^>]+)>/g)].map(m=>ids.has(getAttr(m[1],'numFmtId')));
+}
+export function readWorkbookSheets(bytes,{templateOnly=false}={}){
  const zip=openZip(bytes),read=n=>zip.get(n).toString('utf8').replace(/<(\/?)[\w.-]+:([A-Za-z_][\w.-]*)(?=[\s/>])/g,'<$1$2');
  const rels=new Map([...read('xl/_rels/workbook.xml.rels').matchAll(/<Relationship\s([^>]+)>/g)].map(m=>[getAttr(m[1],'Id'),getAttr(m[1],'Target')]));
  const shared=zip.has('xl/sharedStrings.xml')?[...read('xl/sharedStrings.xml').matchAll(/<si(?:\s[^>]*)?>([\s\S]*?)<\/si>/g)].map(m=>textParts(m[1])):[];
- const result={};
+ const formats=!templateOnly&&zip.has('xl/styles.xml')?percentFormats(read('xl/styles.xml')):[];
+ const sheets=[];
  for(const [,props] of read('xl/workbook.xml').matchAll(/<sheet\s([^>]+)>/g)){
   const name=getAttr(props,'name');
-  if(!Object.hasOwn(columns,name))continue;
-  if(Object.hasOwn(result,name))throw Error('중복된 Excel 시트 · '+name);
+  if(templateOnly&&!Object.hasOwn(columns,name))continue;
+  if(sheets.some(sheet=>sheet.name===name))throw Error('중복된 Excel 시트 · '+name);
   const target=rels.get(getAttr(props,'r:id'));
   if(!target||!/^(?:\/xl\/)?worksheets\/[\w.-]+\.xml$/.test(target))throw Error('지원하지 않는 Excel 워크시트 경로');
   const xml=read(target.startsWith('/')?target.slice(1):'xl/'+target),rows=[];
-  for(const [,body] of xml.matchAll(/<row\b[^>]*>([\s\S]*?)<\/row>/g)){
-   const row=[];
+  for(const [,props,body] of xml.matchAll(/<row\b([^>]*?)(?:\/>|>([\s\S]*?)<\/row>)/g)){
+   if(body===undefined)continue;
+   const row=[],percent=[],issues={};
+   const index=Number(getAttr(props,'r'));
+   if(!Number.isSafeInteger(index)||index<1)throw Error(name+' · Excel 행 주소를 읽을 수 없습니다.');
    for(const [,attr,inner] of body.matchAll(/<c\s([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g)){
     const ref=getAttr(attr,'r'),refCol=ref.match(/^[A-Z]{1,3}/)?.[0];
     if(!refCol)continue;
@@ -132,18 +146,46 @@ export function loadWorkbook(bytes){
     if(c>150)throw Error(name+' · Excel 열 수 초과');
     const raw=inner?.match(/<v[^>]*>([^<]*)<\/v>/)?.[1]??'';
     const type=getAttr(attr,'t');
-    if(type==='e')throw Error(name+' · '+ref+'에 Excel 오류 셀이 있습니다.');
-    if(inner?.includes('<f')&&!raw)throw Error(name+' · '+ref+' 수식을 Excel에서 재계산하고 저장하세요.');
+    const issue=type==='e'?'Excel 오류 셀입니다.':inner?.includes('<f')&&!raw?'Excel에서 수식을 재계산하고 저장하세요.':null;
+    if(issue){
+     if(templateOnly)throw Error(name+' · '+ref+' '+issue);
+     issues[c]=issue;
+     row[c]='['+issue+']';
+     continue;
+    }
     row[c]=type==='inlineStr'?textParts(inner??''):type==='s'?shared[Number(raw)]??'':unescapeXml(raw);
+    if((!type||type==='n')&&formats[Number(getAttr(attr,'s'))])percent.push(c);
    }
-   if(row.some(v=>String(v??'').trim()))rows.push(row);
+   if(row.some(v=>String(v??'').trim()))rows.push({index,row,percent,issues});
   }
-  if(!rows.length)continue;
-  const header=Array.from({length:rows[0].length},(_,i)=>String(rows[0][i]??'').trim());
-  result[name]=rowsFromCells(name,header,rows.slice(1));
+  if(rows.length)sheets.push({name,rows});
+ }
+ return sheets;
+}
+export function loadWorkbook(bytes){
+ const result={};
+ for(const {name,rows:[first,...rows]} of readWorkbookSheets(bytes,{templateOnly:true})){
+  const header=Array.from({length:first.row.length},(_,i)=>String(first.row[i]??'').trim());
+  result[name]=rowsFromCells(name,header,rows.map(r=>r.row));
  }
  if(!Object.keys(result).length)throw Error('기획안 양식의 시트와 첫 행의 열 이름이 필요합니다.');
  return result;
+}
+export function inspectStudyDeck(bytes,filename){
+ const knownHash='82226d2a388994e598b7d168a758e1284e6214e7680c533a5189d212b656aff3';
+ if(createHash('sha256').update(bytes).digest('hex')===knownHash){
+  return {tables:loadEqeDeck(bytes,filename),slides:[]};
+ }
+ const deck=openZip(bytes,uploadBytes.pptx);
+ const slides=[];
+ for(const name of [...deck.keys()].filter(k=>/^ppt\/slides\/slide\d+\.xml$/.test(k)).slice(0,40)){
+  const xml=deck.get(name).toString('utf8');
+  const text=[...xml.matchAll(/<a:t(?:\s[^>]*)?>([\s\S]*?)<\/a:t>/g)].map(m=>unescapeXml(m[1])).join(' ').slice(0,600);
+  const origin=/<p:oleObj\b[^>]*\bprogId="Origin[^"]*"/i.test(xml);
+  slides.push({part:name,text,origin});
+ }
+ if(!slides.length)throw Error('PPTX에서 슬라이드를 찾을 수 없습니다.');
+ return {slides};
 }
 export function loadEqeDeck(bytes,filename='데이터 set.pptx'){
  const deck=openZip(bytes,uploadBytes.pptx),slide=deck.get('ppt/slides/slide1.xml').toString('utf8');

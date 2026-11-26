@@ -12,7 +12,6 @@
 </header>
 <main class="shell">
   <nav id="sections" aria-label="시뮬레이션 선택"></nav>
-  <section id="reserved" hidden><h2>6. 소자 이온화 검증</h2><p class="muted">준비 중</p></section>
   <div id="workspace">
     <section class="panel" aria-labelledby="input-heading">
       <div class="section-title"><h2 id="input-heading">연구 데이터</h2><button id="save-input" type="button" class="quiet">입력 저장 ↓</button></div>
@@ -22,6 +21,44 @@
         <a class="download-link" href="/api/study/template">빈 Excel 양식 ↓</a>
       </div>
       <p id="input-status" class="message" role="status"></p>
+      <details id="input-assistant" class="input-assistant">
+        <summary>대화로 입력 채우기 <span class="assistant-tag">프로토타입</span></summary>
+        <div class="assistant-layout">
+          <div class="assistant-conversation">
+            <div id="assistant-log" class="assistant-log" role="log" aria-label="입력 도우미 대화"></div>
+            <div id="assistant-files" class="assistant-files" aria-label="첨부 파일"></div>
+            <form id="assistant-form">
+              <label class="sr-only" for="assistant-message">입력 도우미에게 요청하기</label>
+              <textarea id="assistant-message" rows="3" maxlength="3000" placeholder="예: 1쪽 EQE에서 FPA-S-A, 1550 nm만 −15 V 기준으로 비교해줘"></textarea>
+              <div class="assistant-actions">
+                <label class="assistant-attach">파일 첨부
+                  <input id="assistant-file" type="file" accept=".pptx,.xlsx,.csv,.tsv" multiple>
+                </label>
+                <button id="assistant-reset" type="button">새 대화</button>
+                <button id="assistant-stop" type="button" hidden>중단</button>
+                <button id="assistant-send" class="primary" type="submit">보내기</button>
+              </div>
+            </form>
+            <p id="assistant-connection" class="muted"></p>
+            <p id="assistant-status" class="message" role="status"></p>
+          </div>
+          <section class="assistant-preview" aria-labelledby="assistant-preview-heading">
+            <div class="section-title wrap">
+              <h3 id="assistant-preview-heading">입력 미리보기</h3>
+              <button id="assistant-apply" type="button" disabled>계산 입력에 반영</button>
+            </div>
+            <p id="assistant-summary" class="muted">파일을 첨부하고 원하는 계산 조건을 적어 주세요.</p>
+            <label id="assistant-table-label" hidden>미리 볼 입력 표<select id="assistant-table"></select></label>
+            <ul id="assistant-notes" class="assistant-notes" hidden></ul>
+            <div id="assistant-preview-table" class="table-scroll" hidden></div>
+            <div id="assistant-pages" class="actions" hidden>
+              <button id="assistant-prev" type="button">이전 행</button>
+              <button id="assistant-next" type="button">다음 행</button>
+              <span id="assistant-page" class="muted"></span>
+            </div>
+          </section>
+        </div>
+      </details>
       <details id="table-editor">
         <summary>입력 표 보고 수정하기</summary>
         <div class="section-title">
@@ -44,7 +81,7 @@
       <div class="view-controls">
         <label>그래프<select id="chart-selector"></select></label>
         <label id="group-label" hidden>그래프 조건<select id="group-selector"></select></label>
-        <div class="actions"><button id="export-svg">SVG ↓</button><button id="export-png">PNG ↓</button></div>
+        <div class="actions"><button id="chart-walk">이 그래프의 계산 보기</button><button id="export-svg">SVG ↓</button><button id="export-png">PNG ↓</button></div>
       </div>
       <div id="chart"></div>
       <div class="section-title wrap"><label>결과 표<select id="result-table"></select></label><button id="export-csv">선택 표 CSV ↓</button></div>
