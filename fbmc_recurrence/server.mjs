@@ -1,18 +1,39 @@
+import {studyPreset} from './core/study-presets.mjs';
+import {loadWorkbook,loadEqeDeck,makeWorkbook,uploadBytes} from './study-files.mjs';
 import {responseExamples} from './web/response-presets.mjs';
 import {spadExamples} from './web/spad-presets.mjs';
 import {fullbandExamples,firstIonizationExamples,bulkTransportExamples,bulkSweepExamples} from './web/fullband-presets.mjs';import http from 'node:http';import {readFile} from 'node:fs/promises';import {capabilities} from './service.mjs';import {submitJob,waitJob,cancelJob,getJob} from './jobs.mjs';import {branchingExamples} from './web/branching-presets.mjs';import {parseUniqueJson} from './web/structured-inputs.mjs';
-const assets=new Map([['/','web/index.html'],['/app.mjs','web/app.mjs'],['/style.css','web/style.css'],['/structured-inputs.mjs','web/structured-inputs.mjs'],['/input-errors.mjs','web/input-errors.mjs'],['/fullband-guide','FULLBAND_GUIDE.md'],['/completion-status','research/COMPLETION_RESULTS.md'],['/spad-guide','research/SPAD_VALIDATION.md'],['/spad-comparison.png','research/spad-comparison.png'],['/gamma-fig7-comparison.png','research/gamma-fig7-comparison.png'],['/gamma-fig8b-comparison.png','research/gamma-fig8b-comparison.png'],['/continued-transport.png','research/fig8-continuation/comparison.png'],['/guide','GUIDE.md'],['/test-guide','TEST_GUIDE.md']]);
+const assets=new Map([['/','web/study.html'],['/study.mjs','web/study.mjs'],['/study-chart.mjs','web/study-chart.mjs'],['/study-tables.mjs','core/study-tables.mjs'],['/study.css','web/study.css'],['/study-guide','STUDY_GUIDE.md'],['/research-tools','web/index.html'],['/app.mjs','web/app.mjs'],['/style.css','web/style.css'],['/structured-inputs.mjs','web/structured-inputs.mjs'],['/input-errors.mjs','web/input-errors.mjs'],['/fullband-guide','FULLBAND_GUIDE.md'],['/completion-status','research/COMPLETION_RESULTS.md'],['/spad-guide','research/SPAD_VALIDATION.md'],['/spad-comparison.png','research/spad-comparison.png'],['/gamma-fig7-comparison.png','research/gamma-fig7-comparison.png'],['/gamma-fig8b-comparison.png','research/gamma-fig8b-comparison.png'],['/continued-transport.png','research/fig8-continuation/comparison.png'],['/guide','GUIDE.md'],['/test-guide','TEST_GUIDE.md']]);
+assets.set('/study-display.mjs','web/study-display.mjs');
+assets.set('/study-walkthrough.mjs','web/study-walkthrough.mjs');
 let port=Number(process.env.PORT||0);
 const server=http.createServer(async(req,res)=>{
  res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' blob: data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'");
+ const workbook=(name,bytes)=>{res.writeHead(200,{'Content-Type':'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet','Content-Disposition':'attachment; filename="'+name+'"'});res.end(bytes);};
  const json=(status,value)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8'});res.end(JSON.stringify(value));};
  try{
   const u=new URL(req.url,'http://127.0.0.1');
+  if(req.method==='GET'&&u.pathname==='/api/study/template')return workbook('pbs-input-template.xlsx',makeWorkbook({},true));
+  if(req.method==='GET'&&u.pathname==='/api/study/preset')return json(200,studyPreset(u.searchParams.get('id')??'blank'));
   if(req.method==='GET'&&u.pathname==='/api/capabilities')return json(200,capabilities);
   if(req.method==='GET'&&u.pathname==='/api/examples')return json(200,[...branchingExamples(),...fullbandExamples(),...firstIonizationExamples(),...bulkTransportExamples(),...bulkSweepExamples(),...spadExamples(),...responseExamples()]);
   if(req.method==='GET'&&u.pathname==='/api/health')return json(200,{app:'transport-recurrence-lab',version:capabilities.version});
   if(req.method==='POST'){
    if(req.headers.origin&&![`http://127.0.0.1:${port}`,`http://localhost:${port}`].includes(req.headers.origin))return json(403,{error:'허용되지 않은 origin'});
+   if(u.pathname==='/api/study/import'){
+    const format=u.searchParams.get('format');
+    if(!Object.hasOwn(uploadBytes,format))return json(400,{error:'PPTX 또는 XLSX가 필요합니다.'});
+    const chunks=[];let size=0;
+    for await(const chunk of req){size+=chunk.length;if(size>uploadBytes[format])return json(413,{error:'입력 파일이 용량 한도를 넘었습니다.'});chunks.push(chunk);}
+    const data=Buffer.concat(chunks);
+    return json(200,format==='pptx'?loadEqeDeck(data,u.searchParams.get('name')??'데이터 set.pptx'):loadWorkbook(data));
+   }
+   if(u.pathname==='/api/study/export'){
+    const chunks=[];let size=0;
+    for await(const chunk of req){size+=chunk.length;if(size>16e6)return json(413,{error:'한 시료씩 나눠 Excel을 저장하세요.'});chunks.push(chunk);}
+    const sheets=parseUniqueJson(Buffer.concat(chunks).toString('utf8'));
+    return workbook('pbs-study-results.xlsx',makeWorkbook(sheets));
+   }
    if(!(req.headers['content-type']||'').startsWith('application/json'))return json(415,{error:'application/json 필요'});
    if(!['/api/run','/api/jobs'].includes(u.pathname)&&!/^\/api\/jobs\/[\w-]+\/cancel$/.test(u.pathname))return json(404,{error:'Not found'});
    const chunks=[];let size=0;for await(const c of req){size+=c.length;if(size>4e6)return json(413,{error:'파일/입력은 4 MB 이하여야 합니다.'});chunks.push(c);}

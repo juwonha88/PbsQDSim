@@ -36,16 +36,38 @@ function lawCase(input,n){
     }
   }
   const diagnostics={...direct.diagnostics,iterationStatus:solved.status,iterations:solved.steps,iterationRelativeChange:solved.relativeChange,iterationResidual:solved.residual,directRelativeDifference:null,normalizationError:Math.max(...k.electron.map(r=>r.normalizationError),...k.hole.map(r=>r.normalizationError))};
-  let profile=[],probe=null;
+  let profile=[],probe=null,moments=null;
   if(solved.values){
     const z=solved.values.slice(0,n),y=solved.values.slice(n),selected=k.select(z,y);
     diagnostics.directRelativeDifference=Math.max(...direct.profile.flatMap((r,i)=>[relative(z[i],r.z),relative(y[i],r.y)]));
     profile=direct.profile.map((r,i)=>({...r,z:z[i],y:y[i],Mpair:(z[i]+y[i])/2}));
-    probe={M:selected.M,Me:(z[0]+1)/2,Mh:(y.at(-1)+1)/2,kind:input.injection.kind};
+    probe={...selected,Me:(z[0]+1)/2,Mh:(y.at(-1)+1)/2,kind:input.injection.kind};
+    if(input.secondMoment===true){
+      // Children are conditionally independent given the location of the first II.
+      const qe=rhs.slice(0,n),qh=rhs.slice(n);
+      for(let i=0;i<n;i++)for(let j=0;j<n;j++){
+        qe[i]+=k.electron[i].weights[j]*(2*z[j]**2+4*z[j]*y[j]);
+        qh[i]+=k.hole[i].weights[j]*(2*y[j]**2+4*y[j]*z[j]);
+      }
+      const q=iterate(rows,[...qe,...qh],Array(2*n).fill(1),input);
+      diagnostics.secondMomentStatus=q.status;
+      diagnostics.secondMomentResidual=q.residual;
+      if(q.values){
+        const pair=k.grid.map((_,i)=>(q.values[i]+q.values[n+i]+2*z[i]*y[i])/4);
+        const kind=input.injection.kind;
+        const second=kind==='electron'?(q.values[0]+2*z[0]+1)/4:
+          kind==='hole'?(q.values[2*n-1]+2*y[n-1]+1)/4:k.select(pair,pair).M;
+        const F=second/(probe.M**2);
+        if(Number.isFinite(F)&&F>=1-1e-8){
+          moments={secondMoment:second,F:Math.max(1,F)};
+          profile=profile.map((r,i)=>({...r,secondMomentPair:pair[i],Fpair:pair[i]/r.Mpair**2}));
+        }else diagnostics.secondMomentStatus='invalid_moment';
+      }
+    }
   }
   const status=!probe?solved.status:diagnostics.directRelativeDifference>1e-9?'direct_crosscheck_failed':diagnostics.normalizationError>1e-10?'probability_normalization_failed':'computed_grid_unchecked';
-  return {status,iterations,firstSteps,handSubstitution:hand,profile,probe,path:direct.path,diagnostics,width:k.width,totalVoltage:k.totalVoltage,
-    trace:[{label:'1. 전계에서 이온화 법칙 계산',formula:'a_en(E)=A exp[−(Ecrit/E)^m]',note:'입력한 enabled 법칙을 사용합니다. 미시적으로 계수를 산출한 FBMC가 아닙니다.'},
+  return {status,moments,iterations,firstSteps,handSubstitution:hand,profile,probe,path:direct.path,diagnostics,width:k.width,totalVoltage:k.totalVoltage,
+    trace:[{label:'1. 전계에서 이온화 법칙 계산',formula:'a_en(E)=A exp[−(Ecrit/E)^m] 또는 입력 계수 표의 선형 보간',note:'입력한 enabled 법칙을 사용합니다. 미시적으로 계수를 산출한 FBMC가 아닙니다.'},
       {label:'2. 처음 이온화하거나 경계를 나갈 확률',formula:'Σj Kij + Si = 1',value:diagnostics.normalizationError,unit:'1',note:'생존 확률은 이온화 없이 나갈 확률입니다. 버리거나 사건 PDF만 정규화하지 않습니다.'},
       {label:'3. 자손의 증배를 반복해서 포함',formula:'z⁽ʳ⁺¹⁾=Se+Ke(2z⁽ʳ⁾+y⁽ʳ⁾), y⁽ʳ⁺¹⁾=Sh+Kh(z⁽ʳ⁾+2y⁽ʳ⁾)',note:'r은 허용한 분기 깊이이며 시간이 아닙니다. firstSteps와 handSubstitution에 1·2회 값을 기록합니다.'},
       {label:'4. 주입 조건의 평균 증배',formula:'Me=[z(0)+1]/2, Mh=[y(W)+1]/2, Mpair=[z+y]/2',value:probe?.M??null,unit:'1'},

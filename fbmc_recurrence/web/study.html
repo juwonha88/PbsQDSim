@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PbS QD APD 시뮬레이션</title>
+<link rel="stylesheet" href="/study.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="shell head-row"><h1>PbS QD APD 시뮬레이션</h1><a href="/study-guide" target="_blank" rel="noopener">입력 가이드 ↗</a></div>
+</header>
+<main class="shell">
+  <nav id="sections" aria-label="시뮬레이션 선택"></nav>
+  <section id="reserved" hidden><h2>6. 소자 이온화 검증</h2><p class="muted">준비 중</p></section>
+  <div id="workspace">
+    <section class="panel" aria-labelledby="input-heading">
+      <div class="section-title"><h2 id="input-heading">연구 데이터</h2><button id="save-input" type="button" class="quiet">입력 저장 ↓</button></div>
+      <div class="import-bar">
+        <label>예제와 빈 입력<select id="preset"></select></label>
+        <label>내 데이터 파일<input id="file" type="file" accept=".xlsx,.csv,.tsv,.pptx,.json"></label>
+        <a class="download-link" href="/api/study/template">빈 Excel 양식 ↓</a>
+      </div>
+      <p id="input-status" class="message" role="status"></p>
+      <details id="table-editor">
+        <summary>입력 표 보고 수정하기</summary>
+        <div class="section-title">
+          <label>입력 표<select id="input-table"></select></label>
+          <button id="save-table-template" type="button" class="quiet">이 표의 빈 CSV ↓</button>
+        </div>
+        <div id="editable-rows" class="table-scroll"></div>
+        <div class="actions table-actions"><button id="add-row" type="button">행 추가</button><button id="prev-rows" type="button">이전 행</button><button id="next-rows" type="button">다음 행</button><span id="editor-count" class="muted"></span></div>
+        <details><summary>Excel 표 또는 CSV 붙여넣기</summary><label for="grid">첫 행에 양식의 열 이름을 포함하세요.</label>
+        <textarea id="grid" rows="7" spellcheck="false"></textarea></details>
+        <p id="column-help" class="muted"></p>
+      </details>
+      <div id="parameters" class="parameters"></div>
+      <div class="run-tools"><button id="run" type="button" class="primary">계산 실행</button><button id="cancel" type="button" disabled>중단</button><p id="status" class="message" role="status"></p></div>
+    </section>
+    <section id="results" class="panel" aria-labelledby="results-heading" hidden>
+      <div class="section-title wrap"><h2 id="results-heading">결과</h2><div class="actions"><button id="export-xlsx">Excel ↓</button><button id="export-json">실행 JSON ↓</button></div></div>
+      <div id="highlights" class="highlights"></div>
+      <div id="coefficient-transfer" class="view-controls" hidden><label>이어 쓸 국소 계수<select id="transfer-group"></select></label><button id="transfer-coefficients">계수 표로 보내기</button></div>
+      <div class="view-controls">
+        <label>그래프<select id="chart-selector"></select></label>
+        <label id="group-label" hidden>그래프 조건<select id="group-selector"></select></label>
+        <div class="actions"><button id="export-svg">SVG ↓</button><button id="export-png">PNG ↓</button></div>
+      </div>
+      <div id="chart"></div>
+      <div class="section-title wrap"><label>결과 표<select id="result-table"></select></label><button id="export-csv">선택 표 CSV ↓</button></div>
+      <div id="table" class="table-scroll"></div>
+      <details id="walkthrough" class="trace" open>
+        <summary>계산 수식과 적용 조건</summary>
+        <label class="walk-select" for="walk-row">계산을 살펴볼 조건<select id="walk-row"></select></label>
+        <div id="walk-steps" aria-live="polite"></div>
+        <details class="model-notes"><summary>모델 적용 조건</summary><ul id="model-conditions"></ul></details>
+      </details>
+    </section>
+  </div>
+</main>
+<script type="module" src="/study.mjs"></script>
+</body>
+</html>

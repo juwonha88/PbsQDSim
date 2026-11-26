@@ -8,17 +8,19 @@ import {eqeRatio,linearGain} from './core/linear-response.mjs';
 import {runSpad} from './core/spad.mjs';
 import {fileURLToPath} from 'node:url';
 import {checkpointedPaths} from './core/path-checkpoint.mjs';
+import {runStudy} from './core/study.mjs';
 import {runBulkTransport} from './core/bulk-transport.mjs';
 import {fullBandValidationStatus} from './core/validation-status.mjs';
 function implementationSnapshot(){const hash=createHash('sha256'),files=[];for(const name of [...readdirSync(new URL('./core/',import.meta.url)).filter(n=>n.endsWith('.mjs')).sort(),'service.mjs']){const path=name==='service.mjs'?name:'core/'+name,bytes=readFileSync(new URL('./'+path,import.meta.url));hash.update(name);hash.update(bytes);files.push({path,sha256:createHash('sha256').update(bytes).digest('hex'),source:bytes.toString('utf8')});}return {sha256:hash.digest('hex'),files};}
 // Functions are bound when the module loads. Do not hash a later edited file
 // after a long calculation and mistake it for the implementation that ran.
 const loadedImplementation=implementationSnapshot();
-export const capabilities={version:'1.2.0',independentRuntime:true,sourceLawRecurrence:true,effectiveParabolicMC:true,transportKernelExport:true,kernelRecurrence:true,sourceFormulaAudit:true,fullBandTransport:true,fullBandMaterialValidated:false,fullBandKernelExport:true,firstIonizationProfiles:true,bulkTransportDiagnostics:true,spadChronology:true,internalGainDistribution:true,measuredEqeRatio:true,fullBandValidation:fullBandValidationStatus,validatedPbSModel:false,reason:'Known low-energy Gamma mesh validation failure. Research diagnostics only; source SOC/nonlocal model unmatched; no PbS calibration.'};
+export const capabilities={version:'1.2.0',independentRuntime:true,sourceLawRecurrence:true,effectiveParabolicMC:true,transportKernelExport:true,kernelRecurrence:true,sourceFormulaAudit:true,fullBandTransport:true,fullBandMaterialValidated:false,fullBandKernelExport:true,firstIonizationProfiles:true,bulkTransportDiagnostics:true,spadChronology:true,internalGainDistribution:true,measuredEqeRatio:true,pbsStudy:true,fullBandValidation:fullBandValidationStatus,validatedPbSModel:false,reason:'Known low-energy Gamma mesh validation failure. Research diagnostics only; source SOC/nonlocal model unmatched; no PbS calibration.'};
 export function compute(request){
  if(implementationSnapshot().sha256!==loadedImplementation.sha256)throw Error('implementation: source files changed after load; restart the server/worker before running');
  if(!request||typeof request!=='object')throw Error('계산 요청이 필요합니다.');
  switch(request.operation){
+  case 'pbs_study':return runStudy(request.input);
   case 'recurrence':if(request.input?.backend!=='law')throw Error('원문 재귀는 backend=law이어야 합니다.');return runBranching(request.input);
   case 'transport':return buildTransport(request.input);
   case 'kernel':return solveKernel(request.kernel,request.options);

@@ -16,7 +16,20 @@ function orderedProfile(points,key,label){
   for(let i=1;i<p.length;i++)if(p[i].x<=p[i-1].x)throw new Error(`${label}: x는 중복 없이 증가해야 합니다.`);
   return p;
 }
-function carrier(p,label){return {...coefficientParameters(p,label),thresholdEv:finite(p.thresholdEv,`${label}.thresholdEv`)};}
+function carrier(p,label){
+  const thresholdEv=finite(p?.thresholdEv,label+'.thresholdEv');
+  if(p.table===undefined)return {...coefficientParameters(p,label),thresholdEv};
+  if(['A','Ecrit','exponent'].some(k=>p[k]!==undefined))throw Error(label+' · 계수 표와 계수식 중 하나만 선택하세요.');
+  if(!Array.isArray(p.table)||p.table.length<2||p.table.length>2000)throw Error(label+' · 계수 표는 2–2000행입니다.');
+  const table=p.table.map(({field,value})=>({x:finite(field,label+'.field'),value:finite(value,label+'.coefficient')}));
+  if(table.some((r,i)=>i&&r.x<=table[i-1].x))throw Error(label+' · 전계가 중복 없이 증가해야 합니다.');
+  return {thresholdEv,table};
+}
+function rateAt(field,p){
+  if(!p.table)return coefficient(field,p);
+  if(field<p.table[0].x||field>p.table.at(-1).x)throw Error('전계 '+field+' V/m가 계수 표 범위 밖입니다.');
+  return interpolation(p.table,'value',field);
+}
 /** Uniform-field hard-threshold definition only; not a nonuniform local conversion. */
 export function bulkToEnabled(bulk,deadSpace){
   finite(bulk,'bulk coefficient');finite(deadSpace,'deadSpace');
@@ -66,7 +79,7 @@ function kernel(model,grid,start,direction,param,includePath=false){
   const n=grid.length,step=model.width/(n-1),weights=new Float64Array(n);
   const dead=model.deadEnd(start,direction,param.thresholdEv);
   let survival=1,firstEventDistanceMoment=0;
-  const path=includePath?[{x:start,distance:0,workEv:0,enabledCoefficient:coefficient(model.field(start),param),pdf:param.thresholdEv===0?coefficient(model.field(start),param):0,eventMass:0,cdf:0,survival:1}]:null;
+  const path=includePath?[{x:start,distance:0,workEv:0,enabledCoefficient:rateAt(model.field(start),param),pdf:param.thresholdEv===0?rateAt(model.field(start),param):0,eventMass:0,cdf:0,survival:1}]:null;
   const stops=direction===1?grid.filter(x=>x>start):grid.filter(x=>x<start).reverse();
   let previous=start;
   for(const end of stops){
@@ -74,13 +87,13 @@ function kernel(model,grid,start,direction,param,includePath=false){
     const length=Math.max(0,direction*(end-near));
     let rate=0,mass=0;
     if(length>0){
-      rate=coefficient(model.field((near+end)/2),param);
+      rate=rateAt(model.field((near+end)/2),param);
       const z=rate*length;
       mass=survival*(-Math.expm1(-z));
       if(mass>0){const location=near+direction*exponentialMean(rate,length);addLocation(weights,location,mass,step,n);firstEventDistanceMoment+=mass*Math.abs(location-start);}
       survival*=Math.exp(-z);
     }
-    if(path)path.push({x:end,distance:Math.abs(end-start),workEv:Math.abs(model.potential(end)-model.potential(start)),enabledCoefficient:coefficient(model.field(end),param),pdf:dead!==null&&direction*(end-dead)>=0?coefficient(model.field(end),param)*survival:0,eventMass:mass,cdf:1-survival,survival});
+    if(path)path.push({x:end,distance:Math.abs(end-start),workEv:Math.abs(model.potential(end)-model.potential(start)),enabledCoefficient:rateAt(model.field(end),param),pdf:dead!==null&&direction*(end-dead)>=0?rateAt(model.field(end),param)*survival:0,eventMass:mass,cdf:1-survival,survival});
     previous=end;
   }
   const mass=weights.reduce((s,x)=>s+x,0);
@@ -125,6 +138,17 @@ function recurrence(model,params,n){
 /** Shared first-event quadrature for the additive branching module.
  * Does not change the original solver or replace enabled coefficients.
  * Caller validates injection via runNonlocal before using select(). */
+export function nonlocalFirstEvent(input,position){
+  const model=fieldModel(input.fieldProfile),n=input.gridPoints;
+  if(!(position>=0&&position<=model.width)||!Number.isInteger(n)||n<5||n>MAX_POINTS)throw Error('첫 사건 계산의 위치 또는 격자를 확인하세요.');
+  const grid=Array.from({length:n},(_,i)=>model.width*i/(n-1));
+  const calc=(name,direction)=>{
+    const p=carrier(input[name],name);
+    const {eventProbability,normalizationError,survival,deadSpace,path}=kernel(model,grid,position,direction,p,true);
+    return {eventProbability,normalizationError,exitSurvival:survival,deadSpace,samples:path};
+  };
+  return {electron:calc('electron',1),hole:calc('hole',-1)};
+}
 export function nonlocalRecurrenceKernel(input){
   const model=fieldModel(input.fieldProfile),params={electron:carrier(input.electron,'electron'),hole:carrier(input.hole,'hole')},n=input.gridPoints;
   if(!Number.isInteger(n)||n<5||n>MAX_POINTS)throw Error('gridPoints: 5–1601 정수가 필요합니다.');
@@ -135,7 +159,7 @@ export function nonlocalRecurrenceKernel(input){
       const kind=input.injection.kind;
       if(kind==='electron')return {M:(z[0]+1)/2};
       if(kind==='hole')return {M:(y.at(-1)+1)/2};
-      if(kind==='generation')return {M:generationAverage(input.generationProfile,{grid,z,y}).M};
+      if(kind==='generation')return generationAverage(input.generationProfile,{grid,z,y});
       const x=input.injection.position,step=model.width/(n-1),i=Math.min(n-2,Math.floor(x/step)),t=x/step-i;
       return {M:((z[i]+y[i])*(1-t)+(z[i+1]+y[i+1])*t)/2};
     }};
@@ -196,7 +220,7 @@ export function runNonlocal(input){
     }
   }
   const current=selected(model,params,solution,input),e=current.evaluated;
-  const profile=solution.grid.map((x,i)=>({x,field:model.field(x),alphaEnabled:coefficient(model.field(x),params.electron),betaEnabled:coefficient(model.field(x),params.hole),z:solution.z[i],y:solution.y[i],Mpair:(solution.z[i]+solution.y[i])/2,MeEquivalent:(solution.z[i]+1)/2,MhEquivalent:(solution.y[i]+1)/2,electronExitSurvival:solution.electron[i].survival,holeExitSurvival:solution.hole[i].survival}));
+  const profile=solution.grid.map((x,i)=>({x,field:model.field(x),alphaEnabled:rateAt(model.field(x),params.electron),betaEnabled:rateAt(model.field(x),params.hole),z:solution.z[i],y:solution.y[i],Mpair:(solution.z[i]+solution.y[i])/2,MeEquivalent:(solution.z[i]+1)/2,MhEquivalent:(solution.y[i]+1)/2,electronExitSurvival:solution.electron[i].survival,holeExitSurvival:solution.hole[i].survival}));
   const residualOK=solution.diagnostics.residual<=residualTolerance;
   const status=!residualOK?'residual_not_converged':input.refine!==true?'computed_grid_unchecked':refinementStatus==='passed'?'converged':refinementStatus==='not_converged'?'grid_not_converged':'grid_check_incomplete';
   const pathCarrier=k=>({from:e.x,deadSpace:k.deadSpace,deadEnd:k.deadEnd,exitSurvival:k.survival,eventProbability:k.eventProbability,conditionalMeanFirstEventDistance:k.conditionalMeanFirstEventDistance,meanDistanceToEventOrExit:k.meanDistanceToEventOrExit,normalizationError:k.normalizationError,samples:k.path});
@@ -227,7 +251,7 @@ function sampleEvent(model,grid,start,direction,param,random){
   const stops=direction===1?grid.filter(x=>x>start):grid.filter(x=>x<start).reverse();
   for(const end of stops){
     const near=direction===1?Math.max(previous,dead):Math.min(previous,dead),length=Math.max(0,direction*(end-near));
-    if(length>0){const rate=coefficient(model.field((near+end)/2),param),amount=rate*length;if(rate>0&&hazard<amount)return near+direction*hazard/rate;hazard-=amount;}
+    if(length>0){const rate=rateAt(model.field((near+end)/2),param),amount=rate*length;if(rate>0&&hazard<amount)return near+direction*hazard/rate;hazard-=amount;}
     previous=end;
   }
   return null;
