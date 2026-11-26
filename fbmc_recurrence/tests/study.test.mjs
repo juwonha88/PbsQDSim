@@ -10,12 +10,23 @@ import {inputSheets,decodeTable,encodeTable,columns} from '../core/study-tables.
 import {loadWorkbook,makeWorkbook,loadEqeDeck} from '../study-files.mjs';
 import {readFile} from 'node:fs/promises';
 import {walkthrough} from '../web/study-walkthrough.mjs';
+import {fieldHelp,formulaHelp,settingHelp} from '../web/study-help.mjs';
+import {sectionSettings} from '../core/study-input-contract.mjs';
 
 function run(section,name,override={}){
  const p=studyPreset(name);
  return runStudy({section,...p,settings:{...p.settings,...override}});
 }
 function close(v,expected,eps=1e-8){assert.ok(Math.abs(v-expected)<=eps*Math.max(1,Math.abs(expected)),v+' / '+expected);}
+test('study help covers editable fields and distinguishes notation used in current and gain equations',()=>{
+ for(const key of new Set(Object.values(columns).flat()))assert.ok(fieldHelp(key),key);
+ for(const key of new Set(sectionSettings.flat(2)))assert.ok(settingHelp(key),key);
+ assert.match(fieldHelp('light_J_A_cm2'),/10¹⁴/);
+ const result=run(1,'selective-check'),row=result.tables.Coefficients.find(r=>r.k>0);
+ const terms=walkthrough(result,'Coefficients',row).steps.flatMap(s=>formulaHelp(s.equation).terms);
+ assert.ok(terms.some(([symbol,help])=>symbol==='k'&&help.includes('β/α')));
+ assert.ok(terms.some(([symbol,help])=>symbol==='W'&&help.includes('m로 환산')));
+});
 test('PPT case keeps unconfirmed panels separate and returns a reference ratio while withholding unprovided simulation',()=>{
  const r=run(3,'eqe'),row=r.tables.Gains.find(x=>x.sample_id==='FPA-S-A'&&x.wavelength_nm===1550&&x.bias_V===-20);
  close(row.eqe_ratio,1.7170608841666426);assert.equal(row.Msim,null);assert.equal(row.thickness_nm,null);
@@ -149,9 +160,12 @@ test('XLSX round trip preserves zeros, Unicode text, signed values and missing c
  assert.throws(()=>decodeTable('sample_id,sample_id\na,b','Samples'),/중복/);
 });
 test('reads the supplied vector slide when available',async t=>{
- const path=new URL('../../데이터 set.pptx',import.meta.url);
  let bytes;
- try{bytes=await readFile(path);}catch(e){if(e.code==='ENOENT'){t.skip('Optional original presentation');return;}throw e;}
+ for(const path of ['../../데이터 set.pptx','../../../../데이터 set.pptx']){
+  try{bytes=await readFile(new URL(path,import.meta.url));break;}
+  catch(e){if(e.code!=='ENOENT')throw e;}
+ }
+ if(!bytes){t.skip('Optional original presentation');return;}
  const p=loadEqeDeck(bytes),r=runStudy({section:3,tables:p,settings:{referenceV:-15}});
  close(r.tables.Gains.find(x=>x.sample_id==='FPA-S-A'&&x.bias_V===-20&&x.wavelength_nm===1550).eqe_ratio,1.7170608841666426);
  assert.ok(p.Measurements.every(x=>x.provenance==='figure_digitized'&&x.slide===1));
@@ -207,6 +221,27 @@ test('Part II PbS scenarios retain distinct thickness, optional RPL, and the no-
  close(zero.tables.GainVsBias[0].Msim,1);
  assert.ok(zero.tables.FirstIonization.every(r=>r.pdf_per_m===0&&r.exit_survival===1&&r.cdf===0));
 });
+test('first ionization and recurrence consume a local coefficient table with zero dead space',()=>{
+ const sample_id='800nm-internal',material_id='test-local';
+ const tables={
+  Samples:[{sample_id,material_id,thickness_nm:800,injection_type:'internal_pair'}],
+  Field:[{sample_id,bias_V:-20,field_model:'terminal_voltage_assumption'}],
+  Generation:[{sample_id,bias_V:-20,wavelength_nm:1550,generation_model:'uniform'}],
+  Coefficients:['electron','hole'].flatMap(carrier=>[20/(800*1e-9),3e7].map(field_V_per_m=>({
+   material_id,carrier,field_V_per_m,coefficient_per_m:carrier==='electron'?1e6:2e5,
+   coefficient_definition:'local',threshold_eV:0
+  })))
+ };
+ const result=runStudy({section:6,tables,settings:{gridPoints:41}});
+ const rows=result.tables.FirstIonization;
+ assert.ok(rows.length>0);
+ assert.ok(rows.every(r=>r.method==='local_uniform'&&r.coefficient_definition==='local'&&r.dead_space_nm===0));
+ const electron=rows.find(r=>r.carrier==='electron');
+ close(electron.pdf_per_m,1e6);
+ close(electron.exit_survival,Math.exp(-.4));
+ close(electron.event_probability+electron.exit_survival,1);
+ assert.ok(result.tables.GainVsBias[0].Msim>1);
+});
 test('Part II EQE import emits experimental curves and leaves physics outputs waiting for inputs',()=>{
  const r=run(6,'eqe');
  assert.equal(r.tables.Measurements.length,26);
@@ -223,7 +258,7 @@ test('standalone server serves only the new workspace at root and calculates eve
   const base='http://127.0.0.1:'+port;
   const html=await(await fetch(base)).text();
   assert.match(html,/study\.mjs/);assert.doesNotMatch(html,/research-tools|fullband-guide/);
-  for(const asset of ['study-display.mjs','study-walkthrough.mjs'])assert.equal((await fetch(base+'/'+asset)).status,200);
+  for(const asset of ['study-display.mjs','study-walkthrough.mjs','study-help.mjs'])assert.equal((await fetch(base+'/'+asset)).status,200);
   const catalog=await(await fetch(base+'/api/study/catalog')).json();
   assert.equal(catalog.length,6);
   assert.ok(catalog[0].some(([id])=>id==='amplitude-roundtrip'));

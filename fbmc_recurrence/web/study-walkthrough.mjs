@@ -1,4 +1,5 @@
 import {formatValue,generalLabel} from './study-display.mjs';
+import {formulaHelp,hasScientificValue,helpButton,helpTarget,isPowerOfTen,scientificValueHelp} from './study-help.mjs';
 
 const finite=Number.isFinite;
 const node=(tag,...children)=>({tag,children});
@@ -160,7 +161,7 @@ function rateSteps(resultSet,name,r){
    assign(sub('W','II'),mul(sub('W','0'),pow(above(mi('ε'),sub('E','th')),mi('p')))),
    result(mul(num(r.W0_s_inv),pow(above(num(r.energy_eV),num(r.threshold_eV)),num(r.exponent))),r.rate_s_inv),r.rate_s_inv,'s⁻¹')];
  }
- const input=resultSet.input;
+ const input=resultSet.computedInput??resultSet.input;
  const material=r.material_id??input.tables.Samples?.find(s=>s.sample_id===r.sample_id)?.material_id??input.settings?.materialId;
  const E=r.field_V_per_m;
  if(!finite(E))return [];
@@ -176,7 +177,22 @@ function rateSteps(resultSet,name,r){
     ' 계수. A, 특성 전계, 지수를 대입해 거리당 이온화 계수를 계산합니다.',
     assign(mi(symbol),expression(mi('A'),sub('E','crit'),mi('E'),mi('m'))),
     result(expression(num(law.A_per_m),num(law.Ecrit_V_per_m),num(E),num(law.exponent)),a),a,'m⁻¹'));
-  }else out.push(step(generalLabel(carrier)+' 계수 읽기',E===0?'전계가 0인 경계에서 계산한 값입니다.':'입력 표에 해당 전계가 없으면 인접한 두 점 사이를 선형 보간합니다.',null,null,a,'m⁻¹'));
+  }else {
+   const points=(input.tables.Coefficients??[]).filter(p=>p.material_id===material&&p.carrier===carrier).sort((a,b)=>a.field_V_per_m-b.field_V_per_m);
+   const lower=points.findLast(p=>p.field_V_per_m<=E),upper=points.find(p=>p.field_V_per_m>=E);
+   if(lower&&upper){
+    const source=[...new Set([lower,upper].map(p=>[formatValue(p.provenance??'입력'),p.source].filter(Boolean).join(' · ')))].join(' / ');
+    if(lower===upper)out.push(step(generalLabel(carrier)+' 계수 표의 값 읽기',source,
+     assign(mi(symbol),sub(mi('a'),'표')),result(num(lower.coefficient_per_m),a),a,'m⁻¹'));
+    else {
+     const linear=(y0,y1,x0,x1,x)=>group(y0,mo('+'),mul(paren(minus(y1,y0)),frac(minus(x,x0),minus(x1,x0))));
+     out.push(step(generalLabel(carrier)+' 계수 표를 선형 보간하기',source,
+      assign(mi(symbol),linear(sub('a','0'),sub('a','1'),sub('E','0'),sub('E','1'),mi('E'))),
+      result(linear(num(lower.coefficient_per_m),num(upper.coefficient_per_m),num(lower.field_V_per_m),
+       num(upper.field_V_per_m),num(E)),a),a,'m⁻¹'));
+    }
+   }else out.push(step(generalLabel(carrier)+' 계수 읽기','입력 계수에 해당 전계를 대입합니다.',null,null,a,'m⁻¹'));
+  }
  }
  if(finite(r.coefficient_per_cm))out.push(step('거리 단위 바꾸기','1 m는 100 cm이므로 미터당 계수를 100으로 나눴습니다.',
   assign(sub('a','cm⁻¹'),frac(sub('a','m⁻¹'),mn(100))),result(ratio(r.coefficient_per_m,100),r.coefficient_per_cm),r.coefficient_per_cm,'cm⁻¹'));
@@ -184,6 +200,28 @@ function rateSteps(resultSet,name,r){
 }
 
 function graphSteps(resultSet,name,r){
+ if(name==='NoiseVsGain'&&r.provenance==='literature_equation'&&all(r.M,r.F,r.k)){
+  const law=(m,k)=>group(mul(k,m),mo('+'),mul(paren(minus(mn(1),k)),paren(minus(mn(2),frac(mn(1),m)))));
+  return [step('순수 전자 주입 국소 참조선',r.source,
+   assign(mi('F'),law(mi('M'),mi('k'))),result(law(num(r.M),num(r.k)),r.F),r.F)];
+ }
+ if(name==='NoiseKComparison'){
+  const steps=noiseSteps(resultSet,r);
+  if(all(r.Mexp,r.Fexp,r.local_zero_k_F,r.k_noise))steps.push(step('국소 전자 주입식의 유효 k',
+   '이 값은 실측 F를 순수 전자 주입 국소 잡음식에 대입한 비교 지표입니다.',
+   assign(sub('k','noise'),frac(minus(sub('F','exp'),sub('F','k=0')),minus(sub('M','exp'),sub('F','k=0')))),
+   result(frac(minus(num(r.Fexp),num(r.local_zero_k_F)),minus(num(r.Mexp),num(r.local_zero_k_F))),r.k_noise),r.k_noise));
+  if(finite(r.k_difference))steps.push(step('두 계수비의 차이',
+   '같은 조건에 연결된 거리당 국소 계수의 β/α와 비교합니다.',
+   assign(sub('Δ','k'),minus(sub('k','noise'),frac(mi('β'),mi('α')))),
+   result(minus(num(r.k_noise),num(r.k_coefficients)),r.k_difference),r.k_difference));
+  return steps;
+ }
+ if(name==='GainDistribution'&&all(r.probability,r.count,r.gain)){
+  const total=(resultSet.tables.GainDistribution??[]).filter(row=>condition(row,r)).reduce((sum,row)=>sum+row.count,0);
+  if(total)return [step('시행 수로 증배 확률 구하기','이 전압에서 증배 '+formatValue(r.gain)+'인 시행 수를 저장된 전체 시행 수로 나눕니다.',
+   assign(sub('P','m'),frac(sub('N','m'),mi('N'))),result(ratio(r.count,total),r.probability),r.probability)];
+ }
  if(name==='FirstIonization'){
   if(isReference(name,r))return [];
   const steps=[];
@@ -290,10 +328,10 @@ export function walkthrough(resultSet,name,r){
  return {steps,statuses:[...new Set(statuses)],label:rowLabel(name,r)};
 }
 
-function mathElement(spec){
+function mathElement(spec,nodeHelp){
  const n=document.createElementNS('http://www.w3.org/1998/Math/MathML',spec.tag);
- for(const child of spec.children)n.append(typeof child==='object'?mathElement(child):child);
- return n;
+ for(const child of spec.children)n.append(typeof child==='object'?mathElement(child,nodeHelp):child);
+ return helpTarget(n,nodeHelp?.(spec)??(isPowerOfTen(spec)?scientificValueHelp:null),{toggle:true});
 }
 const element=(tag,text,css)=>{
  const el=document.createElement(tag);
@@ -310,14 +348,23 @@ export function renderWalkthrough(host,example){
  for(const s of example.steps){
   const item=element('li');
   const header=element('div',undefined,'walk-step-head');
-  header.append(element('h3',s.title),element('output',[formatValue(s.value),s.unit].filter(Boolean).join(' '),'walk-value'));
+  const value=element('output',[formatValue(s.value),s.unit].filter(Boolean).join(' '),'walk-value');
+  const valueText='이 단계의 계산값입니다.'+(s.unit?' 표시 단위는 '+s.unit+'입니다.':' 단위가 없는 비, 확률 또는 가중치입니다.');
+  header.append(element('h3',s.title),helpTarget(value,valueText,{focus:true,toggle:true}));
   item.append(header,element('p',s.note,'walk-note'));
+  const {terms:hints,nodeHelp}=formulaHelp(s.equation);
   for(const [label,expr] of [['수식',s.equation],['값 대입',s.substitution]]){
    if(!expr)continue;
    const row=element('div',undefined,'walk-formula');
-   const math=mathElement(node('math',expr));math.setAttribute('display','block');
+   const math=mathElement(node('math',expr),label==='수식'?nodeHelp:null);math.setAttribute('display','block');
    const formula=element('div',undefined,'formula-scroll');formula.append(math);
    row.append(element('span',label),formula);item.append(row);
+  }
+  if(hasScientificValue(s.substitution))hints.push(['10의 지수',scientificValueHelp]);
+  if(hints.length){
+   const bar=element('div',undefined,'math-help');bar.append(element('span','기호 설명'));
+   for(const [label,meaning] of hints)bar.append(helpButton(label,meaning,label));
+   item.append(bar);
   }
   list.append(item);
  }

@@ -5,7 +5,7 @@ const quantityFields=recordFields.Measurements.filter(k=>Object.hasOwn(inputUnit
  !rowIdentity.Measurements.includes(k)&&k!=='uncertainty');
 const normalized=s=>String(s??'').normalize('NFKC').replace(/[μµ]/g,'u').replace(/[−–]/g,'-')
  .replace(/√\s*Hz/g,'sqrtHz').replace(/sqrt\s*\(\s*Hz\s*\)/gi,'sqrtHz')
- .replace(/\b(cm|m|ps|s)-1\b/g,'$1^-1').replace(/\b(cm|m|mm)\^2\b/g,'$12');
+ .replace(/\b(cm|m|ps|s)-1\b/g,'$1^-1').replace(/\b(cm|m|mm|nm)\^2\b/g,'$12');
 const cutoff=(s,n)=>String(s??'').slice(0,n);
 const finite=Number.isFinite;
 
@@ -170,6 +170,13 @@ function origin(row){
 }
 const rowKey=(table,row)=>JSON.stringify(rowIdentity[table].map(k=>row[k]??(table==='Noise'&&k==='repeat'?'1':null)));
 function mergeRows(table,existing,incoming){
+ const replacesAssumption=next=>['measured','provided','user_entered'].includes(next.provenance);
+ const fallbackGroup=['Field','DeviceField','Generation'].includes(table)?rowIdentity[table].slice(0,-1):null;
+ if(fallbackGroup){
+  const group=row=>JSON.stringify(fallbackGroup.map(k=>row[k]??null));
+  const replacements=new Set(incoming.filter(replacesAssumption).map(group));
+  existing=existing.filter(row=>row.provenance!=='assumed'||!replacements.has(group(row)));
+ }
  const rows=new Map(existing.map(row=>[rowKey(table,row),row]));
  const issues=[];
  for(const next of incoming){
@@ -177,13 +184,14 @@ function mergeRows(table,existing,incoming){
   const prior=rows.get(key);
   if(!prior){rows.set(key,next);continue;}
   const conflict=Object.keys(next).find(k=>!metadata.has(k)&&prior[k]!=null&&prior[k]!==next[k]);
-  if(conflict){
+  const replace=prior.provenance==='assumed'&&replacesAssumption(next);
+  if(conflict&&!replace){
    const fields=rowIdentity[table].map(k=>next[k]).filter(v=>v!=null).join(' / ');
    issues.push(table+' · '+fields+
     '의 '+conflict+' 값이 겹칩니다. '+[origin(prior),origin(next)].filter(Boolean).join(' / '));
    continue;
   }
-  const changes=Object.keys(next).some(k=>!metadata.has(k)&&prior[k]==null&&next[k]!=null);
+  const changes=replace||Object.keys(next).some(k=>!metadata.has(k)&&prior[k]==null&&next[k]!=null);
   if(!changes)continue;
   const combined={...prior,...Object.fromEntries(Object.entries(next).filter(([k,v])=>!metadata.has(k)&&v!=null))};
   const locations=[...new Set([origin(prior),origin(next)].filter(Boolean))];
@@ -195,7 +203,7 @@ function mergeRows(table,existing,incoming){
    }else if(columns[table].includes('source'))combined.source=locations.join(' / ');
   }
   if(columns[table].includes('provenance')&&next.provenance)
-   combined.provenance=!prior.provenance||prior.provenance===next.provenance?next.provenance:'mixed';
+   combined.provenance=replace||!prior.provenance||prior.provenance===next.provenance?next.provenance:'mixed';
   rows.set(key,combined);
  }
  return {rows:[...rows.values()],issues};

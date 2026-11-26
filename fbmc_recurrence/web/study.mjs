@@ -4,7 +4,8 @@ import {chartTitle,fieldLabel,formatValue,generalLabel,visibleColumns} from '/st
 import {renderWalkthrough,rowLabel,walkthrough} from '/study-walkthrough.mjs';
 import {setupInputAssistant} from '/study-assistant.mjs';
 import {mergeInputDraft} from '/study-input-draft.mjs';
-import {sectionSettings,sectionTables} from '/study-input-contract.mjs';
+import {rowIdentity,sectionSettings,sectionTables} from '/study-input-contract.mjs';
+import {chartHelp,fieldHelp,helpButton,helpTarget,installStudyHelp,settingHelp,tableHelp,valueHelp} from '/study-help.mjs';
 
 const $=id=>document.getElementById(id);
 const el=(tag,content)=>{const n=document.createElement(tag);if(content!==undefined)n.textContent=content;return n;};
@@ -31,6 +32,7 @@ const params={
  matchTemperatureK:['비교 모델 온도 [K]','number'],matchOpticalPowerW:['비교 모델 광파워 [W]','number'],
  compareMC:['동일 조건의 MC도 계산','check'],
  compareRelative:['일차 응답 일정 가정으로 기준비 비교','check'],noiseMinHz:['잡음 평균 하한 [Hz]','number'],noiseMaxHz:['잡음 평균 상한 [Hz]','number'],
+ noiseLocalReference:['순수 전자 주입 국소 잡음 참조선','check'],
  fieldMin:['최소 전계 [V/m]','number'],fieldMax:['최대 전계 [V/m]','number'],probeEnergyEv:['율 표의 확인 에너지 [eV]','number'],
  fitNonlocal:['비국소 적합 실행','check'],fitMinFactor:['A 배수 하한','number'],fitMaxFactor:['A 배수 상한','number'],
  fitRoundTrip:['정방향 재귀에서 A 복원','check'],fitElectronInitialA:['적합 시작값 Aₑ [m⁻¹]','number'],fitHoleInitialA:['적합 시작값 Aₕ [m⁻¹]','number'],
@@ -46,11 +48,92 @@ const choicesFor={
  firstDistanceUnit:{nm:'nm',um:'µm'},firstDensityUnit:{m:'m⁻¹',um:'µm⁻¹'}
 };
 const injectionChoices={electron:'경계 전자 주입',hole:'경계 정공 주입',internal_pair:'내부 광생성'};
+const stageInfo=[
+ ['전자·정공 광전류와 암전류 또는 직접 측정한 Mₑ·Mₕ, 시료 두께, 전계, 일차전류 기준',
+  '전자·정공 증배 → 전계·전압별 α, β, k · 조건이 충분하면 비국소 A 적합',['SelectionGains','Coefficients','FitLaws']],
+ ['1번 계수 또는 제공 계수, 전계, 내부 자유전하쌍 생성분포',
+  'RPL-MC 평균 M, 시행별 증배 분포, 표준오차와 잘림',['Gains','GainDistribution','FirstEvent']],
+ ['같은 계수·전계·생성분포, 실측 광전류 또는 EQE',
+  '재귀 M과 실측 M 또는 기준비, 깊이별 쌍 증배와 수렴',['Gains','Spatial','Iterations']],
+ ['같은 계수·전계·생성분포, 동일 측정 ID의 광·암 ASD, 일차전류와 대역',
+  '실측·모델 F(M), 광·암 PSD와 차감, 국소 잡음 참조와 대체 모델 잔차',['NoiseVsGain','NoiseMeasured','NoisePSD','NoiseKComparison','Mechanisms']],
+ ['전계별 계수는 1번 또는 사용자 표, 에너지별 율은 독립 RateTable·RateLaw',
+  '전압·전계별 α, β, k 및 운동에너지별 초당 이온화율',['CoefficientVsBias','CoefficientVsField','RateVsEnergy']],
+ ['공유 계수·전계와 시작 위치, 전하 종류, 주입 방식·필요 시 생성분포',
+  '첫 이온화 PDF·CDF와 탈출확률, 전압별 평균 증배',['FirstIonization','GainVsBias']]
+];
+Object.assign(headings,{InputAudit:'실제로 사용한 입력과 출처',Workflow:'연결 및 가정',UpstreamGains:'1번 전자·정공 증배',LinkedCoefficients:'1번 연결 계수 및 외삽',Sources:'자료 출처',Provenance:'자료 출처',NoiseKComparison:'잡음 유효 k와 계수비'});
+const sharedKeys=new Set(['referenceV','materialId','electronSampleId','holeSampleId','localInverse','assumeDark','electronDarkFactor',
+ 'holeDarkFactor','assumeReferencePrimary','assumeTerminalField','assumeUniformGeneration','projectBreakdownV','wavelengthNm',
+ 'gridPoints','gridTolerance','refine','trials','seed','matchTemperatureK','matchOpticalPowerW','fitNonlocal','fitMinFactor',
+ 'fitMaxFactor','fitGridPoints']);
 let section=0,tables={},settings={},sourceTable='',version=0,revision=0,active=null,loadingInput=false,lastResult=null,presetChoice='blank';
 const outputs=new Map(),drafts=new Map(),workspaces=new Map(),sentCoefficients=new Map();
+let project=null,linkedMode=false;
 const pageSize=12;
 let editorPage=0;
 function option(value,label){const n=el('option',label);n.value=value;return n;}
+function controlHelp(label,control,text){
+ if(!text)return label;
+ const wrapper=el('div');wrapper.className='control-with-help';
+ const help=helpButton([...label.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim()||control.getAttribute('aria-label')||'입력',text);
+ if(label.isConnected)label.replaceWith(wrapper);
+ wrapper.append(label,help);helpTarget(control,text);
+ return wrapper;
+}
+const controls={
+ preset:'현재 메뉴에 해당하는 예제를 선택합니다. 연결 연구에서 예제로 전환했다가 다시 돌아올 수 있습니다.',
+ file:'표준 XLSX, CSV·TSV, 지원 PPTX 및 앱 JSON을 엽니다. 연결 연구에서 자유 양식은 입력 도우미로 열을 연결합니다.',
+ 'assistant-message':'추가할 시료 ID, 전압·파장·단위, 값 또는 원본 열을 적습니다. 계산에는 검토 후 반영한 초안만 사용합니다.',
+ 'assistant-file':'PPTX, XLSX, CSV 또는 TSV를 첨부합니다. 보내기를 누르면 연결된 API에 열 매핑에 필요한 맥락이 전달될 수 있습니다.',
+ 'assistant-table':'입력 도우미의 초안에서 검토할 표를 선택합니다. 원본 열과 단위가 올바른지 확인하세요.',
+ 'input-table':'현재 메뉴에서 편집할 입력 자료를 선택합니다. 표 머리글과 각 셀에서 단위·용도를 볼 수 있습니다.',
+ grid:'표준 열 이름이 들어 있는 첫 줄과 함께 붙여넣습니다. 수치가 비어 있을 때는 빈 셀을 유지하세요.',
+ 'transfer-group':'2~6번에 전달할 전자·정공 역산 조건을 선택합니다. 파장·온도·광파워가 같은 한 조건입니다.',
+ 'chart-selector':'보고 싶은 물리량을 선택합니다. 그래프 설명에서 두 축의 뜻과 단위, 로그 표시 조건을 볼 수 있습니다.',
+ 'group-selector':'시료·바이어스·파장 등 그래프에 표시할 조건을 좁힙니다.',
+ 'result-table':'현재 실행에서 볼 결과 표를 선택합니다. 머리글에 항목별 정의와 단위가 표시됩니다.',
+ 'walk-row':'실제 수치 대입을 살펴볼 시료·바이어스·전하 등의 조건입니다.'
+};
+const actionHelp={
+ 'open-project':'원본과 가정을 여러 메뉴에서 함께 쓰는 연결 연구와 독립 예제 사이를 오갑니다.',
+ 'save-input-xlsx':'현재 입력 표를 Excel로 저장합니다. 계산 결과 Excel은 결과 영역에서 저장합니다.',
+ 'save-input':'현재 입력 표와 시뮬레이션 설정을 다시 불러올 수 있는 JSON으로 저장합니다.',
+ 'assistant-send':'질문과 첨부 자료의 일부를 연결된 API에 보내 입력 초안을 만듭니다. 반영 전에 내용과 출처를 확인하세요.',
+ 'assistant-apply':'미리보기에서 확인한 표와 설정을 현재 계산 입력에 넣습니다.',
+ 'assistant-reset':'이 도우미 세션의 대화와 첨부를 비웁니다.',
+ 'assistant-stop':'현재 답변 요청을 중단합니다.',
+ run:'현재 입력으로 선택한 시뮬레이션을 실행합니다. 연결 연구에서는 앞 단계의 계수도 현재 입력에서 갱신합니다.',
+ cancel:'진행 중인 계산을 중단합니다.',
+ 'export-xlsx':'결과표, 진단과 출처를 Excel 통합 문서로 저장합니다.',
+ 'export-json':'입력, 결과 및 실행 기록을 JSON으로 저장합니다.',
+ 'export-csv':'현재 선택한 결과 표의 전체 행을 CSV로 저장합니다.',
+ 'export-svg':'현재 선택한 조건의 그래프를 벡터 SVG로 저장합니다.',
+ 'export-png':'현재 선택한 조건의 그래프를 이미지 PNG로 저장합니다.',
+ 'chart-walk':'이 그래프에서 수치가 있는 대표 행의 계산으로 이동합니다. 다른 행은 결과 표의 보기 또는 조건 선택에서 열 수 있습니다.',
+ 'transfer-coefficients':'선택한 국소 계수 표를 뒤 메뉴의 입력 후보로 보냅니다.',
+ 'save-table-template':'선택한 표의 열 이름이 담긴 빈 CSV 양식을 저장합니다.',
+ 'add-row':'편집 중인 표에 한 행을 추가합니다.',
+ 'prev-rows':'입력 표의 이전 페이지를 봅니다.',
+ 'next-rows':'입력 표의 다음 페이지를 봅니다.',
+ 'assistant-prev':'입력 미리보기의 이전 페이지를 봅니다.',
+ 'assistant-next':'입력 미리보기의 다음 페이지를 봅니다.'
+};
+function setStaticHelp(){
+ installStudyHelp();
+ for(const [id,text] of Object.entries(controls)){
+  const control=$(id),label=control.closest('label')??document.querySelector('label[for="'+id+'"]');
+  if(label&&!label.classList.contains('sr-only')&&id!=='grid')controlHelp(label,control,text);
+  else helpTarget(control,text);
+ }
+ for(const [id,key] of Object.entries({'project-reference':'referenceV','project-breakdown':'projectBreakdownV',
+  'project-primary':'assumeReferencePrimary','project-field':'assumeTerminalField','project-generation':'assumeUniformGeneration'})){
+  const control=$(id);controlHelp(control.closest('label'),control,settingHelp(key));
+ }
+ for(const [id,text] of Object.entries(actionHelp))helpTarget($(id),text);
+ const template=document.querySelector('a[href="/api/study/template"]');
+ helpTarget(template,'지원하는 입력 표와 열 이름이 들어 있는 빈 Excel 통합 문서입니다.');
+}
 async function fetchJson(url,opts){
  const r=await fetch(url,opts),v=await r.json();
  if(!r.ok)throw Error(v.error??'요청 실패');
@@ -59,7 +142,7 @@ async function fetchJson(url,opts){
 function show(id,msg,error=false){const n=$(id);n.textContent=msg;n.dataset.error=String(error);}
 function setLoadingInput(loading){
  loadingInput=loading;
- for(const id of ['run','file','preset'])$(id).disabled=loading;
+ for(const id of ['run','file','preset','open-project'])$(id).disabled=loading;
 }
 function save(blob,name){
  const url=URL.createObjectURL(blob),a=el('a');
@@ -69,14 +152,26 @@ function jsonFile(data,name){save(new Blob([JSON.stringify(data,null,2)],{type:'
 function csvFile(rows,keys,name){save(new Blob(['\uFEFF',encodeTable(rows,keys)],{type:'text/csv;charset=utf-8'}),name);}
 function inputChanged(){
  version=++revision;
- if(lastResult)show('status','입력이 바뀌었습니다. 결과는 이전 계산입니다.');
+ if(linkedMode){
+  project.tables=tables;
+  project.settings=Object.fromEntries(Object.entries(settings).filter(([key])=>sharedKeys.has(key)));
+  project.version=version;
+ }
+ if(lastResult){
+  if(linkedMode)$('results').hidden=true;
+  show('status','입력이 바뀌었습니다. 결과는 이전 계산입니다. 다시 계산하세요.');
+ }
 }
-function tableText(name){return encodeTable(tables[name]??[],visibleColumns(columns[name]),'\t');}
+function inputKeys(name){
+ const keys=columns[name]??[];
+ return linkedMode?[...visibleColumns(keys),...['provenance','source'].filter(key=>keys.includes(key))]:visibleColumns(keys);
+}
+function tableText(name){return encodeTable(tables[name]??[],inputKeys(name),'\t');}
 function acceptDraft(){
  if(!sourceTable||!drafts.has(sourceTable))return;
  const value=$('grid').value;
  const rows=decodeTable(value,sourceTable);
- const keys=visibleColumns(columns[sourceTable]),key=r=>JSON.stringify(keys.map(k=>r[k]??null));
+ const keys=inputKeys(sourceTable),key=r=>JSON.stringify(keys.map(k=>r[k]??null));
  const originals=new Map();
  for(const row of tables[sourceTable]??[]){
   const id=key(row);
@@ -102,14 +197,17 @@ function setInputTable(name){
 }
 function renderInputRows(){
  const host=$('editable-rows');host.replaceChildren();
- const rows=tables[sourceTable]??[],keys=visibleColumns(columns[sourceTable]??[]);
+ const rows=tables[sourceTable]??[],keys=inputKeys(sourceTable);
  const lastPage=Math.max(0,Math.ceil(rows.length/pageSize)-1);
  editorPage=Math.min(editorPage,lastPage);
  const start=editorPage*pageSize,end=Math.min(start+pageSize,rows.length);
  $('prev-rows').disabled=editorPage===0;$('next-rows').disabled=editorPage>=lastPage;
  $('editor-count').textContent=rows.length?(start+1)+'–'+end+' / '+rows.length+'행':'입력 행 없음';
  const table=el('table'),head=el('thead'),tr=el('tr'),body=el('tbody');
- for(const key of keys){const th=el('th',fieldLabel(key));th.title=key;tr.append(th);}
+ for(const key of keys){
+  const th=el('th',fieldLabel(key));th.dataset.field=key;
+  tr.append(helpTarget(th,fieldHelp(key),{focus:true,toggle:true}));
+ }
  tr.append(el('th','행 삭제'));
  head.append(tr);
  for(let i=start;i<end;i++){
@@ -119,6 +217,7 @@ function renderInputRows(){
    if(injection)field.append(option('','선택하세요'),...Object.entries(injectionChoices).map(([id,label])=>option(id,label)));
    else{field.type=isNumericColumn(key)?'number':'text';field.step='any';}
    field.value=row[key]??'';field.setAttribute('aria-label',(i+2)+'행 '+fieldLabel(key));
+   helpTarget(field,fieldHelp(key));
    field.addEventListener('change',()=>{
     if(field.validity.badInput){show('input-status',key+'의 숫자 형식을 확인하세요.',true);return;}
     if(field.value.trim()==='')delete row[key];
@@ -138,13 +237,39 @@ function renderInputRows(){
  table.append(head,body);host.append(table);
 }
 function inputSummary(){
- show('input-status',Object.entries(tables).filter(([,r])=>r.length).map(([k,r])=>(headings[k]??k)+' '+r.length+'행').join(' · ')||'입력 파일을 불러오거나 표를 붙여넣으세요.');
+ renderProjectControls();
+ const host=$('stage-summary');host.replaceChildren();
+ const [needs,outputs]=stageInfo[section-1];
+ const inputBlock=el('div'),outputBlock=el('div'),buttons=el('div');buttons.className='actions';
+ const p=text=>{const node=el('p',text);node.className='muted';return node;};
+ for(const name of relevant[section-1].filter(k=>tables[k]?.length)){
+  const button=el('button',(headings[name]??name)+' '+tables[name].length+'행');
+  button.type='button';helpTarget(button,tableHelp(name));button.addEventListener('click',()=>{
+   try{acceptDraft();$('table-editor').open=true;setInputTable(name);}
+   catch(e){show('input-status',e.message,true);}
+  });buttons.append(button);
+ }
+ inputBlock.append(el('h3','필요 입력'),p(needs),buttons);
+ outputBlock.append(el('h3','이 메뉴의 출력'),p(outputs));
+ host.append(inputBlock,outputBlock);
+}
+function renderProjectControls(){
+ $('open-project').textContent=linkedMode?'예제 보기':'연결 연구 열기';
+ $('project-controls').hidden=!linkedMode;
+ if(!linkedMode)return;
+ const {source,summary}=project.meta;
+ $('project-source').textContent=[source,summary?summary.pairedRows+'개 전압 쌍 · '+summary.minBias+'~'+summary.maxBias+' V · 제외 '+summary.incompleteRows+'행':null].filter(Boolean).join(' · ');
+ $('project-reference').value=settings.referenceV??'';
+ $('project-breakdown').value=settings.projectBreakdownV??'';
+ $('project-primary').checked=settings.assumeReferencePrimary===true;
+ $('project-field').checked=settings.assumeTerminalField===true;
+ $('project-generation').checked=settings.assumeUniformGeneration===true;
 }
 function renderSettings(){
  const host=$('parameters');host.replaceChildren();
  const [primary,advanced]=sectionSettings[section-1],more=el('details'),grid=el('div');grid.className='parameter-grid';
  more.append(el('summary','추가 계산 조건'),grid);
- for(const key of [...primary,...advanced]){
+ for(const key of [...primary,...advanced].filter(key=>!linkedMode||!['referenceV','fitRoundTrip','assumeReferencePrimary'].includes(key))){
   const [label,kind]=params[key],wrap=el('label',label);
   let field,value=settings[key];
   if(kind==='choice'){
@@ -173,7 +298,7 @@ function renderSettings(){
    if(v===''||Number.isNaN(v))delete settings[key];else settings[key]=v;
    inputChanged();
   });
-  wrap.append(field);(primary.includes(key)?host:grid).append(wrap);
+  wrap.append(field);(primary.includes(key)?host:grid).append(controlHelp(wrap,field,settingHelp(key)));
  }
  host.append(more);
 }
@@ -191,23 +316,99 @@ function apply(data,replace){
  }
  inputSummary();inputChanged();
 }
-function switchSection(n){
- if(active||loadingInput||n===section)return;
- try{acceptDraft();}catch(e){show('input-status',e.message,true);$('table-editor').open=true;return;}
- if(section>=1)workspaces.set(section,{tables,settings,sourceTable,version,presetChoice});
+function rememberWorkspace(){
+ if(section<1)return;
+ if(linkedMode){
+  const stage=Object.fromEntries(Object.entries(settings).filter(([key])=>!sharedKeys.has(key)));
+  project.stages.set(section,{settings:stage,sourceTable});
+ }else workspaces.set(section,{tables,settings,sourceTable,version,presetChoice});
+}
+function resultsForMode(){return linkedMode?project.outputs:outputs;}
+function activateSection(n){
  section=n;
  for(const [i,b] of [...$('sections').children].entries())b.setAttribute('aria-current',i+1===n?'page':'false');
- ({tables,settings,sourceTable,version,presetChoice}=workspaceFor(n));
+ if(linkedMode){
+  const stage=project.stages.get(n);
+  tables=project.tables;settings={...(stage?.settings??{}),...project.settings};
+  sourceTable=stage?.sourceTable??'';version=project.version;presetChoice='project';
+ }else ({tables,settings,sourceTable,version,presetChoice}=workspaceFor(n));
  assistant.refreshSection();
  const selector=$('preset'),custom=option('custom','직접 입력한 데이터');
  custom.disabled=true;custom.hidden=true;
- selector.replaceChildren(option('blank','빈 입력'),...(catalog?.[n-1]??[]).map(([id,label])=>option(id,label)),custom);
+ selector.replaceChildren(...(project?[option('project','연결 연구 데이터')]:[]),option('blank','빈 입력'),
+  ...(catalog?.[n-1]??[]).map(([id,label])=>option(id,label)),custom);
  selector.value=presetChoice;
  $('input-table').replaceChildren(...relevant[n-1].map(k=>option(k,headings[k])));
  setInputTable(sourceTable||relevant[n-1][0]);renderSettings();inputSummary();
- lastResult=outputs.get(n)??null;
+ lastResult=resultsForMode().get(n)??null;
  drawResult();
- show('status',lastResult?(lastResult.version===version?'계산 결과':'저장된 이전 입력 결과'):'');
+ show('input-status','');
+ show('status',lastResult?(lastResult.version===version?'계산 결과':'저장된 이전 입력 결과 · 다시 계산하세요.'):'');
+}
+function switchSection(n){
+ if(active||loadingInput||n===section)return;
+ try{acceptDraft();}catch(e){show('input-status',e.message,true);$('table-editor').open=true;return;}
+ rememberWorkspace();drafts.clear();activateSection(n);
+}
+function openProject(){
+ if(linkedMode)return;
+ rememberWorkspace();drafts.clear();
+ project??={tables:{},settings:{gridPoints:101,seed:20261124,refine:true,trials:10000},
+  stages:new Map(),outputs:new Map(),meta:{},version:++revision};
+ linkedMode=true;
+ activateSection(section);
+}
+function mergeProjectTables(incoming){
+ for(const [name,rows] of Object.entries(incoming)){
+  if(!Object.hasOwn(columns,name))continue;
+  if(name==='Field'||name==='DeviceField'){
+   const peer=name==='Field'?'DeviceField':'Field',id=r=>JSON.stringify([r.sample_id,r.bias_V]);
+   const ids=new Set(rows.map(id));
+   tables[peer]=(tables[peer]??[]).filter(r=>!ids.has(id(r)));
+   tables[name]=[...(tables[name]??[]).filter(r=>!ids.has(id(r))),...rows];
+   continue;
+  }
+  if(name==='Generation'||name==='Coefficients'||name==='Ionization'){
+   const group=name==='Generation'?rowIdentity[name].slice(0,3):rowIdentity[name].slice(0,2);
+   const key=r=>JSON.stringify(group.map(k=>r[k]??null)),ids=new Set(rows.map(key));
+   if(name!=='Generation'){
+    const peer=name==='Ionization'?'Coefficients':'Ionization';
+    tables[peer]=(tables[peer]??[]).filter(r=>!ids.has(key(r)));
+   }
+   tables[name]=[...(tables[name]??[]).filter(r=>!ids.has(key(r))),...rows];
+   continue;
+  }
+  const key=r=>JSON.stringify(rowIdentity[name].map(k=>r[k]??null)),merged=new Map((tables[name]??[]).map(r=>[key(r),r]));
+  for(const row of rows){
+   const prior=merged.get(key(row));
+   const next={...prior,...Object.fromEntries(Object.entries(row).filter(([,value])=>value!=null))};
+   if(prior?.source&&row.source&&prior.source!==row.source)next.source=prior.source+' / '+row.source;
+   merged.set(key(row),next);
+  }
+  tables[name]=[...merged.values()];
+ }
+}
+function loadIntoProject(data){
+ openProject();
+ if(data.kind==='selective-workbook'){
+  const knownIds=new Set(['electron','hole']);
+  tables.Measurements=(tables.Measurements??[]).filter(row=>!knownIds.has(row.sample_id)||
+   !row.source?.includes('h,e 기반 소자 · Excel'));
+  const prior=project.meta.kind==='selective-workbook';
+  settings=prior?{...data.settings,...settings}:{...settings,...data.settings};
+ }
+ if(data.project){
+  tables=structuredClone(data.tables);
+  settings={...data.settings};
+  project.meta={...data.project};
+ }else{
+  mergeProjectTables(data.tables);
+  project.meta={...project.meta,...(data.kind?{kind:data.kind,summary:data.summary}:{}),
+   source:data.source??project.meta.source};
+ }
+ drafts.clear();
+ inputChanged();rememberWorkspace();activateSection(section);
+ show('status','공유 입력을 반영했습니다. 이 메뉴에서 계산 실행을 누르세요.');
 }
 function tableDef(){
  if(!lastResult)return {rows:[],keys:[]};
@@ -216,15 +417,20 @@ function tableDef(){
 }
 function showTable(){
  const {rows,keys:allKeys}=tableDef(),host=$('table'),name=$('result-table').value;
- const front=['sample_id','hole_sample_id','carrier','bias_V','wavelength_nm','field_V_per_m','energy_eV','x_nm',
+ const auditTables=['InputAudit','Workflow','Provenance','Sources','LinkedCoefficients','UpstreamGains','SelectionGains','NoiseKComparison'];
+ const audit=auditTables.includes(name);
+ const front=[...(audit?['table','provenance','source','basis']:[]),'sample_id','hole_sample_id','carrier','bias_V','wavelength_nm','field_V_per_m','energy_eV','x_nm',
   'M_selection','Mexp','Msim','eqe_ratio','Fexp','Fsim','alpha_per_m','beta_per_m','k','rate_s_inv','status','simulation_status'];
- const visible=visibleColumns(allKeys),keys=[...front.filter(k=>visible.includes(k)),...visible.filter(k=>!front.includes(k))];
+ const visible=audit?allKeys:visibleColumns(allKeys),keys=[...front.filter(k=>visible.includes(k)),...visible.filter(k=>!front.includes(k))];
  const supportsWalk=walkTables().includes(name)||(section===4&&name==='NoiseVsGain');
  host.replaceChildren();$('export-csv').disabled=!rows.length;
  if(!rows.length){host.append(el('p','표시할 행이 없습니다.'));return;}
  const tab=el('table'),head=el('thead'),header=el('tr'),body=el('tbody');
  if(supportsWalk)header.append(el('th','수식'));
- for(const key of keys){const th=el('th',fieldLabel(key));th.title=key;header.append(th);}
+ for(const key of keys){
+  const th=el('th',fieldLabel(key));th.dataset.field=key;
+  header.append(helpTarget(th,fieldHelp(key),{focus:true,toggle:true}));
+ }
  head.append(header);
  for(const [i,row] of rows.slice(0,200).entries()){
   const tr=el('tr');
@@ -233,7 +439,10 @@ function showTable(){
    button.className='row-action';button.setAttribute('aria-label',rowLabel(name,row)+' 계산 보기');
    button.addEventListener('click',()=>selectWalkRow(name,i,true));td.append(button);tr.append(td);
   }
-  for(const key of keys){const td=el('td',formatValue(row[key]));tr.append(td);}
+  for(const key of keys){
+   const td=el('td',formatValue(row[key]));
+   tr.append(helpTarget(td,valueHelp(key,row[key],row),{toggle:true}));
+  }
   body.append(tr);
  }
  tab.append(head,body);host.append(tab);
@@ -256,14 +465,21 @@ function showChart(refresh=false){
  }
  const sub=selector.value&&def?rows.filter(r=>chartGroup(def,r)===selector.value):rows;
  const svg=drawChart($('chart'),def,sub);
+ if(svg){
+  const guide=el('div');guide.className='chart-help';
+  const hint=el('p','그래프의 점에 마우스를 올리거나 누르면 값과 계산 조건이 표시됩니다. Tab으로 그래프에 들어간 뒤 방향키를 사용할 수 있습니다.');
+  hint.className='muted';
+  guide.append(helpButton(chartTitle(def),chartHelp(def),'그래프 읽는 법 ⓘ'),hint);
+  $('chart').prepend(guide);
+ }
  $('export-png').disabled=$('export-svg').disabled=!svg;
  $('chart-walk').disabled=!svg||!walkTables().includes(def.table);
 }
 const transferKey=r=>JSON.stringify([r.sample_id,r.hole_sample_id,r.wavelength_nm,r.temperature_K,r.optical_power_W]);
 function transferRows(){return lastResult?.result.tables.Coefficients?.filter(r=>r.status==='computed')??[];}
 function walkTables(){
- return [['Coefficients','SelectionGains','FitLaws','FitConditions','FitSpatial','FitRecurrence'],['Gains'],['Gains'],
-  ['NoiseMeasured','Gains','NoiseVsGain','NoisePSD','Spatial','FirstEvent','Measurements','Iterations','Mechanisms'],
+ return [['Coefficients','SelectionGains','FitLaws','FitConditions','FitSpatial','FitRecurrence'],['Gains','GainDistribution','FirstEvent'],['Gains','Spatial','Iterations','Measurements'],
+  ['NoiseMeasured','Gains','NoiseVsGain','NoisePSD','NoiseKComparison','Spatial','FirstEvent','Measurements','Iterations','Mechanisms'],
   ['GaNFig12','RateVsEnergy','CoefficientVsField','CoefficientVsBias','SpatialProfiles'],
   ['FirstIonization','GainVsBias','Spatial','Measurements','Iterations']][section-1]??[];
 }
@@ -306,15 +522,15 @@ function initWalk(result){
  $('model-conditions').replaceChildren(...modelConditions[section-1].map(s=>el('li',s)));
 }
 function drawResult(){
- $('results').hidden=!lastResult;
- if(!lastResult)return;
- const result=lastResult.result,choices=section===1?[...new Set(transferRows().map(transferKey))]:[];
+ $('results').hidden=!lastResult||(linkedMode&&lastResult.version!==version);
+ if($('results').hidden)return;
+ const result=lastResult.result,choices=section===1&&!linkedMode?[...new Set(transferRows().map(transferKey))]:[];
  $('coefficient-transfer').hidden=!choices.length;
  $('transfer-group').replaceChildren(...choices.map(key=>option(key,JSON.parse(key).filter(v=>v!==null&&v!==undefined).join(' / '))));
  const chartOpts=result.charts.map((c,i)=>({c,i}));
  const available=chartOpts.filter(({c})=>(result.tables[c.table]??[]).some(r=>c.ys.some(y=>Number.isFinite(r[y]))));
  $('chart-selector').replaceChildren(...(available.length?available:chartOpts).map(({c,i})=>option(i,chartTitle(c))));
- const order=Object.keys(result.tables).filter(k=>!['Provenance','Sources'].includes(k));
+ const order=Object.keys(result.tables);
  $('result-table').replaceChildren(...order.map(k=>option(k,(headings[k]??k)+' · '+result.tables[k].length+'행')));
  const preferred=section===1?['FitLaws','Fit','Coefficients','SelectionGains','Measurements']:section===4?['NoiseVsGain','Gains','Diagnostics']:
   section===5?['GaNFig12','RateVsEnergy','CoefficientVsField','Diagnostics']:section===6?
@@ -336,13 +552,27 @@ function drawResult(){
  if(identity.size){const cell=el('span','수치가 반환된 조건 '+identity.size);cell.className='highlight';hi.append(cell);}
  const missed=result.tables.Diagnostics?.filter(r=>r.reason||r.status==='missing_or_invalid_input')??[];
  if(missed.length){const cell=el('span','입력 확인이 필요한 조건 '+missed.length);cell.className='highlight';hi.append(cell);}
+ const out=$('output-summary');out.replaceChildren();
+ const availableTables=[...stageInfo[section-1][2],...['LinkedCoefficients','UpstreamGains','InputAudit','Workflow','Diagnostics']];
+ const shortcuts=el('div');shortcuts.className='actions';
+ for(const name of availableTables.filter(name=>Object.hasOwn(result.tables,name))){
+  const button=el('button',(headings[name]??name)+' · '+result.tables[name].length+'행');
+  button.type='button';helpTarget(button,tableHelp(name));button.addEventListener('click',()=>{$('result-table').value=name;showTable();$('table').scrollIntoView({block:'nearest'});});
+  shortcuts.append(button);
+ }
+ if(shortcuts.childNodes.length)out.append(el('h3','결과와 입력 근거'),shortcuts);
+ for(const entry of result.tables.Workflow??[]){
+  for(const message of [entry.coefficient_source?('계산 계수 · '+entry.coefficient_source):null,entry.reason]){
+   if(message){const p=el('p',message);p.className='muted';out.append(p);}
+  }
+ }
  initWalk(result);
  showChart(true);showTable();
 }
 function snapshot(){
  acceptDraft();
  const inputTables=Object.fromEntries(Object.entries(tables).map(([name,rows])=>[name,rows.filter(r=>Object.keys(r).length)]));
- return {section,tables:structuredClone(inputTables),settings:structuredClone(settings)};
+ return {section,tables:structuredClone(inputTables),settings:structuredClone(settings),...(linkedMode?{project:{...project.meta}}:{})};
 }
 function applyAssistantDraft(draft){
  if(section!==draft.section||active||loadingInput)throw Error('이 초안을 만든 메뉴에서 입력을 열거나 계산하는 작업이 끝난 뒤 반영하세요.');
@@ -355,7 +585,7 @@ function applyAssistantDraft(draft){
  Object.assign(settings,draft.settings);
  const patch=Object.fromEntries(Object.keys(draft.tables).filter(name=>draft.tables[name].length).map(name=>[name,merged.tables[name]]));
  apply({tables:patch},false);
- presetChoice='custom';$('preset').value=presetChoice;
+ if(!linkedMode){presetChoice='custom';$('preset').value=presetChoice;}
  show('status','입력 초안을 반영했습니다. 계산 실행을 누르세요.');
 }
 async function run(){
@@ -363,22 +593,26 @@ async function run(){
  try{
   const input=snapshot(),atVersion=version,current=section;
   active=new AbortController();
-  $('run').disabled=true;$('cancel').disabled=false;$('file').disabled=true;$('preset').disabled=true;
+  $('run').disabled=true;$('cancel').disabled=false;$('file').disabled=true;$('preset').disabled=true;$('open-project').disabled=true;
   show('status','계산 중');
   const result=await fetchJson('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({operation:'pbs_study',input}),signal:active.signal});
-  lastResult={result,version:atVersion};outputs.set(current,lastResult);drawResult();
+  lastResult={result,version:atVersion};resultsForMode().set(current,lastResult);drawResult();
   show('status',version===atVersion?'계산 완료 · 각 행의 상태를 확인하세요.':'입력이 바뀌었습니다. 결과는 이전 계산입니다.');
  }catch(e){
   if(e.name==='AbortError')show('status','계산이 중단됐습니다.');
   else show('status',generalLabel(e.message),true);
- }finally{active=null;$('run').disabled=false;$('cancel').disabled=true;$('file').disabled=false;$('preset').disabled=false;}
+ }finally{active=null;$('run').disabled=false;$('cancel').disabled=true;$('file').disabled=false;$('preset').disabled=false;$('open-project').disabled=false;}
 }
 for(const [i,label] of labels.entries()){
- const b=el('button',(i+1)+'. '+label);b.type='button';b.addEventListener('click',()=>switchSection(i+1));$('sections').append(b);
+ const b=el('button',(i+1)+'. '+label);b.type='button';
+ helpTarget(b,'입력 · '+stageInfo[i][0]+'\n출력 · '+stageInfo[i][1]);
+ b.addEventListener('click',()=>switchSection(i+1));$('sections').append(b);
 }
 $('preset').addEventListener('change',async()=>{
  if(active||loadingInput)return;
  const menu=section,id=$('preset').value;
+ if(id==='project'){openProject();return;}
+ if(linkedMode){rememberWorkspace();linkedMode=false;drafts.clear();activateSection(menu);$('preset').value=id;}
  setLoadingInput(true);
  try{
   const data=await fetchJson('/api/study/preset?id='+encodeURIComponent(id));
@@ -401,13 +635,23 @@ $('file').addEventListener('change',async()=>{
   acceptDraft();
   const ext=file.name.split('.').at(-1).toLowerCase();
   if(['pptx','xlsx'].includes(ext)){
-   const data=await fetchJson('/api/study/import?format='+ext+'&name='+encodeURIComponent(file.name),{method:'POST',body:file});
+   const data=await fetchJson('/api/study/import?project=1&format='+ext+'&name='+encodeURIComponent(file.name),{method:'POST',body:file})
+    .catch(error=>{if(ext==='pptx'&&!/용량/.test(error.message))return {needsMapping:true};throw error;});
    if(section!==owner)return;
-   apply({tables:data},false);
+   if(data.needsMapping){
+    openProject();$('input-assistant').open=true;
+    await assistant.attach([file]);
+    show('status','표 또는 슬라이드의 대상 열과 단위를 대화 도우미에 알려 주세요.');
+    return;
+   }
+   loadIntoProject({...data,source:data.source??file.name});
+   return;
   }else if(ext==='json'){
    const data=JSON.parse(await file.text()),input=data.request?.input??data.input??data;
    if(section!==owner)return;
    if(!input.tables)throw Error('기획안 앱의 입력 JSON이 필요합니다.');
+   if(input.project){loadIntoProject(input);return;}
+   if(linkedMode){rememberWorkspace();linkedMode=false;drafts.clear();activateSection(owner);}
    apply(input,true);
   }else{
    const basename=file.name.replace(/\.[^.]+$/,'');
@@ -415,13 +659,32 @@ $('file').addEventListener('change',async()=>{
    if(!name)throw Error('CSV를 넣을 입력 표를 선택하세요.');
    const rows=decodeTable(await file.text(),name);
    if(section!==owner)return;
-   apply({tables:{[name]:rows}},false);
+   loadIntoProject({tables:{[name]:rows},source:file.name});
+   return;
   }
   presetChoice='custom';$('preset').value=presetChoice;
   show('status','연구 데이터를 불러왔습니다.');
  }catch(e){if(section===owner){show('input-status',e.message,true);$('table-editor').open=true;}}
  finally{$('file').value='';setLoadingInput(false);}
 });
+$('open-project').addEventListener('click',()=>{
+ if(active||loadingInput)return;
+ try{
+  acceptDraft();
+  if(linkedMode){rememberWorkspace();linkedMode=false;drafts.clear();activateSection(section);}
+  else openProject();
+ }catch(e){show('input-status',e.message,true);}
+});
+for(const [id,key] of Object.entries({'project-reference':'referenceV','project-breakdown':'projectBreakdownV',
+ 'project-primary':'assumeReferencePrimary','project-field':'assumeTerminalField','project-generation':'assumeUniformGeneration'})){
+ $(id).addEventListener('change',()=>{
+  const control=$(id);
+  if(control.type==='checkbox')settings[key]=control.checked;
+  else if(control.value==='')delete settings[key];
+  else settings[key]=Number(control.value);
+  inputChanged();
+ });
+}
 $('input-table').addEventListener('change',e=>{
  try{acceptDraft();setInputTable(e.target.value);renderSettings();inputSummary();}
  catch(err){e.target.value=sourceTable;show('input-status',err.message,true);}
@@ -442,6 +705,16 @@ $('add-row').addEventListener('click',()=>{
 });
 $('save-table-template').addEventListener('click',()=>csvFile([],columns[sourceTable],sourceTable+'.csv'));
 $('save-input').addEventListener('click',()=>{try{jsonFile(snapshot(),'pbs-study-input.json');}catch(e){show('input-status',e.message,true);}});
+$('save-input-xlsx').addEventListener('click',async()=>{
+ try{
+  const {tables:input}=snapshot(),sheetNames=Object.keys(input).filter(key=>input[key].length);
+  if(!sheetNames.length)throw Error('먼저 파일을 불러오거나 입력 표에 값을 넣으세요.');
+  const r=await fetch('/api/study/export',{method:'POST',headers:{'Content-Type':'application/json'},
+   body:JSON.stringify(Object.fromEntries(sheetNames.map(key=>[key,input[key]])))});
+  if(!r.ok)throw Error((await r.json()).error);
+  save(await r.blob(),'pbs-study-input.xlsx');
+ }catch(e){show('input-status',e.message,true);}
+});
 $('run').addEventListener('click',run);
 $('cancel').addEventListener('click',()=>active?.abort());
 $('chart-selector').addEventListener('change',()=>showChart(true));
@@ -469,14 +742,14 @@ $('transfer-coefficients').addEventListener('click',()=>{
     ...(r.temperature_K?{temperature_K:r.temperature_K}:{})});
   }
   sentCoefficients.set(material_id,structuredClone(sent));
-  for(const target of [2,3,4,5]){
+  for(const target of [2,3,4,5,6]){
    const saved=workspaceFor(target);
    const existing=(saved.tables.Coefficients??[]).filter(r=>r.material_id!==material_id);
    saved.tables.Coefficients=[...existing,...structuredClone(sent)];
    saved.version=++revision;
    workspaces.set(target,saved);
   }
-  show('status',material_id+'의 국소 계수 표를 추가했습니다. 2~5번에서 재료를 선택할 수 있습니다.');
+  show('status',material_id+'의 국소 계수 표를 추가했습니다. 2~6번에서 재료를 선택할 수 있습니다.');
  }catch(e){show('status',e.message,true);}
 });
 $('export-json').addEventListener('click',()=>jsonFile(lastResult.result,'pbs-study-run.json'));
@@ -488,7 +761,20 @@ $('export-xlsx').addEventListener('click',async()=>{
   save(await r.blob(),'pbs-study-results.xlsx');
  }catch(e){show('status',e.message,true);}
 });
-function graphic(){return new Blob([new XMLSerializer().serializeToString($('chart').querySelector('svg'))],{type:'image/svg+xml;charset=utf-8'});}
+function graphic(){
+ const svg=$('chart').querySelector('svg').cloneNode(true);
+ for(const n of svg.querySelectorAll('[data-chart-ui]'))n.remove();
+ for(const n of svg.querySelectorAll('[data-help]')){
+  n.removeAttribute('data-help');n.removeAttribute('data-help-toggle');
+  n.removeAttribute('tabindex');n.removeAttribute('aria-describedby');
+ }
+ for(const n of svg.querySelectorAll('[data-export-title]')){
+  const title=document.createElementNS(svg.namespaceURI,'title');
+  title.textContent=n.getAttribute('data-export-title');
+  n.append(title);n.removeAttribute('data-export-title');n.removeAttribute('pointer-events');
+ }
+ return new Blob([new XMLSerializer().serializeToString(svg)],{type:'image/svg+xml;charset=utf-8'});
+}
 $('export-svg').addEventListener('click',()=>save(graphic(),'pbs-study-graph.svg'));
 $('export-png').addEventListener('click',async()=>{
  const url=URL.createObjectURL(graphic());
@@ -515,4 +801,5 @@ function workspaceFor(menu){
 }
 const assistant=setupInputAssistant({fetchJson,getInput:()=>({tables,settings,section,version}),applyDraft:applyAssistantDraft,
  tableLabel:key=>headings[key]??key,settingLabel:key=>params[key]?.[0]??key});
+setStaticHelp();
 switchSection(1);

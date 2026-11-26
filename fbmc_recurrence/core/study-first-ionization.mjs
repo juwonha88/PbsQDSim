@@ -50,11 +50,11 @@ export function studyFirstIonization(cases,tables,settings){
    const input={fieldProfile:profile,gridPoints:n};
    const uniform=profile.every(p=>p.field===profile[0].field);
    const sourceCondition=settings.ganPart2Reference==='first'&&id.sample_id==='GaN-4MVcm'&&
-    width===800&&x0===400&&uniform&&profile[0].field===4e8;
+    width===800&&x0===400&&uniform&&profile[0].field===4e8&&carriers.every(name=>models[name]?.definition==='enabled');
    for(const name of carriers){
     const law=models[name];
-    if(law?.definition!=='enabled'||!finite(law.threshold))
-     throw Error(label[name]+'의 문턱 이후(enabled) 계수와 문턱 에너지가 필요합니다.');
+    if(!['enabled','local'].includes(law?.definition)||!finite(law.threshold))
+     throw Error(label[name]+'의 국소(local) 계수 또는 문턱 에너지가 포함된 enabled 계수가 필요합니다.');
     checkCoefficientApplicability(law,profile,settings.matchTemperatureK);
     input[name]=law.transport;
    }
@@ -63,7 +63,7 @@ export function studyFirstIonization(cases,tables,settings){
    for(const name of carriers){
     const d=distribution[name],law=models[name],dead=d.deadSpace===null?null:d.deadSpace*1e9;
     const summary={...id,carrier:name,first_start_nm:x0,field_model:model,material_id:material,
-     threshold_eV:law.threshold,dead_space_nm:dead,event_probability:d.eventProbability,exit_survival:d.exitSurvival,
+     coefficient_definition:law.definition,threshold_eV:law.threshold,dead_space_nm:dead,event_probability:d.eventProbability,exit_survival:d.exitSurvival,
      probability_sum:d.eventProbability+d.exitSurvival,normalization_error:d.normalizationError,grid_points:n};
     const provenance=[...new Set(law.rows.map(row=>row.provenance??'unspecified'))].join(' + ');
     const source=[...new Set(law.rows.map(row=>row.source).filter(Boolean))].join(' / ');
@@ -72,7 +72,8 @@ export function studyFirstIonization(cases,tables,settings){
      rows.push({...summary,x_nm:point.x*1e9,distance_nm:distance,work_eV:point.workEv,
       field_V_per_m:uniform?profile[0].field:null,enabled_per_m:point.enabledCoefficient,
       survival:point.survival,cdf:point.cdf,event_mass:point.eventMass,series:label[name]+' · 계산',
-      ...plotFields(distance,point.pdf,name,signed),method:uniform?'hard_threshold_uniform':'path_hazard_midpoint',
+      ...plotFields(distance,point.pdf,name,signed),method:uniform?
+       (law.definition==='local'?'local_uniform':'hard_threshold_uniform'):'path_hazard_midpoint',
       source,provenance});
     }
     diagnostics.push({...summary,record:'first_ionization',status:d.normalizationError<=1e-10?'computed':'normalization_failed'});

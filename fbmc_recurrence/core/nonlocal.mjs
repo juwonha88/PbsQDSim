@@ -6,8 +6,12 @@ function interpolation(points,key,x){
   if(x>=points.at(-1).x)return points.at(-1)[key];
   let lo=0,hi=points.length-1;
   while(hi-lo>1){const m=(lo+hi)>>1;if(points[m].x<=x)lo=m;else hi=m;}
+  if(points[lo][key]===points[hi][key])return points[lo][key];
   const t=(x-points[lo].x)/(points[hi].x-points[lo].x);
   return points[lo][key]*(1-t)+points[hi][key]*t;
+}
+function positionGrid(width,n){
+  return Array.from({length:n},(_,i)=>i===n-1?width:width*i/(n-1));
 }
 function orderedProfile(points,key,label){
   if(!Array.isArray(points)||points.length<2||points.length>2001)throw new Error(`${label}: 2–2001개 좌표가 필요합니다.`);
@@ -120,7 +124,7 @@ export function solveLinear(matrix,rhs){
   return {status:'solved',values:x,minPivot};
 }
 function recurrence(model,params,n){
-  const grid=Array.from({length:n},(_,i)=>model.width*i/(n-1));
+  const grid=positionGrid(model.width,n);
   const electron=grid.map(x=>kernel(model,grid,x,1,params.electron));
   const hole=grid.map(x=>kernel(model,grid,x,-1,params.hole));
   const matrix=Array.from({length:2*n},()=>new Float64Array(2*n)),rhs=new Float64Array(2*n);
@@ -149,7 +153,7 @@ function recurrence(model,params,n){
 export function nonlocalFirstEvent(input,position,{carriers=['electron','hole'],includeThreshold=false}={}){
   const model=fieldModel(input.fieldProfile),n=input.gridPoints;
   if(!(position>=0&&position<=model.width)||!Number.isInteger(n)||n<5||n>MAX_POINTS)throw Error('첫 사건 계산의 위치 또는 격자를 확인하세요.');
-  const grid=Array.from({length:n},(_,i)=>model.width*i/(n-1));
+  const grid=positionGrid(model.width,n);
   const calc=(name,direction)=>{
     const p=carrier(input[name],name);
     const {eventProbability,normalizationError,survival,deadSpace,path}=kernel(model,grid,position,direction,p,true,includeThreshold);
@@ -161,7 +165,7 @@ export function nonlocalFirstEvent(input,position,{carriers=['electron','hole'],
 export function nonlocalRecurrenceKernel(input){
   const model=fieldModel(input.fieldProfile),params={electron:carrier(input.electron,'electron'),hole:carrier(input.hole,'hole')},n=input.gridPoints;
   if(!Number.isInteger(n)||n<5||n>MAX_POINTS)throw Error('gridPoints: 5–1601 정수가 필요합니다.');
-  const grid=Array.from({length:n},(_,i)=>model.width*i/(n-1));
+  const grid=positionGrid(model.width,n);
   return {grid,width:model.width,totalVoltage:model.totalVoltage,
     electron:grid.map(x=>kernel(model,grid,x,1,params.electron)),hole:grid.map(x=>kernel(model,grid,x,-1,params.hole)),
     select:(z,y)=>{
@@ -302,7 +306,7 @@ export function runNonlocalMc(input){
   const bins=mc.timeBins===undefined?null:integer(mc.timeBins,'mc.timeBins',5,1000);
   const maxTime=mc.maxTime===undefined?Infinity:finite(mc.maxTime,'mc.maxTime',0,false);
   if(Number.isFinite(maxTime)&&!hasVelocity)throw new Error('maxTime에는 속도 입력이 필요합니다.');
-  const grid=Array.from({length:n},(_,i)=>model.width*i/(n-1)),random=randomGenerator(seed);
+  const grid=positionGrid(model.width,n),random=randomGenerator(seed);
   const flightPieceLimit=1000000;const gains=[],pieces=[];let processedFlightPieces=0;let processedParticles=0;let truncated=0,maxChargeError=0,maxEnd=0,maxUsedEvents=0,peakParticles=0;
   const reasons={event_limit:0,particle_limit:0,time_limit:0,total_particle_limit:0,flight_piece_limit:0,numeric_time_range:0};
   for(let trial=0;trial<trials;trial++){

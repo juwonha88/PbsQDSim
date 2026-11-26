@@ -1,4 +1,5 @@
 import {fieldLabel,formatValue} from './study-display.mjs';
+import {fieldHelp,helpTarget,settingHelp,valueHelp} from './study-help.mjs';
 
 const base='/api/study/assistant';
 const pageSize=20;
@@ -75,7 +76,7 @@ export function setupInputAssistant({fetchJson,getInput,applyDraft,tableLabel,se
    if(draft.section!==5&&groups.size&&[...groups].some(id=>!available.has(id)))notes.append(node('li','기준 전압의 EQE가 없는 측정 조건은 기준비가 비어 있습니다.'));
    if(draft.missing?.length)notes.append(node('li','계산에 필요한 추가 입력 · '+draft.missing.join(' / ')));
    for(const [key,value] of Object.entries(settings))
-    notes.append(node('li',settingLabel(key)+' → '+formatValue(value)));
+    notes.append(helpTarget(node('li',settingLabel(key)+' → '+formatValue(value)),settingHelp(key),{focus:true,toggle:true}));
    for(const issue of draft.issues)notes.append(node('li',issue,'assistant-issue'));
    for(const note of draft.notes)notes.append(node('li',note));
   }
@@ -86,17 +87,17 @@ export function setupInputAssistant({fetchJson,getInput,applyDraft,tableLabel,se
   const start=page*pageSize,end=Math.min(rows.length,start+pageSize);
   const keys=[...new Set(rows.flatMap(Object.keys))].filter(key=>!metadata.has(key));
   const table=node('table'),header=node('thead'),heading=node('tr'),body=node('tbody');
-  for(const key of keys)heading.append(node('th',fieldLabel(key)));
-  heading.append(node('th','근거'));header.append(heading);table.append(header,body);
+  for(const key of keys)heading.append(helpTarget(node('th',fieldLabel(key)),fieldHelp(key),{focus:true,toggle:true}));
+  heading.append(helpTarget(node('th','근거'),fieldHelp('source'),{focus:true,toggle:true}));header.append(heading);table.append(header,body);
   for(const row of rows.slice(start,end)){
    const tr=node('tr');
-   for(const key of keys)tr.append(node('td',formatValue(row[key])));
+   for(const key of keys)tr.append(helpTarget(node('td',formatValue(row[key])),valueHelp(key,row[key],row),{toggle:true}));
    const original=[row.source,row.slide?'슬라이드 '+row.slide:null,row.panel].filter(Boolean).join(' · ');
    const source=node('td',original||'—','assistant-source');
    if(row.provenance==='figure_digitized')source.append(node('span','그래프 판독','assistant-provenance'));
    if(row.provenance==='mixed')source.append(node('span','자료 병합','assistant-provenance'));
    if(row.provenance==='user_entered')source.append(node('span','채팅 입력','assistant-provenance'));
-   tr.append(source);body.append(tr);
+   tr.append(helpTarget(source,[original,row.provenance?valueHelp('provenance',row.provenance,row):null].filter(Boolean).join('\n'),{toggle:true}));body.append(tr);
   }
   host.append(table);
   $('page').textContent=(start+1)+'–'+end+' / '+rows.length+'행';
@@ -225,5 +226,5 @@ export function setupInputAssistant({fetchJson,getInput,applyDraft,tableLabel,se
   if(panel.open&&!$('connection').textContent)fetchJson(base).then(connection).catch(e=>message(e.message,true));
  });
  sync();
- return {refreshSection};
+ return {refreshSection,attach};
 }

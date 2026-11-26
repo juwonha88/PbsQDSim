@@ -171,6 +171,58 @@ export function loadWorkbook(bytes){
  if(!Object.keys(result).length)throw Error('기획안 양식의 시트와 첫 행의 열 이름이 필요합니다.');
  return result;
 }
+const selectiveSheet='h,e 기반 소자';
+const selectiveHeaders=['Voltage','hole(1550)','hole(dark)','electron(1550)','electron(dark)'];
+export function readSelectiveSweep(sheets){
+ const sheet=sheets.find(s=>s.name===selectiveSheet);
+ if(!sheet||!selectiveHeaders.every((name,i)=>sheet.rows[0]?.row[i]?.trim()===name))return null;
+ const raw=[],skipped=[];
+ for(const {index,row} of sheet.rows.slice(1)){
+  const cells=selectiveHeaders.map((_,i)=>row[i]?.trim()??'');
+  const valid=cells.map(cell=>cell!==''&&Number.isFinite(Number(cell)));
+  if(!valid.every(Boolean)){
+   if(valid.some(Boolean))skipped.push({excel_row:index,reason:'전압 또는 광·암전류의 수치 누락'});
+   continue;
+  }
+  const [bias_V,hole_light,hole_dark,electron_light,electron_dark]=cells.map(Number);
+  raw.push({excel_row:index,bias_V,hole_light,hole_dark,electron_light,electron_dark,
+   hole_net:hole_light-hole_dark,electron_net:electron_light-electron_dark});
+ }
+ raw.sort((a,b)=>a.bias_V-b.bias_V);
+ if(raw.length<2||new Set(raw.map(r=>r.bias_V)).size!==raw.length)
+  throw Error('전압이 있는 측정 행이 부족하거나 동일 전압에 여러 스윕이 있습니다.');
+ return {raw,skipped};
+}
+
+export function loadStudyProjectWorkbook(bytes,filename){
+ const sheets=readWorkbookSheets(bytes);
+ const sweep=readSelectiveSweep(sheets);
+ if(!sweep){
+  if(sheets.some(s=>Object.hasOwn(columns,s.name))){
+   const tables=loadWorkbook(bytes);
+   for(const [name,rows] of Object.entries(tables))for(const row of rows){
+    if(columns[name].includes('source'))row.source??=filename+' · '+name;
+    if(columns[name].includes('provenance'))row.provenance??='provided';
+   }
+   return {tables};
+  }
+  return {needsMapping:true,sheets:sheets.map(s=>s.name)};
+ }
+ const carriers=['electron','hole'],material_id='FPA-S',thickness_nm=800,wavelength_nm=1550;
+ const Samples=carriers.map(sample_id=>({sample_id,material_id,thickness_nm,injection_type:sample_id,
+  source:'사용자 지정 · 800 nm 증배층 · 선택 주입 소자',provenance:'provided'}));
+ Samples.push({sample_id:'FPA-S-800nm-internal',material_id,thickness_nm,injection_type:'internal_pair',
+  source:'같은 활성층의 내부 광생성 모델 비교용',provenance:'assumed'});
+ const Measurements=carriers.flatMap(sample_id=>sweep.raw.map(r=>({
+  sample_id,bias_V:r.bias_V,wavelength_nm,light_J_A_cm2:r[sample_id+'_light']*1e14,dark_J_A_cm2:r[sample_id+'_dark']*1e14,
+  source:filename+' · '+selectiveSheet+' · Excel '+r.excel_row+'행 · 사용자 단위 A/nm² → A/cm² ×10¹⁴',
+  panel:(sample_id==='hole'?'B':'D')+r.excel_row+':'+(sample_id==='hole'?'C':'E')+r.excel_row,provenance:'measured'
+ })));
+ return {kind:'selective-workbook',tables:{Samples,Measurements},source:filename,
+  summary:{pairedRows:sweep.raw.length,incompleteRows:sweep.skipped.length,minBias:sweep.raw[0].bias_V,maxBias:sweep.raw.at(-1).bias_V},
+  settings:{referenceV:-10,electronSampleId:'electron',holeSampleId:'hole',materialId:material_id,wavelengthNm:wavelength_nm,
+   assumeReferencePrimary:true,localInverse:true,assumeTerminalField:true,assumeUniformGeneration:true}};
+}
 export function inspectStudyDeck(bytes,filename){
  const knownHash='82226d2a388994e598b7d168a758e1284e6214e7680c533a5189d212b656aff3';
  if(createHash('sha256').update(bytes).digest('hex')===knownHash){

@@ -80,15 +80,20 @@ function series1(rows,cases,settings){
   if(!h)return missing('정공 시료의 동일 측정 조건 없음');
   if(settings.localInverse!==true)return missing('국소·순수 경계 주입 조건 확인 필요');
   if(!(e.thickness_nm>0)||Math.abs(e.thickness_nm-h.thickness_nm)>1e-8||!h.thickness_nm)return missing('동일한 양의 두께 필요');
+  if(settings.restrictReferenceToReverse===true&&e.bias_V>settings.referenceV&&
+    [e,h].some(r=>r.selection_basis==='assumed_constant_primary_at_Vref'))
+   return missing('무증배로 둔 기준보다 작은 역바이어스 · 역산에서 제외');
   if(!finite(base.Me)||!finite(base.Mh)||base.Me<1||base.Mh<1)return missing('두 이득 M≥1 및 일차 전류 또는 기준 가정 필요');
   try{
-   const eF=fieldProfile(conditions.get(gkey(e)).fields,e.thickness_nm,e.bias_V).profile;
-   const hF=fieldProfile(conditions.get(gkey(h)).fields,h.thickness_nm,h.bias_V).profile;
+   const eFields=conditions.get(gkey(e)).fields,hFields=conditions.get(gkey(h)).fields;
+   const eF=fieldProfile(eFields,e.thickness_nm,e.bias_V).profile;
+   const hF=fieldProfile(hFields,h.thickness_nm,h.bias_V).profile;
    const E=eF[0].field;
    if(!eF.concat(hF).every(p=>Math.abs(p.field-E)<=1e-10*Math.max(1,E)))return missing('두 시료의 동일 균일 전계 필요');
    const inferred=inversePair(base.Me,base.Mh,e.thickness_nm*1e-9,e.uncertainty??0,h.uncertainty??0);
    return {...base,field_V_per_m:E,...inferred,coefficient_definition:'local',
-    provenance:e.provenance==='assumed'||h.provenance==='assumed'||e.selection_basis.startsWith('assumed')||h.selection_basis.startsWith('assumed')||
+    provenance:[...eFields,...hFields].some(row=>row.provenance==='assumed'||row.field_model==='terminal_voltage_assumption')||
+     e.provenance==='assumed'||h.provenance==='assumed'||e.selection_basis.startsWith('assumed')||h.selection_basis.startsWith('assumed')||
      e.dark_source.startsWith('assumed')||h.dark_source.startsWith('assumed')?'assumed':'inferred',status:'computed'};
   }catch(err){return missing(err.message);}
  });
@@ -107,7 +112,6 @@ function simulate(cases,tables,settings,kind){
    const {input:p,models,fieldModel}=setup(c,tables,settings);
    const mc=kind==='mc';
    if(kind==='part2'){
-    if(models.electron.definition!=='enabled')throw Error('6번 증배 계산에는 전자·정공의 문턱 이후(enabled) 계수를 사용하세요.');
     for(const model of Object.values(models))checkCoefficientApplicability(model,p.fieldProfile,settings.matchTemperatureK);
    }
    if(mc&&p.injection.kind!=='generation')throw Error('2번 내부 광생성은 internal_pair 시료를 사용합니다.');
@@ -339,8 +343,28 @@ export function runStudy(request){
    const spectra=settings.sampleId?(tables.Noise??[]).filter(r=>permitted.has(r.measurement_id)):(tables.Noise??[]);
    const noise=measuredNoise(measured,spectra,settings,tables.Response??[]);
    sheets.NoisePSD=noise.curves;sheets.NoiseMeasured=noise.points;
-   sheets.NoiseVsGain=[...sim.gains.map(r=>({...r,M:r.Msim,F:r.Fsim,series:'가정 모델 · '+r.sample_id})),
+   sheets.NoiseVsGain=[...sim.gains.map(r=>({...r,M:r.Msim,F:r.Fsim,series:'증배 모델 · '+r.sample_id})),
      ...noise.points.map(r=>({...r,M:r.Mexp,F:r.Fexp,error:r.Fexp_SE,series:'실측 · '+r.sample_id}))];
+   const referenceSource='McIntyre 국소 순수 전자 주입식 · Tao et al. 2024 Fig. 7, DOI 10.1021/acsphotonics.4c01343';
+   if(settings.noiseLocalReference===true){
+    const maxM=Math.max(20,...sheets.NoiseVsGain.map(r=>r.M).filter(finite));
+    const M=Array.from({length:101},(_,i)=>Math.exp((i/100)*Math.log(maxM)));
+    for(const k of [0,.05,.1,.2,.5,1])for(const gain of M)sheets.NoiseVsGain.push({
+     M:gain,F:k*gain+(1-k)*(2-1/gain),k,series:'국소 참조 · k='+k,source:referenceSource,provenance:'literature_equation'
+    });
+   }
+   sheets.NoiseKComparison=noise.points.filter(r=>samples.get(r.sample_id)?.injection_type==='electron').map(r=>{
+    const b=sim.gains.find(x=>gkey(x)===gkey(r)),M=r.Mexp;
+    const base=M>1?2-1/M:null,den=M>1?(M-1)**2/M:null;
+    const raw=r.Fexp!=null&&den>0?(r.Fexp-base)/den:null;
+    const k=Number.isFinite(raw)?raw:null;
+    const modelK=b?.electron_definition==='local'&&b.hole_definition==='local'&&r.temperature_K===(settings.matchTemperatureK??null)&&
+     r.optical_power_W===(settings.matchOpticalPowerW??null)?b.k:null;
+    return {...r,local_zero_k_F:base,k_noise:k,k_coefficients:modelK,
+     k_difference:k!==null&&modelK!=null?k-modelK:null,
+     status:k===null?'실측 F와 M>1 필요':k<0||k>1?'국소 전자 주입식의 0≤k≤1 범위 밖':'국소 모델의 유효 k',
+     source:referenceSource};
+   });
    const obs=new Map(measured.map(r=>[JSON.stringify([gkey(r),r.temperature_K??null,r.optical_power_W??null]),r]));
    sheets.Mechanisms=(tables.Alternative??[]).filter(a=>!settings.sampleId||a.sample_id===settings.sampleId).map(a=>{
     const r=obs.get(JSON.stringify([gkey(a),a.temperature_K??null,a.optical_power_W??null]));
@@ -354,6 +378,7 @@ export function runStudy(request){
    trace.push(traces.noise,traces.psd,'대체 모델의 gain은 사용자가 제공한 독립 예측이며, calibration/holdout과 잔차를 각각 기록합니다.');
    charts.unshift(chart('NoiseVsGain','초과잡음 대 증배','M',['F'],['series','wavelength_nm'],{error:'error',pointsOnlyGroupPrefix:'실측'}),
     chart('NoisePSD','광·암 잡음 전력과 차이','frequency_Hz',['Slight_A2_Hz','Sdark_A2_Hz','delta_A2_Hz'],['measurement_id','repeat'],{logX:true,band:[settings.noiseMinHz,settings.noiseMaxHz]}));
+   charts.push(chart('NoiseKComparison','잡음 유효 k와 계수비','bias_V',['k_noise','k_coefficients'],series));
    charts.push(chart('Mechanisms','충격이온화와 대체 모델','bias_V',['Mexp','Msim','prediction'],['sample_id','model','split']),
     chart('Mechanisms','모델 잔차','bias_V',['ionization_residual','alternative_residual'],['sample_id','model','split']));
   }

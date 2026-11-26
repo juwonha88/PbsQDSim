@@ -1,7 +1,7 @@
 // Numeric cells stay missing until supplied. Column names carry their original units.
 export const columns={
  Samples:'sample_id material_id thickness_nm structure injection_type illumination_side ligand blend_order blend_ratio area_cm2 source provenance',
- Measurements:'sample_id bias_V wavelength_nm temperature_K optical_power_W eqe_percent light_current_A dark_current_A primary_current_A light_J_A_cm2 dark_J_A_cm2 primary_J_A_cm2 uncertainty source provenance slide panel measurement_id split',
+ Measurements:'sample_id bias_V wavelength_nm temperature_K optical_power_W eqe_percent light_current_A dark_current_A net_current_A primary_current_A light_J_A_cm2 dark_J_A_cm2 net_J_A_cm2 primary_J_A_cm2 selection_gain uncertainty source provenance slide panel measurement_id split',
  Field:'sample_id bias_V x_nm field_V_per_m active_layer_voltage_V field_model source provenance',
  Generation:'sample_id bias_V wavelength_nm x_nm relative_free_pair_generation generation_model source provenance',
  Ionization:'material_id carrier A_per_m Ecrit_V_per_m exponent threshold_eV coefficient_definition temperature_K field_min_V_per_m field_max_V_per_m source provenance',

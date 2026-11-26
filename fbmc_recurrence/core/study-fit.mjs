@@ -22,7 +22,7 @@ export function fitSelectiveGain(rows,cases,tables,settings){
   if(e.injection_type!=='electron'||h?.injection_type!=='hole'||e.M_selection<1||h.M_selection<1||
     !Number.isFinite(e.M_selection)||!Number.isFinite(h.M_selection)||!(e.uncertainty>0)||!(h.uncertainty>0)||
     !['calibration','holdout'].includes(e.split)||e.split!==h.split||e.selection_basis!=='specified_primary'||h.selection_basis!=='specified_primary'||
-    e.dark_source!=='input'||h.dark_source!=='input')return [];
+    !['input','pre_subtracted'].includes(e.dark_source)||!['input','pre_subtracted'].includes(h.dark_source))return [];
   const ce=byCase.get(conditionKey(e.sample_id,e.bias_V,e.wavelength_nm)),ch=byCase.get(conditionKey(h.sample_id,h.bias_V,h.wavelength_nm));
   return [{e,h,pe:fieldProfile(ce.fields,e.thickness_nm,e.bias_V).profile,ph:fieldProfile(ch.fields,h.thickness_nm,h.bias_V).profile}];
  });

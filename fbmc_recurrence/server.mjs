@@ -1,12 +1,13 @@
 import {studyPreset} from './core/study-presets.mjs';
 import {sectionPresets} from './core/study-input-contract.mjs';
-import {loadWorkbook,loadEqeDeck,makeWorkbook,uploadBytes} from './study-files.mjs';
+import {loadWorkbook,loadEqeDeck,loadStudyProjectWorkbook,makeWorkbook,uploadBytes} from './study-files.mjs';
 import {assistantUploadBytes,createInputAssistant} from './study-input-assistant.mjs';
 import {responseExamples} from './web/response-presets.mjs';
 import {spadExamples} from './web/spad-presets.mjs';
 import {fullbandExamples,firstIonizationExamples,bulkTransportExamples,bulkSweepExamples} from './web/fullband-presets.mjs';import http from 'node:http';import {readFile} from 'node:fs/promises';import {capabilities} from './service.mjs';import {submitJob,waitJob,cancelJob,getJob} from './jobs.mjs';import {branchingExamples} from './web/branching-presets.mjs';import {parseUniqueJson} from './web/structured-inputs.mjs';
 const assets=new Map([['/','web/study.html'],['/study.mjs','web/study.mjs'],['/study-chart.mjs','web/study-chart.mjs'],['/study-tables.mjs','core/study-tables.mjs'],['/study.css','web/study.css'],['/study-guide','STUDY_GUIDE.md'],['/research-tools','web/index.html'],['/app.mjs','web/app.mjs'],['/style.css','web/style.css'],['/structured-inputs.mjs','web/structured-inputs.mjs'],['/input-errors.mjs','web/input-errors.mjs'],['/fullband-guide','FULLBAND_GUIDE.md'],['/completion-status','research/COMPLETION_RESULTS.md'],['/spad-guide','research/SPAD_VALIDATION.md'],['/spad-comparison.png','research/spad-comparison.png'],['/gamma-fig7-comparison.png','research/gamma-fig7-comparison.png'],['/gamma-fig8b-comparison.png','research/gamma-fig8b-comparison.png'],['/continued-transport.png','research/fig8-continuation/comparison.png'],['/guide','GUIDE.md'],['/test-guide','TEST_GUIDE.md']]);
 assets.set('/study-display.mjs','web/study-display.mjs');
+assets.set('/study-help.mjs','web/study-help.mjs');
 assets.set('/study-walkthrough.mjs','web/study-walkthrough.mjs');
 assets.set('/study-assistant.mjs','web/study-assistant.mjs');
 assets.set('/study-input-draft.mjs','core/study-input-draft.mjs');
@@ -72,7 +73,12 @@ const server=http.createServer(async(req,res)=>{
     const chunks=[];let size=0;
     for await(const chunk of req){size+=chunk.length;if(size>uploadBytes[format])return json(413,{error:'입력 파일이 용량 한도를 넘었습니다.'});chunks.push(chunk);}
     const data=Buffer.concat(chunks);
-    return json(200,format==='pptx'?loadEqeDeck(data,u.searchParams.get('name')??'데이터 set.pptx'):loadWorkbook(data));
+    const filename=u.searchParams.get('name')??(format==='pptx'?'데이터 set.pptx':'연구 데이터.xlsx');
+    if(u.searchParams.get('project')==='1'){
+     if(format==='xlsx')return json(200,loadStudyProjectWorkbook(data,filename));
+     return json(200,{tables:loadEqeDeck(data,filename),source:filename});
+    }
+    return json(200,format==='pptx'?loadEqeDeck(data,filename):loadWorkbook(data));
    }
    if(u.pathname==='/api/study/export'){
     const chunks=[];let size=0;

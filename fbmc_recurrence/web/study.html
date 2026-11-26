@@ -14,15 +14,26 @@
   <nav id="sections" aria-label="시뮬레이션 선택"></nav>
   <div id="workspace">
     <section class="panel" aria-labelledby="input-heading">
-      <div class="section-title"><h2 id="input-heading">연구 데이터</h2><button id="save-input" type="button" class="quiet">입력 저장 ↓</button></div>
+      <div class="section-title wrap"><h2 id="input-heading">연구 데이터</h2><div class="actions"><button id="open-project" type="button" class="quiet">연결 연구 열기</button><button id="save-input-xlsx" type="button" class="quiet">현재 입력 Excel ↓</button><button id="save-input" type="button" class="quiet">입력 저장 ↓</button></div></div>
       <div class="import-bar">
         <label>예제와 빈 입력<select id="preset"></select></label>
         <label>내 데이터 파일<input id="file" type="file" accept=".xlsx,.csv,.tsv,.pptx,.json"></label>
         <a class="download-link" href="/api/study/template">빈 Excel 양식 ↓</a>
       </div>
       <p id="input-status" class="message" role="status"></p>
+      <section id="project-controls" class="project-controls" aria-label="연결 연구 조건" hidden>
+        <div class="section-title wrap"><h3 id="project-title">연결 연구</h3><span id="project-source" class="muted"></span></div>
+        <div class="parameter-grid">
+          <label>무증배 기준 전압 [V]<input id="project-reference" type="number" step="any"></label>
+          <label>가정 항복전압<select id="project-breakdown"><option value="">실측 범위만</option><option value="-30">−30 V 외삽</option><option value="-40">−40 V 외삽</option></select></label>
+          <label class="check"><input id="project-primary" type="checkbox">기준 순광전류를 일차전류로 가정</label>
+          <label class="check"><input id="project-field" type="checkbox">누락 전계는 |V|/W 가정</label>
+          <label class="check"><input id="project-generation" type="checkbox">누락 생성분포는 균일 가정</label>
+        </div>
+      </section>
+      <div id="stage-summary" class="stage-summary"></div>
       <details id="input-assistant" class="input-assistant">
-        <summary>대화로 입력 채우기 <span class="assistant-tag">프로토타입</span></summary>
+        <summary>대화로 입력 채우기</summary>
         <div class="assistant-layout">
           <div class="assistant-conversation">
             <div id="assistant-log" class="assistant-log" role="log" aria-label="입력 도우미 대화"></div>
@@ -77,6 +88,7 @@
     <section id="results" class="panel" aria-labelledby="results-heading" hidden>
       <div class="section-title wrap"><h2 id="results-heading">결과</h2><div class="actions"><button id="export-xlsx">Excel ↓</button><button id="export-json">실행 JSON ↓</button></div></div>
       <div id="highlights" class="highlights"></div>
+      <div id="output-summary" class="output-summary"></div>
       <div id="coefficient-transfer" class="view-controls" hidden><label>이어 쓸 국소 계수<select id="transfer-group"></select></label><button id="transfer-coefficients">계수 표로 보내기</button></div>
       <div class="view-controls">
         <label>그래프<select id="chart-selector"></select></label>
