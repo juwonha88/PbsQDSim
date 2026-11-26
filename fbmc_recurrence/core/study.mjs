@@ -7,6 +7,8 @@ import {columns,isNumericColumn} from './study-tables.mjs';
 import {conditionKey,groups,inversePair,measurements,measuredNoise,sampleMap} from './study-measurements.mjs';
 import {checkCoefficientApplicability,coefficientModel,coefficientRow,evaluateRates,fieldProfile,generationProfile,interpolate} from './study-fields.mjs';
 import {studyFirstIonization,ganPart2GainReference,part2Source,part2SourceHash} from './study-first-ionization.mjs';
+import {indexRecurrenceReference,noiseGainLink,recurrenceContext} from './study-noise-link.mjs';
+import {mqwNoiseComparison,mqwNoiseReference} from './study-noise-reference.mjs';
 
 const finite=Number.isFinite;
 const sourceFields=['source','provenance'];
@@ -102,7 +104,7 @@ function mcGain(p,settings,gridPoints){
  return runNonlocalMc({...p,model:'nonlocal',gridPoints,mc:{trials:integer(settings.trials??10000,'MC 시행',2,20000),
   seed:integer(settings.seed??20261124,'시드',0,4294967295),maxEvents:1000,maxParticles:1000,maxTotalParticles:300000}});
 }
-function simulate(cases,tables,settings,kind){
+function simulate(cases,tables,settings,kind,reference=new Map()){
  const gains=[],spatial=[],diagnostics=[],iterations=[],paths=[],distributions=[];
  const targets=cases.filter(c=>!settings.sampleId||c.sample.sample_id===settings.sampleId);
  if(targets.filter(c=>c.fields.length).length>32)throw Error('한 실행의 전계 조건은 32개입니다. 시료를 선택해서 실행하세요.');
@@ -128,7 +130,7 @@ function simulate(cases,tables,settings,kind){
    const F=mc?r.statistics?.F:r.moments?.F;
    const fieldDrop=p.fieldProfile.slice(1).reduce((sum,b,i)=>sum+(b.x-p.fieldProfile[i].x)*(b.field+p.fieldProfile[i].field)/2,0);
    const uniform=p.fieldProfile.every(f=>f.field===p.fieldProfile[0].field);
-   gains.push({...id,field_drop_V:fieldDrop,field_model:fieldModel,injection_kind:p.injection.kind,
+   const gain={...id,field_drop_V:fieldDrop,field_model:fieldModel,injection_kind:p.injection.kind,
     ...(mc?{mc_completed_trials:r.diagnostics.completedTrials,mc_truncated_trials:r.diagnostics.truncatedTrials,
      mc_sum_gain:r.gainDistribution?.reduce((sum,row)=>sum+row.gain*row.count,0)??null}
      :{generation_weight_integral:r.probe?.weightIntegral??null,generation_weighted_gain_integral:r.probe?.weightedIntegral??null,
@@ -137,6 +139,7 @@ function simulate(cases,tables,settings,kind){
     ...(kind==='part2'?{Me:r.probe?.Me??null,Mh:r.probe?.Mh??null,
      M_device:p.injection.kind==='generation'?M??null:null}:{}),
     Fsim:F??null,Fsim_SE:r.statistics?.FApproxStandardError??null,second_moment:r.statistics?.secondMoment??r.moments?.secondMoment??null,
+    generation_weighted_second_integral:r.moments?.weightedIntegral??null,
     coefficient_provenance:[...new Set([...models.electron.rows,...models.hole.rows].map(r=>r.provenance??'unspecified'))].join(' + '),
     first_II_e:first?.electron?.eventProbability??null,first_II_h:first?.hole?.eventProbability??null,
     first_exit_e:first?.electron?.exitSurvival??null,first_exit_h:first?.hole?.exitSurvival??null,
@@ -146,8 +149,11 @@ function simulate(cases,tables,settings,kind){
      MC_same_case_status:pairedMC.status,MC_same_case_censored:pairedMC.diagnostics.truncatedTrials,
      MC_same_case_trials:pairedMC.diagnostics.trials,MC_same_case_completed:pairedMC.diagnostics.completedTrials,
      MC_same_case_seed:pairedMC.diagnostics.seed,
-     MC_minus_recurrence:pairedMC.statistics&&finite(M)?pairedMC.statistics.M-M:null}:{})});
-   if(pairedError){gains.at(-1).MC_same_case_status='missing_or_invalid_input';gains.at(-1).MC_same_case_reason=pairedError;}
+     MC_minus_recurrence:pairedMC.statistics&&finite(M)?pairedMC.statistics.M-M:null}:{})};
+   if(kind==='recurrence'||kind==='noise')Object.assign(gain,recurrenceContext(c,p,models,fieldModel,settings));
+   if(kind==='noise')Object.assign(gain,noiseGainLink(gain,gain.second_moment,reference));
+   if(pairedError){gain.MC_same_case_status='missing_or_invalid_input';gain.MC_same_case_reason=pairedError;}
+   gains.push(gain);
    const gen=(p.generationProfile??[]).map(q=>({x:q.x,y:q.weight}));
    const field=p.fieldProfile.map(q=>({x:q.x,y:q.field}));
    const positions=new Set((r.profile??[]).map(q=>q.x));
@@ -157,7 +163,8 @@ function simulate(cases,tables,settings,kind){
     const E=interpolate(field,x);
     const row=depth.get(x);
     spatial.push({...id,x_nm:x*1e9,...coefficientRow(models,E),relative_free_pair_generation:interpolate(gen,x),
-     Mpair:row?.Mpair??null,z:row?.z??null,y:row?.y??null,second_moment_pair:row?.secondMomentPair??null,Fpair:row?.Fpair??null});
+     Mpair:row?.Mpair??null,z:row?.z??null,y:row?.y??null,second_moment_pair:row?.secondMomentPair??null,Fpair:row?.Fpair??null,
+     second_moment_electron:row?.secondMomentElectron??null,second_moment_hole:row?.secondMomentHole??null});
    }
    for(const row of r.iterations??[])iterations.push({...id,...row});
    for(const [carrier,path] of Object.entries(first??{}))if(path?.samples){
@@ -323,7 +330,8 @@ export function runStudy(request){
     traces.law,traces.recursion,'경계 주입 증배는 Mₑ=(z(0)+1)/2, Mₕ=(y(W)+1)/2입니다.');
   }
  }else if(section<=4){
-  const sim=simulate(cases,tables,settings,section===2?'mc':section===3?'recurrence':'noise');
+  const sim=simulate(cases,tables,settings,section===2?'mc':section===3?'recurrence':'noise',
+   section===4?indexRecurrenceReference(request.recurrenceReference):undefined);
   sheets={...sheets,Gains:compare(measured,sim.gains,settings),Coefficients:sim.spatial.map(r=>({sample_id:r.sample_id,bias_V:r.bias_V,wavelength_nm:r.wavelength_nm,x_nm:r.x_nm,field_V_per_m:r.field_V_per_m,alpha_per_m:r.alpha_per_m,beta_per_m:r.beta_per_m,k:r.k,electron_definition:r.electron_definition,hole_definition:r.hole_definition})),
    Spatial:sim.spatial,Diagnostics:sim.diagnostics,Iterations:sim.iterations,FirstEvent:sim.paths,GainDistribution:sim.distributions};
   trace.push(traces.law,section===2?traces.mc:traces.recursion);
@@ -342,16 +350,33 @@ export function runStudy(request){
    const permitted=new Set(measured.map(r=>r.measurement_id).filter(Boolean));
    const spectra=settings.sampleId?(tables.Noise??[]).filter(r=>permitted.has(r.measurement_id)):(tables.Noise??[]);
    const noise=measuredNoise(measured,spectra,settings,tables.Response??[]);
-   sheets.NoisePSD=noise.curves;sheets.NoiseMeasured=noise.points;
-   sheets.NoiseVsGain=[...sim.gains.map(r=>({...r,M:r.Msim,F:r.Fsim,series:'증배 모델 · '+r.sample_id})),
-     ...noise.points.map(r=>({...r,M:r.Mexp,F:r.Fexp,error:r.Fexp_SE,series:'실측 · '+r.sample_id}))];
+   sheets.NoisePSD=noise.curves;sheets.NoiseMeasured=noise.points;sheets.NoiseBandAverages=noise.bands;
+   const measuredCount=noise.points.filter(row=>finite(row.Fexp)).length;
+   if(!measuredCount){
+    const reasons=[];
+    if(!spectra.length)reasons.push('시료·전압·파장과 연결할 주파수별 광·암 ASD 자료를 Noise에 넣으세요.');
+    if(!measured.some(row=>row.measurement_id&&finite(row.Iph_A)&&finite(row.Mexp)))
+     reasons.push('Measurements에 같은 측정 ID의 광·암·일차 전류를 입력하세요. 전류밀도라면 시료 면적도 필요합니다.');
+    if(!(finite(settings.noiseMinHz)&&finite(settings.noiseMaxHz)&&settings.noiseMinHz>=0&&settings.noiseMaxHz>settings.noiseMinHz))
+     reasons.push('PSD가 유효한 주파수 평균 하한과 상한을 지정하세요.');
+    sheets.Diagnostics.push({status:'missing_measured_noise',reason:reasons.join(' ')||'반복별 광·암 PSD의 대역 포함 여부와 차감값을 확인하세요.'});
+   }
+   sheets.NoiseVsGain=[...sim.gains.map(r=>({...r,M:r.Msim,F:r.Fsim,series:'증배 모델 · '+r.sample_id,curve_kind:'model'})),
+     ...noise.points.map(r=>({...r,M:r.Mexp,F:r.Fexp,error:r.Fexp_SE,series:'실측 · '+r.sample_id,curve_kind:'measured'}))];
    const referenceSource='McIntyre 국소 순수 전자 주입식 · Tao et al. 2024 Fig. 7, DOI 10.1021/acsphotonics.4c01343';
    if(settings.noiseLocalReference===true){
-    const maxM=Math.max(20,...sheets.NoiseVsGain.map(r=>r.M).filter(finite));
+    const maxM=settings.noiseMqwReference===true?15:Math.max(20,...sheets.NoiseVsGain.map(r=>r.M).filter(finite));
     const M=Array.from({length:101},(_,i)=>Math.exp((i/100)*Math.log(maxM)));
-    for(const k of [0,.05,.1,.2,.5,1])for(const gain of M)sheets.NoiseVsGain.push({
-     M:gain,F:k*gain+(1-k)*(2-1/gain),k,series:'국소 참조 · k='+k,source:referenceSource,provenance:'literature_equation'
-    });
+    for(const k of [0,.05,.1,.2,.5,1])for(const gain of M){
+     const F=k*gain+(1-k)*(2-1/gain);
+     if(settings.noiseMqwReference===true&&F>6)continue;
+     sheets.NoiseVsGain.push({M:gain,F,k,series:'국소 참조 · k='+k,source:referenceSource,provenance:'literature_equation',curve_kind:'local_reference'});
+    }
+   }
+   if(settings.noiseMqwReference===true){
+    sheets.NoiseVsGain.push(...mqwNoiseReference());
+    sheets.NoisePaperComparison=mqwNoiseComparison(sim.gains);
+    sheets.Diagnostics.push({status:'conditional_figure_comparison',reason:'QW40 455 nm 전자 주입 모델과 원문 판독점을 비교합니다. 780 nm 혼합 주입·벌크 비교점은 원문 판독이며 독립 계산에는 해당 시료의 전계·생성·계수 조건이 필요합니다.'});
    }
    sheets.NoiseKComparison=noise.points.filter(r=>samples.get(r.sample_id)?.injection_type==='electron').map(r=>{
     const b=sim.gains.find(x=>gkey(x)===gkey(r)),M=r.Mexp;
@@ -369,16 +394,18 @@ export function runStudy(request){
    sheets.Mechanisms=(tables.Alternative??[]).filter(a=>!settings.sampleId||a.sample_id===settings.sampleId).map(a=>{
     const r=obs.get(JSON.stringify([gkey(a),a.temperature_K??null,a.optical_power_W??null]));
     const b=sim.gains.find(x=>gkey(x)===gkey(a));
-    return {...a,Mexp:r?.Mexp??null,Msim:b?.Msim??null,
+    const compatible=(a.temperature_K??null)===(settings.matchTemperatureK??null)&&(a.optical_power_W??null)===(settings.matchOpticalPowerW??null);
+    return {...a,Mexp:r?.Mexp??null,Msim:compatible?b?.Msim??null:null,
      alternative_residual:finite(r?.Mexp)&&finite(a.prediction)?a.prediction-r.Mexp:null,
-     ionization_residual:finite(r?.Mexp)&&finite(b?.Msim)?b.Msim-r.Mexp:null,
-     status:r?'사용자 제공 비교 모델':'일치하는 실측 조건 없음'};
+     ionization_residual:compatible&&finite(r?.Mexp)&&finite(b?.Msim)?b.Msim-r.Mexp:null,
+     status:!r?'일치하는 실측 조건 없음':compatible?'사용자 제공 비교 모델':'충격이온화 모델의 온도 또는 광파워가 다릅니다.'};
    });
    sheets.DarkJV=tables.DarkJV??[];
    trace.push(traces.noise,traces.psd,'대체 모델의 gain은 사용자가 제공한 독립 예측이며, calibration/holdout과 잔차를 각각 기록합니다.');
-   charts.unshift(chart('NoiseVsGain','초과잡음 대 증배','M',['F'],['series','wavelength_nm'],{error:'error',pointsOnlyGroupPrefix:'실측'}),
+   charts.unshift(chart('NoiseVsGain','초과잡음 대 증배','M',['F'],['series','wavelength_nm','temperature_K','optical_power_W'],{error:'error'}),
     chart('NoisePSD','광·암 잡음 전력과 차이','frequency_Hz',['Slight_A2_Hz','Sdark_A2_Hz','delta_A2_Hz'],['measurement_id','repeat'],{logX:true,band:[settings.noiseMinHz,settings.noiseMaxHz]}));
    charts.push(chart('NoiseKComparison','잡음 유효 k와 계수비','bias_V',['k_noise','k_coefficients'],series));
+   if(sheets.NoisePaperComparison)charts.push(chart('NoisePaperComparison','Fig. 7 · 같은 M에서 F 잔차','M',['F_residual'],['sample_id'],{points:true}));
    charts.push(chart('Mechanisms','충격이온화와 대체 모델','bias_V',['Mexp','Msim','prediction'],['sample_id','model','split']),
     chart('Mechanisms','모델 잔차','bias_V',['ionization_residual','alternative_residual'],['sample_id','model','split']));
   }

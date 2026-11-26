@@ -1,12 +1,12 @@
-import {formatValue,generalLabel} from './study-display.mjs';
-import {formulaHelp,hasScientificValue,helpButton,helpTarget,isPowerOfTen,scientificValueHelp} from './study-help.mjs';
+import {fieldLabel,formatValue,generalLabel} from './study-display.mjs';
+import {fieldHelp,formulaHelp,hasScientificValue,helpButton,helpTarget,isPowerOfTen,scientificValueHelp,tableHelp} from './study-help.mjs';
 
 const finite=Number.isFinite;
 const node=(tag,...children)=>({tag,children});
 const mi=v=>node('mi',v);
 const mo=v=>node('mo',v);
 const mn=v=>node('mn',String(v));
-const sub=(base,index)=>node('msub',mi(base),mi(index));
+const sub=(base,index)=>node('msub',mi(base),typeof index==='number'?mn(index):mi(index));
 const pow=(base,exponent)=>node('msup',base,exponent);
 const group=(...parts)=>node('mrow',...parts);
 const frac=(a,b)=>node('mfrac',a,b);
@@ -21,6 +21,7 @@ const result=(expression,value)=>assign(expression,num(value));
 const paren=(...args)=>group(mo('('),...args,mo(')'));
 const minus=(a,b)=>group(a,mo('−'),b);
 const mul=(...args)=>group(...args.flatMap((arg,i)=>i?[mo('×'),arg]:[arg]));
+const add=(...args)=>group(...args.flatMap((arg,i)=>i?[mo('+'),arg]:[arg]));
 const abs=a=>group(mo('|'),a,mo('|'));
 const ratio=(a,b)=>frac(num(a),num(b));
 const integral=(...args)=>group(mo('∫'),...args,mi('dx'));
@@ -36,7 +37,9 @@ export function rowLabel(name,r){
  const id=[r.sample_id??(r.material_id?generalLabel(r.material_id):null),r.hole_sample_id,carrierLabel(r),
   tagNumber(r.bias_V,'V'),tagNumber(r.wavelength_nm,'nm'), tagNumber(r.temperature_K,'K'),
   tagNumber(r.optical_power_W,'W'),tagNumber(r.energy_eV,'eV'),tagNumber(r.field_V_per_m,'V/m'),
-  tagNumber(r.x_nm,'nm'),name==='FitRecurrence'?r.step+'회':null,r.sample_id&&r.measurement_id?r.measurement_id:null];
+  tagNumber(r.x_nm,'nm'),name==='FitRecurrence'?r.step+'회':null,r.sample_id&&r.measurement_id?r.measurement_id:null,
+  name==='NoiseVsGain'?r.series:null,tagNumber(r.frequency_Hz,'Hz'),name==='NoiseBandAverages'?r.repeat+'회차':null];
+ if(['NoiseVsGain','NoisePaperComparison'].includes(name)&&finite(r.M))id.push('M '+formatValue(r.M));
  if(isReference(name,r))id.push('참조값',r.carrier?null:generalLabel(r.series??''));
  return id.filter(Boolean).join(' · ')||'조건 미지정';
 }
@@ -95,6 +98,9 @@ function gainSteps(resultSet,r){
   assign(mi('E'),frac(abs(sub('V','active')),mi('W'))),
   result(ratio(Math.abs(r.field_drop_V),r.thickness_nm*1e-9),r.field_V_per_m),r.field_V_per_m,'V/m'));
  if(finite(r.field_V_per_m))steps.push(...rateSteps(resultSet,'Gains',r));
+ if(all(r.alpha_per_m,r.beta_per_m,r.k)&&r.alpha_per_m>0)steps.push(step('정공과 전자 이온화 계수의 비',
+  '같은 전계에서 구한 거리당 계수 β를 α로 나눕니다.',assign(mi('k'),frac(mi('β'),mi('α'))),
+  result(ratio(r.beta_per_m,r.alpha_per_m),r.k),r.k));
  if(finite(r.mc_sum_gain)){
   const sample=(resultSet.tables.GainDistribution??[]).find(row=>condition(row,r));
   const example=sample?' 예를 들어 증배 '+sample.gain+'인 시행이 '+sample.count+'회 있어 합계에 '+sample.gain*sample.count+'를 더했습니다.':'';
@@ -123,9 +129,24 @@ function gainSteps(resultSet,r){
     assign(sub('M','sim'),frac(group(mi(electron?'z':'y'),mo('+'),mn(1)),mn(2))),
     result(frac(group(num(val),mo('+'),mn(1)),mn(2)),r.Msim),r.Msim));
   }
+  if(p&&all(r.second_moment,p.second_moment_electron,p.second_moment_hole)){
+   const e=r.injection_kind==='electron',h=r.injection_kind==='hole';
+   const square=(qe,qh,z,y)=>frac(e?add(qe,mul(mn(2),z),mn(1)):h?add(qh,mul(mn(2),y),mn(1)):
+    add(qe,qh,mul(mn(2),z,y)),mn(4));
+   const local=e||h?r.second_moment:p.second_moment_pair;
+   if(all(local,p.z,p.y))steps.push(step('자손 수의 제곱평균 구하기',
+    tagNumber(p.x_nm,'nm')+'에서 같은 첫 충돌 확률을 재사용해 전자와 정공 자손 수의 제곱평균 qₑ, qₕ를 구합니다. '+
+    (e||h?'경계 주입이므로 반대편 종의 기여는 초기 1개입니다.':'내부 생성이면 두 종의 곱 항도 더해 전하쌍 하나로 환산합니다.'),
+    assign(sub('Q',e?'e':h?'h':'pair'),square(sub('q','e'),sub('q','h'),mi('z'),mi('y'))),
+    result(square(num(p.second_moment_electron),num(p.second_moment_hole),num(p.z),num(p.y)),local),local));
+  }
  }
+ if(all(r.generation_weighted_second_integral,r.generation_weight_integral,r.second_moment))steps.push(step('깊이별 제곱평균을 생성량으로 가중하기',
+  '같은 깊이의 자유쌍 생성량을 가중치로 사용합니다. 각 깊이의 F를 평균하면 이 값과 달라집니다.',
+  assign(sub('Q','sim'),frac(integral(mi('G'),sub('Q','pair')),integral(mi('G')))),
+  result(ratio(r.generation_weighted_second_integral,r.generation_weight_integral),r.second_moment),r.second_moment));
  if(all(r.Fsim,r.second_moment))steps.push(step('증배의 흔들림을 초과잡음으로 바꾸기',
-  '증배를 제곱한 뒤 나온 평균과 평균 증배의 제곱을 비교합니다. 균일하게 증배하면 F는 1입니다.',
+  '증배의 제곱평균을 평균 증배의 제곱으로 나눕니다. '+[r.M_origin,r.M_origin_reason].filter(Boolean).join(' · '),
   assign(mi('F'),frac(group(mo('⟨'),pow(mi('m'),mn(2)),mo('⟩')),pow(mi('M'),mn(2)))),
   result(frac(num(r.second_moment),pow(num(r.Msim),mn(2))),r.Fsim),r.Fsim));
  if(all(r.Mexp,r.difference))steps.push(step('모델과 측정의 차이 확인하기',
@@ -136,18 +157,57 @@ function gainSteps(resultSet,r){
 
 function noiseSteps(resultSet,r){
  const steps=[],p=resultSet.tables.NoisePSD?.find(p=>p.measurement_id===r.measurement_id&&p.used&&all(p.light_A_sqrt_Hz,p.dark_A_sqrt_Hz,p.delta_A2_Hz));
+ const current=resultSet.tables.Measurements?.find(p=>p.measurement_id&&p.measurement_id===r.measurement_id);
+ if(current)steps.push(...currentSteps(current).filter(item=>item.title!=='기준 EQE로 나누기'));
  if(p)steps.push(step('한 주파수에서 광−암 잡음 빼기',
   tagNumber(p.frequency_Hz,'Hz')+'의 진폭밀도 ASD를 각각 제곱해 전력밀도 PSD를 얻었습니다.',
   assign(group(mi('Δ'),mi('S')),minus(pow(sub('ASD','light'),mn(2)),pow(sub('ASD','dark'),mn(2)))),
   result(minus(pow(num(p.light_A_sqrt_Hz),mn(2)),pow(num(p.dark_A_sqrt_Hz),mn(2))),p.delta_A2_Hz),p.delta_A2_Hz,'A²/Hz'));
+ const band=resultSet.tables.NoiseBandAverages?.find(b=>b.measurement_id===r.measurement_id);
+ if(band)steps.push(...noiseBandSteps(band));
  if(finite(r.mean_delta_A2_Hz))steps.push(step('선택한 주파수 대역에서 평균 내기',
   [tagNumber(r.band_min_Hz,'Hz'),tagNumber(r.band_max_Hz,'Hz')].join(' → ')+'에서 사다리꼴 적분으로 평균을 구했습니다. 사용한 반복은 '+r.n_repeats+'개입니다.',
-  assign(sub('ΔS','avg'),frac(group(mo('∫'),mi('ΔS'),mi('df')),minus(sub('f','high'),sub('f','low')))),
-  null,r.mean_delta_A2_Hz,'A²/Hz'));
+  assign(sub('ΔS','avg'),frac(group(mo('Σ'),sub('ΔS','avg,r')),sub('N','r'))),
+  result(ratio(r.mean_delta_A2_Hz*r.n_repeats,r.n_repeats),r.mean_delta_A2_Hz),r.mean_delta_A2_Hz,'A²/Hz'));
  if(finite(r.Fexp))steps.push(step('샷 잡음으로 나누기','순광전류 '+tagNumber(r.Iph_A,'A')+'와 실측 증배 '+formatValue(r.Mexp)+'로 계산한 샷 잡음이 분모입니다.',
   assign(sub('F','exp'),frac(sub('ΔS','avg'),mul(mn(2),mi('q'),abs(sub('I','ph')),sub('M','exp')))),
   result(ratio(r.mean_delta_A2_Hz,r.shot_noise_denominator_A2_Hz),r.Fexp),r.Fexp));
  return steps;
+}
+
+function noiseBandSteps(r){
+ const {noise_left_frequency_Hz:x0,noise_right_frequency_Hz:x1,noise_left_delta_A2_Hz:y0,noise_right_delta_A2_Hz:y1}=r;
+ const area=(a,b,c,d)=>mul(paren(minus(b,a)),frac(add(c,d),mn(2)));
+ return [step('첫 주파수 구간의 사다리꼴 적분',
+  '반복 '+r.repeat+'의 첫 구간입니다. 대역 끝이 실측 주파수 사이에 있으면 인접 PSD 차를 선형 보간합니다.',
+  assign(sub('A','i'),area(sub('f','i'),sub('f','i+1'),sub('ΔS','i'),sub('ΔS','i+1'))),
+  result(area(num(x0),num(x1),num(y0),num(y1)),(x1-x0)*(y0+y1)/2),(x1-x0)*(y0+y1)/2,'A²'),
+ step('한 반복의 대역 평균',r.noise_band_steps+'개 사다리꼴의 면적 합을 주파수 대역폭으로 나눕니다.',
+  assign(sub('ΔS','avg,r'),frac(group(mo('Σ'),sub('A','i')),minus(sub('f','high'),sub('f','low')))),
+  result(ratio(r.noise_band_integral_A2,r.band_max_Hz-r.band_min_Hz),r.mean_delta_A2_Hz),r.mean_delta_A2_Hz,'A²/Hz')];
+}
+
+function profileSubstitution(resultSet,r,kind){
+ const input=(resultSet.computedInput??resultSet.input).tables;
+ const isField=kind==='field',valueKey=isField?'field_V_per_m':'relative_free_pair_generation';
+ const rows=(isField?[...(input.Field??[]),...(input.DeviceField??[])]:input.Generation??[])
+  .filter(row=>isField?row.sample_id===r.sample_id&&row.bias_V===r.bias_V:condition(row,r));
+ if(!rows.length)return {};
+ const value=r[valueKey],variable=mi(isField?'E':'G');
+ if(rows.length===1&&rows[0].x_nm==null){
+  if(!isField)return {equation:assign(variable,mn(1)),substitution:result(mn(1),value)};
+  const {field_model,active_layer_voltage_V}=rows[0],voltage=field_model==='terminal_voltage_assumption'?r.bias_V:active_layer_voltage_V;
+  if(all(voltage,r.thickness_nm))return {equation:assign(variable,frac(abs(sub('V','active')),mi('W'))),
+   substitution:result(ratio(Math.abs(voltage),r.thickness_nm*1e-9),value)};
+ }
+ const points=rows.filter(row=>all(row.x_nm,row[valueKey])).sort((a,b)=>a.x_nm-b.x_nm);
+ const exact=points.find(row=>Math.abs(row.x_nm-r.x_nm)<1e-9);
+ if(exact)return {equation:assign(variable,sub(isField?'E':'G','입력')),substitution:result(num(exact[valueKey]),value)};
+ const lo=points.findLast(row=>row.x_nm<=r.x_nm),hi=points.find(row=>row.x_nm>=r.x_nm);
+ if(!lo||!hi)return {};
+ const linear=(u,v,t)=>add(u,mul(paren(minus(v,u)),t));
+ return {equation:assign(variable,linear(sub(isField?'E':'G','0'),sub(isField?'E':'G','1'),frac(minus(mi('x'),sub('x','0')),minus(sub('x','1'),sub('x','0'))))),
+  substitution:result(linear(num(lo[valueKey]),num(hi[valueKey]),ratio(r.x_nm-lo.x_nm,hi.x_nm-lo.x_nm)),value)};
 }
 
 function rateSteps(resultSet,name,r){
@@ -199,18 +259,41 @@ function rateSteps(resultSet,name,r){
  return out;
 }
 
-function graphSteps(resultSet,name,r){
+function graphSteps(resultSet,name,r,series){
  if(name==='NoiseVsGain'&&r.provenance==='literature_equation'&&all(r.M,r.F,r.k)){
   const law=(m,k)=>group(mul(k,m),mo('+'),mul(paren(minus(mn(1),k)),paren(minus(mn(2),frac(mn(1),m)))));
   return [step('순수 전자 주입 국소 참조선',r.source,
    assign(mi('F'),law(mi('M'),mi('k'))),result(law(num(r.M),num(r.k)),r.F),r.F)];
  }
+ if(name==='NoiseVsGain'&&r.provenance==='figure_digitized')return [step('원문 Fig. 7의 좌표를 읽기',
+  (r.curve_kind==='paper_measured'?'논문의 실측 마커 중심입니다.':'논문의 검은 RPL 모델 선에서 판독한 점입니다.')+' '+r.source,
+  assign(mi('M'),add(mn(1),mul(frac(minus(mi('x'),mn(84)),mn(474)),mn(14)))),
+  result(add(mn(1),mul(ratio(r.paper_x_px-84,474),mn(14))),r.M),r.M),
+ step('세로 좌표를 초과잡음 F로 환산하기','그림의 세로 픽셀 좌표는 아래로 증가합니다.',
+  assign(mi('F'),add(mn(1),mul(frac(minus(mn(485),mi('y')),mn(473)),mn(5)))),
+  result(add(mn(1),mul(ratio(485-r.paper_y_px,473),mn(5))),r.F),r.F)];
+ if(name==='NoisePaperComparison'){
+  if(!all(r.reference_F,r.reference_lower_M,r.reference_upper_M,r.F_residual))return [];
+  const fLo=sub('F',1),fHi=sub('F',2),mLo=sub('M',1),mHi=sub('M',2);
+  const interpolation=(a,b,c,d,m)=>add(a,mul(paren(minus(b,a)),frac(minus(m,c),minus(d,c))));
+  return [step('같은 평균 증배에서 원문 RPL선 읽기','원문 검은 선을 판독한 인접 두 점 사이에서 F를 보간합니다.',
+   assign(sub('F','ref'),r.reference_lower_M===r.reference_upper_M?fLo:interpolation(fLo,fHi,mLo,mHi,mi('M'))),
+   result(r.reference_lower_M===r.reference_upper_M?num(r.reference_lower_F):
+    interpolation(num(r.reference_lower_F),num(r.reference_upper_F),num(r.reference_lower_M),num(r.reference_upper_M),num(r.M)),r.reference_F),r.reference_F),
+  step('같은 M에서 계산 F와 원문 F 비교하기',r.status+' · 그림 판독 허용폭 ±'+formatValue(r.reference_reading_tolerance),
+   assign(mi('ΔF'),minus(sub('F','sim'),sub('F','ref'))),result(minus(num(r.F),num(r.reference_F)),r.F_residual),r.F_residual)];
+ }
+ if(name==='NoiseBandAverages')return noiseBandSteps(r);
  if(name==='NoiseKComparison'){
   const steps=noiseSteps(resultSet,r);
   if(all(r.Mexp,r.Fexp,r.local_zero_k_F,r.k_noise))steps.push(step('국소 전자 주입식의 유효 k',
    '이 값은 실측 F를 순수 전자 주입 국소 잡음식에 대입한 비교 지표입니다.',
    assign(sub('k','noise'),frac(minus(sub('F','exp'),sub('F','k=0')),minus(sub('M','exp'),sub('F','k=0')))),
    result(frac(minus(num(r.Fexp),num(r.local_zero_k_F)),minus(num(r.Mexp),num(r.local_zero_k_F))),r.k_noise),r.k_noise));
+  const gain=finite(r.k_coefficients)?resultSet.tables.Gains?.find(row=>condition(row,r)&&all(row.alpha_per_m,row.beta_per_m)):null;
+  if(gain?.alpha_per_m>0)steps.push(step('같은 조건의 국소 계수비',
+   '같은 소자 조건에서 계산한 정공 계수 β를 전자 계수 α로 나눕니다.',
+   assign(mi('k'),frac(mi('β'),mi('α'))),result(ratio(gain.beta_per_m,gain.alpha_per_m),r.k_coefficients),r.k_coefficients));
   if(finite(r.k_difference))steps.push(step('두 계수비의 차이',
    '같은 조건에 연결된 거리당 국소 계수의 β/α와 비교합니다.',
    assign(sub('Δ','k'),minus(sub('k','noise'),frac(mi('β'),mi('α')))),
@@ -247,19 +330,30 @@ function graphSteps(resultSet,name,r){
    result(group(num(r.event_probability),mo('+'),num(r.exit_survival)),r.probability_sum),r.probability_sum));
   return steps;
  }
- if(name==='NoisePSD'&&all(r.light_A_sqrt_Hz,r.dark_A_sqrt_Hz,r.delta_A2_Hz))return [step(
-  '광·암 ASD에서 전력밀도 차이 구하기',tagNumber(r.frequency_Hz,'Hz')+'의 광·암 ASD 입력을 각각 제곱하고 빼면 ΔPSD가 됩니다.',
-  assign(mi('ΔS'),minus(pow(sub('ASD','light'),mn(2)),pow(sub('ASD','dark'),mn(2)))),
-  result(minus(pow(num(r.light_A_sqrt_Hz),mn(2)),pow(num(r.dark_A_sqrt_Hz),mn(2))),r.delta_A2_Hz),r.delta_A2_Hz,'A²/Hz')];
+ if(name==='NoisePSD'){
+  const psd=[['light','광',r.light_A_sqrt_Hz,r.Slight_A2_Hz,'Slight_A2_Hz'],['dark','암',r.dark_A_sqrt_Hz,r.Sdark_A2_Hz,'Sdark_A2_Hz']];
+  const steps=psd.filter(([, ,asd,power,key])=>all(asd,power)&&(!series||series==='delta_A2_Hz'||series===key)).map(([kind,label,asd,power])=>
+   step(label+' ASD를 제곱해 PSD 구하기',tagNumber(r.frequency_Hz,'Hz')+' · 반복 '+(r.repeat??'1'),
+    assign(sub('S',kind),pow(sub('ASD',kind),mn(2))),result(pow(num(asd),mn(2)),power),power,'A²/Hz'));
+  if((!series||series==='delta_A2_Hz')&&all(r.Slight_A2_Hz,r.Sdark_A2_Hz,r.delta_A2_Hz)){
+   const difference=step('광 PSD에서 암 PSD 빼기',
+   '같은 주파수와 반복에서 두 전력밀도의 차이를 구합니다.',assign(mi('ΔS'),minus(sub('S','light'),sub('S','dark'))),
+   result(minus(num(r.Slight_A2_Hz),num(r.Sdark_A2_Hz)),r.delta_A2_Hz),r.delta_A2_Hz,'A²/Hz');
+   if(series)steps.push(difference);else steps.unshift(difference);
+  }
+  return steps;
+ }
  if(name==='FirstEvent'&&all(r.cdf,r.survival))return [step(
   '첫 이온화 누적확률 구하기','선택한 이동 거리까지 이온화 없이 남아 있을 확률을 1에서 빼고, 경계 탈출확률은 별도로 남깁니다.',
   assign(mi('CDF'),minus(mn(1),mi('S'))),result(minus(mn(1),num(r.survival)),r.cdf),r.cdf)];
  if(name==='Spatial'){
   const steps=[];
+  const field=resultSet.section===4?profileSubstitution(resultSet,r,'field'):{};
+  const gen=resultSet.section===4?profileSubstitution(resultSet,r,'generation'):{};
   if(finite(r.field_V_per_m))steps.push(step('선택한 깊이의 전계 읽기',
-   tagNumber(r.x_nm,'nm')+'에서의 값입니다. 전계 프로파일의 입력점 사이는 선형 보간합니다.',null,null,r.field_V_per_m,'V/m'));
+   tagNumber(r.x_nm,'nm')+'에서의 값입니다. 전계 프로파일의 입력점 사이는 선형 보간합니다.',field.equation,field.substitution,r.field_V_per_m,'V/m'));
   if(finite(r.relative_free_pair_generation))steps.push(step('선택한 깊이의 생성량 읽기',
-   '생성분포의 상대 가중치입니다. 위치별로 입력했다면 가까운 입력점 사이를 선형 보간합니다.',null,null,r.relative_free_pair_generation));
+   '생성분포의 상대 가중치입니다. 위치별로 입력했다면 가까운 입력점 사이를 선형 보간합니다.',gen.equation,gen.substitution,r.relative_free_pair_generation));
   if(all(r.z,r.y,r.Mpair))steps.push(step('전하쌍 증배 구하기','같은 깊이에서 시작한 전자와 정공의 자손 기댓값을 합산합니다.',
    assign(sub('M','pair'),frac(group(mi('z'),mo('+'),mi('y')),mn(2))),
    result(frac(group(num(r.z),mo('+'),num(r.y)),mn(2)),r.Mpair),r.Mpair));
@@ -267,11 +361,20 @@ function graphSteps(resultSet,name,r){
  }
  if(name==='Iterations'&&finite(r.M))return [step('해당 재귀 반복의 평균 읽기',
   r.step+'회에서의 값입니다. 내부 광생성 조건이면 해당 반복에서 얻은 깊이별 전하쌍 증배를 생성량으로 가중합니다.',null,null,r.M)];
- if(name==='Mechanisms')return [
+ if(name==='Mechanisms'){
+  const measured=resultSet.tables.Measurements?.find(row=>condition(row,r)&&['temperature_K','optical_power_W'].every(k=>(row[k]??null)===(r[k]??null)));
+  if(series==='Mexp'&&measured)return currentSteps(measured);
+  if(series==='Msim'){
+   const gain=resultSet.tables.Gains?.find(row=>condition(row,r)&&finite(row.Msim));
+   return gain?gainSteps(resultSet,gain):[];
+  }
+  if(series==='prediction'&&finite(r.prediction))return [step('외부 대체 모델의 증배 읽기',r.source??'Alternative 표에 해당 조건으로 입력한 값입니다.',null,null,r.prediction)];
+  return [
   ['충격이온화 모델 잔차',r.Msim,r.ionization_residual],['대체 모델 잔차',r.prediction,r.alternative_residual]
  ].filter(([,model,residual])=>all(r.Mexp,model,residual)).map(([title,model,residual])=>step(
   title,'같은 측정 조건의 실측 증배를 모델 값에서 뺐습니다.',
   assign(mi('ΔM'),minus(sub('M','model'),sub('M','exp'))),result(minus(num(model),num(r.Mexp)),residual),residual));
+ }
  return null;
 }
 
@@ -312,20 +415,63 @@ function fitSteps(resultSet,name,r){
  return [];
 }
 
-export function walkthrough(resultSet,name,r){
+function noiseContext(resultSet,name,r,series){
+ const sources=[],push=(key,value)=>{if(value!=null&&value!=='')sources.push([key,value]);};
+ if(series)push(series,r[series]);
+ if(['paper_measured','paper_model','local_reference'].includes(r.curve_kind)){
+  push('provenance',r.provenance);push('source',r.source);return sources;
+ }
+ const input=(resultSet.computedInput??resultSet.input).tables;
+ const measurement=r.measurement_id?resultSet.tables.Measurements?.find(row=>row.measurement_id===r.measurement_id):null;
+ const gain=r.gain_solver_key?r:resultSet.tables.Gains?.find(row=>condition(row,r)&&row.gain_solver_key);
+ if(!['NoiseMeasured','NoiseBandAverages','NoisePSD','NoiseKComparison','Measurements'].includes(name)&&r.curve_kind!=='measured'&&series!=='Mexp'&&gain){
+  for(const key of ['thickness_nm','material_id','injection_kind','field_model','grid_points','model_temperature_K','model_optical_power_W','field_source','generation_source',
+   'threshold_electron_eV','threshold_hole_eV','M_origin','M_origin_reason','upstream_run_id'])
+   push(key,key==='injection_kind'&&gain[key]==='generation'?'내부 광생성':gain[key]);
+  for(const key of ['field_V_per_m','alpha_per_m','beta_per_m','k'])push(key,r[key]??(name!=='Spatial'?gain[key]:null));
+  push('sample_source',input.Samples?.find(row=>row.sample_id===r.sample_id)?.source);
+  const nearby=resultSet.tables.LinkedCoefficients?.filter(row=>Number.isFinite(row.field_V_per_m)).sort((a,b)=>a.field_V_per_m-b.field_V_per_m);
+  let hasExactSource=false;
+  if(nearby?.length&&[gain.alpha_source,gain.beta_source].some(source=>source?.includes('1번 선택 주입 역산'))){
+   const E=r.field_V_per_m??gain.field_V_per_m;
+   if(finite(E))for(const row of new Set([nearby.findLast(row=>row.field_V_per_m<=E),nearby.find(row=>row.field_V_per_m>=E)])){
+    if(row?.source){push('linked_coefficient_source',row.source);hasExactSource=true;}
+   }
+  }
+  if(!hasExactSource){push('alpha_source',gain.alpha_source);push('beta_source',gain.beta_source);}
+ }
+ if(measurement){
+  push('measurement_id',measurement.measurement_id);
+  push('measurement_source',[measurement.source,measurement.panel].filter(Boolean).join(' · '));
+  push('primary_A',measurement.primary_A);push('dark_source',measurement.dark_source);
+ }
+ if(r.measurement_id&&['NoiseVsGain','NoiseMeasured','NoisePSD','NoiseBandAverages','NoiseKComparison'].includes(name)){
+  if(name!=='NoisePSD'){
+   const files=[...new Set((input.Noise??[]).filter(s=>s.measurement_id===r.measurement_id).map(p=>p.source).filter(Boolean))];
+   push('noise_source',files.join(' / ')||null);
+  }
+  push('band_min_Hz',r.band_min_Hz);push('band_max_Hz',r.band_max_Hz);
+ }
+ push('source',r.source);
+ push('provenance',r.provenance);
+ return sources;
+}
+
+export function walkthrough(resultSet,name,r,series,includeContext=false){
  const section=resultSet.section;
  let steps;
  if(section===1&&name==='Coefficients')steps=inverseSteps(resultSet,r);
  else if(section===1&&name.startsWith('Fit'))steps=fitSteps(resultSet,name,r);
  else if(name==='NoiseMeasured'||(name==='NoiseVsGain'&&Object.hasOwn(r,'Fexp')))steps=noiseSteps(resultSet,r);
+ else if(section===4&&name==='Gains'&&['Mexp','eqe_ratio'].includes(series))steps=currentSteps(r);
  else if(section===5)steps=rateSteps(resultSet,name,r);
- else steps=graphSteps(resultSet,name,r)??[...currentSteps(r),...gainSteps(resultSet,r)];
+ else steps=graphSteps(resultSet,name,r,series)??[...currentSteps(r),...gainSteps(resultSet,r)];
  const statuses=[r.status,r.k_status!=='computed'?r.k_status:null,r.simulation_status].filter(Boolean).map(formatValue);
  if(section===3&&!finite(r.Msim)&&!finite(r.Mexp)&&finite(r.eqe_ratio))statuses.unshift('계산된 값은 기준 EQE 대비 비입니다.');
  if(section===5&&isReference(name,r))statuses.unshift('그림에서 읽은 참조값입니다. 이 행의 수치 대입 과정은 없습니다.');
  if(section===6&&isReference(name,r))statuses.unshift('논문 벡터 그림에서 읽은 비교 참조값입니다.');
  if(section===1&&r.M_selection===null)statuses.push(formatValue(r.selection_basis));
- return {steps,statuses:[...new Set(statuses)],label:rowLabel(name,r)};
+ return {steps,statuses:[...new Set(statuses)],label:rowLabel(name,r),context:section===4&&includeContext?noiseContext(resultSet,name,r,series):null};
 }
 
 function mathElement(spec,nodeHelp){
@@ -342,6 +488,16 @@ const element=(tag,text,css)=>{
 export function renderWalkthrough(host,example){
  host.replaceChildren();
  if(!example){host.append(element('p','계산한 조건이 표시되면 수치 대입을 볼 수 있습니다.','muted'));return;}
+ if(example.context?.length){
+  host.append(element('p',example.label,'walk-selection'));
+  const summary=element('dl',undefined,'walk-evidence');
+  for(const [key,value] of example.context){
+   const label=fieldLabel(key),meaning=fieldHelp(key);
+   const term=element('dt');term.append(meaning?helpButton(label,meaning,label+' ⓘ'):document.createTextNode(label));
+   summary.append(term,element('dd',formatValue(value)));
+  }
+  host.append(summary);
+ }
  if(example.statuses.length)host.append(element('p',example.statuses.join(' · '),'walk-status'));
  if(!example.steps.length){host.append(element('p','이 행에서 표시할 수치 대입이 없습니다. 필요한 입력은 결과 표의 상태에서 확인하세요.','muted'));return;}
  const list=element('ol',undefined,'walk-steps');

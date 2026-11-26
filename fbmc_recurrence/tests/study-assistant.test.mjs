@@ -206,7 +206,10 @@ test('phase-specific drafts survive tab switches without mixing settings, and in
 
 test('keyless HTTP prototype reads supplied PPT and feeds the normal calculation entry point',async t=>{
  let ppt;
- try{ppt=await readFile(new URL('../../데이터 set.pptx',import.meta.url));}
+ try{ppt=await readFile(new URL('../데이터 set (2).pptx',import.meta.url)).catch(error=>{
+  if(error.code!=='ENOENT')throw error;
+  return readFile(new URL('../../데이터 set.pptx',import.meta.url));
+ });}
  catch(e){if(e.code==='ENOENT'){t.skip('Original user presentation is optional');return;}throw e;}
  const child=fork(fileURLToPath(new URL('../server.mjs',import.meta.url)),[],{
   env:{...process.env,PORT:'0',OPENAI_API_KEY:''},stdio:['ignore','ignore','pipe','ipc'],windowsHide:true

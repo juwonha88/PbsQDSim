@@ -1,5 +1,6 @@
 import {responseExamples} from '../web/response-presets.mjs';
 import {branchingExamples,ganBranchingFixture} from '../web/branching-presets.mjs';
+import {mqwNoiseInputs} from './study-noise-reference.mjs';
 
 function part2Preset(name,settings){
  const material_id='GaN-Part-II-GammaA',source='DOI 10.1063/1.3213364 · PDF 8 Table II',provenance='literature';
@@ -26,6 +27,11 @@ export function studyPreset(name){
  const settings={referenceV:-15,wavelengthNm:1550,materialId:'PbS-user',gridPoints:201,refine:true,gridTolerance:.001,
   trials:10000,seed:20261124,fieldMin:1e7,fieldMax:5e7};
  if(name==='blank')return {tables:{Samples:[],Measurements:[]},settings};
+ if(name==='mqw-noise'){
+  const tables=mqwNoiseInputs();
+  return {tables,settings:{...settings,materialId:tables.Samples[0].material_id,wavelengthNm:455,gridPoints:101,
+   noiseLocalReference:true,noiseMqwReference:true,gridTolerance:.005}};
+ }
  if(['gan-part2-first','gan-part2-gain'].includes(name))return part2Preset(name,settings);
  if(name==='eqe'){
   const Samples=[{sample_id:'FPA-S-A',ligand:'FPA-S'},{sample_id:'FPA-S-B',ligand:'FPA-S'},{sample_id:'OLA',ligand:'OLA'}];

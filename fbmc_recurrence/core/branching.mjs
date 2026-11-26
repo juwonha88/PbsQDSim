@@ -55,12 +55,14 @@ function lawCase(input,n){
       if(q.values){
         const pair=k.grid.map((_,i)=>(q.values[i]+q.values[n+i]+2*z[i]*y[i])/4);
         const kind=input.injection.kind;
+        const selectedSecond=kind==='generation'?k.select(pair,pair):null;
         const second=kind==='electron'?(q.values[0]+2*z[0]+1)/4:
-          kind==='hole'?(q.values[2*n-1]+2*y[n-1]+1)/4:k.select(pair,pair).M;
+          kind==='hole'?(q.values[2*n-1]+2*y[n-1]+1)/4:selectedSecond.M;
         const F=second/(probe.M**2);
         if(Number.isFinite(F)&&F>=1-1e-8){
-          moments={secondMoment:second,F:Math.max(1,F)};
-          profile=profile.map((r,i)=>({...r,secondMomentPair:pair[i],Fpair:pair[i]/r.Mpair**2}));
+          moments={secondMoment:second,F:Math.max(1,F),...(selectedSecond?{weightedIntegral:selectedSecond.weightedIntegral}:{})};
+          profile=profile.map((r,i)=>({...r,secondMomentPair:pair[i],secondMomentElectron:q.values[i],
+            secondMomentHole:q.values[n+i],Fpair:pair[i]/r.Mpair**2}));
         }else diagnostics.secondMomentStatus='invalid_moment';
       }
     }

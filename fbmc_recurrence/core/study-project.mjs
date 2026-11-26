@@ -204,7 +204,7 @@ export function runStudyProject(request){
   if(finite(settings.projectBreakdownV))for(const name of ['Field','DeviceField','Generation'])
    if(tables[name])tables[name]=tables[name].filter(row=>row.bias_V>settings.projectBreakdownV);
  }
- const requested={section,tables,settings};
+ const requested={section,tables,settings,...(section===4&&request.recurrenceReference?{recurrenceReference:request.recurrenceReference}:{})};
  const result=section===1?upstream:runStudy(requested);
  result.input=structuredClone(request);
  result.computedInput=section===1?{section,tables:stage1Tables,settings:inverseSettings}:requested;

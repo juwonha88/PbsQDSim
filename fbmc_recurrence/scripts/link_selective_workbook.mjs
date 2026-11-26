@@ -11,7 +11,7 @@ const sheetName='h,e 기반 소자';
 const thicknessNm=800, width=thicknessNm*1e-9, wavelengthNm=1550;
 const referenceVoltages=[-5,-10], breakdownVoltages=[-30,-40];
 const carriers=['electron','hole'];
-const jConversion=1e14;
+const jConversion=1;
 const fieldSource='가정 · 단자 전압 전체가 800 nm에 걸리는 동일 균일 전계';
 const generationSource='가정 · 1550 nm 자유 전하쌍의 균일 깊이 분포 및 완전 수집';
 
@@ -38,7 +38,7 @@ function runInverse(raw,referenceV,filename){
  const Measurements=carriers.flatMap(sample_id=>chosen.map(r=>({sample_id,bias_V:r.bias_V,wavelength_nm:wavelengthNm,
   light_J_A_cm2:r[sample_id+'_light']*jConversion,dark_J_A_cm2:r[sample_id+'_dark']*jConversion,
   source:filename+' · '+sheetName+' · '+(r.excel_row?'Excel '+r.excel_row+'행':
-   '기준 '+referenceV+' V · Excel '+reference.lower_excel_row+'–'+reference.upper_excel_row+'행')+' · A/nm² → A/cm² ×10¹⁴',
+   '기준 '+referenceV+' V · Excel '+reference.lower_excel_row+'–'+reference.upper_excel_row+'행')+' · 대응 PPT의 축 단위 A/cm²',
   provenance:r.excel_row||exact?'measured':'assumed'})));
  const input={tables:{Samples,Field,Measurements},settings:{referenceV,assumeReferencePrimary:true,
   electronSampleId:'electron',holeSampleId:'hole',localInverse:true,wavelengthNm}};
@@ -122,7 +122,7 @@ export function analyzeSelectiveWorkbook(bytes,filename){
  const inverses=referenceVoltages.map(v=>runInverse(raw,v,filename));
  const scenarios=inverses.flatMap(inverse=>breakdownVoltages.map(v=>prepareScenario(inverse,v)));
  const summary={
-  Source:[{workbook:filename,sha256:createHash('sha256').update(bytes).digest('hex'),sheet:sheetName,raw_unit:'A/nm²',
+  Source:[{workbook:filename,sha256:createHash('sha256').update(bytes).digest('hex'),sheet:sheetName,raw_unit:'A/cm²',
    valid_rows:raw.length,incomplete_rows:skipped.length,thickness_nm:thicknessNm,wavelength_nm:wavelengthNm,
    field_assumption:fieldSource,generation_assumption:generationSource,
    model:'양쪽 선택 주입·국소 계수·무증배 기준 및 바이어스 독립 일차 광전류 가정',

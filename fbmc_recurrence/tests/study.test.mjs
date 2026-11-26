@@ -130,11 +130,30 @@ test('matched measured noise squares ASD, averages the selected band and reports
  assert.equal(walkthrough(result,'NoiseMeasured',x).steps.at(-1).value,x.Fexp);
  const psd=result.tables.NoisePSD[0];
  assert.equal(walkthrough(result,'NoisePSD',psd).steps[0].value,psd.delta_A2_Hz);
+ assert.equal(walkthrough(result,'NoisePSD',psd,'Sdark_A2_Hz',true).steps[0].value,psd.Sdark_A2_Hz);
+ assert.equal(result.tables.NoiseBandAverages.length,2);
+ assert.ok(result.tables.NoiseBandAverages.every(r=>r.noise_band_steps===2&&r.noise_band_integral_A2===r.mean_delta_A2_Hz*200));
  p.tables.Noise=p.tables.Noise.filter(r=>!(r.repeat==='b'&&r.frequency_Hz===300));
  assert.equal(runStudy({section:4,...p,settings:{...p.settings,noiseMinHz:100,noiseMaxHz:300}}).tables.NoiseMeasured[0].Fexp,null);
  p.tables.Noise=p.tables.Noise.filter(r=>r.repeat==='a');
  delete p.tables.Measurements[0].primary_current_A;
  assert.equal(runStudy({section:4,...p,settings:{...p.settings,noiseMinHz:100,noiseMaxHz:300}}).tables.NoiseMeasured[0].Fexp,null);
+});
+test('Fig. 7 computes QW40 without using measurements as fit targets and compares the overlapping paper line',()=>{
+ const r=run(4,'mqw-noise');
+ assert.equal(r.tables.NoiseMeasured.length,0);
+ assert.ok(r.tables.NoiseVsGain.some(row=>row.curve_kind==='paper_measured'&&row.wavelength_nm===780));
+ const models=r.tables.NoiseVsGain.filter(row=>row.curve_kind==='model');
+ assert.ok(models.length>=10&&models.every(row=>row.M>1&&row.F>=1));
+ const match=r.tables.NoisePaperComparison.filter(row=>Number.isFinite(row.F_residual));
+ assert.equal(match.length,2);
+ assert.ok(match.every(row=>row.F_residual>row.reference_reading_tolerance));
+ const comparison=walkthrough(r,'NoisePaperComparison',match[0],'F_residual',true);
+ assert.equal(comparison.steps.at(-1).value,match[0].F_residual);
+ assert.doesNotThrow(()=>comparison.steps.forEach(row=>formulaHelp(row.equation)));
+ const point=models.find(row=>row.M>10);
+ assert.match(walkthrough(r,'NoiseVsGain',point,'F',true).context.find(([key])=>key==='alpha_source')[1],/Table 2/);
+ assert.ok(walkthrough(r,'NoiseVsGain',point,'F',true).steps.some(row=>row.title==='자손 수의 제곱평균 구하기'));
 });
 test('Fig. 12 evaluates four published laws apart from digitized curves, and PbS preset respects the threshold',()=>{
  const gan=run(5,'gan');
@@ -161,7 +180,7 @@ test('XLSX round trip preserves zeros, Unicode text, signed values and missing c
 });
 test('reads the supplied vector slide when available',async t=>{
  let bytes;
- for(const path of ['../../데이터 set.pptx','../../../../데이터 set.pptx']){
+ for(const path of ['../데이터 set (2).pptx','../../데이터 set.pptx','../../../../데이터 set.pptx']){
   try{bytes=await readFile(new URL(path,import.meta.url));break;}
   catch(e){if(e.code!=='ENOENT')throw e;}
  }

@@ -180,6 +180,10 @@ table input:not([type=checkbox]) { min-width: 106px; padding: 5px 6px; }
 .assistant-issue { color: #923e2d; }
 .assistant-provenance { display: inline-block; margin-left: 6px; color: var(--muted); font-size: .72rem; }
 #assistant-pages { margin-top: 8px; }
+.walk-selection { font-weight: 650; margin: 10px 0 4px; }
+.walk-evidence { display: grid; grid-template-columns: minmax(min-content, 185px) 1fr; gap: 5px 12px; margin: 8px 0 14px; font-size: .82rem; }
+.walk-evidence dt { font-weight: 650; }
+.walk-evidence dd { margin: 0; overflow-wrap: anywhere; }
 
 @media (max-width: 850px) {
   #sections { grid-template-columns: repeat(3, minmax(0, 1fr)); }

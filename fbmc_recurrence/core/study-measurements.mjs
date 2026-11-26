@@ -99,7 +99,7 @@ export function measuredNoise(rows,spectra,settings,responses=[]){
  const byId=groups(spectra,r=>r.measurement_id),response=groups(responses,r=>r.measurement_id);
  const known=new Set(rows.map(r=>r.measurement_id).filter(Boolean));
  for(const id of byId.keys())if(!known.has(id))throw Error('Noise · Measurements에 없는 측정 ID '+id);
- const curves=[],points=[];
+ const curves=[],points=[],bands=[];
  for(const r of rows.filter(r=>r.measurement_id)){
   const bandLo=settings.noiseMinHz,bandHi=settings.noiseMaxHz;
   const bandValid=has(bandLo)&&has(bandHi)&&bandLo>=0&&bandHi>bandLo;
@@ -108,11 +108,12 @@ export function measuredNoise(rows,spectra,settings,responses=[]){
    if(s.light_A_sqrt_Hz<0||s.dark_A_sqrt_Hz<0)throw Error('Noise · ASD는 음수가 될 수 없습니다.');
    const light=has(s.light_A_sqrt_Hz)?s.light_A_sqrt_Hz**2:null,dark=has(s.dark_A_sqrt_Hz)?s.dark_A_sqrt_Hz**2:null;
    if(light===Infinity||dark===Infinity)throw Error('Noise · PSD 범위 초과');
-   return {...s,bias_V:r.bias_V,Slight_A2_Hz:light,Sdark_A2_Hz:dark,delta_A2_Hz:light!==null&&dark!==null?light-dark:null,
+   return {...s,sample_id:r.sample_id,bias_V:r.bias_V,wavelength_nm:r.wavelength_nm,temperature_K:r.temperature_K??null,
+    optical_power_W:r.optical_power_W??null,Slight_A2_Hz:light,Sdark_A2_Hz:dark,delta_A2_Hz:light!==null&&dark!==null?light-dark:null,
     used:bandValid&&s.frequency_Hz>=bandLo&&s.frequency_Hz<=bandHi};
   });
   const estimates=[],repeats=groups(psd,s=>s.repeat??'1');
-  for(const repeat of repeats.values()){
+  for(const [repeat_id,repeat] of repeats){
    const sorted=[...repeat].sort((a,b)=>a.frequency_Hz-b.frequency_Hz);
    if(sorted.some((s,i)=>i&&s.frequency_Hz===sorted[i-1].frequency_Hz))throw Error('Noise · 동일 반복에서 주파수가 중복됐습니다.');
    if(!bandValid||sorted[0].frequency_Hz>bandLo||sorted.at(-1).frequency_Hz<bandHi)continue;
@@ -127,6 +128,11 @@ export function measuredNoise(rows,spectra,settings,responses=[]){
    let integral=0;
    for(let i=1;i<used.length;i++)integral+=(used[i].frequency_Hz-used[i-1].frequency_Hz)*(used[i].delta_A2_Hz+used[i-1].delta_A2_Hz)/2;
    estimates.push(integral/(bandHi-bandLo));
+   bands.push({sample_id:r.sample_id,bias_V:r.bias_V,wavelength_nm:r.wavelength_nm,measurement_id:r.measurement_id,repeat:repeat_id,
+    band_min_Hz:bandLo,band_max_Hz:bandHi,noise_band_steps:used.length-1,noise_band_integral_A2:integral,
+    mean_delta_A2_Hz:estimates.at(-1),noise_left_frequency_Hz:used[0].frequency_Hz,noise_right_frequency_Hz:used[1].frequency_Hz,
+    noise_left_delta_A2_Hz:used[0].delta_A2_Hz,noise_right_delta_A2_Hz:used[1].delta_A2_Hz,
+    source:[...new Set(sorted.map(s=>s.source).filter(Boolean))].join(' / ')||null});
   }
   curves.push(...psd);
   const mean=estimates.length&&estimates.length===repeats.size?estimates.reduce((a,b)=>a+b,0)/estimates.length:null;
@@ -137,11 +143,12 @@ export function measuredNoise(rows,spectra,settings,responses=[]){
   points.push({sample_id:r.sample_id,measurement_id:r.measurement_id,bias_V:r.bias_V,wavelength_nm:r.wavelength_nm,
    temperature_K:r.temperature_K??null,optical_power_W:r.optical_power_W??null,
    source:[...new Set([r.source,...psd.map(s=>s.source)].filter(Boolean))].join(' / '),Mexp:r.Mexp,Fexp:F,
-   Iph_A:r.Iph_A,shot_noise_denominator_A2_Hz:denom,
+   Iph_A:r.Iph_A,primary_A:r.primary_A,measurement_source:r.source??null,dark_source:r.dark_source,
+   shot_noise_denominator_A2_Hz:denom,
    Fexp_SE:usable&&estimates.length>1?Math.sqrt(estimates.reduce((s,y)=>s+(y-mean)**2,0)/((estimates.length-1)*estimates.length))/denom:null,
    mean_delta_A2_Hz:mean,n_repeats:estimates.length,requested_repeats:repeats.size,band_min_Hz:bandLo??null,band_max_Hz:bandHi??null,
    response_span_dB:responseRows.length>1?Math.max(...responseRows.map(s=>s.response_dB))-Math.min(...responseRows.map(s=>s.response_dB)):null,
-   status:usable?'computed':!bandValid?'missing_noise_band':estimates.length!==repeats.size||!estimates.length?'missing_light_dark_band_points':mean<=0?'nonpositive_delta_PSD':'missing_matching_measured_current_or_gain'});
+   status:usable?(F<1?'measured_F_below_unity':'computed'):!bandValid?'missing_noise_band':estimates.length!==repeats.size||!estimates.length?'missing_light_dark_band_points':mean<=0?'nonpositive_delta_PSD':'missing_matching_measured_current_or_gain'});
  }
- return {curves,points};
+ return {curves,points,bands};
 }

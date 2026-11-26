@@ -214,8 +214,8 @@ export function loadStudyProjectWorkbook(bytes,filename){
  Samples.push({sample_id:'FPA-S-800nm-internal',material_id,thickness_nm,injection_type:'internal_pair',
   source:'같은 활성층의 내부 광생성 모델 비교용',provenance:'assumed'});
  const Measurements=carriers.flatMap(sample_id=>sweep.raw.map(r=>({
-  sample_id,bias_V:r.bias_V,wavelength_nm,light_J_A_cm2:r[sample_id+'_light']*1e14,dark_J_A_cm2:r[sample_id+'_dark']*1e14,
-  source:filename+' · '+selectiveSheet+' · Excel '+r.excel_row+'행 · 사용자 단위 A/nm² → A/cm² ×10¹⁴',
+  sample_id,bias_V:r.bias_V,wavelength_nm,light_J_A_cm2:r[sample_id+'_light'],dark_J_A_cm2:r[sample_id+'_dark'],
+  source:filename+' · '+selectiveSheet+' · Excel '+r.excel_row+'행 · 대응 PPT 3쪽 축 단위 A/cm²',
   panel:(sample_id==='hole'?'B':'D')+r.excel_row+':'+(sample_id==='hole'?'C':'E')+r.excel_row,provenance:'measured'
  })));
  return {kind:'selective-workbook',tables:{Samples,Measurements},source:filename,
@@ -224,8 +224,9 @@ export function loadStudyProjectWorkbook(bytes,filename){
    assumeReferencePrimary:true,localInverse:true,assumeTerminalField:true,assumeUniformGeneration:true}};
 }
 export function inspectStudyDeck(bytes,filename){
- const knownHash='82226d2a388994e598b7d168a758e1284e6214e7680c533a5189d212b656aff3';
- if(createHash('sha256').update(bytes).digest('hex')===knownHash){
+ const knownHashes=['82226d2a388994e598b7d168a758e1284e6214e7680c533a5189d212b656aff3',
+  '1f1cd71d0d15aa8554d0ccac1cf8210092e7926c25aef766708e09538a75ccdf'];
+ if(knownHashes.includes(createHash('sha256').update(bytes).digest('hex'))){
   return {tables:loadEqeDeck(bytes,filename),slides:[]};
  }
  const deck=openZip(bytes,uploadBytes.pptx);

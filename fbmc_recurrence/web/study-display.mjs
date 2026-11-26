@@ -1,4 +1,5 @@
-const privateFields = new Set(['source','provenance','source_sha256','slide','panel','coefficient_provenance','M_reference_source']);
+const privateFields = new Set(['source','provenance','source_sha256','slide','panel','coefficient_provenance','M_reference_source',
+ 'gain_field_key','gain_generation_key','gain_coefficient_key','gain_solver_key']);
 export const visibleColumns = keys => keys.filter(key => !privateFields.has(key));
 
 // Keep the on-screen projection independent of the file schema.
@@ -24,6 +25,14 @@ const names = {
  table:'입력 표',source:'출처',provenance:'근거 구분',basis:'값의 산출 방식',panel:'원본 셀 또는 패널',
  selection_gain:'직접 입력한 선택 주입 증배',selection_basis:'증배 산출 근거',k_noise:'잡음 유효 k',k_coefficients:'계수비 β/α',
  k_difference:'잡음 유효 k − 계수비',reference_lower_V:'기준 보간 하한 [V]',reference_upper_V:'기준 보간 상한 [V]',reference_source:'기준 출처',
+ M_origin:'모델 M의 출처',M_origin_reason:'모델 M 연결 근거',Msim_checked:'4번 검산 M',upstream_run_id:'3번 실행 ID',
+ injection_kind:'모델 주입 방식',alpha_source:'전자 α 출처',beta_source:'정공 β 출처',linked_coefficient_source:'1번 계수의 원본',
+ sample_source:'시료 입력 출처',field_source:'전계 출처',generation_source:'생성분포 출처',
+ measurement_source:'실측 전류 출처',noise_source:'광·암 잡음 출처',primary_A:'일차 광전류 [A]',
+ model_temperature_K:'모델 온도 [K]',model_optical_power_W:'모델 광파워 [W]',
+ threshold_electron_eV:'전자 문턱 [eV]',threshold_hole_eV:'정공 문턱 [eV]',
+ reference_F:'같은 M에서의 원문 F',F_residual:'계산 F − 원문 F',reference_reading_tolerance:'원문 F 판독 허용폭',
+ noise_band_integral_A2:'광−암 PSD 적분 [A²]',noise_band_steps:'대역 적분 구간 수',
  uniform_local_M:'균일장 국소 해석 M',assumed_primary:'일차 광전류 가정',assumed_field:'전계 가정',assumed_generation:'생성분포 가정',
  reference_eqe_percent:'기준 EQE [%]',eqe_ratio:'기준 EQE 대비 비',sim_ratio:'기준 모델 증배 대비 비',
  Iph_A:'순광전류 [A]',net_current_A:'순광전류 [A]',net_J_A_cm2:'순광전류밀도 [A/cm²]',light_current_A:'광전류 [A]',

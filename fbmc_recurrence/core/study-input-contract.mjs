@@ -12,7 +12,7 @@ export const sectionPresets=[
  [['selective','선택 주입 전류 판독'],['selective-check','국소 역산 · 가정 검산'],['amplitude-roundtrip','재귀 A 복원 · 가정 검산']],
  [['mc-pbs','400/800 nm · 내부 광생성 MC']],
  [['eqe','데이터 set.pptx · EQE 판독'],['recurrence-pbs','400/800 nm · 재귀 검산']],
- [['noise-pbs','400/800 nm · 초과잡음 예측']],
+ [['noise-pbs','400/800 nm · 초과잡음 예측'],['mqw-noise','GaAs/GaAsBi Fig. 7 · 초과잡음 원문 비교']],
  [['rates-pbs','PbS · 율과 계수 가정 검산'],['gan','GaN Part I · Bertazzi et al. (2009)']],
  [['gan-part2-first','GaN Part II Fig. 6 · 4 MV/cm'],['gan-part2-gain','GaN Part II Fig. 7 · 80/88 V'],
   ['pbs-part2','PbS 400/800 nm · 첫 이온화 및 증배 가정']]
@@ -21,7 +21,7 @@ export const sectionSettings=[
  [['referenceV','electronSampleId','holeSampleId','localInverse'],['assumeDark','electronDarkFactor','holeDarkFactor','assumeReferencePrimary','fitNonlocal','fitRoundTrip','materialId','fitMinFactor','fitMaxFactor','fitElectronInitialA','fitHoleInitialA','fitHoldoutBiasV','fitGridPoints']],
  [['sampleId','materialId','gridPoints','trials'],['seed','wavelengthNm','referenceV','compareRelative']],
  [['sampleId','referenceV','materialId','compareRelative'],['gridPoints','refine','gridTolerance','wavelengthNm','compareMC','trials','seed','matchTemperatureK','matchOpticalPowerW']],
- [['sampleId','noiseMinHz','noiseMaxHz','referenceV'],['materialId','gridPoints','refine','gridTolerance','wavelengthNm','compareRelative','matchTemperatureK','matchOpticalPowerW','noiseLocalReference']],
+ [['sampleId','noiseMinHz','noiseMaxHz','referenceV'],['materialId','gridPoints','refine','gridTolerance','wavelengthNm','compareRelative','matchTemperatureK','matchOpticalPowerW','noiseLocalReference','noiseMqwReference']],
  [['materialId','fieldMin','fieldMax','probeEnergyEv'],['equivalentBulk','wavelengthNm','sampleId']],
  [['part2Mode','sampleId','firstStartNm','firstCarrier'],['materialId','firstSigned','firstDistanceUnit','firstDensityUnit',
   'reverseBiasMagnitude','gainLog','referenceV','compareRelative','wavelengthNm','gridPoints','refine','gridTolerance',

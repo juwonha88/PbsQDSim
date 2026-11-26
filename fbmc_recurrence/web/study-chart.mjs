@@ -3,7 +3,7 @@ import {chartHelp,fieldHelp,helpTarget,pointHelp} from './study-help.mjs';
 
 const palette=['#077a73','#ad482a','#2a5a9b','#8a4791','#8a6b16','#29718e','#a44363','#4b6d31','#745a46','#4e5c72'];
 const svgNS='http://www.w3.org/2000/svg';
-export function drawChart(host,definition,rows){
+export function drawChart(host,definition,rows,onSelect){
  host.replaceChildren();
  if(!definition||!rows.length){host.textContent='선택한 그래프에 데이터가 없습니다.';return null;}
  const {x,ys,group,logX,logY}=definition,groups=new Map();
@@ -17,11 +17,13 @@ export function drawChart(host,definition,rows){
   const valid=(v,log)=>Number.isFinite(v)&&(!log||v>0);
   const errorKey=definition.errorBy?.[y]??definition.error;
   const values=groupRows.filter(r=>valid(r[x],logX)).map(r=>({x:r[x],y:valid(r[y],logY)?r[y]:null,error:errorKey?r[errorKey]:null,row:r})).sort((a,b)=>a.x-b.x);
+  const curveKind=groupRows[0].curve_kind;
   const reference=y==='M_reference'||(groupRows.every(r=>r.provenance==='figure_digitized')&&
    ['GaNFig12','RateVsEnergy','FirstIonization'].includes(definition.table));
   const legend=groupLabel?formatValue(groupLabel):'';
   if(values.some(p=>p.y!==null))series.push({label:definition.legendGroupOnly&&legend?legend:[legend,fieldLabel(y)].filter(Boolean).join(' · '),
-   values,yKey:y,errorKey,reference,points:definition.points===true||definition.pointsBy?.includes(y)||(definition.pointsOnlyGroupPrefix&&groupLabel.startsWith(definition.pointsOnlyGroupPrefix))});
+   values,yKey:y,errorKey,reference,curveKind,points:['measured','paper_measured','paper_model'].includes(curveKind)||
+    definition.points===true||definition.pointsBy?.includes(y)||(definition.pointsOnlyGroupPrefix&&groupLabel.startsWith(definition.pointsOnlyGroupPrefix))});
  }
  if(!series.length){host.textContent='유효한 수치가 없습니다. 빈 값의 사유는 결과 표에서 확인하세요. 로그축은 0을 표시하지 않습니다.';return null;}
  const mapX=logX?Math.log10:v=>v,mapY=logY?Math.log10:v=>v;
@@ -60,7 +62,8 @@ export function drawChart(host,definition,rows){
   helpTarget(yAxis,[...new Set(ys.map(fieldHelp)),logY?'로그 눈금에서는 0과 음수 값을 표시하지 않습니다.':null].filter(Boolean).join('\n'),{focus:true,toggle:true}));
  const indexed=[];
  for(const [i,s] of series.entries()){
-  const color=palette[i%palette.length],dash=s.reference||i>=palette.length?{'stroke-dasharray':'5 3'}:{};
+  const color=s.curveKind==='local_reference'?'#7a8791':s.curveKind==='paper_model'?'#293e47':palette[i%palette.length],
+   dash=s.reference||s.curveKind==='local_reference'||i>=palette.length?{'stroke-dasharray':'5 3'}:{};
   let segments=[],segment=[];
   for(const p of s.values){
    if(p.y===null){if(segment.length)segments.push(segment);segment=[];}
@@ -79,12 +82,16 @@ export function drawChart(host,definition,rows){
     if(visible)svg.append(node('circle',{cx:X(p.x),cy:Y(p.y),r:3.5,fill:color,'pointer-events':'none',
      'data-export-title':s.label+' · '+fmt(p.x)+' / '+fmt(p.y)}));
     const hit=node('circle',{cx:X(p.x),cy:Y(p.y),r:7,fill:'transparent','data-chart-ui':'','aria-hidden':'true'});
+    if(onSelect)hit.addEventListener('click',()=>onSelect(p.row,s.yKey));
     svg.append(helpTarget(hit,pointHelp(definition,s.yKey,p.row,s.errorKey),{toggle:true}));
    }
   }
   const xx=left+(i%2)*425,yy=390+22*Math.floor(i/2);
   const legend=node('text',{x:xx+22,y:yy,'font-size':11.5,fill:'#293e47'},s.label.length>57?s.label.slice(0,56)+'…':s.label);
-  const description=[s.label,s.reference?'논문 그래프에서 판독한 참조값입니다.':null,fieldHelp(s.yKey)].filter(Boolean).join('\n');
+  const descriptions={model:'이 실행에서 전계·생성분포·계수로 계산했습니다.',measured:'이 실행의 광·암 PSD 및 실측 전류에서 계산했습니다.',
+   local_reference:'McIntyre 국소 순수 전자 주입 기준식입니다.',paper_model:'논문 QW40 RPL선에서 겹치지 않는 점을 판독했습니다.',
+   paper_measured:'논문 그림에서 실측 마커를 좌표로 판독했습니다.'};
+  const description=[s.label,descriptions[s.curveKind]??(s.reference?'논문 그래프에서 판독한 참조값입니다.':null),fieldHelp(s.yKey)].filter(Boolean).join('\n');
   helpTarget(legend,description,{focus:true,toggle:true});
   legend.setAttribute('data-export-title',s.label);
   const mark=s.points?node('circle',{cx:xx+8,cy:yy-4,r:3.5,fill:color}):
@@ -94,7 +101,7 @@ export function drawChart(host,definition,rows){
  const marker=node('circle',{r:6,fill:'none',stroke:'#193a4b','stroke-width':2,visibility:'hidden','pointer-events':'none','data-chart-ui':''});
  const keyboard=node('g',{'data-chart-ui':'',role:'group','aria-label':'그래프의 데이터 탐색'});
  keyboard.append(node('rect',{x:left,y:top,width:right-left,height:bottom-top,fill:'none','pointer-events':'none'}));
- helpTarget(keyboard,'왼쪽·오른쪽 방향키로 인접한 점, 위·아래 방향키로 곡선을 선택합니다.',{focus:true});
+ helpTarget(keyboard,'왼쪽·오른쪽 방향키로 인접한 점, 위·아래 방향키로 곡선을 고릅니다.'+(onSelect?' Enter를 누르면 해당 점의 계산이 열립니다.':''),{focus:true});
  let curve=0,index=0;
  function highlight(){
   const p=indexed[curve][index],s=series[curve];
@@ -106,6 +113,9 @@ export function drawChart(host,definition,rows){
  keyboard.addEventListener('blur',()=>marker.setAttribute('visibility','hidden'));
  keyboard.addEventListener('keydown',e=>{
   const n=indexed[curve].length;
+  if(onSelect&&(e.key==='Enter'||e.key===' ')){
+   e.preventDefault();onSelect(indexed[curve][index].row,series[curve].yKey);return;
+  }
   if(e.key==='ArrowLeft')index=Math.max(0,index-1);
   else if(e.key==='ArrowRight')index=Math.min(n-1,index+1);
   else if(e.key==='Home')index=0;

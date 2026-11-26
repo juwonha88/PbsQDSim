@@ -33,6 +33,7 @@ const params={
  compareMC:['동일 조건의 MC도 계산','check'],
  compareRelative:['일차 응답 일정 가정으로 기준비 비교','check'],noiseMinHz:['잡음 평균 하한 [Hz]','number'],noiseMaxHz:['잡음 평균 상한 [Hz]','number'],
  noiseLocalReference:['순수 전자 주입 국소 잡음 참조선','check'],
+ noiseMqwReference:['GaAs/GaAsBi Fig. 7 원문 판독점','check'],
  fieldMin:['최소 전계 [V/m]','number'],fieldMax:['최대 전계 [V/m]','number'],probeEnergyEv:['율 표의 확인 에너지 [eV]','number'],
  fitNonlocal:['비국소 적합 실행','check'],fitMinFactor:['A 배수 하한','number'],fitMaxFactor:['A 배수 상한','number'],
  fitRoundTrip:['정방향 재귀에서 A 복원','check'],fitElectronInitialA:['적합 시작값 Aₑ [m⁻¹]','number'],fitHoleInitialA:['적합 시작값 Aₕ [m⁻¹]','number'],
@@ -56,20 +57,21 @@ const stageInfo=[
  ['같은 계수·전계·생성분포, 실측 광전류 또는 EQE',
   '재귀 M과 실측 M 또는 기준비, 깊이별 쌍 증배와 수렴',['Gains','Spatial','Iterations']],
  ['같은 계수·전계·생성분포, 동일 측정 ID의 광·암 ASD, 일차전류와 대역',
-  '실측·모델 F(M), 광·암 PSD와 차감, 국소 잡음 참조와 대체 모델 잔차',['NoiseVsGain','NoiseMeasured','NoisePSD','NoiseKComparison','Mechanisms']],
+  '실측·모델 F(M), 광·암 PSD와 차감, 국소 잡음 참조와 대체 모델 잔차',['NoiseVsGain','NoiseMeasured','NoisePSD','NoiseBandAverages','NoisePaperComparison','NoiseKComparison','Mechanisms']],
  ['전계별 계수는 1번 또는 사용자 표, 에너지별 율은 독립 RateTable·RateLaw',
   '전압·전계별 α, β, k 및 운동에너지별 초당 이온화율',['CoefficientVsBias','CoefficientVsField','RateVsEnergy']],
  ['공유 계수·전계와 시작 위치, 전하 종류, 주입 방식·필요 시 생성분포',
   '첫 이온화 PDF·CDF와 탈출확률, 전압별 평균 증배',['FirstIonization','GainVsBias']]
 ];
 Object.assign(headings,{InputAudit:'실제로 사용한 입력과 출처',Workflow:'연결 및 가정',UpstreamGains:'1번 전자·정공 증배',LinkedCoefficients:'1번 연결 계수 및 외삽',Sources:'자료 출처',Provenance:'자료 출처',NoiseKComparison:'잡음 유효 k와 계수비'});
+Object.assign(headings,{NoiseBandAverages:'반복별 PSD 대역 평균',NoisePaperComparison:'Fig. 7 원문과 동일 증배 비교'});
 const sharedKeys=new Set(['referenceV','materialId','electronSampleId','holeSampleId','localInverse','assumeDark','electronDarkFactor',
  'holeDarkFactor','assumeReferencePrimary','assumeTerminalField','assumeUniformGeneration','projectBreakdownV','wavelengthNm',
  'gridPoints','gridTolerance','refine','trials','seed','matchTemperatureK','matchOpticalPowerW','fitNonlocal','fitMinFactor',
  'fitMaxFactor','fitGridPoints']);
 let section=0,tables={},settings={},sourceTable='',version=0,revision=0,active=null,loadingInput=false,lastResult=null,presetChoice='blank';
 const outputs=new Map(),drafts=new Map(),workspaces=new Map(),sentCoefficients=new Map();
-let project=null,linkedMode=false;
+let project=null,linkedMode=false,chartSelection=null;
 const pageSize=12;
 let editorPage=0;
 function option(value,label){const n=el('option',label);n.value=value;return n;}
@@ -110,7 +112,7 @@ const actionHelp={
  'export-csv':'현재 선택한 결과 표의 전체 행을 CSV로 저장합니다.',
  'export-svg':'현재 선택한 조건의 그래프를 벡터 SVG로 저장합니다.',
  'export-png':'현재 선택한 조건의 그래프를 이미지 PNG로 저장합니다.',
- 'chart-walk':'이 그래프에서 수치가 있는 대표 행의 계산으로 이동합니다. 다른 행은 결과 표의 보기 또는 조건 선택에서 열 수 있습니다.',
+ 'chart-walk':'그래프에서 선택한 점의 계산으로 이동합니다. 점을 고르지 않았다면 현재 조건의 첫 유효한 행을 엽니다.',
  'transfer-coefficients':'선택한 국소 계수 표를 뒤 메뉴의 입력 후보로 보냅니다.',
  'save-table-template':'선택한 표의 열 이름이 담긴 빈 CSV 양식을 저장합니다.',
  'add-row':'편집 중인 표에 한 행을 추가합니다.',
@@ -326,6 +328,8 @@ function rememberWorkspace(){
 function resultsForMode(){return linkedMode?project.outputs:outputs;}
 function activateSection(n){
  section=n;
+ const walkthroughPanel=$('walkthrough');
+ if(n===4)$('chart').after(walkthroughPanel);else $('table').after(walkthroughPanel);
  for(const [i,b] of [...$('sections').children].entries())b.setAttribute('aria-current',i+1===n?'page':'false');
  if(linkedMode){
   const stage=project.stages.get(n);
@@ -454,6 +458,7 @@ function chartState(){
 }
 function chartGroup(def,row){return JSON.stringify((def.conditionBy??def.group).map(k=>row[k]??null));}
 function showChart(refresh=false){
+ chartSelection=null;
  const {def,rows}=chartState(),selector=$('group-selector');
  if(refresh){
   const keys=def?[...new Set(rows.map(row=>chartGroup(def,row)))]:[];
@@ -464,13 +469,26 @@ function showChart(refresh=false){
   $('group-label').hidden=keys.length<=1;
  }
  const sub=selector.value&&def?rows.filter(r=>chartGroup(def,r)===selector.value):rows;
- const svg=drawChart($('chart'),def,sub);
+ const canInspect=section===4&&def&&walkTables().includes(def.table);
+ const svg=drawChart($('chart'),def,sub,canInspect?(row,series)=>{
+  const index=rows.indexOf(row);
+  if(index<0)return;
+  chartSelection={name:def.table,index,series};
+  selectWalkRow(def.table,index,false,series);
+  $('walkthrough').open=true;
+ }:undefined);
  if(svg){
   const guide=el('div');guide.className='chart-help';
-  const hint=el('p','그래프의 점에 마우스를 올리거나 누르면 값과 계산 조건이 표시됩니다. Tab으로 그래프에 들어간 뒤 방향키를 사용할 수 있습니다.');
+  const hint=el('p',canInspect?'점 위에 마우스를 올리면 툴팁이, 점을 누르면 아래에 실제 계산과 출처가 표시됩니다. 키보드는 방향키와 Enter를 쓰세요.':
+   '그래프의 점에 마우스를 올리거나 누르면 값과 계산 조건이 표시됩니다. Tab으로 그래프에 들어간 뒤 방향키를 사용할 수 있습니다.');
   hint.className='muted';
   guide.append(helpButton(chartTitle(def),chartHelp(def),'그래프 읽는 법 ⓘ'),hint);
   $('chart').prepend(guide);
+ }
+ if(canInspect){
+  const point=sub.find(row=>Number.isFinite(row[def.x])&&def.ys.some(y=>Number.isFinite(row[y])&&(!def.logY||row[y]>0)));
+  if(point)selectWalkRow(def.table,rows.indexOf(point),false,def.ys.find(y=>Number.isFinite(point[y])&&(!def.logY||point[y]>0)));
+  else renderWalkthrough($('walk-steps'),{steps:[],statuses:[chartHelp(def)],context:[]});
  }
  $('export-png').disabled=$('export-svg').disabled=!svg;
  $('chart-walk').disabled=!svg||!walkTables().includes(def.table);
@@ -479,7 +497,7 @@ const transferKey=r=>JSON.stringify([r.sample_id,r.hole_sample_id,r.wavelength_n
 function transferRows(){return lastResult?.result.tables.Coefficients?.filter(r=>r.status==='computed')??[];}
 function walkTables(){
  return [['Coefficients','SelectionGains','FitLaws','FitConditions','FitSpatial','FitRecurrence'],['Gains','GainDistribution','FirstEvent'],['Gains','Spatial','Iterations','Measurements'],
-  ['NoiseMeasured','Gains','NoiseVsGain','NoisePSD','NoiseKComparison','Spatial','FirstEvent','Measurements','Iterations','Mechanisms'],
+  ['NoiseMeasured','Gains','NoiseVsGain','NoisePSD','NoiseBandAverages','NoisePaperComparison','NoiseKComparison','Spatial','FirstEvent','Measurements','Iterations','Mechanisms'],
   ['GaNFig12','RateVsEnergy','CoefficientVsField','CoefficientVsBias','SpatialProfiles'],
   ['FirstIonization','GainVsBias','Spatial','Measurements','Iterations']][section-1]??[];
 }
@@ -487,19 +505,19 @@ function walkOption(name,index){
  const row=lastResult.result.tables[name][index];
  return option(JSON.stringify([name,index]),headings[name]+' · '+rowLabel(name,row));
 }
-function selectWalkRow(name,index,reveal=false){
+function selectWalkRow(name,index,reveal=false,series){
  const control=$('walk-row'),key=JSON.stringify([name,index]);
  if(![...control.options].some(o=>o.value===key))control.append(walkOption(name,index));
  control.value=key;
- updateWalk();
+ updateWalk(series);
  if(reveal){$('walkthrough').open=true;control.focus();}
 }
-function updateWalk(){
+function updateWalk(series){
  const value=$('walk-row').value,result=lastResult?.result;
  let example;
  if(value&&result){
   const [name,index]=JSON.parse(value);
-  example=walkthrough(result,name,result.tables[name][index]);
+  example=walkthrough(result,name,result.tables[name][index],typeof series==='string'?series:undefined,true);
  }
  renderWalkthrough($('walk-steps'),example);
 }
@@ -511,8 +529,10 @@ function initWalk(result){
   const gap=Math.max(1,Math.ceil(rows.length/160));
   const indices=rows.flatMap((_,i)=>i%gap===0||i===rows.length-1?[i]:[]);
   for(const i of indices){
-   const row=rows[i],example=walkthrough(result,name,row);
+   const row=rows[i];
    choices.push(walkOption(name,i));
+   if(section===4)continue;
+   const example=walkthrough(result,name,row);
    if(example.steps.length)ranked.push({name,i,score:example.steps.length+(name==='Gains'&&Number.isFinite(row.Msim)?2:0)});
   }
  }
@@ -548,11 +568,20 @@ function drawResult(){
  if([2,3,4].includes(section)&&values.some(r=>Number.isFinite(r.Msim))&&!values.some(r=>Number.isFinite(r.Mexp))){
   const cell=el('span','모델 증배 계산 · 실측 증배 입력 대기');cell.className='highlight';hi.append(cell);
  }
+ if(section===4){
+  const count=result.tables.NoiseMeasured.filter(row=>Number.isFinite(row.Fexp)).length;
+  const cell=el('span','실측 F '+count+'점'+(count?'':' · 같은 조건의 광·암 잡음 필요'));
+  cell.className='highlight';hi.append(helpTarget(cell,fieldHelp('Fexp'),{focus:true,toggle:true}));
+ }
  const identity=new Set(values.filter(r=>Number.isFinite(r.Msim??r.k??r.rate_s_inv)).map(r=>JSON.stringify([r.sample_id,r.bias_V,r.wavelength_nm,r.temperature_K,r.optical_power_W,r.energy_eV])));
  if(identity.size){const cell=el('span','수치가 반환된 조건 '+identity.size);cell.className='highlight';hi.append(cell);}
  const missed=result.tables.Diagnostics?.filter(r=>r.reason||r.status==='missing_or_invalid_input')??[];
  if(missed.length){const cell=el('span','입력 확인이 필요한 조건 '+missed.length);cell.className='highlight';hi.append(cell);}
  const out=$('output-summary');out.replaceChildren();
+ if(section===4){
+  const missingNoise=result.tables.Diagnostics?.find(row=>row.status==='missing_measured_noise');
+  if(missingNoise){const reason=el('p',missingNoise.reason);reason.className='muted';out.append(reason);}
+ }
  const availableTables=[...stageInfo[section-1][2],...['LinkedCoefficients','UpstreamGains','InputAudit','Workflow','Diagnostics']];
  const shortcuts=el('div');shortcuts.className='actions';
  for(const name of availableTables.filter(name=>Object.hasOwn(result.tables,name))){
@@ -592,6 +621,16 @@ async function run(){
  if(active||loadingInput)return;
  try{
   const input=snapshot(),atVersion=version,current=section;
+  if(current===4){
+   const recurrence=resultsForMode().get(3)?.result;
+   if(recurrence?.run?.id){
+    const keys=['sample_id','bias_V','wavelength_nm','grid_points','Msim','model_temperature_K','model_optical_power_W',
+     'gain_field_key','gain_generation_key','gain_coefficient_key','gain_solver_key'];
+    const candidates=new Map(recurrence.tables.Gains.filter(row=>Number.isFinite(row.Msim)&&row.gain_solver_key)
+     .map(row=>[JSON.stringify(keys.slice(0,3).map(key=>row[key])),Object.fromEntries(keys.map(key=>[key,row[key]]))]));
+    input.recurrenceReference={runId:recurrence.run.id,rows:[...candidates.values()]};
+   }
+  }
   active=new AbortController();
   $('run').disabled=true;$('cancel').disabled=false;$('file').disabled=true;$('preset').disabled=true;$('open-project').disabled=true;
   show('status','계산 중');
@@ -722,6 +761,7 @@ $('group-selector').addEventListener('change',()=>showChart());
 $('chart-walk').addEventListener('click',()=>{
  const {def,rows}=chartState(),group=$('group-selector').value;
  if(!def)return;
+ if(chartSelection){selectWalkRow(chartSelection.name,chartSelection.index,true,chartSelection.series);return;}
  const i=rows.findIndex(row=>(!group||chartGroup(def,row)===group)&&
   Number.isFinite(row[def.x])&&def.ys.some(y=>Number.isFinite(row[y])&&(!def.logY||row[y]>0)));
  if(i>=0)selectWalkRow(def.table,i,true);

@@ -27,6 +27,8 @@ const status={
  missing_noise_band:'잡음 스펙트럼에서 평균에 사용할 주파수 하한과 상한을 입력하세요.',
  missing_light_dark_band_points:'각 반복의 광·암 스펙트럼이 설정한 평균 대역을 덮어야 합니다.',
  nonpositive_delta_PSD:'광 PSD에서 암 PSD를 뺀 뒤의 대역 평균이 양수가 아니어서 F를 구할 수 없습니다.',
+ measured_F_below_unity:'단순 증배 통계의 하한 F=1 아래입니다. PSD 배경, 대역, 일차 전류와 증배 정규화를 확인하세요.',
+ missing_matching_measured_current_or_gain:'같은 측정 ID에서 암전류를 차감한 전류 [A]와 확인된 일차 전류, 또는 밀도 입력의 면적을 확인하세요.',
  indistinguishable_from_unity:'전자·정공 증배가 입력 오차 또는 수치 허용치 내에서 1 부근에 있어 k를 보류합니다.',
  alpha_zero:'전자 이온화 계수가 0이므로 β/α를 계산할 수 없습니다.',
  amplitude_fit_at_bound:'적합값이 A 탐색 범위 끝에 도달했습니다. 입력과 적합 범위를 검토하세요.',
@@ -368,7 +370,9 @@ const tables={
  FirstIonization:'출발 깊이에서 전극까지 전자·정공의 첫 이온화 밀도와 누적 확률을 표시합니다.',
  NoisePSD:'광·암 ASD를 각각 제곱한 PSD와 광−암 PSD 차이입니다.',
  NoiseMeasured:'동일 측정 ID 및 주파수 대역의 실측 초과잡음과 계산 근거입니다.',
- NoiseVsGain:'평균 증배에 따른 실측·모델 초과잡음을 비교합니다.',
+ NoiseVsGain:'가로축 M은 평균 증배, 세로축 F는 증배의 변동입니다. 같은 M에서 F가 낮으면 증배 잡음이 작습니다. 실측과 원문 판독은 점, 현재 모델과 국소 참조식은 선으로 표시합니다.',
+ NoiseBandAverages:'측정 ID·반복별 광−암 PSD의 사다리꼴 적분과 대역 평균입니다.',
+ NoisePaperComparison:'같은 M에서 앱의 F와 Fig. 7의 하단 QW40 RPL선 판독값을 비교합니다. 판독 허용폭은 실험 불확도와 구별됩니다.',
  NoiseKComparison:'순수 전자 주입의 실측 F에서 구한 유효 k와 계수비 β/α를 비교합니다.',
  Mechanisms:'정해진 측정 조건에 일치하는 모델 증배와 실측값의 잔차입니다.',
  RateVsEnergy:'캐리어 운동에너지에 따른 시간당 충격이온화율입니다.',
@@ -391,6 +395,25 @@ const tables={
  FitRecurrence:'복원 계수로 재귀를 계산할 때 사용한 첫 사건 확률, 자손 기대값 및 잔차입니다.'
 };
 
+Object.assign(fields,{
+ F:'초과잡음 F=⟨m²⟩/⟨m⟩²입니다. 같은 M에서 낮을수록 증배가 일정합니다. F=1이면 증배가 별도 변동을 만들지 않습니다.',
+ Fsim:'동일 소자 모델의 제곱평균을 평균 증배의 제곱으로 나눈 값입니다.',
+ Fexp:'광−암 PSD 대역 평균을 2q|Iph|Mexp로 정규화한 값입니다. 같은 측정 ID의 광·암 전류와 일차 광전류가 필요합니다.',
+ M:'일차 전하 하나당 평균 증배입니다. 낮은 잡음 성능은 원하는 M에서 F를 비교하세요.',
+ k:'계수비 β/α입니다. 같은 계수 정의와 전계에서 정공 이온화 계수 β를 전자 계수 α로 나눕니다.',
+ k_noise:'실측 F와 M을 순수 전자 주입의 McIntyre 국소식에 대입한 유효 k입니다.',
+ M_origin:'같은 입력의 3번 재귀 M을 연결했는지, 4번에서 계산했는지 표시합니다.',
+ M_origin_reason:'3번과 일치 여부를 확인한 조건, 또는 4번에서 다시 계산한 이유입니다.',
+ upstream_run_id:'4번의 F 분모에 사용한 3번 재귀 실행의 식별자입니다.',
+ alpha_source:'전자 계수에 실제 사용된 식 또는 표의 출처입니다. 계수 표의 정확한 원본 행은 아래 대입 단계에서 확인합니다.',
+ beta_source:'정공 계수에 실제 사용된 식 또는 표의 출처입니다. 계수 표의 정확한 원본 행은 아래 대입 단계에서 확인합니다.',
+ linked_coefficient_source:'표 보간에 관여한 1번 선택 주입 계수의 원본 파일·셀입니다.',
+ reference_F:'같은 M에서 그림의 하단 검은 QW40 RPL선을 보간한 F입니다.',
+ F_residual:'현재 모델 F에서 같은 M의 원문 RPL선 F를 뺀 값입니다.',
+ noise_band_integral_A2:'주파수에 대해 광−암 PSD를 적분한 면적입니다.',
+ noise_band_steps:'대역 적분에 사용한 인접 주파수 구간의 수입니다.'
+});
+settings.noiseMqwReference='Tao 등 Fig. 7에서 읽은 실측점과 QW40 RPL선을 비교에 표시합니다. 이 점들은 계산 입력과 독립입니다.';
 export const fieldHelp=key=>fields[key]??(/^k[xyz]$/.test(key)?'해당 축의 결정 파수 성분입니다. 파수 단위 열과 함께 읽습니다.':null);
 export const settingHelp=key=>settings[key]??null;
 export const tableHelp=key=>tables[key]??null;
@@ -418,7 +441,8 @@ export function pointHelp(def,yKey,row,errorKey){
   .map(key=>provenance[key]??key).filter(Boolean).join(' ');
  return [coordinate(def.x)+' · '+coordinate(yKey),...condition,
   Number.isFinite(row[errorKey])?'표준오차 '+formatValue(row[errorKey]):null,
-  row.source||row.M_reference_source?'출처 · '+(row.source??row.M_reference_source):null,evidence,
+  row.source||row.M_reference_source?'출처 · '+(row.source??row.M_reference_source):null,
+  row.M_origin?'평균 증배 · '+row.M_origin:null,evidence,
   row.reason?row.reason:status[row.status],fieldHelp(yKey)].filter(Boolean).join('\n');
 }
 
@@ -459,6 +483,13 @@ const symbols={
  'N_m':fields.count,'n_m':fields.count,'P_m':fields.probability,
  m:'한 번의 MC 시행에서 얻은 수집 증배입니다. 완전 수집 조건에서는 1+이온화 횟수입니다.',
  F:fields.F,'F_exp':fields.Fexp,'F_k=0':'McIntyre 국소 전자 주입식에서 k=0일 때의 참조 F=2−1/M입니다.',
+ 'F_ref':fields.reference_F,'F_sim':fields.Fsim,'ΔF':fields.F_residual,
+ 'q_e':'전자에서 시작한 전체 자손 수의 제곱평균입니다.','q_h':'정공에서 시작한 전체 자손 수의 제곱평균입니다.',
+ 'Q_pair':'같은 위치에서 내부 생성된 전하쌍의 수집 증배를 제곱한 평균입니다.',
+ 'Q_sim':'생성 깊이별 제곱평균을 자유쌍 생성량으로 가중한 값입니다.',
+ 'S_light':fields.Slight_A2_Hz,'S_dark':fields.Sdark_A2_Hz,
+ 'A_i':'서로 이웃한 두 주파수 사이에서 광−암 PSD를 사다리꼴로 적분한 면적입니다.',
+ 'ΔS_avg,r':'해당 반복의 광−암 PSD 대역 평균입니다.',
  'ASD_light':fields.light_A_sqrt_Hz,'ASD_dark':fields.dark_A_sqrt_Hz,
  'ΔS':fields.delta_A2_Hz,'ΔS_avg':fields.mean_delta_A2_Hz,
  'f_low':fields.band_min_Hz,'f_high':fields.band_max_Hz,
