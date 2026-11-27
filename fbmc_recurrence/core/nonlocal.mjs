@@ -69,6 +69,13 @@ function fieldModel(profile){
   }
   return {p,width,field,potential,deadEnd,totalVoltage:work.at(-1)};
 }
+
+export function thresholdDistances(profile,thresholdEv){
+  const model=fieldModel(profile);
+  const electron=model.deadEnd(0,1,thresholdEv);
+  const hole=model.deadEnd(model.width,-1,thresholdEv);
+  return {electronDistanceM:electron,holeDistanceM:hole===null?null:model.width-hole,totalVoltage:model.totalVoltage};
+}
 function addLocation(weights,x,mass,step,n){
   const u=Math.max(0,Math.min(n-1,x/step));const i=Math.min(n-2,Math.floor(u)),t=u-i;
   weights[i]+=mass*(1-t);weights[i+1]+=mass*t;

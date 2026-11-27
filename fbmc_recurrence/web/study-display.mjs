@@ -31,6 +31,7 @@ const names = {
  measurement_source:'실측 전류 출처',noise_source:'광·암 잡음 출처',primary_A:'일차 광전류 [A]',
  model_temperature_K:'모델 온도 [K]',model_optical_power_W:'모델 광파워 [W]',
  threshold_electron_eV:'전자 문턱 [eV]',threshold_hole_eV:'정공 문턱 [eV]',
+ evaluation_V:'증배 평가 전압 [V]',assumed_threshold_eV:'가정한 유효 문턱 [eV]',bandgap_eV:'비교용 밴드갭 [eV]',field_mean_V_per_m:'평균 전계 [V/m]',
  reference_F:'같은 M에서의 원문 F',F_residual:'계산 F − 원문 F',reference_reading_tolerance:'원문 F 판독 허용폭',
  noise_band_integral_A2:'광−암 PSD 적분 [A²]',noise_band_steps:'대역 적분 구간 수',
  uniform_local_M:'균일장 국소 해석 M',assumed_primary:'일차 광전류 가정',assumed_field:'전계 가정',assumed_generation:'생성분포 가정',

@@ -194,10 +194,47 @@ export function readSelectiveSweep(sheets){
  return {raw,skipped};
 }
 
+function readResearchEqe(sheets,filename){
+ const sheet=sheets.find(s=>s.name==='EQE');
+ const [groups,header,...rows]=sheet?.rows??[];
+ if(header?.row[0]?.trim()!=='Wavelength(nm)'||
+  !['FPA-S(1)','FPA-S(2)','OLA'].every(label=>groups.row.includes(label)))return null;
+ let sample;
+ const sweeps=header.row.slice(1).map((label,i)=>{
+  sample=groups.row[i+1]?.trim()||sample;
+  const match=label?.trim().match(/^EQE\(%\)_(-?\d+(?:\.\d+)?)V$/);
+  if(!sample||!match)throw Error('EQE · 시료별 EQE(%)_전압V 헤더를 확인하세요.');
+  return {sample_id:sample,bias_V:Number(match[1]),column:i+1};
+ });
+ const keys=sweeps.map(r=>JSON.stringify([r.sample_id,r.bias_V]));
+ if(!keys.length||new Set(keys).size!==keys.length)throw Error('EQE · 시료별 전압 헤더가 중복되거나 비어 있습니다.');
+ const Measurements=[],wavelengths=new Set();
+ for(const {index,row} of rows){
+  if(!row[0]?.trim()||row[0].trim()==='--')continue;
+  const wavelength_nm=Number(row[0]);
+  if(!(wavelength_nm>0)||!Number.isFinite(wavelength_nm)||wavelengths.has(wavelength_nm))throw Error('EQE '+index+'행 · 파장 [nm]이 중복되거나 잘못됐습니다.');
+  wavelengths.add(wavelength_nm);
+  for(const {sample_id,bias_V,column} of sweeps){
+   const value=row[column]?.trim();
+   if(!value||value==='--')continue;
+   const eqe_percent=Number(value);
+   if(!Number.isFinite(eqe_percent)||eqe_percent<0)throw Error('EQE '+index+'행 · EQE(%)가 잘못됐습니다.');
+   const panel=String.fromCharCode(65+column)+index;
+   Measurements.push({sample_id,bias_V,wavelength_nm,eqe_percent,panel,source:filename+' · EQE!'+panel,provenance:'measured'});
+  }
+ }
+ if(!Measurements.length)throw Error('EQE · 불러올 수치가 없습니다.');
+ const Samples=[...new Set(sweeps.map(r=>r.sample_id))].map(sample_id=>({sample_id,
+  ligand:sample_id.startsWith('FPA-S')?'FPA-S':sample_id,source:filename+' · EQE · 두께·주입 방식 확인 필요',provenance:'measured'}));
+ return {Samples,Measurements,wavelengths:wavelengths.size};
+}
+
 export function loadStudyProjectWorkbook(bytes,filename){
  const sheets=readWorkbookSheets(bytes);
  const sweep=readSelectiveSweep(sheets);
+ const eqe=readResearchEqe(sheets,filename);
  if(!sweep){
+  if(eqe)return {tables:{Samples:eqe.Samples,Measurements:eqe.Measurements},source:filename};
   if(sheets.some(s=>Object.hasOwn(columns,s.name))){
    const tables=loadWorkbook(bytes);
    for(const [name,rows] of Object.entries(tables))for(const row of rows){
@@ -210,18 +247,23 @@ export function loadStudyProjectWorkbook(bytes,filename){
  }
  const carriers=['electron','hole'],material_id='FPA-S',thickness_nm=800,wavelength_nm=1550;
  const Samples=carriers.map(sample_id=>({sample_id,material_id,thickness_nm,injection_type:sample_id,
-  source:'사용자 지정 · 800 nm 증배층 · 선택 주입 소자',provenance:'provided'}));
- Samples.push({sample_id:'FPA-S-800nm-internal',material_id,thickness_nm,injection_type:'internal_pair',
-  source:'같은 활성층의 내부 광생성 모델 비교용',provenance:'assumed'});
+  source:eqe?'선택 주입 J–V의 계산 두께 800 nm · 실제 두께 확인 후 시료 표에서 수정':'사용자 지정 · 800 nm 증배층 · 선택 주입 소자',
+  provenance:eqe?'assumed':'provided'}));
+ const modelWidths=eqe?[600,800]:[800];
+ Samples.push(...modelWidths.map(thickness_nm=>({sample_id:'FPA-S-'+thickness_nm+'nm-internal',material_id,thickness_nm,injection_type:'internal_pair',
+  source:'동일 FPA-S 계수로 내부 광생성을 계산하는 '+thickness_nm+' nm 시나리오',provenance:'assumed'})),...(eqe?.Samples??[]));
  const Measurements=carriers.flatMap(sample_id=>sweep.raw.map(r=>({
   sample_id,bias_V:r.bias_V,wavelength_nm,light_J_A_cm2:r[sample_id+'_light'],dark_J_A_cm2:r[sample_id+'_dark'],
   source:filename+' · '+selectiveSheet+' · Excel '+r.excel_row+'행 · 대응 PPT 3쪽 축 단위 A/cm²',
   panel:(sample_id==='hole'?'B':'D')+r.excel_row+':'+(sample_id==='hole'?'C':'E')+r.excel_row,provenance:'measured'
  })));
+ Measurements.push(...(eqe?.Measurements??[]));
  return {kind:'selective-workbook',tables:{Samples,Measurements},source:filename,
-  summary:{pairedRows:sweep.raw.length,incompleteRows:sweep.skipped.length,minBias:sweep.raw[0].bias_V,maxBias:sweep.raw.at(-1).bias_V},
+  summary:{pairedRows:sweep.raw.length,incompleteRows:sweep.skipped.length,minBias:sweep.raw[0].bias_V,maxBias:sweep.raw.at(-1).bias_V,
+   ...(eqe?{eqeRows:eqe.Measurements.length,eqeWavelengths:eqe.wavelengths}:{})},
   settings:{referenceV:-10,electronSampleId:'electron',holeSampleId:'hole',materialId:material_id,wavelengthNm:wavelength_nm,
-   assumeReferencePrimary:true,localInverse:true,assumeTerminalField:true,assumeUniformGeneration:true}};
+   assumeReferencePrimary:true,localInverse:true,assumeTerminalField:true,assumeUniformGeneration:true,
+   ...(eqe?{projectEvaluationV:-10,projectThresholdEv:.3,projectThresholdMinEv:.2,projectBandgapEv:.8}:{})}};
 }
 export function inspectStudyDeck(bytes,filename){
  const knownHashes=['82226d2a388994e598b7d168a758e1284e6214e7680c533a5189d212b656aff3',

@@ -414,6 +414,23 @@ Object.assign(fields,{
  noise_band_steps:'대역 적분에 사용한 인접 주파수 구간의 수입니다.'
 });
 settings.noiseMqwReference='Tao 등 Fig. 7에서 읽은 실측점과 QW40 RPL선을 비교에 표시합니다. 이 점들은 계산 입력과 독립입니다.';
+Object.assign(settings,{
+ projectEvaluationV:'모델을 평가할 바이어스입니다. 같은 전압의 실측 파장 스펙트럼도 표시합니다. 일차전류를 정규화하는 기준 전압이나 항복전압은 별도입니다.',
+ projectThresholdEv:'거리 검산에 쓰는 사용자 지정 유효 문턱 에너지입니다. 문턱 이후 계수에 적용할지는 따로 선택하세요.',
+ projectThresholdMinEv:'유효 문턱 에너지의 비교 하한입니다. 상한/가정값과 함께 전계 적분 거리만 비교합니다.',
+ projectBandgapEv:'유효 문턱과 비교할 QD의 밴드갭 입력값입니다. 낮은 문턱을 사용할 때 시나리오 경고를 출력합니다.',
+ projectApplyThreshold:'같은 재료에 입력한 전자·정공의 문턱 이후(enabled) 계수에만 적용합니다. 적용 출처가 가정으로 기록되고, 국소 역산표의 정의는 그대로 유지됩니다.'
+});
+Object.assign(tables,{
+ Evaluation:'평가 바이어스에서 각 시나리오의 모델 M·F와 측정 시료의 EQE를 보여줍니다. 시료 ID와 자료 종류를 확인하세요.',
+ EqeSpectrum:'평가 전압의 파장별 EQE 실측값입니다. 두께나 증배를 역산한 값과 독립입니다.',
+ ThresholdSensitivity:'평가 전압에서 경계로부터 처음 문턱까지의 거리입니다. 명목 균일 전계에서는 문턱 에너지[eV]를 전계[V/m]로 나눕니다.'
+});
+Object.assign(fields,{
+ evaluation_V:'모델과 EQE를 살펴볼 바이어스입니다. 무증배 기준이 따로 있습니다.',
+ bandgap_eV:'비교에 넣은 QD 밴드갭 [eV]입니다.',
+ field_mean_V_per_m:'전계 적분을 활성층 두께로 나눈 평균입니다. 비균일장의 문턱 거리는 위치별 전계로 적분합니다.'
+});
 export const fieldHelp=key=>fields[key]??(/^k[xyz]$/.test(key)?'해당 축의 결정 파수 성분입니다. 파수 단위 열과 함께 읽습니다.':null);
 export const settingHelp=key=>settings[key]??null;
 export const tableHelp=key=>tables[key]??null;

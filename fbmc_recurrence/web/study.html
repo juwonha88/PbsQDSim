@@ -25,11 +25,18 @@
         <div class="section-title wrap"><h3 id="project-title">연결 연구</h3><span id="project-source" class="muted"></span></div>
         <div class="parameter-grid">
           <label>무증배 기준 전압 [V]<input id="project-reference" type="number" step="any"></label>
+          <label>증배 평가 전압 [V]<input id="project-evaluation" type="number" step="any"></label>
+          <label>계산·EQE 비교 파장 [nm]<input id="project-wavelength" type="number" min="1" step="any"></label>
           <label>가정 항복전압<select id="project-breakdown"><option value="">실측 범위만</option><option value="-30">−30 V 외삽</option><option value="-40">−40 V 외삽</option></select></label>
           <label class="check"><input id="project-primary" type="checkbox">기준 순광전류를 일차전류로 가정</label>
           <label class="check"><input id="project-field" type="checkbox">누락 전계는 |V|/W 가정</label>
           <label class="check"><input id="project-generation" type="checkbox">누락 생성분포는 균일 가정</label>
+          <label>유효 문턱 비교 하한 [eV]<input id="project-threshold-min" type="number" min="0.001" step="any"></label>
+          <label>유효 문턱 가정 [eV]<input id="project-threshold" type="number" min="0.001" step="any"></label>
+          <label>비교용 QD 밴드갭 [eV]<input id="project-bandgap" type="number" min="0.001" step="any"></label>
+          <label class="check"><input id="project-apply-threshold" type="checkbox">문턱 이후 계수에 유효 문턱 적용</label>
         </div>
+        <p id="project-models" class="muted" hidden></p>
       </section>
       <div id="stage-summary" class="stage-summary"></div>
       <details id="input-assistant" class="input-assistant">

@@ -65,10 +65,19 @@ const stageInfo=[
 ];
 Object.assign(headings,{InputAudit:'실제로 사용한 입력과 출처',Workflow:'연결 및 가정',UpstreamGains:'1번 전자·정공 증배',LinkedCoefficients:'1번 연결 계수 및 외삽',Sources:'자료 출처',Provenance:'자료 출처',NoiseKComparison:'잡음 유효 k와 계수비'});
 Object.assign(headings,{NoiseBandAverages:'반복별 PSD 대역 평균',NoisePaperComparison:'Fig. 7 원문과 동일 증배 비교'});
+const projectInputs={
+ 'project-reference':'referenceV','project-breakdown':'projectBreakdownV','project-primary':'assumeReferencePrimary',
+ 'project-field':'assumeTerminalField','project-generation':'assumeUniformGeneration','project-evaluation':'projectEvaluationV',
+ 'project-wavelength':'wavelengthNm','project-threshold-min':'projectThresholdMinEv','project-threshold':'projectThresholdEv','project-bandgap':'projectBandgapEv',
+ 'project-apply-threshold':'projectApplyThreshold'
+};
 const sharedKeys=new Set(['referenceV','materialId','electronSampleId','holeSampleId','localInverse','assumeDark','electronDarkFactor',
  'holeDarkFactor','assumeReferencePrimary','assumeTerminalField','assumeUniformGeneration','projectBreakdownV','wavelengthNm',
  'gridPoints','gridTolerance','refine','trials','seed','matchTemperatureK','matchOpticalPowerW','fitNonlocal','fitMinFactor',
- 'fitMaxFactor','fitGridPoints']);
+ 'fitMaxFactor','fitGridPoints',...Object.values(projectInputs)]);
+headings.ThresholdSensitivity='평가 전압의 유효 문턱 거리';
+headings.EqeSpectrum='평가 전압의 실측 EQE 스펙트럼';
+headings.Evaluation='평가 전압의 모델과 실측';
 let section=0,tables={},settings={},sourceTable='',version=0,revision=0,active=null,loadingInput=false,lastResult=null,presetChoice='blank';
 const outputs=new Map(),drafts=new Map(),workspaces=new Map(),sentCoefficients=new Map();
 let project=null,linkedMode=false,chartSelection=null;
@@ -128,8 +137,7 @@ function setStaticHelp(){
   if(label&&!label.classList.contains('sr-only')&&id!=='grid')controlHelp(label,control,text);
   else helpTarget(control,text);
  }
- for(const [id,key] of Object.entries({'project-reference':'referenceV','project-breakdown':'projectBreakdownV',
-  'project-primary':'assumeReferencePrimary','project-field':'assumeTerminalField','project-generation':'assumeUniformGeneration'})){
+ for(const [id,key] of Object.entries(projectInputs)){
   const control=$(id);controlHelp(control.closest('label'),control,settingHelp(key));
  }
  for(const [id,text] of Object.entries(actionHelp))helpTarget($(id),text);
@@ -260,18 +268,23 @@ function renderProjectControls(){
  $('project-controls').hidden=!linkedMode;
  if(!linkedMode)return;
  const {source,summary}=project.meta;
- $('project-source').textContent=[source,summary?summary.pairedRows+'개 전압 쌍 · '+summary.minBias+'~'+summary.maxBias+' V · 제외 '+summary.incompleteRows+'행':null].filter(Boolean).join(' · ');
- $('project-reference').value=settings.referenceV??'';
- $('project-breakdown').value=settings.projectBreakdownV??'';
- $('project-primary').checked=settings.assumeReferencePrimary===true;
- $('project-field').checked=settings.assumeTerminalField===true;
- $('project-generation').checked=settings.assumeUniformGeneration===true;
+ $('project-source').textContent=[source,summary?summary.pairedRows+'개 전압 쌍 · '+summary.minBias+'~'+summary.maxBias+' V · 제외 '+summary.incompleteRows+'행':null,
+  summary?.eqeRows?'실측 EQE '+summary.eqeRows+'점 / '+summary.eqeWavelengths+'개 파장':null].filter(Boolean).join(' · ');
+ for(const [id,key] of Object.entries(projectInputs)){
+  const field=$(id);
+  if(field.type==='checkbox')field.checked=settings[key]===true;
+  else field.value=settings[key]??'';
+ }
+ const models=(tables.Samples??[]).filter(r=>r.injection_type==='internal_pair'&&r.thickness_nm>0);
+ $('project-models').hidden=!models.length;
+ $('project-models').textContent=models.length?'활성층 모델 '+models.map(r=>r.thickness_nm+' nm').join(' / ')+
+  ' · 두께와 EQE 시료의 대응은 입력 표의 시료에서 설정할 수 있습니다.':'';
 }
 function renderSettings(){
  const host=$('parameters');host.replaceChildren();
  const [primary,advanced]=sectionSettings[section-1],more=el('details'),grid=el('div');grid.className='parameter-grid';
  more.append(el('summary','추가 계산 조건'),grid);
- for(const key of [...primary,...advanced].filter(key=>!linkedMode||!['referenceV','fitRoundTrip','assumeReferencePrimary'].includes(key))){
+ for(const key of [...primary,...advanced].filter(key=>!linkedMode||!['referenceV','wavelengthNm','fitRoundTrip','assumeReferencePrimary'].includes(key))){
   const [label,kind]=params[key],wrap=el('label',label);
   let field,value=settings[key];
   if(kind==='choice'){
@@ -496,10 +509,10 @@ function showChart(refresh=false){
 const transferKey=r=>JSON.stringify([r.sample_id,r.hole_sample_id,r.wavelength_nm,r.temperature_K,r.optical_power_W]);
 function transferRows(){return lastResult?.result.tables.Coefficients?.filter(r=>r.status==='computed')??[];}
 function walkTables(){
- return [['Coefficients','SelectionGains','FitLaws','FitConditions','FitSpatial','FitRecurrence'],['Gains','GainDistribution','FirstEvent'],['Gains','Spatial','Iterations','Measurements'],
-  ['NoiseMeasured','Gains','NoiseVsGain','NoisePSD','NoiseBandAverages','NoisePaperComparison','NoiseKComparison','Spatial','FirstEvent','Measurements','Iterations','Mechanisms'],
+ return [['Coefficients','SelectionGains','FitLaws','FitConditions','FitSpatial','FitRecurrence'],['Gains','GainDistribution','FirstEvent'],['Gains','Spatial','Iterations','Measurements','EqeSpectrum','ThresholdSensitivity'],
+  ['NoiseMeasured','Gains','NoiseVsGain','NoisePSD','NoiseBandAverages','NoisePaperComparison','NoiseKComparison','Spatial','FirstEvent','Measurements','Iterations','Mechanisms','ThresholdSensitivity'],
   ['GaNFig12','RateVsEnergy','CoefficientVsField','CoefficientVsBias','SpatialProfiles'],
-  ['FirstIonization','GainVsBias','Spatial','Measurements','Iterations']][section-1]??[];
+  ['FirstIonization','GainVsBias','Spatial','Measurements','Iterations','ThresholdSensitivity']][section-1]??[];
 }
 function walkOption(name,index){
  const row=lastResult.result.tables[name][index];
@@ -582,7 +595,7 @@ function drawResult(){
   const missingNoise=result.tables.Diagnostics?.find(row=>row.status==='missing_measured_noise');
   if(missingNoise){const reason=el('p',missingNoise.reason);reason.className='muted';out.append(reason);}
  }
- const availableTables=[...stageInfo[section-1][2],...['LinkedCoefficients','UpstreamGains','InputAudit','Workflow','Diagnostics']];
+ const availableTables=[...stageInfo[section-1][2],...['Evaluation','EqeSpectrum','ThresholdSensitivity','LinkedCoefficients','UpstreamGains','InputAudit','Workflow','Diagnostics']];
  const shortcuts=el('div');shortcuts.className='actions';
  for(const name of availableTables.filter(name=>Object.hasOwn(result.tables,name))){
   const button=el('button',(headings[name]??name)+' · '+result.tables[name].length+'행');
@@ -714,8 +727,7 @@ $('open-project').addEventListener('click',()=>{
   else openProject();
  }catch(e){show('input-status',e.message,true);}
 });
-for(const [id,key] of Object.entries({'project-reference':'referenceV','project-breakdown':'projectBreakdownV',
- 'project-primary':'assumeReferencePrimary','project-field':'assumeTerminalField','project-generation':'assumeUniformGeneration'})){
+for(const [id,key] of Object.entries(projectInputs)){
  $(id).addEventListener('change',()=>{
   const control=$(id);
   if(control.type==='checkbox')settings[key]=control.checked;

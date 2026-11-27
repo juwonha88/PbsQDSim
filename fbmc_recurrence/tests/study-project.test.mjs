@@ -4,6 +4,7 @@ import {readFile} from 'node:fs/promises';
 import {runStudyProject} from '../core/study-project.mjs';
 import {loadStudyProjectWorkbook,makeWorkbook,readSelectiveSweep,readWorkbookSheets} from '../study-files.mjs';
 import {mergeInputDraft} from '../core/study-input-draft.mjs';
+import {studyPreset} from '../core/study-presets.mjs';
 
 test('standard workbooks preserve explicit source and custom workbooks use column mapping',()=>{
  const canonical=makeWorkbook({Samples:[{sample_id:'s',thickness_nm:800}]});
@@ -61,4 +62,40 @@ test('a supplied depth profile can replace an assumed uniform profile while real
  const conflict=structuredClone(draft);
  conflict.tables.Generation[0].relative_free_pair_generation=2;
  assert.equal(mergeInputDraft(result,conflict).issues.length,1);
+});
+
+test('combined research workbook preserves EQE cells and evaluates 600/800 nm at the requested bias',async t=>{
+ let bytes;
+ try{bytes=await readFile(new URL('../../data set (1).xlsx',import.meta.url));}
+ catch(error){if(error.code==='ENOENT'){t.skip('실험 원본은 선택 사항입니다.');return;}throw error;}
+ const {kind,source,summary,tables,settings}=loadStudyProjectWorkbook(bytes,'data set (1).xlsx');
+ assert.equal(summary.eqeRows,1313);
+ assert.equal(summary.eqeWavelengths,101);
+ const observed=tables.Measurements.find(r=>r.sample_id==='FPA-S(1)'&&r.bias_V===-10&&r.wavelength_nm===1550);
+ assert.equal(observed.eqe_percent,105.61534);
+ assert.equal(observed.panel,'C28');
+ assert.equal(tables.Samples.find(r=>r.sample_id==='FPA-S(1)').thickness_nm,undefined);
+ const input={section:3,project:{kind,source,summary},tables,settings:{...settings,gridPoints:41,refine:false,projectApplyThreshold:true}};
+ const r=runStudyProject(input);
+ assert.equal(r.tables.EqeSpectrum.length,303);
+ assert.equal(r.tables.Evaluation.filter(row=>Number.isFinite(row.Msim)).length,2);
+ assert.equal(r.tables.Evaluation.find(row=>row.thickness_nm===800).Msim,1);
+ assert.deepEqual(r.tables.ThresholdSensitivity.map(row=>Math.round(row.dead_e_nm)),[12,18,16,24]);
+ assert.ok(r.computedInput.tables.Coefficients.every(row=>row.threshold_eV===0));
+ assert.match(r.tables.Workflow[0].reason,/enabled/);
+ const other=runStudyProject({...input,settings:{...input.settings,wavelengthNm:1600}});
+ assert.equal(other.tables.Evaluation.find(r=>r.sample_id==='FPA-S(1)').eqe_percent,71.69761);
+ assert.equal(other.tables.Evaluation.filter(row=>Number.isFinite(row.Msim)).length,0);
+});
+
+test('project applies assumed threshold only to an explicit enabled pair and recomputes recurrence',()=>{
+ const preset=studyPreset('recurrence-pbs');
+ const input={section:3,project:{},...preset,settings:{...preset.settings,gridPoints:41,refine:false,
+  projectEvaluationV:-20,projectThresholdMinEv:.2,projectThresholdEv:.3,projectBandgapEv:.8}};
+ const off=runStudyProject(input);
+ const on=runStudyProject({...input,settings:{...input.settings,projectApplyThreshold:true}});
+ assert.ok(on.computedInput.tables.Ionization.every(row=>row.threshold_eV===.3&&row.source.includes('0.3 eV')));
+ assert.equal(off.computedInput.tables.Ionization[0].threshold_eV,1.2);
+ assert.notEqual(on.tables.Gains.find(r=>r.bias_V===-20).Msim,off.tables.Gains.find(r=>r.bias_V===-20).Msim);
+ assert.match(on.tables.Workflow[0].reason,/밴드갭/);
 });

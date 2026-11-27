@@ -260,6 +260,14 @@ function rateSteps(resultSet,name,r){
 }
 
 function graphSteps(resultSet,name,r,series){
+ if(name==='EqeSpectrum'&&finite(r.eqe_percent))return [step('Excel에서 실측 EQE 읽기',
+  r.wavelength_nm+' nm · '+r.bias_V+' V · '+r.source,null,null,r.eqe_percent,'%')];
+ if(name==='ThresholdSensitivity')return [['전자','e',r.dead_e_nm],['정공','h',r.dead_h_nm]].filter(([, ,d])=>finite(d))
+  .map(([carrier,suffix,d])=>step(carrier+' 경계에서 유효 문턱 거리까지',
+   [r.source,r.field_source,'가정이므로 밴드 간 충격이온화의 측정 문턱과 구분합니다.'].filter(Boolean).join(' · '),
+   r.field_uniform?assign(sub('d',suffix+',nm'),mul(frac(sub('E','th'),mi('E')),pow(mn(10),mn(9)))):
+    assign(sub('E','th'),group(mo('∫'),mi('E'),mi('ds'))),
+   r.field_uniform&&r.field_mean_V_per_m>0?result(mul(ratio(r.threshold_eV,r.field_mean_V_per_m),pow(mn(10),mn(9))),d):null,d,'nm'));
  if(name==='NoiseVsGain'&&r.provenance==='literature_equation'&&all(r.M,r.F,r.k)){
   const law=(m,k)=>group(mul(k,m),mo('+'),mul(paren(minus(mn(1),k)),paren(minus(mn(2),frac(mn(1),m)))));
   return [step('순수 전자 주입 국소 참조선',r.source,
