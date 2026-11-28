@@ -11,7 +11,9 @@ import {loadWorkbook,makeWorkbook,loadEqeDeck} from '../study-files.mjs';
 import {readFile} from 'node:fs/promises';
 import {walkthrough} from '../web/study-walkthrough.mjs';
 import {fieldHelp,formulaHelp,settingHelp} from '../web/study-help.mjs';
+import {drawChart} from '../web/study-chart.mjs';
 import {sectionSettings} from '../core/study-input-contract.mjs';
+import {dom,Element} from './fixtures/dom.mjs';
 
 function run(section,name,override={}){
  const p=studyPreset(name);
@@ -37,6 +39,26 @@ test('PPT case keeps unconfirmed panels separate and returns a reference ratio w
  assert.match(example.statuses.join(' '),/전계/);
  assert.ok(r.tables.Diagnostics.some(x=>x.sample_id==='FPA-S-A'&&x.reason));
  assert.equal(r.tables.Measurements.length,26);
+});
+test('section 3 renders separate model and measured gain axes and selects their respective formulas',()=>{
+ const p=studyPreset('recurrence-pbs'),sample_id=p.tables.Samples[1].sample_id;
+ p.settings={...p.settings,sampleId:sample_id,gridPoints:21,refine:false};
+ p.tables.Measurements=[{sample_id,bias_V:-20,wavelength_nm:1550,light_current_A:3e-6,dark_current_A:1e-6,primary_current_A:1e-6}];
+ const result=runStudy({section:3,...p}),[model,measured]=result.charts;
+ assert.deepEqual([model.ys,measured.ys],[['Msim'],['Mexp']]);
+ const prior=globalThis.document;
+ globalThis.document=dom('advanced').document;
+ try{
+  const host=new Element('div'),row=result.tables.Gains.find(r=>r.bias_V===-20);
+  for(const [chart,key,label] of [[model,'Msim','모델 증배 (M_sim)'],[measured,'Mexp','실측 증배 (M_exp)']]){
+   const svg=drawChart(host,chart,[row]);
+   assert.equal(svg.querySelectorAll('text').find(node=>node.getAttribute('transform')?.startsWith('rotate')).textContent,label);
+   assert.equal(walkthrough(result,'Gains',row,key).steps.at(-1).value,row[key]);
+  }
+  const eqeOnly=run(3,'eqe');
+  assert.equal(drawChart(host,eqeOnly.charts[1],eqeOnly.tables.Gains),null);
+  assert.match(host.textContent,/실측 증배 \(M_exp\)/);
+ }finally{globalThis.document=prior;}
 });
 test('selected injection provides local inverse only with matching fields, and suppresses k near unity',()=>{
  const {tables,settings}=studyPreset('selective');
@@ -138,6 +160,33 @@ test('matched measured noise squares ASD, averages the selected band and reports
  p.tables.Noise=p.tables.Noise.filter(r=>r.repeat==='a');
  delete p.tables.Measurements[0].primary_current_A;
  assert.equal(runStudy({section:4,...p,settings:{...p.settings,noiseMinHz:100,noiseMaxHz:300}}).tables.NoiseMeasured[0].Fexp,null);
+});
+test('study MC pools five reproducible batches and passes them to the recurrence comparison',()=>{
+ const p=studyPreset('mc-pbs'),sample=p.tables.Samples[1].sample_id;
+ p.settings={...p.settings,sampleId:sample,gridPoints:11,refine:false,compareMC:true};
+ p.tables.Field=p.tables.Field.filter(row=>row.sample_id===sample&&row.bias_V===-20);
+ p.tables.Generation=p.tables.Generation.filter(row=>row.sample_id===sample&&row.bias_V===-20);
+ const standard=runStudy({section:2,...p});
+ assert.equal(standard.tables.MCBatches.length,1);
+ assert.equal(standard.tables.Gains[0].mc_trials,10000);
+ p.settings.mcPrecision=true;
+ const precise=runStudy({section:2,...p}),paired=runStudy({section:3,...p});
+ const gain=precise.tables.Gains[0],comparison=paired.tables.Gains[0];
+ assert.deepEqual(precise.tables.MCBatches.map(row=>row.seed),[20261124,20261125,20261126,20261127,20261128]);
+ assert.ok(precise.tables.MCBatches.every(row=>row.mc_completed_trials===10000&&row.mc_truncated_trials===0&&
+  row.mc_particle_budget===700000&&row.mc_event_limit===3000));
+ assert.deepEqual(precise.tables.MCBatches,paired.tables.MCBatches);
+ assert.equal(gain.mc_completed_trials,50000);
+ assert.equal(comparison.MC_same_case_trials,50000);
+ assert.equal(comparison.M_MC_same_case,gain.Msim);
+ assert.equal(comparison.F_MC_same_case,gain.Fsim);
+ const distribution=precise.tables.GainDistribution;
+ assert.equal(distribution.reduce((n,row)=>n+row.count,0),50000);
+ const mean=distribution.reduce((s,row)=>s+row.count*row.gain,0)/50000;
+ const second=distribution.reduce((s,row)=>s+row.count*row.gain**2,0)/50000;
+ close(gain.Msim,mean);
+ close(gain.Fsim,second/mean**2);
+ close(gain.MC_SE,Math.sqrt((second-mean**2)/49999));
 });
 test('Fig. 7 computes QW40 without using measurements as fit targets and compares the overlapping paper line',()=>{
  const r=run(4,'mqw-noise');

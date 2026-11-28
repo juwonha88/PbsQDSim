@@ -29,6 +29,7 @@ const params={
  holeDarkFactor:['정공 광/암 전류 배수','number'],assumeReferencePrimary:['기준 순광전류를 일차 전류로 가정','check'],localInverse:['동일 균일 전계·순수 경계 주입을 확인했음','check'],
  sampleId:['시료 선택','sample'],materialId:['기본 재료 ID','material'],wavelengthNm:['전계만 있을 때의 기본 파장 [nm]','number'],gridPoints:['공간 격자 수','number'],
  refine:['격자 세분화 비교','check'],gridTolerance:['격자 상대차 허용치','number'],trials:['전압당 MC 시행','number'],seed:['MC 시드','number'],
+ mcPrecision:['정밀 MC 검산 · 전압당 50,000회','check'],
  matchTemperatureK:['비교 모델 온도 [K]','number'],matchOpticalPowerW:['비교 모델 광파워 [W]','number'],
  compareMC:['동일 조건의 MC도 계산','check'],
  compareRelative:['일차 응답 일정 가정으로 기준비 비교','check'],noiseMinHz:['잡음 평균 하한 [Hz]','number'],noiseMaxHz:['잡음 평균 상한 [Hz]','number'],
@@ -53,9 +54,9 @@ const stageInfo=[
  ['전자·정공 광전류와 암전류 또는 직접 측정한 Mₑ·Mₕ, 시료 두께, 전계, 일차전류 기준',
   '전자·정공 증배 → 전계·전압별 α, β, k · 조건이 충분하면 비국소 A 적합',['SelectionGains','Coefficients','FitLaws']],
  ['1번 계수 또는 제공 계수, 전계, 내부 자유전하쌍 생성분포',
-  'RPL-MC 평균 M, 시행별 증배 분포, 표준오차와 잘림',['Gains','GainDistribution','FirstEvent']],
+  'RPL-MC 평균 M, 시행별 증배 분포, 표준오차와 잘림',['Gains','MCBatches','GainDistribution','FirstEvent']],
  ['같은 계수·전계·생성분포, 실측 광전류 또는 EQE',
-  '재귀 M과 실측 M 또는 기준비, 깊이별 쌍 증배와 수렴',['Gains','Spatial','Iterations']],
+  '재귀 M과 실측 M 또는 기준비, 깊이별 쌍 증배와 수렴',['Gains','MCBatches','Spatial','Iterations']],
  ['같은 계수·전계·생성분포, 동일 측정 ID의 광·암 ASD, 일차전류와 대역',
   '실측·모델 F(M), 광·암 PSD와 차감, 국소 잡음 참조와 대체 모델 잔차',['NoiseVsGain','NoiseMeasured','NoisePSD','NoiseBandAverages','NoisePaperComparison','NoiseKComparison','Mechanisms']],
  ['전계별 계수는 1번 또는 사용자 표, 에너지별 율은 독립 RateTable·RateLaw',
@@ -64,10 +65,10 @@ const stageInfo=[
   '첫 이온화 PDF·CDF와 탈출확률, 전압별 평균 증배',['FirstIonization','GainVsBias']]
 ];
 Object.assign(headings,{InputAudit:'실제로 사용한 입력과 출처',Workflow:'연결 및 가정',UpstreamGains:'1번 전자·정공 증배',LinkedCoefficients:'1번 연결 계수 및 외삽',Sources:'자료 출처',Provenance:'자료 출처',NoiseKComparison:'잡음 유효 k와 계수비'});
-Object.assign(headings,{NoiseBandAverages:'반복별 PSD 대역 평균',NoisePaperComparison:'Fig. 7 원문과 동일 증배 비교'});
+Object.assign(headings,{NoiseBandAverages:'반복별 PSD 대역 평균',NoisePaperComparison:'Fig. 7 원문과 동일 증배 비교',MCBatches:'MC 배치별 결과와 잘림'});
 const sharedKeys=new Set(['referenceV','materialId','electronSampleId','holeSampleId','localInverse','assumeDark','electronDarkFactor',
  'holeDarkFactor','assumeReferencePrimary','assumeTerminalField','assumeUniformGeneration','projectBreakdownV','wavelengthNm',
- 'gridPoints','gridTolerance','refine','trials','seed','matchTemperatureK','matchOpticalPowerW','fitNonlocal','fitMinFactor',
+ 'gridPoints','gridTolerance','refine','trials','seed','mcPrecision','matchTemperatureK','matchOpticalPowerW','fitNonlocal','fitMinFactor',
  'fitMaxFactor','fitGridPoints']);
 let section=0,tables={},settings={},sourceTable='',version=0,revision=0,active=null,loadingInput=false,lastResult=null,presetChoice='blank';
 const outputs=new Map(),drafts=new Map(),workspaces=new Map(),sentCoefficients=new Map();
@@ -269,6 +270,7 @@ function renderProjectControls(){
 }
 function renderSettings(){
  const host=$('parameters');host.replaceChildren();
+ const sharedMc=[2,3].includes(section);
  const [primary,advanced]=sectionSettings[section-1],more=el('details'),grid=el('div');grid.className='parameter-grid';
  more.append(el('summary','추가 계산 조건'),grid);
  for(const key of [...primary,...advanced].filter(key=>!linkedMode||!['referenceV','fitRoundTrip','assumeReferencePrimary'].includes(key))){
@@ -295,9 +297,14 @@ function renderSettings(){
    else {field.step='any';field.value=value??'';}
   }
   field.id='param-'+key;
+  if(key==='trials'&&sharedMc){
+   field.placeholder='10000';
+   field.disabled=settings.mcPrecision===true;
+  }
   field.addEventListener('input',()=>{
    const v=kind==='check'?field.checked:kind==='number'?field.valueAsNumber:field.value;
    if(v===''||Number.isNaN(v))delete settings[key];else settings[key]=v;
+   if(key==='mcPrecision')$('param-trials').disabled=field.checked;
    inputChanged();
   });
   wrap.append(field);(primary.includes(key)?host:grid).append(controlHelp(wrap,field,settingHelp(key)));
@@ -461,7 +468,8 @@ function showChart(refresh=false){
  chartSelection=null;
  const {def,rows}=chartState(),selector=$('group-selector');
  if(refresh){
-  const keys=def?[...new Set(rows.map(row=>chartGroup(def,row)))]:[];
+  const groupRows=def?.yLabel?rows.filter(row=>def.ys.some(y=>Number.isFinite(row[y]))):rows;
+  const keys=def?[...new Set(groupRows.map(row=>chartGroup(def,row)))]:[];
   const fields=def?.conditionBy??def?.group??[];
   const separate=keys.length>18||fields.includes('bias_V')||fields.includes('measurement_id');
   const opts=(separate?[]:[option('','전체 곡선')]).concat(keys.map(k=>option(k,JSON.parse(k).filter(v=>v!==null).map(formatValue).join(' / ')||'지정 조건')));
@@ -469,17 +477,17 @@ function showChart(refresh=false){
   $('group-label').hidden=keys.length<=1;
  }
  const sub=selector.value&&def?rows.filter(r=>chartGroup(def,r)===selector.value):rows;
- const canInspect=section===4&&def&&walkTables().includes(def.table);
+ const canInspect=(section===4||section===3&&def?.yLabel)&&def&&walkTables().includes(def.table);
  const svg=drawChart($('chart'),def,sub,canInspect?(row,series)=>{
   const index=rows.indexOf(row);
   if(index<0)return;
   chartSelection={name:def.table,index,series};
-  selectWalkRow(def.table,index,false,series);
+  selectWalkRow(def.table,index,section===3,series);
   $('walkthrough').open=true;
  }:undefined);
  if(svg){
   const guide=el('div');guide.className='chart-help';
-  const hint=el('p',canInspect?'점 위에 마우스를 올리면 툴팁이, 점을 누르면 아래에 실제 계산과 출처가 표시됩니다. 키보드는 방향키와 Enter를 쓰세요.':
+  const hint=el('p',canInspect?'점 위에 마우스를 올리면 툴팁이, 점을 누르면 해당 점의 계산이 표시됩니다. 키보드는 방향키와 Enter를 쓰세요.':
    '그래프의 점에 마우스를 올리거나 누르면 값과 계산 조건이 표시됩니다. Tab으로 그래프에 들어간 뒤 방향키를 사용할 수 있습니다.');
   hint.className='muted';
   guide.append(helpButton(chartTitle(def),chartHelp(def),'그래프 읽는 법 ⓘ'),hint);
@@ -549,7 +557,10 @@ function drawResult(){
  $('transfer-group').replaceChildren(...choices.map(key=>option(key,JSON.parse(key).filter(v=>v!==null&&v!==undefined).join(' / '))));
  const chartOpts=result.charts.map((c,i)=>({c,i}));
  const available=chartOpts.filter(({c})=>(result.tables[c.table]??[]).some(r=>c.ys.some(y=>Number.isFinite(r[y]))));
- $('chart-selector').replaceChildren(...(available.length?available:chartOpts).map(({c,i})=>option(i,chartTitle(c))));
+ const shown=available.length?chartOpts.filter(entry=>entry.c.emptyMessage||available.includes(entry)):chartOpts;
+ const chartSelector=$('chart-selector');
+ chartSelector.replaceChildren(...shown.map(({c,i})=>option(i,chartTitle(c))));
+ if(available.length)chartSelector.value=String(available[0].i);
  const order=Object.keys(result.tables);
  $('result-table').replaceChildren(...order.map(k=>option(k,(headings[k]??k)+' · '+result.tables[k].length+'행')));
  const preferred=section===1?['FitLaws','Fit','Coefficients','SelectionGains','Measurements']:section===4?['NoiseVsGain','Gains','Diagnostics']:
@@ -764,7 +775,7 @@ $('chart-walk').addEventListener('click',()=>{
  if(chartSelection){selectWalkRow(chartSelection.name,chartSelection.index,true,chartSelection.series);return;}
  const i=rows.findIndex(row=>(!group||chartGroup(def,row)===group)&&
   Number.isFinite(row[def.x])&&def.ys.some(y=>Number.isFinite(row[y])&&(!def.logY||row[y]>0)));
- if(i>=0)selectWalkRow(def.table,i,true);
+ if(i>=0)selectWalkRow(def.table,i,true,def.yLabel?def.ys[0]:undefined);
 });
 $('result-table').addEventListener('change',showTable);
 $('walk-row').addEventListener('change',updateWalk);

@@ -1,4 +1,4 @@
-import {fieldLabel,formatValue} from './study-display.mjs';
+import {chartFieldLabel,fieldLabel,formatValue} from './study-display.mjs';
 
 const provenance={
  measured:'직접 측정한 원자료입니다. 광·암 전류에서 계산한 비의 모델 가정은 산출 근거를 따로 확인하세요.',
@@ -149,6 +149,10 @@ const fields={
  normalization_error:'사건 확률과 탈출 확률의 합이 1에서 벗어난 수치 오차입니다.',
  mc_completed_trials:'계산 한도에 걸리지 않고 정상 종료한 MC 시행 수입니다.',
  mc_truncated_trials:'사건 수·입자 수 한도에 걸려 종료 조건까지 추적하지 못한 MC 시행입니다.',
+ total_particle_limit:'배치의 전체 운반자 처리 한도에 도달해 중단되었거나 시작하지 못한 시행 수입니다.',
+ event_limit:'시행당 이온화 사건 수 한도를 넘은 시행 수입니다.',
+ M_MC_batch:'이 배치에 잘림이 없을 때 계산한 평균 증배입니다.',
+ F_MC_batch:'이 배치에 잘림이 없을 때 계산한 증배의 제곱평균을 평균 증배의 제곱으로 나눈 값입니다.',
  frequency_Hz:'잡음 또는 응답을 측정한 주파수 [Hz]입니다.',
  light_A_sqrt_Hz:'광조사 조건의 진폭 스펙트럼 밀도 ASD [A/√Hz]입니다. PSD는 이 값을 제곱합니다.',
  dark_A_sqrt_Hz:'암조건의 진폭 스펙트럼 밀도 ASD [A/√Hz]입니다. PSD는 이 값을 제곱합니다.',
@@ -315,6 +319,7 @@ const settings={
  refine:'기본 격자와 더 촘촘한 격자로 결과를 비교합니다.',
  gridTolerance:'격자 세분화 전후 허용하는 최대 상대 차이를 소수로 입력합니다. 0.001은 0.1%입니다.',
  trials:'전압당 Monte Carlo 시행 횟수입니다. 잘린 시행이 있으면 통계가 보류됩니다.',
+ mcPrecision:'전압마다 10,000회씩 서로 다른 시드로 5배치를 실행합니다. 하나라도 잘리면 전체 M과 F를 보류합니다.',
  seed:'MC 난수 초기값입니다. 같은 입력과 시드는 같은 시행을 다시 재현하는 데 사용합니다.',
  matchTemperatureK:'모델과 비교할 측정 온도 [K]입니다. 온도가 지정된 실측과 비교할 때 같은 값을 선택하세요.',
  matchOpticalPowerW:'모델과 비교할 측정 광파워 [W]입니다. 광파워가 지정된 실측과 비교할 때 같은 값을 선택하세요.',
@@ -365,6 +370,7 @@ const tables={
  Spatial:'깊이별 전계, 생성 가중치, 이온화 계수 및 한 위치에서의 증배입니다.',
  Iterations:'분기 기대값의 반복별 변화입니다. 반복 번호는 물리 시간이 아닙니다.',
  Diagnostics:'입력 누락, 검증 상태, 격자 변화, MC 잘림과 수렴의 근거입니다.',
+ MCBatches:'전압별 배치의 시드, 요청·완료·잘림 수, 잘림 원인과 배치별 M·F입니다. 전체 M과 F는 증배 빈도를 합쳐 계산합니다.',
  GainDistribution:'MC에서 관측한 시행별 증배와 빈도로 증배의 변동을 확인합니다.',
  FirstEvent:'첫 이온화 경로의 누적 확률과 무이온화 탈출입니다.',
  FirstIonization:'출발 깊이에서 전극까지 전자·정공의 첫 이온화 밀도와 누적 확률을 표시합니다.',
@@ -419,7 +425,7 @@ export const settingHelp=key=>settings[key]??null;
 export const tableHelp=key=>tables[key]??null;
 export function chartHelp(def){
  const axes=[['가로축',[def.x],def.logX],['세로축',def.ys,def.logY]].map(([label,keys,log])=>
-  label+' · '+keys.map(fieldLabel).join(', ')+(log?' · 로그 눈금에서 0과 음수는 빠집니다.':''));
+  label+' · '+keys.map(key=>chartFieldLabel(def,key)).join(', ')+(log?' · 로그 눈금에서 0과 음수는 빠집니다.':''));
  return [tableHelp(def.table),...axes,def.error||def.errorBy?'오차 막대가 표시되면 선택한 곡선의 표준오차입니다.':null,
   def.band?'음영은 잡음 평균에 사용한 주파수 대역입니다.':null].filter(Boolean).join('\n');
 }
@@ -435,7 +441,7 @@ export function valueHelp(key,value,row){
 }
 
 export function pointHelp(def,yKey,row,errorKey){
- const coordinate=key=>fieldLabel(key)+' '+formatValue(row[key]);
+ const coordinate=key=>chartFieldLabel(def,key)+' '+formatValue(row[key]);
  const condition=(def.conditionBy??def.group).filter(key=>key!==def.x&&key!==yKey&&row[key]!=null).map(coordinate);
  const evidence=provenance[row.provenance]??String(row.coefficient_provenance??'').split(' + ')
   .map(key=>provenance[key]??key).filter(Boolean).join(' ');

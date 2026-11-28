@@ -1,11 +1,11 @@
-import {chartTitle,fieldLabel,formatValue} from './study-display.mjs';
+import {chartTitle,chartFieldLabel,fieldLabel,formatValue} from './study-display.mjs';
 import {chartHelp,fieldHelp,helpTarget,pointHelp} from './study-help.mjs';
 
 const palette=['#077a73','#ad482a','#2a5a9b','#8a4791','#8a6b16','#29718e','#a44363','#4b6d31','#745a46','#4e5c72'];
 const svgNS='http://www.w3.org/2000/svg';
 export function drawChart(host,definition,rows,onSelect){
  host.replaceChildren();
- if(!definition||!rows.length){host.textContent='선택한 그래프에 데이터가 없습니다.';return null;}
+ if(!definition||!rows.length){host.textContent=definition?.emptyMessage??'선택한 그래프에 데이터가 없습니다.';return null;}
  const {x,ys,group,logX,logY}=definition,groups=new Map();
  for(const row of rows){
   const key=group.map(k=>row[k]).filter(v=>v!==null&&v!==undefined).join(' / ');
@@ -21,11 +21,11 @@ export function drawChart(host,definition,rows,onSelect){
   const reference=y==='M_reference'||(groupRows.every(r=>r.provenance==='figure_digitized')&&
    ['GaNFig12','RateVsEnergy','FirstIonization'].includes(definition.table));
   const legend=groupLabel?formatValue(groupLabel):'';
-  if(values.some(p=>p.y!==null))series.push({label:definition.legendGroupOnly&&legend?legend:[legend,fieldLabel(y)].filter(Boolean).join(' · '),
+  if(values.some(p=>p.y!==null))series.push({label:definition.legendGroupOnly&&legend?legend:[legend,chartFieldLabel(definition,y)].filter(Boolean).join(' · '),
    values,yKey:y,errorKey,reference,curveKind,points:['measured','paper_measured','paper_model'].includes(curveKind)||
     definition.points===true||definition.pointsBy?.includes(y)||(definition.pointsOnlyGroupPrefix&&groupLabel.startsWith(definition.pointsOnlyGroupPrefix))});
  }
- if(!series.length){host.textContent='유효한 수치가 없습니다. 빈 값의 사유는 결과 표에서 확인하세요. 로그축은 0을 표시하지 않습니다.';return null;}
+ if(!series.length){host.textContent=definition.emptyMessage??'유효한 수치가 없습니다. 빈 값의 사유는 결과 표에서 확인하세요. 로그축은 0을 표시하지 않습니다.';return null;}
  const mapX=logX?Math.log10:v=>v,mapY=logY?Math.log10:v=>v;
  let x0=Infinity,x1=-Infinity,y0=Infinity,y1=-Infinity;
  for(const s of series)for(const p of s.values)if(p.y!==null){
@@ -56,7 +56,8 @@ export function drawChart(host,definition,rows,onSelect){
    node('text',{x:left-9,y:y+4,'text-anchor':'end','font-size':12,fill:'#3d5664'},fmt(limitY(y0+(y1-y0)*i/5))));
  }
  const xAxis=node('text',{x:(left+right)/2,y:bottom+43,'text-anchor':'middle','font-size':13,fill:'#193a4b'},fieldLabel(x)+(logX?' (log)':''));
- const yAxis=node('text',{x:20,y:(top+bottom)/2,transform:'rotate(-90 20 '+((top+bottom)/2)+')','text-anchor':'middle','font-size':13,fill:'#193a4b'},ys.length>2?fieldLabel(ys[0]).replace(/^(전자|정공) /,'')+(logY?' (log)':''):ys.map(fieldLabel).join(' / ')+(logY?' (log)':''));
+ const yLabel=ys.length>2?fieldLabel(ys[0]).replace(/^(전자|정공) /,''):ys.map(y=>chartFieldLabel(definition,y)).join(' / ');
+ const yAxis=node('text',{x:20,y:(top+bottom)/2,transform:'rotate(-90 20 '+((top+bottom)/2)+')','text-anchor':'middle','font-size':13,fill:'#193a4b'},yLabel+(logY?' (log)':''));
  svg.append(node('path',{d:'M'+left+' '+top+' V'+bottom+' H'+right,stroke:'#6a818d',fill:'none'}),
   helpTarget(xAxis,[fieldHelp(x),logX?'로그 눈금에서는 0과 음수 값을 표시하지 않습니다.':null].filter(Boolean).join('\n'),{focus:true,toggle:true}),
   helpTarget(yAxis,[...new Set(ys.map(fieldHelp)),logY?'로그 눈금에서는 0과 음수 값을 표시하지 않습니다.':null].filter(Boolean).join('\n'),{focus:true,toggle:true}));

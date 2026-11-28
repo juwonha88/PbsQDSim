@@ -19,8 +19,8 @@ export const sectionPresets=[
 ];
 export const sectionSettings=[
  [['referenceV','electronSampleId','holeSampleId','localInverse'],['assumeDark','electronDarkFactor','holeDarkFactor','assumeReferencePrimary','fitNonlocal','fitRoundTrip','materialId','fitMinFactor','fitMaxFactor','fitElectronInitialA','fitHoleInitialA','fitHoldoutBiasV','fitGridPoints']],
- [['sampleId','materialId','gridPoints','trials'],['seed','wavelengthNm','referenceV','compareRelative']],
- [['sampleId','referenceV','materialId','compareRelative'],['gridPoints','refine','gridTolerance','wavelengthNm','compareMC','trials','seed','matchTemperatureK','matchOpticalPowerW']],
+ [['sampleId','materialId','gridPoints','trials','mcPrecision'],['seed','wavelengthNm','referenceV','compareRelative']],
+ [['sampleId','referenceV','materialId','compareRelative'],['gridPoints','refine','gridTolerance','wavelengthNm','compareMC','trials','mcPrecision','seed','matchTemperatureK','matchOpticalPowerW']],
  [['sampleId','noiseMinHz','noiseMaxHz','referenceV'],['materialId','gridPoints','refine','gridTolerance','wavelengthNm','compareRelative','matchTemperatureK','matchOpticalPowerW','noiseLocalReference','noiseMqwReference']],
  [['materialId','fieldMin','fieldMax','probeEnergyEv'],['equivalentBulk','wavelengthNm','sampleId']],
  [['part2Mode','sampleId','firstStartNm','firstCarrier'],['materialId','firstSigned','firstDistanceUnit','firstDensityUnit',
@@ -80,6 +80,7 @@ export const settingRules={
  fitRoundTrip:flag('정방향.*복원|fitRoundTrip'),fitElectronInitialA:number('m^-1',Number.MIN_VALUE),fitHoleInitialA:number('m^-1',Number.MIN_VALUE),
  fitHoldoutBiasV:number('V'),fitGridPoints:number('1',5,201,true),
  gridPoints:number('1',5,201,true),trials:number('1',2,20000,true),seed:number('1',0,4294967295,true),
+ mcPrecision:flag('정밀.*(검산|배치)|mcPrecision'),
  wavelengthNm:number('nm',Number.MIN_VALUE),gridTolerance:number('1',Number.MIN_VALUE,1),
  matchTemperatureK:number('K',Number.MIN_VALUE),matchOpticalPowerW:number('W',0),
  compareRelative:flag('일차.*일정.*(?:비교|가정)|compareRelative'),compareMC:flag('MC.*비교|compareMC'),

@@ -44,7 +44,7 @@ export function rowLabel(name,r){
  return id.filter(Boolean).join(' · ')||'조건 미지정';
 }
 
-function currentSteps(r){
+function currentSteps(r,includeEqe=true){
  const density=r.measurement_unit==='A/cm²',unit=density?'A/cm²':'A';
  const symbol=density?'J':'I';
  const light=density?r.light_J_A_cm2:r.light_A,dark=density?r.dark_J_used_A_cm2:r.dark_A;
@@ -58,7 +58,7 @@ function currentSteps(r){
  else if(all(net,r.reference_net_current,r.M_selection))steps.push(step('기준 바이어스와 비교하기',
   '기준 순광전류를 일차 전류로 쓰도록 선택했습니다. 기준 바이어스는 '+tagNumber(r.reference_V,'V')+'입니다.',
   assign(sub('M','sel'),abs(frac(sub(symbol,'ph'),sub(symbol,'ref')))),result(abs(ratio(net,r.reference_net_current)),r.M_selection),r.M_selection));
- if(all(r.eqe_percent,r.reference_eqe_percent,r.eqe_ratio))steps.push(step('기준 EQE로 나누기',
+ if(includeEqe&&all(r.eqe_percent,r.reference_eqe_percent,r.eqe_ratio))steps.push(step('기준 EQE로 나누기',
   '같은 시료와 파장의 '+tagNumber(r.reference_V,'V')+' EQE를 사용했습니다. 온도와 광파워가 입력되면 같은 조건끼리 비교합니다. 이 비를 증배로 해석하려면 일차 응답이 일정해야 합니다.',
   assign(sub('R','EQE'),frac(sub('EQE','V'),sub('EQE','ref'))),result(ratio(r.eqe_percent,r.reference_eqe_percent),r.eqe_ratio),r.eqe_ratio));
  return steps;
@@ -90,7 +90,7 @@ function inverseSteps(resultSet,r){
  return steps;
 }
 
-function gainSteps(resultSet,r){
+function gainSteps(resultSet,r,includeComparison=true){
  const steps=[];
  if(!finite(r.Msim))return steps;
  if(all(r.field_V_per_m,r.field_drop_V,r.thickness_nm)&&r.field_model!=='profile')steps.push(step('전압을 전계로 바꾸기',
@@ -149,7 +149,7 @@ function gainSteps(resultSet,r){
   '증배의 제곱평균을 평균 증배의 제곱으로 나눕니다. '+[r.M_origin,r.M_origin_reason].filter(Boolean).join(' · '),
   assign(mi('F'),frac(group(mo('⟨'),pow(mi('m'),mn(2)),mo('⟩')),pow(mi('M'),mn(2)))),
   result(frac(num(r.second_moment),pow(num(r.Msim),mn(2))),r.Fsim),r.Fsim));
- if(all(r.Mexp,r.difference))steps.push(step('모델과 측정의 차이 확인하기',
+ if(includeComparison&&all(r.Mexp,r.difference))steps.push(step('모델과 측정의 차이 확인하기',
   '비교 조건이 맞는 행에서 모델 증배에서 실측 증배를 뺐습니다.',
   assign(sub('ΔM','model−exp'),minus(sub('M','sim'),sub('M','exp'))),result(minus(num(r.Msim),num(r.Mexp)),r.difference),r.difference));
  return steps;
@@ -463,6 +463,8 @@ export function walkthrough(resultSet,name,r,series,includeContext=false){
  if(section===1&&name==='Coefficients')steps=inverseSteps(resultSet,r);
  else if(section===1&&name.startsWith('Fit'))steps=fitSteps(resultSet,name,r);
  else if(name==='NoiseMeasured'||(name==='NoiseVsGain'&&Object.hasOwn(r,'Fexp')))steps=noiseSteps(resultSet,r);
+ else if(section===3&&name==='Gains'&&series==='Mexp')steps=currentSteps(r,false);
+ else if(section===3&&name==='Gains'&&series==='Msim')steps=gainSteps(resultSet,r,false);
  else if(section===4&&name==='Gains'&&['Mexp','eqe_ratio'].includes(series))steps=currentSteps(r);
  else if(section===5)steps=rateSteps(resultSet,name,r);
  else steps=graphSteps(resultSet,name,r,series)??[...currentSteps(r),...gainSteps(resultSet,r)];

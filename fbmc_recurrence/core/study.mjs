@@ -2,6 +2,7 @@ import {fitSelectiveGain,runAmplitudeRoundTrip} from './study-fit.mjs';
 import {ganReferences} from './study-gan-reference.mjs';
 import {runBranching} from './branching.mjs';
 import {runNonlocalMc,nonlocalFirstEvent} from './nonlocal.mjs';
+import {runStudyMc} from './study-mc.mjs';
 import {integer,number} from './branching-kernel.mjs';
 import {columns,isNumericColumn} from './study-tables.mjs';
 import {conditionKey,groups,inversePair,measurements,measuredNoise,sampleMap} from './study-measurements.mjs';
@@ -100,12 +101,12 @@ function series1(rows,cases,settings){
   }catch(err){return missing(err.message);}
  });
 }
-function mcGain(p,settings,gridPoints){
+function part2McGain(p,settings,gridPoints){
  return runNonlocalMc({...p,model:'nonlocal',gridPoints,mc:{trials:integer(settings.trials??10000,'MC 시행',2,20000),
   seed:integer(settings.seed??20261124,'시드',0,4294967295),maxEvents:1000,maxParticles:1000,maxTotalParticles:300000}});
 }
 function simulate(cases,tables,settings,kind,reference=new Map()){
- const gains=[],spatial=[],diagnostics=[],iterations=[],paths=[],distributions=[];
+ const gains=[],spatial=[],diagnostics=[],iterations=[],paths=[],distributions=[],mcBatches=[];
  const targets=cases.filter(c=>!settings.sampleId||c.sample.sample_id===settings.sampleId);
  if(targets.filter(c=>c.fields.length).length>32)throw Error('한 실행의 전계 조건은 32개입니다. 시료를 선택해서 실행하세요.');
  for(const c of targets){
@@ -117,10 +118,11 @@ function simulate(cases,tables,settings,kind,reference=new Map()){
     for(const model of Object.values(models))checkCoefficientApplicability(model,p.fieldProfile,settings.matchTemperatureK);
    }
    if(mc&&p.injection.kind!=='generation')throw Error('2번 내부 광생성은 internal_pair 시료를 사용합니다.');
-   const r=mc?mcGain(p,settings,p.gridPoints):runBranching({...p,secondMoment:kind==='noise'});
+   const r=mc?runStudyMc(p,settings,p.gridPoints):runBranching({...p,secondMoment:kind==='noise'});
    let pairedMC=null,pairedError=null;
    if(['recurrence','part2'].includes(kind)&&settings.compareMC===true&&r.profile.length){
-    try{pairedMC=mcGain(p,settings,r.profile.length);}catch(error){pairedError=error.message;}
+    const runMc=kind==='part2'?part2McGain:runStudyMc;
+    try{pairedMC=runMc(p,settings,r.profile.length);}catch(error){pairedError=error.message;}
    }
    const first=mc?nonlocalFirstEvent(p,p.fieldProfile.at(-1).x/2):r.path;
    const grid=r.profile??[];
@@ -131,7 +133,7 @@ function simulate(cases,tables,settings,kind,reference=new Map()){
    const fieldDrop=p.fieldProfile.slice(1).reduce((sum,b,i)=>sum+(b.x-p.fieldProfile[i].x)*(b.field+p.fieldProfile[i].field)/2,0);
    const uniform=p.fieldProfile.every(f=>f.field===p.fieldProfile[0].field);
    const gain={...id,field_drop_V:fieldDrop,field_model:fieldModel,injection_kind:p.injection.kind,
-    ...(mc?{mc_completed_trials:r.diagnostics.completedTrials,mc_truncated_trials:r.diagnostics.truncatedTrials,
+    ...(mc?{mc_trials:r.diagnostics.trials,mc_completed_trials:r.diagnostics.completedTrials,mc_truncated_trials:r.diagnostics.truncatedTrials,
      mc_sum_gain:r.gainDistribution?.reduce((sum,row)=>sum+row.gain*row.count,0)??null}
      :{generation_weight_integral:r.probe?.weightIntegral??null,generation_weighted_gain_integral:r.probe?.weightedIntegral??null,
       recurrence_first_step_x_nm:firstStep?firstStep.x*1e9:null,recurrence_first_step_z:firstStep?.z??null}),
@@ -151,13 +153,19 @@ function simulate(cases,tables,settings,kind,reference=new Map()){
      MC_same_case_seed:pairedMC.diagnostics.seed,
      MC_minus_recurrence:pairedMC.statistics&&finite(M)?pairedMC.statistics.M-M:null}:{})};
    if(kind==='recurrence'||kind==='noise')Object.assign(gain,recurrenceContext(c,p,models,fieldModel,settings));
+   if(pairedMC?.batches)Object.assign(gain,{F_MC_same_case:pairedMC.statistics?.F??null,
+    F_MC_same_case_SE:pairedMC.statistics?.FApproxStandardError??null});
    if(kind==='noise')Object.assign(gain,noiseGainLink(gain,gain.second_moment,reference));
    if(pairedError){gain.MC_same_case_status='missing_or_invalid_input';gain.MC_same_case_reason=pairedError;}
    gains.push(gain);
    const gen=(p.generationProfile??[]).map(q=>({x:q.x,y:q.weight}));
    const field=p.fieldProfile.map(q=>({x:q.x,y:q.field}));
    const positions=new Set((r.profile??[]).map(q=>q.x));
-   if(mc)for(let i=0;i<p.gridPoints;i++)positions.add(field.at(-1).x*i/(p.gridPoints-1));
+   if(mc){
+    const width=field.at(-1).x,last=p.gridPoints-1;
+    for(let i=0;i<last;i++)positions.add(width*i/last);
+    positions.add(width);
+   }
    const depth=new Map((r.profile??[]).map(q=>[q.x,q]));
    for(const x of [...positions].sort((a,b)=>a-b)){
     const E=interpolate(field,x);
@@ -172,13 +180,14 @@ function simulate(cases,tables,settings,kind,reference=new Map()){
       event_mass:row.eventMass,pdf_per_m:row.pdf,cdf:row.cdf,survival:row.survival,exit_survival:path.exitSurvival});
    }
    for(const row of r.gainDistribution??[])distributions.push({...id,...row});
+   for(const row of (mc?r.batches:pairedMC?.batches)??[])mcBatches.push({...id,...row});
    diagnostics.push({...id,...r.diagnostics,status:r.status});
   }catch(err){
    gains.push({...id,Msim:null,Fsim:null,status:err.message});
    diagnostics.push({...id,status:'missing_or_invalid_input',reason:err.message});
   }
  }
- return {gains,spatial,diagnostics,iterations,paths,distributions};
+ return {gains,spatial,diagnostics,iterations,paths,distributions,mcBatches};
 }
 function compare(rows,gains,settings){
  const byCase=new Map(gains.map(r=>[gkey(r),r]));
@@ -334,15 +343,23 @@ export function runStudy(request){
    section===4?indexRecurrenceReference(request.recurrenceReference):undefined);
   sheets={...sheets,Gains:compare(measured,sim.gains,settings),Coefficients:sim.spatial.map(r=>({sample_id:r.sample_id,bias_V:r.bias_V,wavelength_nm:r.wavelength_nm,x_nm:r.x_nm,field_V_per_m:r.field_V_per_m,alpha_per_m:r.alpha_per_m,beta_per_m:r.beta_per_m,k:r.k,electron_definition:r.electron_definition,hole_definition:r.hole_definition})),
    Spatial:sim.spatial,Diagnostics:sim.diagnostics,Iterations:sim.iterations,FirstEvent:sim.paths,GainDistribution:sim.distributions};
+  if(section===2||section===3&&settings.compareMC===true)sheets.MCBatches=sim.mcBatches;
   trace.push(traces.law,section===2?traces.mc:traces.recursion);
-  charts=[chart('Gains','전압별 증배','bias_V',['Msim','Mexp'],series),
+  const gainCharts=section===3?[
+   chart('Gains','전압별 모델 증배','bias_V',['Msim'],series,{yLabel:'모델 증배 (M_sim)',
+    emptyMessage:'모델 증배 (M_sim) 결과가 없습니다. 전계·계수와 수렴 상태를 확인하세요.'}),
+   chart('Gains','전압별 실측 증배','bias_V',['Mexp'],series,{yLabel:'실측 증배 (M_exp)',points:true,
+    emptyMessage:'실측 증배 (M_exp) 결과가 없습니다. 동일 조건의 광·암·일차전류를 확인하세요.'})
+  ]:[chart('Gains','전압별 증배','bias_V',['Msim','Mexp'],series,section===2?{errorBy:{Msim:'MC_SE'}}:{})];
+  charts=[...gainCharts,
    chart('Measurements','실측 EQE','bias_V',['eqe_percent'],series),
    chart('Gains','기준 전압 대비 응답','bias_V',settings.compareRelative===true?['eqe_ratio','sim_ratio']:['eqe_ratio'],series),
    chart('Spatial','깊이별 전계','x_nm',['field_V_per_m'],['sample_id','bias_V','wavelength_nm']),
    chart('Spatial','깊이별 자유쌍 생성','x_nm',['relative_free_pair_generation'],['sample_id','bias_V','wavelength_nm']),
    chart('FirstEvent','첫 이온화 누적 확률','distance_nm',['cdf'],['sample_id','bias_V','wavelength_nm','carrier']),
    chart('Spatial','공간 계수','x_nm',['alpha_per_m','beta_per_m'],['sample_id','bias_V','wavelength_nm'])];
-  if(section===3&&settings.compareMC===true)charts.push(chart('Gains','같은 조건의 재귀와 MC','bias_V',['Msim','M_MC_same_case'],series));
+  if(section===3&&settings.compareMC===true)charts.push(chart('Gains','같은 조건의 재귀와 MC','bias_V',['Msim','M_MC_same_case'],series,{
+   errorBy:{M_MC_same_case:'MC_same_case_SE'}}));
   if(section!==2)charts.push(chart('Spatial','위치별 쌍 증배','x_nm',['Mpair'],['sample_id','bias_V','wavelength_nm']),
    chart('Iterations','재귀 수렴','step',['M'],['sample_id','bias_V','wavelength_nm']));
   else charts.push(chart('GainDistribution','MC 증배 분포','gain',['probability'],['sample_id','bias_V','wavelength_nm']));

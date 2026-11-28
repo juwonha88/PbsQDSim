@@ -278,6 +278,18 @@ function sampleGeneration(points,random){
   let low=0,high=b.x-a.x;for(let k=0;k<60;k++){const m=(low+high)/2;if(a.weight*m+slope*m*m/2<target)low=m;else high=m;}
   return a.x+(low+high)/2;
 }
+export function summarizeMcGains(counts,trials){
+  const gainDistribution=[...counts].sort((a,b)=>a[0]-b[0]).map(([gain,count])=>({gain,count,probability:count/trials}));
+  const average=fn=>gainDistribution.reduce((s,{gain,count})=>s+count*fn(gain),0)/trials;
+  const mean=average(m=>m),second=average(m=>m*m),variance=average(m=>(m-mean)**2)*trials/(trials-1);
+  const d1=-2*second/(mean**3),d2=1/(mean*mean);
+  const influence=m=>d1*m+d2*m*m,influenceMean=average(influence);
+  const fVariance=average(m=>(influence(m)-influenceMean)**2)*trials/(trials-1);
+  return {gainDistribution,statistics:{M:mean,MStandardError:Math.sqrt(variance/trials),F:second/(mean*mean),
+    FApproxStandardError:Math.sqrt(fVariance/trials),secondMoment:second,sampleVariance:variance,
+    normalization:'gain = 1 + total ionization events for boundary single injection or internal pair',
+    uncertainty:'sample mean SEM; F first-order delta-method approximation, not exact coverage'}};
+}
 /** RPL uses the same declared hard-threshold law, with continuous sampled collision positions. */
 export function runNonlocalMc(input){
   if(!input||input.model!=='nonlocal')throw new Error('model은 nonlocal이어야 합니다.');
@@ -353,12 +365,8 @@ export function runNonlocalMc(input){
   }
   let statistics=null,impulse=null,gainDistribution=null;
   if(truncated===0){
-    const counts=new Map();for(const gain of gains)counts.set(gain,(counts.get(gain)??0)+1);gainDistribution=[...counts].sort((a,b)=>a[0]-b[0]).map(([gain,count])=>({gain,count,probability:count/trials}));
-    const mean=gains.reduce((s,v)=>s+v,0)/trials,second=gains.reduce((s,v)=>s+v*v,0)/trials;
-    const variance=gains.reduce((s,v)=>s+(v-mean)**2,0)/(trials-1),F=second/(mean*mean);
-    const d1=-2*second/(mean**3),d2=1/(mean*mean),influence=gains.map(x=>d1*x+d2*x*x),influenceMean=influence.reduce((s,x)=>s+x,0)/trials;
-    const fVariance=influence.reduce((s,x)=>s+(x-influenceMean)**2,0)/(trials-1);
-    statistics={M:mean,MStandardError:Math.sqrt(variance/trials),F,FApproxStandardError:Math.sqrt(fVariance/trials),secondMoment:second,sampleVariance:variance,normalization:'gain = 1 + total ionization events for boundary single injection or internal pair',uncertainty:'sample mean SEM; F first-order delta-method approximation, not exact coverage'};
+    const counts=new Map();for(const gain of gains)counts.set(gain,(counts.get(gain)??0)+1);
+    ({statistics,gainDistribution}=summarizeMcGains(counts,trials));
     if(bins!==null){
       const dt=maxEnd/bins,charges=new Float64Array(bins);
       if(dt>0)for(const piece of pieces){const rate=piece.charge/(piece.end-piece.start);const first=Math.min(bins-1,Math.floor(piece.start/dt)),last=Math.min(bins-1,Math.floor(piece.end/dt));for(let i=first;i<=last;i++){const overlap=Math.max(0,Math.min(piece.end,(i+1)*dt)-Math.max(piece.start,i*dt));charges[i]+=rate*overlap/trials;}}

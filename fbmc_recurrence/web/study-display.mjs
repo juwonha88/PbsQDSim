@@ -51,7 +51,15 @@ const names = {
  difference:'모델−실측 증배',ratio_difference:'모델−실측 기준비',grid_points:'공간 격자 수',
  dead_e_nm:'전자 문턱 거리 [nm]',dead_h_nm:'정공 문턱 거리 [nm]',
  field_model:'전계 입력 방식',generation_model:'생성분포 입력 방식',injection_type:'주입 방식',
- n_repeats:'사용 반복 수',mc_completed_trials:'완료한 시행',mc_truncated_trials:'잘린 시행',
+ n_repeats:'사용 반복 수',mc_trials:'요청 시행 수',mc_completed_trials:'완료한 시행',mc_truncated_trials:'잘린 시행',
+ batch:'배치 번호',batchCount:'배치 수',trialsPerBatch:'배치당 시행 수',seed:'MC 시드',
+ M_MC_batch:'배치 평균 M',F_MC_batch:'배치 초과잡음 F',
+ mc_processed_particles:'처리한 운반자',mc_particle_budget:'전체 운반자 처리 한도',mc_event_limit:'시행당 이온화 한도',
+ mc_peak_queue_limit:'대기열 한도',mc_peak_queue:'최대 대기열 크기',mc_max_events_seen:'관측한 시행당 최대 이온화 수',
+ mc_charge_error:'완료 시행 최대 전하 보존 오차',total_particle_limit:'전체 운반자 한도로 잘림',
+ event_limit:'시행당 이온화 한도로 잘림',particle_limit:'대기열 한도로 잘림',
+ time_limit:'시간 한도로 잘림',flight_piece_limit:'비행 구간 한도로 잘림',numeric_time_range:'시간 수치 범위로 잘림',
+ F_MC_same_case:'동일 조건 MC 초과잡음',F_MC_same_case_SE:'동일 조건 MC F 표준오차',
  model_at_reference_per_cm:'참조 전계에서 계산한 계수 [cm⁻¹]',relative_difference:'계산−참조 상대차',
  reverse_bias_V:'역바이어스 크기 [V]',plot_distance_nm:'이동 거리 [nm]',plot_distance_um:'이동 거리 [µm]',
  pdf_per_m:'첫 이온화 확률밀도 [m⁻¹]',pdf_per_um:'첫 이온화 확률밀도 [µm⁻¹]',
@@ -70,6 +78,8 @@ const names = {
 export const fieldLabel = key => names[key]??key.replace(/_/g,' ');
 const titleOverrides = {GaNFig12:'결정 방향별 이온화 계수'};
 export const chartTitle = definition => titleOverrides[definition.table]??definition.title;
+export const chartFieldLabel = (definition,key) =>
+ definition.yLabel&&definition.ys.length===1&&definition.ys[0]===key?definition.yLabel:fieldLabel(key);
 const values = {
  fbmc_input_required:'FBMC 입력 필요',figure_digitized_reference:'논문 곡선 판독값',
  computed:'계산 완료',matched_input_conditions:'일치',missing_or_invalid_input:'입력 확인 필요',
