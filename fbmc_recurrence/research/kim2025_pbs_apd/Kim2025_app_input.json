@@ -1,0 +1,360 @@
+{
+  "tables": {
+    "Samples": [
+      {
+        "sample_id": "Kim2025-electron",
+        "material_id": "Kim2025-S6a-local",
+        "thickness_nm": 585,
+        "injection_type": "electron",
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "585 nm common effective width assumed for selector devices"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "material_id": "Kim2025-S6a-local",
+        "thickness_nm": 585,
+        "injection_type": "hole",
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "585 nm common effective width assumed for selector devices"
+      }
+    ],
+    "Field": [
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -12,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -12,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -13,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -13,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -14,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -14,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -15,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -15,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -16,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -16,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -17,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -17,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -18,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -18,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -19,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -19,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -20,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -20,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -21,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -21,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -22,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -22,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -23,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -23,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -24,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -24,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-electron",
+        "bias_V": -25,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      },
+      {
+        "sample_id": "Kim2025-hole",
+        "bias_V": -25,
+        "field_model": "terminal_voltage_assumption",
+        "source": "Uniform terminal voltage / 585 nm assumption"
+      }
+    ],
+    "Coefficients": [
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "electron",
+        "field_V_per_m": 20512820.512820512,
+        "coefficient_per_m": 3418960.2660216168,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "electron",
+        "field_V_per_m": 23931623.931623932,
+        "coefficient_per_m": 4128078.018225131,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "electron",
+        "field_V_per_m": 27350427.35042735,
+        "coefficient_per_m": 4814191.610117857,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "electron",
+        "field_V_per_m": 30769230.769230768,
+        "coefficient_per_m": 5325545.857712224,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "electron",
+        "field_V_per_m": 34188034.188034184,
+        "coefficient_per_m": 5549988.2267382685,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "electron",
+        "field_V_per_m": 37606837.60683761,
+        "coefficient_per_m": 5625976.329377119,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "electron",
+        "field_V_per_m": 41025641.025641024,
+        "coefficient_per_m": 5591562.989450638,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "electron",
+        "field_V_per_m": 42735042.735042736,
+        "coefficient_per_m": 5476651.200773274,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "hole",
+        "field_V_per_m": 20512820.512820512,
+        "coefficient_per_m": 122671.36315564158,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "hole",
+        "field_V_per_m": 23931623.931623932,
+        "coefficient_per_m": 163868.7882611686,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "hole",
+        "field_V_per_m": 27350427.35042735,
+        "coefficient_per_m": 144630.36525861986,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "hole",
+        "field_V_per_m": 30769230.769230768,
+        "coefficient_per_m": 135691.64919209125,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "hole",
+        "field_V_per_m": 34188034.188034184,
+        "coefficient_per_m": 146987.66734709794,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "hole",
+        "field_V_per_m": 37606837.60683761,
+        "coefficient_per_m": 158787.87190725352,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "hole",
+        "field_V_per_m": 41025641.025641024,
+        "coefficient_per_m": 172545.2673787102,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      },
+      {
+        "material_id": "Kim2025-S6a-local",
+        "carrier": "hole",
+        "field_V_per_m": 42735042.735042736,
+        "coefficient_per_m": 189415.5538539269,
+        "coefficient_definition": "local",
+        "threshold_eV": 0,
+        "source": "Kim et al. DOI 10.1038/s41565-024-01831-x SI Fig. 6a digitized J-V; local inversion at even voltages and 25 V only",
+        "provenance": "Effective coefficient from selected-device net J / median low-bias net J"
+      }
+    ]
+  },
+  "settings": {
+    "wavelengthNm": 940,
+    "gridPoints": 101,
+    "gridTolerance": 0.003,
+    "refine": true
+  }
+}
