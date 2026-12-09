@@ -13,6 +13,20 @@ test('standard workbooks preserve explicit source and custom workbooks use colum
  assert.deepEqual(loadStudyProjectWorkbook(raw,'free.xlsx'),{needsMapping:true,sheets:['RawData']});
 });
 
+test('selective sweep maps reordered light and dark columns by header',()=>{
+ const sheet={name:'h,e 기반 소자',rows:[
+  {index:1,row:['Voltage','hole(dark)','hole(1550)','electron(dark)','electron(1550)']},
+  {index:2,row:['-10','5','7','2','6']},
+  {index:3,row:['-20','6','12','3','11']},
+ ]};
+ const sweep=readSelectiveSweep([sheet]);
+ assert.deepEqual(sweep.sourceColumns,{voltage:'A',hole_light:'C',hole_dark:'B',electron_light:'E',electron_dark:'D'});
+ assert.equal(sweep.raw[0].hole_net,6);
+ assert.equal(sweep.raw[0].electron_net,8);
+ sheet.rows[0].row.push('electron(1550)');
+ assert.equal(readSelectiveSweep([sheet]),null);
+});
+
 test('known workbook shares source coefficients and recomputes downstream after a source edit',async t=>{
  let bytes;
  try{bytes=await readFile(new URL('../data set.xlsx',import.meta.url)).catch(error=>{

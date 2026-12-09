@@ -175,10 +175,12 @@ const selectiveSheet='h,e 기반 소자';
 const selectiveHeaders=['Voltage','hole(1550)','hole(dark)','electron(1550)','electron(dark)'];
 export function readSelectiveSweep(sheets){
  const sheet=sheets.find(s=>s.name===selectiveSheet);
- if(!sheet||!selectiveHeaders.every((name,i)=>sheet.rows[0]?.row[i]?.trim()===name))return null;
+ const header=sheet?.rows[0]?.row.map(value=>value?.trim())??[];
+ const positions=selectiveHeaders.map(name=>header.indexOf(name));
+ if(positions.some((index,i)=>index===-1||index!==header.lastIndexOf(selectiveHeaders[i])))return null;
  const raw=[],skipped=[];
  for(const {index,row} of sheet.rows.slice(1)){
-  const cells=selectiveHeaders.map((_,i)=>row[i]?.trim()??'');
+  const cells=positions.map(i=>row[i]?.trim()??'');
   const valid=cells.map(cell=>cell!==''&&Number.isFinite(Number(cell)));
   if(!valid.every(Boolean)){
    if(valid.some(Boolean))skipped.push({excel_row:index,reason:'전압 또는 광·암전류의 수치 누락'});
@@ -191,7 +193,8 @@ export function readSelectiveSweep(sheets){
  raw.sort((a,b)=>a.bias_V-b.bias_V);
  if(raw.length<2||new Set(raw.map(r=>r.bias_V)).size!==raw.length)
   throw Error('전압이 있는 측정 행이 부족하거나 동일 전압에 여러 스윕이 있습니다.');
- return {raw,skipped};
+ const [voltage,holeLight,holeDark,electronLight,electronDark]=positions.map(column);
+ return {raw,skipped,sourceColumns:{voltage,hole_light:holeLight,hole_dark:holeDark,electron_light:electronLight,electron_dark:electronDark}};
 }
 
 export function loadStudyProjectWorkbook(bytes,filename){
@@ -216,7 +219,7 @@ export function loadStudyProjectWorkbook(bytes,filename){
  const Measurements=carriers.flatMap(sample_id=>sweep.raw.map(r=>({
   sample_id,bias_V:r.bias_V,wavelength_nm,light_J_A_cm2:r[sample_id+'_light'],dark_J_A_cm2:r[sample_id+'_dark'],
   source:filename+' · '+selectiveSheet+' · Excel '+r.excel_row+'행 · 대응 PPT 3쪽 축 단위 A/cm²',
-  panel:(sample_id==='hole'?'B':'D')+r.excel_row+':'+(sample_id==='hole'?'C':'E')+r.excel_row,provenance:'measured'
+  panel:sweep.sourceColumns[sample_id+'_light']+r.excel_row+' / '+sweep.sourceColumns[sample_id+'_dark']+r.excel_row,provenance:'measured'
  })));
  return {kind:'selective-workbook',tables:{Samples,Measurements},source:filename,
   summary:{pairedRows:sweep.raw.length,incompleteRows:sweep.skipped.length,minBias:sweep.raw[0].bias_V,maxBias:sweep.raw.at(-1).bias_V},
